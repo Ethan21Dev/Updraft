@@ -84,3 +84,4 @@ None need the laptop; everything builds in the cloud. Only the iPhone playtest i
 
 ## 17. Change log
 Dec 4: plan marked v1.0. Defaults accepted: 100 ft per rank, timeout counts as no climb, three screens, Fruit and Car brand swapped for TV show and Singer.
+Dec 7: M1 uses a small built-in typo matcher (edit distance with a typo budget that ignores shared endings like "saurus") instead of a fuzzy-match library, to keep the game dependency-free.

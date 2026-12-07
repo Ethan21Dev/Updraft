@@ -1,0 +1,144 @@
+import { describe, expect, it } from 'vitest';
+import {
+  AnswerMatcher,
+  allowedTypos,
+  editDistance,
+  normalize,
+  sharedSuffixLength,
+  typoBudget,
+} from '../src/matching';
+import { dinosaurs } from '../src/data/dinosaurs';
+import type { Answer } from '../src/types';
+
+const matcher = AnswerMatcher.forCategory(dinosaurs);
+const nameOf = (input: string) => matcher.match(input)?.answer.name ?? null;
+
+describe('normalize', () => {
+  it('ignores case, spacing, punctuation and accents', () => {
+    expect(normalize('  T-Rex ')).toBe('trex');
+    expect(normalize('t. rex')).toBe('trex');
+    expect(normalize('Beyoncé')).toBe('beyonce');
+    expect(normalize("Guns N' Roses")).toBe('gunsnroses');
+  });
+
+  it('reads & as "and" and drops a leading "the"', () => {
+    expect(normalize('The Beatles')).toBe('beatles');
+    expect(normalize('Simon & Garfunkel')).toBe(normalize('Simon and Garfunkel'));
+  });
+
+  it('returns an empty key for blank or symbol-only input', () => {
+    expect(normalize('   ')).toBe('');
+    expect(normalize('!!!')).toBe('');
+  });
+});
+
+describe('editDistance', () => {
+  it('counts inserts, deletes and substitutions', () => {
+    expect(editDistance('kitten', 'sitting')).toBe(3);
+    expect(editDistance('abc', 'abc')).toBe(0);
+    expect(editDistance('', 'abc')).toBe(3);
+  });
+
+  it('counts a swap of neighbouring letters as one typo', () => {
+    expect(editDistance('stegosaurus', 'stegosuarus')).toBe(1);
+  });
+
+  it('stops early past the limit', () => {
+    expect(editDistance('a', 'abcdefgh', 2)).toBe(3);
+    expect(editDistance('abcdef', 'uvwxyz', 1)).toBe(2);
+  });
+});
+
+describe('allowedTypos', () => {
+  it('allows more typos for longer names and none for very short ones', () => {
+    expect(allowedTypos(2)).toBe(0);
+    expect(allowedTypos(3)).toBe(0);
+    expect(allowedTypos(5)).toBe(1);
+    expect(allowedTypos(8)).toBe(2);
+    expect(allowedTypos(15)).toBe(3);
+  });
+});
+
+describe('typoBudget', () => {
+  it('finds the shared ending of two keys', () => {
+    expect(sharedSuffixLength('mosasaurus', 'maiasaurus')).toBe(7);
+    expect(sharedSuffixLength('abc', 'xyz')).toBe(0);
+  });
+
+  it('ignores a shared suffix when deciding how many typos to allow', () => {
+    // Only "mos" vs "mai" really differs, too short to allow any typo.
+    expect(typoBudget('mosasaurus', 'maiasaurus')).toBe(0);
+    expect(typoBudget('saurus', 'nigersaurus')).toBe(0);
+    expect(typoBudget('iguanadon', 'iguanodon')).toBe(2);
+  });
+});
+
+describe('AnswerMatcher', () => {
+  it('matches exact names regardless of case and spacing', () => {
+    expect(nameOf('triceratops')).toBe('Triceratops');
+    expect(nameOf('  STEGOSAURUS  ')).toBe('Stegosaurus');
+  });
+
+  it('matches aliases', () => {
+    expect(nameOf('T. rex')).toBe('Tyrannosaurus');
+    expect(nameOf('trex')).toBe('Tyrannosaurus');
+    expect(nameOf('Tyrannosaurus Rex')).toBe('Tyrannosaurus');
+    expect(nameOf('Pinocchio rex')).toBe('Qianzhousaurus');
+    expect(nameOf('yi qi')).toBe('Yi');
+  });
+
+  it('marks exact and fuzzy matches', () => {
+    expect(matcher.match('Iguanodon')).toMatchObject({ exact: true, distance: 0 });
+    expect(matcher.match('Iguanadon')).toMatchObject({ exact: false, distance: 1 });
+  });
+
+  it('forgives common misspellings', () => {
+    expect(nameOf('Iguanadon')).toBe('Iguanodon');
+    expect(nameOf('Stegasaurus')).toBe('Stegosaurus');
+    expect(nameOf('Velociraptur')).toBe('Velociraptor');
+    expect(nameOf('Pachycephalasaurus')).toBe('Pachycephalosaurus');
+    expect(nameOf('Archeopteryx')).toBe('Archaeopteryx');
+    expect(nameOf('spinosaur')).toBe('Spinosaurus');
+    expect(nameOf('Brachiosaur')).toBe('Brachiosaurus');
+  });
+
+  it('rejects things that are not on the list', () => {
+    expect(nameOf('Pteranodon')).toBeNull();
+    expect(nameOf('Pterodactyl')).toBeNull();
+    expect(nameOf('Mosasaurus')).toBeNull();
+    expect(nameOf('Plesiosaurus')).toBeNull();
+    expect(nameOf('Dimetrodon')).toBeNull();
+    expect(nameOf('Godzilla')).toBeNull();
+    expect(nameOf('')).toBeNull();
+    expect(nameOf('saurus')).toBeNull();
+  });
+
+  it('needs very short names spelled exactly', () => {
+    expect(nameOf('Yi')).toBe('Yi');
+    expect(nameOf('Yo')).toBeNull();
+    expect(nameOf('rex')).toBeNull();
+  });
+
+  it('picks the closest name when a typo is near two answers', () => {
+    // One typo from Pentaceratops, more from Protoceratops.
+    expect(nameOf('Pentaceretops')).toBe('Pentaceratops');
+    expect(nameOf('Protoceretops')).toBe('Protoceratops');
+  });
+
+  it('prefers the better known answer when two are equally close', () => {
+    const answers: Answer[] = [
+      { name: 'Abcdefgh', aliases: [], rank: 6 },
+      { name: 'Abcdefgx', aliases: [], rank: 2 },
+    ];
+    const m = new AnswerMatcher(answers);
+    expect(m.match('Abcdefgz')?.answer.name).toBe('Abcdefgx');
+  });
+
+  it('matches every name and alias in the dinosaur list to itself', () => {
+    for (const answer of dinosaurs.answers) {
+      for (const text of [answer.name, ...answer.aliases]) {
+        expect(nameOf(text), text).toBe(answer.name);
+      }
+    }
+  });
+});

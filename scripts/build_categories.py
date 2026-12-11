@@ -25,6 +25,7 @@ follow Wikimedia's Retry-After answers. Run from the repo root:
 from __future__ import annotations
 
 import bisect
+import difflib
 import hashlib
 import json
 import os
@@ -86,6 +87,9 @@ class CategorySpec:
     match_title: bool = False
     # A pattern cut from each shown name (e.g. a " dog" suffix); the full title stays an alias.
     alias_drop: str = ""
+    # Keep only redirects close to the name: for works, whose redirects often
+    # name things inside them (a game's units, a show's characters).
+    strict_aliases: bool = False
     # Extra aliases by answer name, for well-known short names redirects miss.
     extra_aliases: dict[str, list[str]] = field(default_factory=dict)
 
@@ -210,6 +214,7 @@ CATEGORIES: list[CategorySpec] = [
     ),
     CategorySpec(
         id="tv_shows",
+        strict_aliases=True,
         prompt="Name a TV show",
         sources=[
             "Primetime Emmy Award for Outstanding Drama Series",
@@ -290,7 +295,14 @@ CATEGORIES: list[CategorySpec] = [
             r"grooming|\bpark\b|\bcare\b|domestication|intelligence|disposition|\bprocess\b"
         ),
         blank_title=DOGGY,
-        skip_titles=["Dog intelligence", "Dog breed", "Dog type", "Dog", "Mongrel", "Hairless dog", "Breed-specific legislation", "Dog licence"],
+        skip_titles=["Dog intelligence", "Dog breed", "Dog type", "Dog", "Mongrel", "Hairless dog", "Breed-specific legislation", "Dog licence",
+            # Jobs and topics, not breeds or types.
+            "Hunting dog", "Herding dog", "Sled dog", "Guard dog", "Toy dog", "Companion dog", "Gun dog", "Water dog",
+            "Carriage dog", "Lap dog", "Police dog", "Detection dog", "Service dog", "Therapy dog", "Livestock guardian dog",
+            "Free-ranging dog", "Dogs in warfare", "Soviet space dogs", "Aging in dogs", "Dogs in religion",
+            "Body language of dogs", "Worldwide usage of police dogs", "Rare breed", "Working terrier", "Bulldog type",
+            "African village dog",
+        ],
         # Popular crossbreeds the breed list leaves out.
         titles=["Labradoodle", "Goldendoodle", "Cockapoo", "Puggle", "Maltipoo"],
         # Shown as "Pomeranian"; "Pomeranian dog" still counts.
@@ -308,6 +320,7 @@ CATEGORIES: list[CategorySpec] = [
     ),
     CategorySpec(
         id="movies_1990s",
+        strict_aliases=True,
         prompt="Name a movie from the 1990s",
         sources=[f"List of American films of {y}" for y in range(1990, 2000)]
         + [f"List of British films of {y}" for y in range(1990, 2000)]
@@ -319,6 +332,7 @@ CATEGORIES: list[CategorySpec] = [
     ),
     CategorySpec(
         id="video_games",
+        strict_aliases=True,
         prompt="Name a video game",
         sources=[
             "List of best-selling video games",
@@ -348,7 +362,8 @@ CATEGORIES: list[CategorySpec] = [
         skip_titles=[
             "Video game", "Esports", "Card game", "Board game", "Arcade game", "Mobile game", "Gameplay",
             "Expansion pack", "Sexual content in video games", "Sports video game", "Video game console",
-            "Video game remake", "Strategy game", "Ed Boon",
+            "Video game remake", "Strategy game", "Ed Boon", "Xbox", "Xbox (division)", "Xbox Live Arcade", "MobyGames", "Nintendo Classics", "Tencent Games",
+            "Super Game Boy", "Golden age of arcade video games", "Sixth generation of video game consoles",
         ],
         extra_aliases={
             "Pokémon Red, Blue, and Yellow": ["Pokémon Red and Blue", "Pokémon Red", "Pokémon Blue"],
@@ -359,7 +374,7 @@ CATEGORIES: list[CategorySpec] = [
             r"company|developer|publisher|console|creator|producer|\bengine\b|designer|platform|studio|magazine|\bawards?\b|"
             r"\bcharacter\b|composer|\bfilm\b|\bpeople\b|(?<!-)\bperson\b|genre|journalist|critic|programmer|business model|aggregator|burial|"
             r"\bsequence\b|played over|\bindustry\b|website|\bterm\b|\bboard game\b|\bcard game\b|game show|\btelevision\b|"
-            r"\btournament\b|\bleague\b|\bteam\b|\bconvention\b|\bexpo\b|\bservice\b|\bstore\b|\bcontroller\b"
+            r"\btournament\b|\bleague\b|\bteam\b|\bconvention\b|\bexpo\b|\bservice\b|\bstore\b|\bcontroller\b|\bdatabase\b|\baccessory\b|\bgeneration of\b|\bbrand\b"
         ),
         limit=900,
     ),
@@ -655,11 +670,25 @@ def fits(page: dict, spec: CategorySpec) -> bool:
     return not (spec.exclude and re.search(spec.exclude, desc, re.I))
 
 
+# Redirects that point at a part of an article (a tour, a list, a relative)
+# rather than being another name for the thing itself.
+JUNK_ALIAS = re.compile(
+    r"^(lists?|bibliography|history|timeline|death|murder|assassination|personal life|career|outline|index|"
+    r"culture|geography|economy|demographics|music|sport|transport|climate|politics) (of|in)\b|"
+    r"discograph|filmograph|videograph|bibliograph|\btour\b|\bfamily\b|\baccolades\b|\bawards?\b|\bprize\b|"
+    r"\bcharacters?\b|\bepisodes?\b|\bseason \d|\bseries \d|\bsoundtrack\b|\btheme song\b|\balbums?\b|\bsongs?\b|"
+    r"\bnamed after\b|\bconcerts?\b|\bmerchandise\b|\bin popular culture\b|\bpeople from\b|\bcast\b",
+    re.I,
+)
+
+
 def good_alias(alias: str, name: str) -> bool:
     k = key(alias)
     if len(k) < 2 or k == key(name):
         return False
     if len(alias) > 45 or ":" in alias or re.fullmatch(r"[\d\W_]+", alias):
+        return False
+    if JUNK_ALIAS.search(alias) and not JUNK_ALIAS.search(name):
         return False
     return True
 
@@ -735,7 +764,10 @@ def make_rows(
         if comma_name:
             name = name.split(", ")[0]
         if name_drop:
-            name = re.sub(name_drop, "", name, flags=re.I).strip() or name
+            short = re.sub(name_drop, "", name, flags=re.I).strip()
+            # "Samoyed dog" -> "Samoyed", but "Portuguese Water Dog" keeps its full name.
+            if short and " " not in short:
+                name = short
         k = key(name)
         if not k or k in seen:
             continue
@@ -746,11 +778,41 @@ def make_rows(
     return rows
 
 
-def set_aliases(row: Row, candidates: list[str], preferred: list[str] | None = None) -> None:
-    """Pick up to MAX_ALIASES aliases: hand-picked ones first, then the shortest redirects."""
+def close_to_name(alias: str, name: str) -> bool:
+    """Is this redirect plainly another way to write the name (a shared word,
+    initials, or a near spelling), rather than something inside the work, like a
+    game's character or a show's catchphrase?"""
+    def words(text: str) -> list[str]:
+        t = unicodedata.normalize("NFKD", text)
+        t = "".join(c for c in t if not unicodedata.combining(c)).lower().replace("'", "").replace("’", "")
+        # Split camel case too, so "SpongeBob" shares "bob" with "Spongebob".
+        return re.findall(r"[a-z]+|\d+", re.sub(r"([a-z])([A-Z])", r"\1 \2", t)) or []
+
+    a_words, n_words = words(alias), words(name)
+    if any(len(w) >= 3 and w in n_words for w in a_words) or any(len(w) >= 3 and w in a_words for w in n_words):
+        return True
+    squashed, whole = key(alias), key(name)
+    if len(squashed) >= 4 and (squashed in whole or whole in squashed):
+        return True
+    small = {"of", "the", "and", "a", "in", "on"}
+    initials = "".join(w[0] for w in n_words)
+    big = "".join(w[0] for w in n_words if w not in small)
+    # Initials, allowing a trailing number or numeral ("GTA V", "SM64").
+    letters = re.sub(r"\d+$|v$|iv$|iii$|ii$", "", squashed) or squashed
+    if len(letters) >= 2 and (letters in initials or letters in big):
+        return True
+    return difflib.SequenceMatcher(None, squashed, whole).ratio() >= 0.75
+
+
+def set_aliases(row: Row, candidates: list[str], preferred: list[str] | None = None, strict: bool = False) -> None:
+    """Pick up to MAX_ALIASES aliases: hand-picked ones first, then the shortest redirects.
+    With strict, a redirect counts only when it is close to the name."""
     seen = {key(row.name)}
     out: list[str] = []
-    for c in list(preferred or []) + sorted((clean_label(a) for a in candidates), key=len):
+    picked = list(preferred or [])
+    for c in picked + sorted((clean_label(a) for a in candidates), key=len):
+        if strict and c not in picked and not close_to_name(c, row.name):
+            continue
         if good_alias(c, row.name) and key(c) not in seen:
             seen.add(key(c))
             out.append(c)
@@ -843,7 +905,7 @@ def build(spec: CategorySpec) -> tuple[dict, list[dict]]:
             preferred.append(re.sub(spec.alias_drop, "", r.name, flags=re.I).strip())
         if clean_label(r.title) != r.name:
             preferred.append(clean_label(r.title))
-        set_aliases(r, redirects.get(r.title, []), preferred)
+        set_aliases(r, redirects.get(r.title, []), preferred, spec.strict_aliases)
     finish_aliases(rows, spec.people)
     restore_extra_aliases(rows, spec.extra_aliases)
     data = to_category_json(spec, rows)

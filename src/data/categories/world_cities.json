@@ -63,7 +63,7 @@
     "Paris, Europe",
     "Ville Lumiere",
     "Paris culture",
-    "Sport in Paris"
+    "Sports in Paris"
    ],
    "rank": 1
   },
@@ -123,10 +123,10 @@
     "Cite du vatican",
     "State of Vatican",
     "Civitas Vaticana",
-    "History of Vatican",
     "Citta del vaticano",
     "Vatican City-State",
-    "Civitatis Vaticanæ"
+    "Civitatis Vaticanæ",
+    "Cuisine of Vatican"
    ],
    "rank": 1
   },
@@ -165,10 +165,10 @@
     "Città Eterna",
     "Gente di roma",
     "Ruins of Rome",
-    "Sport in Rome",
     "Comune di Roma",
     "Sports in Rome",
-    "People of Rome"
+    "People of Rome",
+    "Italian capital"
    ],
    "rank": 1
   },
@@ -293,7 +293,7 @@
     "Viennese people",
     "Viennese milieu",
     "Habsburg, Austria",
-    "Economy of Vienna"
+    "Museums in Vienna"
    ],
    "rank": 1
   },
@@ -377,7 +377,7 @@
     "Capital of Spain",
     "Cuisine of Madrid",
     "Mántŭa Carpetānṓrum",
-    "Geography of Madrid"
+    "Nightlife in Madrid"
    ],
    "rank": 1
   },
@@ -416,10 +416,10 @@
     "Amsterdam, Holland",
     "Media in Amsterdam",
     "Sports in Amsterdam",
-    "Economy of Amsterdam",
     "Religion in Amsterdam",
     "Amsterdam, Netherlands",
-    "Geography of Amsterdam"
+    "Nightlife in Amsterdam",
+    "Education in Amsterdam"
    ],
    "rank": 1
   },
@@ -542,10 +542,10 @@
     "Central Bangkok",
     "Seal of Bangkok",
     "Bangkok province",
-    "Sport in Bangkok",
     "Crime in Bangkok",
     "Bangkok, Thailand",
-    "Culture of Bangkok"
+    "Bangkok/weatherbox",
+    "Capital of Thailand"
    ],
    "rank": 1
   },
@@ -566,7 +566,7 @@
     "Budapest, Hungary",
     "Capital of Hungary",
     "Museums in Budapest",
-    "Transport in Budapest"
+    "Public transit in Budapest"
    ],
    "rank": 1
   },
@@ -649,8 +649,8 @@
     "Capital of Catalonia",
     "Second city of Spain",
     "Tourism in Barcelona",
-    "Geography of Barcelona",
-    "The weather in Barcelona"
+    "The weather in Barcelona",
+    "Manufacturing in Barcelona"
    ],
    "rank": 1
   },
@@ -712,8 +712,8 @@
     "Lisbon, Portugal",
     "Lisboa, Portugal",
     "Sports in Lisbon",
-    "Economy of Lisbon",
-    "Parishes of Lisbon"
+    "Parishes of Lisbon",
+    "Capital of Portugal"
    ],
    "rank": 1
   },
@@ -775,8 +775,8 @@
     "Baile Átha Cliath",
     "Cycling in Dublin",
     "Cuisine of Dublin",
-    "Culture of Dublin",
-    "Capital of Ireland"
+    "Capital of Ireland",
+    "Dublin City Centre"
    ],
    "rank": 1
   },
@@ -839,7 +839,7 @@
     "Antrim, Ontario",
     "Capital of Canada",
     "Museums in Ottawa",
-    "Economy of Ottawa"
+    "Ottawa, ON, Canada"
    ],
    "rank": 1
   },
@@ -873,15 +873,15 @@
     "Cairo, Egypt",
     "Ancient cairo",
     "Classical cairo",
-    "History of Cairo",
-    "Economy of Cairo",
     "The Capital Cairo",
     "Football in Cairo",
     "Pollution in Cairo",
-    "Geography of Cairo",
     "The weather in Cairo",
-    "Demographics of Cairo",
-    "Air pollution in Cairo"
+    "Air pollution in Cairo",
+    "Cairo in the middle ages",
+    "Cairo, Cairo Governorate",
+    "Cairo, Arab Republic of Egypt",
+    "The City of A Thousand Minarets"
    ],
    "rank": 2
   },
@@ -944,7 +944,7 @@
     "Media of Cape Town",
     "Rivers of Cape Town",
     "Tourism in Cape Town",
-    "Culture of Cape Town"
+    "Belgravia, Cape Town"
    ],
    "rank": 2
   },
@@ -1065,12 +1065,12 @@
     "Milano, Italy",
     "City of Milan",
     "Milanese duchy",
-    "Sport in Milan",
     "Media in Milan",
     "Sports in Milan",
     "Church of Milan",
     "Milan, Lombardy",
-    "Comune di Milano"
+    "Comune di Milano",
+    "Religion in Milan"
    ],
    "rank": 2
   },
@@ -1174,8 +1174,8 @@
     "Baki Saehaeri",
     "Baku Oilfields",
     "Baku, Azerbaijan",
-    "Geography of Baku",
-    "Districts of Baku"
+    "Districts of Baku",
+    "Nightlife in Baku"
    ],
    "rank": 2
   },
@@ -1191,12 +1191,12 @@
     "Dhaka, Bangladesh",
     "City of Rickshaws",
     "Dacca, Bangladesh",
-    "Geography of Dhaka",
     "Dhaka, East Pakistan",
     "Capital of Bangladesh",
     "Western Grammar School",
     "Public transport in Dhaka",
-    "Capital city of bangladesh"
+    "Capital city of bangladesh",
+    "Rickshaw Capital of the World"
    ],
    "rank": 2
   },
@@ -1210,9 +1210,7 @@
     "Limestone Plains",
     "Canberra, AU-ACT",
     "Canberra, Australia",
-    "Economy of Canberra",
     "Capital of Australia",
-    "Geography of Canberra",
     "Calvary John James Hospital",
     "Canberra, Australian Capital Territory",
     "Canberra, Australian Central Territory"
@@ -1252,12 +1250,12 @@
     "Hamburg germany",
     "Museums in Hamburg",
     "Tourism in Hamburg",
-    "Economy of Hamburg",
-    "Culture of Hamburg",
     "Hansestadt Hamburg",
     "Free City of Hamburg",
-    "Geography of Hamburg",
-    "Hanseatic city of Hamburg"
+    "Hanseatic city of Hamburg",
+    "Free un Hansestadt Hamborg",
+    "Friee un Hansestadt Hamborg",
+    "Freie und Hansestadt Hamburg"
    ],
    "rank": 2
   },
@@ -1341,7 +1339,7 @@
     "Medieval damascus",
     "Names of Damascus",
     "Classical damascus",
-    "History of Damascus"
+    "Sultanate of Damascus"
    ],
    "rank": 2
   },
@@ -1382,8 +1380,8 @@
     "Abu Dhabi, UAE",
     "Educational Zone",
     "Baniyas, Abu Dhabi",
-    "History of Abu Dhabi",
-    "Economy of Abu Dhabi"
+    "Abu Dhabi Municipality",
+    "Architecture of Abu Dhabi"
    ],
    "rank": 2
   },
@@ -1484,9 +1482,9 @@
     "Santafé de Bogotá",
     "Museums in Bogotá",
     "Cuisine of Bogotá",
-    "Economy of Bogotá",
     "Tourism in Bogotá",
-    "Santa Fé de Bacatá"
+    "Santa Fé de Bacatá",
+    "Religion in Bogotá"
    ],
    "rank": 2
   },
@@ -1527,8 +1525,8 @@
     "Baghdad, Baghdad",
     "Mama ayser center",
     "Tourism in Baghdad",
-    "Geography of Baghdad",
-    "Education in Baghdad"
+    "Education in Baghdad",
+    "89 official neighbourhoods"
    ],
    "rank": 2
   },
@@ -1589,9 +1587,9 @@
     "City of Lagos",
     "Falomo garden",
     "Lagos, Nigeria",
-    "Music of Lagos",
     "Parks in Lagos",
-    "Tourism in Lagos"
+    "Tourism in Lagos",
+    "Lagos, Lagos State"
    ],
    "rank": 2
   },
@@ -1612,7 +1610,7 @@
     "Florence, Italy",
     "Art in Florence",
     "Art of Florence",
-    "Sport in Florence"
+    "Florence, Tuscany"
    ],
    "rank": 2
   },
@@ -1632,8 +1630,8 @@
     "Cma tower",
     "Riyadh, SA",
     "Riyahd, SA",
-    "History of Riyadh",
-    "Riyadh,Saudi Arabia"
+    "Riyadh,Saudi Arabia",
+    "Reconquest of Riyadh"
    ],
    "rank": 2
   },
@@ -1668,14 +1666,14 @@
     "Capital of Chile",
     "Santiago de Chile",
     "Santiago of Chile",
-    "History of Santiago",
-    "Geography of Santiago",
     "Prehistory of Santiago",
     "Greater Santiago, Chile",
     "Santiago de Chile, Chile",
     "Battle of Santiago de Chile",
-    "History of Santiago de Chile",
-    "Santiago de Nueva Extremadura"
+    "Santiago de Nueva Extremadura",
+    "Santiago de la Nueva Extremadura",
+    "Natural disasters in Santiago de Chile",
+    "Environmental issues in Santiago, Chile"
    ],
    "rank": 2
   },
@@ -1712,7 +1710,6 @@
     "Brasilia, Brazil",
     "Brasília weather",
     "Brasília, Taguatinga",
-    "Geography of Brasília",
     "Brasilia Distrito Federal"
    ],
    "rank": 2
@@ -1734,7 +1731,7 @@
     "Bucuresti, Romania",
     "Bucharest, Bucharest",
     "Etymology of Bucharest",
-    "Geography of Bucharest"
+    "Education in Bucharest"
    ],
    "rank": 2
   },
@@ -1797,7 +1794,7 @@
     "Capital of Iran",
     "Khavaran, Tehran",
     "Sports in Tehran",
-    "History of Tehran"
+    "District 3, Tehran"
    ],
    "rank": 2
   },
@@ -1836,10 +1833,10 @@
     "England Manchester",
     "City of Manchester",
     "Manchester, England",
-    "Climate of Manchester",
     "Museums in Manchester",
     "Manchester, Lancashire",
-    "Manchester developments"
+    "Manchester developments",
+    "Nightlife in Manchester"
    ],
    "rank": 2
   },
@@ -1856,11 +1853,11 @@
     "Naples, Italy",
     "Napoli, Italy",
     "Naples, Campania",
-    "Climate of Naples",
-    "Culture of Naples",
-    "Culture in Naples",
     "Tourism in Naples",
-    "Politics of Naples"
+    "Capital of Campania",
+    "Education in Naples",
+    "The weather in Naples",
+    "The weather in Napoli"
    ],
    "rank": 2
   },
@@ -1875,13 +1872,13 @@
     "Nairobi, KE-110",
     "Capital of Kenya",
     "Crime in Nairobi",
-    "Economy of Nairobi",
     "Nairobi Area, Kenya",
     "Nairobi Municipality",
-    "Geography of Nairobi",
     "Education in Nairobi",
-    "Transport in Nairobi",
-    "Nairobi Province, Kenya"
+    "Nairobi Province, Kenya",
+    "Nairobi, Nairobi County",
+    "Nairobi metropolitan area",
+    "Infrastructure in Nairobi"
    ],
    "rank": 2
   },
@@ -1983,7 +1980,6 @@
     "Abdi İpekçi Park",
     "Capital of Turkey",
     "Museums in Ankara",
-    "Geography of Ankara",
     "Ancyra of the Romans",
     "Ancyra of the Armenians",
     "Ankara Metropolitan Municipality"
@@ -2007,7 +2003,7 @@
     "City of Osaka",
     "Ohsaka, Ohsaka",
     "Ohosaka, Ohosaka",
-    "History of Osaka"
+    "Osaka, Osaka Prefecture"
    ],
    "rank": 2
   },
@@ -2021,8 +2017,6 @@
     "Sophia, Bulgaria",
     "Sofija, Bulgaria",
     "Sofiya, Bulgaria",
-    "Geography of Sofia",
-    "Transport in Sofia",
     "Capital of Bulgaria"
    ],
    "rank": 2
@@ -2044,7 +2038,7 @@
     "Hague Palace",
     "S`Gravenshage",
     "Hague, Netherlands",
-    "History of The Hague"
+    "The Hague, South Holland"
    ],
    "rank": 2
   },
@@ -2107,7 +2101,7 @@
     "Vilna, Lithuania",
     "Vilnius Province",
     "Vilnius, Lithuania",
-    "Economy of Vilnius"
+    "Tourism in Vilnius"
    ],
    "rank": 3
   },
@@ -2146,10 +2140,10 @@
     "Birmingham England",
     "Birmingham overspill",
     "Museums in Birmingham",
-    "Geography of Birmingham",
     "Nightlife in Birmingham",
     "City of Birmingham Choir",
-    "Birmingham, Warwickshire"
+    "Birmingham, Warwickshire",
+    "City of a thousand trades"
    ],
    "rank": 3
   },
@@ -2188,10 +2182,10 @@
     "Left Bank",
     "Tselinograd",
     "Akmolinsky prikaz",
-    "History of Astana",
-    "Economy of Astana",
     "Astana, Kazakhstan",
-    "Religion in Astana"
+    "Religion in Astana",
+    "Capital of Kazakhstan",
+    "Nursultan, Kazakhstan"
    ],
    "rank": 3
   },
@@ -2228,12 +2222,12 @@
     "Australia Perth",
     "Perth Australia",
     "Perth city centre",
-    "Geography of Perth",
     "Bibra Lake Speedway",
     "Pinjar Park Speedway",
     "Perth, West Australia",
-    "Demographics of Perth",
-    "Perth cultural history"
+    "Perth cultural history",
+    "Ethnic groups in Perth",
+    "Perth, Western Australia"
    ],
    "rank": 3
   },
@@ -2287,15 +2281,10 @@
     "Capital of Peru",
     "Museums in Lima",
     "The City of Kings",
-    "Geography of Lima",
     "Ciudad de los Reyes",
     "Capital city of peru",
     "Architecture of Lima",
-    "La Ciudad de los Reyes",
-    "List of museums in Lima",
-    "List of amusement parks in Lima",
-    "List of shopping centres in Lima",
-    "List of tourist attractions in Lima"
+    "La Ciudad de los Reyes"
    ],
    "rank": 3
   },
@@ -2308,15 +2297,14 @@
     "Tirana mayor",
     "Tirana, Albania",
     "Tiranë, Albania",
-    "History of Tirana",
     "Cuisine of Tirana",
     "Capital of Albania",
     "Municipality of Tirana",
-    "Bibliography of Tirana",
     "Architecture of Tirana",
     "Capital city of albania",
     "Honor Citizen of Tirana",
-    "Honor Civilian of Tirana"
+    "Honor Civilian of Tirana",
+    "Honorary citizenship of Tirana"
    ],
    "rank": 3
   },
@@ -2336,8 +2324,8 @@
     "Tashkent, UZ",
     "Tashkent city",
     "Tashkent, USSR",
-    "History of Tashkent",
-    "Tashkent, Uzbekistan"
+    "Tashkent, Uzbekistan",
+    "Toshkent, Uzbekistan"
    ],
    "rank": 3
   },
@@ -2416,12 +2404,11 @@
     "Jews in Pretoria",
     "Pretoria, Gauteng",
     "Media of Pretoria",
-    "History of Pretoria",
     "Pretoria, Transvaal",
     "Marching to Pretoria",
-    "Geography of Pretoria",
-    "Transport in Pretoria",
-    "Pretoria, South Africa"
+    "Pretoria, South Africa",
+    "Municipality of Pretoria",
+    "Architecture of Pretoria"
    ],
    "rank": 3
   },
@@ -2436,9 +2423,7 @@
     "Wellington City",
     "City of Wellington",
     "Wellington buildings",
-    "History of Wellington",
     "Museums in Wellington",
-    "Climate of Wellington",
     "Wellington New Zealand",
     "New Zealand Wellington",
     "Festivals in Wellington"
@@ -2455,8 +2440,7 @@
     "Riga, Latvia",
     "Sports in Riga",
     "Capital of Latvia",
-    "Architecture of Riga",
-    "List of universities in Riga"
+    "Architecture of Riga"
    ],
    "rank": 3
   },
@@ -2660,13 +2644,13 @@
     "Lyon, France",
     "City of Lyon",
     "Lyons, France",
-    "Economy of Lyon",
     "Radiant-Bellevue",
-    "Transport in Lyon",
-    "Geography of Lyon",
     "The weather in Lyon",
     "The weather in Lyons",
-    "Capital of gastronomy"
+    "Capital of gastronomy",
+    "Lugdunum Segusianorum",
+    "Historic Site of Lyon",
+    "Historic Site of Lyons"
    ],
    "rank": 3
   },
@@ -2702,13 +2686,12 @@
     "PTE World",
     "Doha,Qatar",
     "Doha, Quatar",
-    "History of Doha",
     "Capital of Qatar",
-    "Geography of Doha",
     "Summit Academy Doha",
     "Architecture of Doha",
-    "Demographics of Doha",
-    "Ad Dawḩah Municipality"
+    "Ad Dawḩah Municipality",
+    "Passenger Terminal Expo",
+    "Ad Dawḩah Municipality, Qatar"
    ],
    "rank": 3
   },
@@ -2728,8 +2711,8 @@
     "Media of Turin",
     "Cinema of Turin",
     "Turin, Piedmont",
-    "History of Turin",
-    "Climate of Turin"
+    "Cuisine of Turin",
+    "Museums in Turin"
    ],
    "rank": 3
   },
@@ -2770,8 +2753,8 @@
     "Guadalajara, Mexico",
     "Guadalajara Jalisco",
     "Sports in Guadalajara",
-    "History of Guadalajara",
-    "Cuisine of Guadalajara"
+    "Cuisine of Guadalajara",
+    "Museums in Guadalajara"
    ],
    "rank": 3
   },
@@ -2789,10 +2772,10 @@
     "Algiers, Algeria",
     "Alger la Blanche",
     "Capital of Algeria",
-    "History of Algiers",
     "Etymology of Algiers",
-    "Geography of Algiers",
-    "Jazaʾir Bani Mazghanna"
+    "Jazaʾir Bani Mazghanna",
+    "Jazaʾir Bani Mazghannan",
+    "Djazaʾir Bani Mazghanna"
    ],
    "rank": 3
   },
@@ -2809,11 +2792,11 @@
     "City of Belfast",
     "Belfast, Ireland",
     "Tourism in Belfast",
-    "Geography of Belfast",
     "Education in Belfast",
     "Fleming Fulton School",
     "Healthcare in Belfast",
-    "Finaghy primary school"
+    "Finaghy primary school",
+    "Seaview Primary School"
    ],
    "rank": 3
   },
@@ -2855,7 +2838,7 @@
     "Calgary, Albreta",
     "Prairie Winds Park",
     "Calgary, AB, Canada",
-    "Geography of Calgary"
+    "Calgary Cardinals FMBA"
    ],
    "rank": 3
   },
@@ -2866,12 +2849,8 @@
     "Mountonvideo",
     "Capital of Uruguay",
     "Montevideo, Uruguay",
-    "History of Montevideo",
     "Tourism in Montevideo",
-    "Economy of Montevideo",
-    "Geography of Montevideo",
     "Festivals in Montevideo",
-    "List of people from Montevideo",
     "San Felipe y Santiago de Montevideo",
     "Ciudad de San Felipe y Santiago de Montevideo"
    ],
@@ -2892,9 +2871,9 @@
     "Auckland, New Zeland",
     "New Zealand Auckland",
     "Religion in Auckland",
-    "Geography of Auckland",
     "Education in Auckland",
-    "Auckland Metropolitan Area"
+    "Auckland Metropolitan Area",
+    "Attractions and Landmarks in Auckland"
    ],
    "rank": 3
   },
@@ -2909,13 +2888,12 @@
     "City of Valencia",
     "Valencia, Valencia",
     "Valentia Edetanorum",
-    "Geography of Valencia",
     "Districts of Valencia",
     "Club de Tenis Valencia",
     "The weather in Valencia",
     "Metropolitan area of Valencia",
     "Valencia, Comunidad Valenciana",
-    "List of tourist attractions in Valencia"
+    "City of Valencia International Band Contest"
    ],
    "rank": 3
   },
@@ -2968,10 +2946,8 @@
     "Kampala, Uganda",
     "Kampala District",
     "Capital of Uganda",
-    "History of Kampala",
     "Kampala, Kawempe division",
-    "Places of worship in Kampala",
-    "List of honorary citizens of Kampala"
+    "Places of worship in Kampala"
    ],
    "rank": 3
   },
@@ -2988,11 +2964,11 @@
     "Hiroshima nightlife",
     "Sports in Hiroshima",
     "Hiroshima, Hiroshima",
-    "History of Hiroshima",
     "Cuisine of Hiroshima",
     "Tourism in Hiroshima",
     "World War II/Hiroshima",
-    "Hirsohima metropolitan area"
+    "Hirsohima metropolitan area",
+    "Hiroshima metropolitan area"
    ],
    "rank": 3
   },
@@ -3007,13 +2983,13 @@
     "Odesa, Ukraine",
     "Odessa, Ukraine",
     "Sports in Odessa",
-    "Economy of Odesa",
-    "History of Odesa",
     "Odessa in Ukraine",
     "Museums in Odessa",
     "Odesa urban hromada",
     "Peresypsky District",
-    "Peresypskyi District"
+    "Peresypskyi District",
+    "Odessa, Soviet Union",
+    "Odessa, Ukrainian SSR"
    ],
    "rank": 3
   },
@@ -3024,7 +3000,6 @@
     "Garki, Abuja",
     "Abuja, Nigeria",
     "Abuja Municipal",
-    "History of Abuja",
     "Capital of Nigeria",
     "Wuse District, Abuja",
     "Abuja Municipal Area",
@@ -3032,8 +3007,7 @@
     "Central District, Abuja",
     "Maitama District, Abuja",
     "Abuja Municipal Area Council",
-    "Central Business District, Abuja",
-    "List of honorary citizens of Abuja"
+    "Central Business District, Abuja"
    ],
    "rank": 3
   },
@@ -3050,7 +3024,6 @@
     "Bern City Council",
     "Berne, Switzerland",
     "Capital of Switzerland",
-    "List of people from Bern",
     "Free Imperial City of Bern"
    ],
    "rank": 3
@@ -3090,8 +3063,7 @@
     "Città Umilissima",
     "Capital of Malta",
     "Il-Belt Valletta",
-    "Città Umillisima",
-    "History of Valletta"
+    "Città Umillisima"
    ],
    "rank": 3
   },
@@ -3105,14 +3077,13 @@
     "Wuhan.gov.cn",
     "City of Wuhan",
     "Capital of Hubei",
-    "Economy of Wuhan",
     "Religion in Wuhan",
-    "Geography of Wuhan",
     "Education in Wuhan",
-    "Transport in Wuhan",
     "Wuhan, Hubei Province",
-    "Demographics of Wuhan",
-    "Architecture of Wuhan"
+    "Architecture of Wuhan",
+    "Industrial zones in Wuhan",
+    "Wuhan City, Hubei Province",
+    "Wuhan, Hubei Province, China"
    ],
    "rank": 3
   },
@@ -3174,8 +3145,8 @@
     "Gorod Almaty",
     "Alma-Ata, USSR",
     "Gorod Almaty City",
-    "History of Almaty",
-    "Economy of Almaty"
+    "Almaty, Kazakhstan",
+    "Universities in Almaty"
    ],
    "rank": 3
   },
@@ -3191,8 +3162,6 @@
     "Leukosia",
     "Nicosia, Cyprus",
     "Capital of Cyprus",
-    "History of Nicosia",
-    "Transport in Nicosia",
     "Nicosia, Republic of Cyprus"
    ],
    "rank": 3
@@ -3202,7 +3171,6 @@
    "aliases": [
     "Dakar, Senegal",
     "Lebou Republic",
-    "History of Dakar",
     "Capital of Senegal"
    ],
    "rank": 3
@@ -3236,15 +3204,11 @@
     "Nice.fr",
     "Nice France",
     "Niçois cuisine",
-    "History of Nice",
     "Niçoise cuisine",
     "Cuisine of Nice",
     "Place Garibaldi",
-    "Geography of Nice",
     "The weather in Nice",
-    "Nice, Alpes-Maritimes",
-    "List of people from Nice",
-    "List of honorary citizens of Nice"
+    "Nice, Alpes-Maritimes"
    ],
    "rank": 3
   },
@@ -3261,11 +3225,9 @@
     "Sanaá, Yemen",
     "Amanat Al Asimah",
     "Amanat Al-Asemah",
-    "Economy of Sanaa",
     "Sana Municipality",
-    "History of Sana'a",
-    "Transport in Sanaa",
-    "Sanaa Municipality"
+    "Sanaa Municipality",
+    "Amanat Al Asimah Governorate"
    ],
    "rank": 3
   },
@@ -3275,9 +3237,7 @@
     "Dunkonaa",
     "Accra, Ghana",
     "Capital of Ghana",
-    "History of Accra",
     "Accra, Gold Coast",
-    "Geography of Accra",
     "Accra oil refineries"
    ],
    "rank": 3
@@ -3309,12 +3269,12 @@
     "Rabbath Ammon",
     "Amman, Jordan",
     "Omareyah School",
-    "History of Amman",
     "Museums in Amman",
     "7th Circle, Amman",
     "Capital of Jordan",
-    "Geography of Amman",
-    "Sa'adeh College School"
+    "Sa'adeh College School",
+    "Greater Amman Municipality",
+    "Municipality of Greater Amman"
    ],
    "rank": 3
   },
@@ -3332,10 +3292,9 @@
     "Bordeaux, France",
     "Bordeaux, Gironde",
     "Bordeaux, Gironder",
-    "History of Bordeaux",
-    "Geography of Bordeaux",
     "The weather in Bordeaux",
-    "List of museums in Bordeaux"
+    "Lycée Sainte-Marie Grand Lebrun",
+    "European Short Film Festival of Bordeaux"
    ],
    "rank": 3
   },
@@ -3430,11 +3389,11 @@
     "Harare District",
     "Harare, Zimbabwe",
     "Westwood, Harare",
-    "History of Harare",
     "Borrowdale Brooke",
     "Salisbury Rhodesia",
     "Salisbury, Zimbabwe",
-    "Capital of Zimbabwe"
+    "Capital of Zimbabwe",
+    "Harare, Mashonaland"
    ],
    "rank": 3
   },
@@ -3450,7 +3409,6 @@
     "Antverpian",
     "Antwerpish",
     "Antwerp, Belgium",
-    "History of Antwerp",
     "Antwerpian dialect",
     "Armée de la Tête de Flandres"
    ],
@@ -3466,7 +3424,6 @@
     "Salzbourg",
     "Salisburgium",
     "Salzburg, Austria",
-    "History of Salzburg",
     "Education in Salzburg",
     "Architecture of Salzburg",
     "Historic Centre of Salzburg"
@@ -3481,10 +3438,7 @@
     "Crime in Caracas",
     "Caracas Venezuela",
     "Caracas, Venezuala",
-    "History of Caracas",
-    "Economy of Caracas",
     "Capital of Venezuela",
-    "Geography of Caracas",
     "Education in Caracas",
     "Santiago de Venezuela",
     "Santiago de León de Caracas",
@@ -3504,7 +3458,6 @@
     "Stalingrad",
     "Volgograd, USSR",
     "Volgograd, Russia",
-    "History of Volgograd",
     "Volgograd Urban Okrug",
     "Volgograd Planetarium",
     "Volgograd Panorama Museum"
@@ -3564,11 +3517,8 @@
     "Gorod Biškek",
     "Gorod Bishkek",
     "Bishkek Shaary",
-    "History of Bishkek",
     "Bishkek, Kyrgyzstan",
-    "Geography of Bishkek",
     "Capital of Kyrgyzstan",
-    "Demographics of Bishkek",
     "Air pollution in Bishkek"
    ],
    "rank": 3
@@ -3643,11 +3593,9 @@
     "Luanda Sul",
     "Luanda, Angola",
     "Capital of Angola",
-    "History of Luanda",
     "St-Paul de Loanda",
     "São Paulo de Luanda",
     "São Paulo de Loanda",
-    "Geography of Luanda",
     "Saint Paul de Loanda",
     "Clube Desportivo Nun’Alvares",
     "São Paulo da Assunção de Luanda",
@@ -3706,7 +3654,6 @@
     "Rabat-Salé",
     "Rabat, Morocco",
     "Rabat Prefecture",
-    "History of Rabat",
     "Capital of Morocco",
     "Prefecture of Rabat",
     "Wilaya of Rabat-Salé"
@@ -3721,15 +3668,10 @@
     "Sapporo MEA",
     "Sapporo, Japan",
     "Sapporo, Hokkaido",
-    "History of Sapporo",
     "Cuisine of Sapporo",
-    "Economy of Sapporo",
     "Capital of Hokkaido",
-    "Geography of Sapporo",
-    "Transport in Sapporo",
     "Sapporo, Hokkaido Japan",
-    "Sapporo Metropolitan Area",
-    "List of schools in Sapporo"
+    "Sapporo Metropolitan Area"
    ],
    "rank": 4
   },
@@ -3763,15 +3705,11 @@
     "Yokohama, Japan",
     "Yokohoma, Japan",
     "Yokohama, Kanagawa",
-    "History of Yokohama",
     "Capital of Kanagawa",
     "Museums in Yokohama",
-    "Economy of Yokohama",
-    "Geography of Yokohama",
     "Government of Yokohama",
     "Yokohama, Kanagawa, Japan",
-    "History of Yokohama, Japan",
-    "List of people from Yokohama"
+    "Yokohama, Kanagawa Prefecture"
    ],
    "rank": 4
   },
@@ -3792,7 +3730,7 @@
     "Xian, China",
     "Sian, China",
     "Xian, Shaanxi",
-    "Economy of Xi'an"
+    "Tourism in Xi'an"
    ],
    "rank": 4
   },
@@ -3808,12 +3746,12 @@
     "Gringolandia",
     "City of Quito",
     "Quito, Ecuador",
-    "History of Quito",
     "Quito, Pichincha",
     "Santiago de Quito",
     "Capital of Ecuador",
-    "Geography of Quito",
-    "Government of Quito"
+    "Government of Quito",
+    "San Francisco de Quito",
+    "Historic Center of Quito"
    ],
    "rank": 4
   },
@@ -3834,7 +3772,7 @@
     "City of Chengtu",
     "Chengdu, Sichuan",
     "Chentu, Szechwan",
-    "Economy of Chengdu"
+    "Capital of Sichuan"
    ],
    "rank": 4
   },
@@ -3870,13 +3808,13 @@
     "Poppelsdorf",
     "Bonn, Germany",
     "Bonn am Rhein",
-    "History of Bonn",
-    "Economy of Bonn",
     "Schwarzrheindorf",
     "Castra Bonnensis",
     "Graven-Rheindorf",
     "Bonn, West Germany",
-    "Capital of West Germany"
+    "Capital of West Germany",
+    "Bonn, North Rhine-Westphalia",
+    "Schwarzrheindorf/Vilich-Rheindorf"
    ],
    "rank": 4
   },
@@ -3893,11 +3831,11 @@
     "Rotterdam South",
     "Admiraliteitsbrug",
     "Rotterdam, Holland",
-    "Economy of Rotterdam",
     "Rotterdam, Netherlands",
-    "Geography of Rotterdam",
     "Rotterdam, Zuid Holland",
-    "Rotterdam, South Holland"
+    "Rotterdam, South Holland",
+    "Architecture of Rotterdam",
+    "Rotterdam, The Netherlands"
    ],
    "rank": 4
   },
@@ -3935,9 +3873,7 @@
     "The Flower Street",
     "Rua XV de Novembro",
     "Curityba do Parana",
-    "History of Curitiba",
     "Curitiba Master Plan",
-    "Geography of Curitiba",
     "Feirinha do largo da ordem"
    ],
    "rank": 4
@@ -3959,7 +3895,7 @@
     "Capital of Oman",
     "Muscat District",
     "Bareeq Al Shatti",
-    "History of Muscat"
+    "Muscat Municipality"
    ],
    "rank": 4
   },
@@ -3971,16 +3907,11 @@
     "Nagoya, Aiti",
     "Nagoya japan",
     "Nagoya, Aichi",
-    "History of Nagoya",
     "Museums in Nagoya",
-    "Economy of Nagoya",
     "Education in Nagoya",
     "Nagoya, Aichi, Japan",
     "Universities in Nagoya",
-    "Nagoya, Aichi Prefecture",
-    "List of people from Nagoya",
-    "List of actors from Nagoya",
-    "List of athletes from Nagoya"
+    "Nagoya, Aichi Prefecture"
    ],
    "rank": 4
   },
@@ -3997,11 +3928,11 @@
     "Warwick Thomson",
     "Crime in Durban",
     "Media of Durban",
-    "History of Durban",
-    "Economy of Durban",
     "Freeways of Durban",
-    "Geography of Durban",
-    "Transport in Durban"
+    "Durban, South Africa",
+    "Durban, KwaZulu-Natal",
+    "The Playhouse Company",
+    "The Playhouse, Durban"
    ],
    "rank": 4
   },
@@ -4021,8 +3952,8 @@
     "City of Busan",
     "Busan/Central",
     "Wards of Busan",
-    "History of Busan",
-    "Economy of Busan"
+    "Pusan-Kwangyokshi",
+    "Busan, South Korea"
    ],
    "rank": 4
   },
@@ -4038,12 +3969,8 @@
     "Crime in Medellín",
     "Medellin, Colombia",
     "Medellín, Antioquia",
-    "History of Medellín",
     "Museums in Medellín",
-    "Cuisine of Medellín",
-    "Economy of Medellín",
-    "Geography of Medellín",
-    "Transport in Medellín"
+    "Cuisine of Medellín"
    ],
    "rank": 4
   },
@@ -4058,13 +3985,13 @@
     "Cambridge.gov.uk",
     "England Cambridge",
     "Cambridge, England",
-    "History of Cambridge",
     "Museums in Cambridge",
     "Honey Hill, Cambridge",
     "Cambridge city centre",
     "Cambridge, East Anglia",
-    "Geography of Cambridge",
-    "The weather in Cambridge"
+    "The weather in Cambridge",
+    "Cambridge, United Kingdom",
+    "Cambridge, Cambridgeshire"
    ],
    "rank": 4
   },
@@ -4125,8 +4052,7 @@
     "Port-au-Prince, Haiti",
     "Port-au-Prince, Ouest",
     "Puerto Principe, Haití",
-    "Ville de Port-au-Prince",
-    "History of Port-au-Prince"
+    "Ville de Port-au-Prince"
    ],
    "rank": 4
   },
@@ -4141,10 +4067,8 @@
     "Colombo, Ceylon",
     "Greater Colombo",
     "Colombo,Sri Lanka",
-    "History of Colombo",
     "Museums in Colombo",
     "Greater Colombo area",
-    "Geography of Colombo",
     "Zones of Colombo City",
     "Colombo, Western Province",
     "Law enforcement in Colombo"
@@ -4165,10 +4089,10 @@
     "Duarte, Santo Domingo",
     "Santo Domingo de Guzmán",
     "Santa Domingo de Guzman",
-    "History of Santo Domingo",
-    "Economy of Santo Domingo",
-    "Transport in Santo Domingo",
-    "Education in Santo Domingo"
+    "Education in Santo Domingo",
+    "Universities in Santo Domingo",
+    "Communications in Santo Domingo",
+    "Transportation in Santo Domingo"
    ],
    "rank": 4
   },
@@ -4182,7 +4106,6 @@
     "Windhoek City",
     "Windhoek, Namibia",
     "Capital of Namibia",
-    "History of Windhoek",
     "Rocky Crest - Windhoek",
     "Windhoek, Khomas Region"
    ],
@@ -4197,12 +4120,10 @@
     "Tunes, Tunisia",
     "City El Khadra",
     "Emirate of Tunis",
-    "History of Tunis",
     "Capital of Tunisia",
     "Etymology of Tunis",
     "Borjsedria, Tunisia",
-    "Architecture of Tunis",
-    "List of people from Tunis"
+    "Architecture of Tunis"
    ],
    "rank": 4
   },
@@ -4215,11 +4136,8 @@
     "Asuncion, Paraguay",
     "Asunción department",
     "Capital of Paraguay",
-    "History of Asunción",
     "Asunción del Paraguay",
-    "Geography of Asunción",
     "Asuncion Capital District",
-    "List of people from Asunción",
     "Nuestra Señora Santa María de la Asunción"
    ],
    "rank": 4
@@ -4240,8 +4158,8 @@
     "Tianjin, China",
     "Tientsin, China",
     "Guangdong Building",
-    "History of Tianjin",
-    "Tianjin Prefecture"
+    "Tianjin Prefecture",
+    "Tianjin Municipality"
    ],
    "rank": 4
   },
@@ -4256,7 +4174,6 @@
     "Nassau, the Bahamas",
     "Capital of the Bahamas",
     "Nassau, New Providence",
-    "History of Nassau, Bahamas",
     "Nassau, New Providence, Bahamas"
    ],
    "rank": 4
@@ -4273,12 +4190,9 @@
     "Dare-es-salaam",
     "Masaki, Tanzania",
     "Dar es Salaam, Tanzania",
-    "History of Dar es Salaam",
     "Mikocheni, Dar es Salaam",
     "Tourism in Dar es Salaam",
-    "Geography of Dar es Salaam",
-    "Education in Dar es Salaam",
-    "List of people from Dar es Salaam"
+    "Education in Dar es Salaam"
    ],
    "rank": 4
   },
@@ -4297,9 +4211,9 @@
     "Bloemfontein.co.za",
     "Tempe, South Africa",
     "Bloemfontein, Welkom",
-    "History of Bloemfontein",
     "Bloemfontein, Free State",
-    "Rudolphus Martinus Brits"
+    "Rudolphus Martinus Brits",
+    "Religion in Bloemfontein"
    ],
    "rank": 4
   },
@@ -4310,8 +4224,7 @@
     "Valparaiso, Chile",
     "Valparasio, Chile",
     "Port of Valparaiso",
-    "La joya del Pacífico",
-    "History of Valparaíso"
+    "La joya del Pacífico"
    ],
    "rank": 4
   },
@@ -4352,8 +4265,8 @@
     "Crime in Kigali",
     "Kigali district",
     "Capital of Rwanda",
-    "History of Kigali",
-    "Kigali Cine Junction"
+    "Kigali Cine Junction",
+    "Kigali-Ville Province"
    ],
    "rank": 4
   },
@@ -4366,7 +4279,6 @@
     "Port Moresby, PG-CPM",
     "Port Moresby, PG-NCD",
     "Crime in Port Moresby",
-    "History of Port Moresby",
     "Capital of Papua New Guinea",
     "Kira Kira, Papua New Guinea",
     "Port Moresby, Papua New Guinea"
@@ -4404,7 +4316,6 @@
     "Birziminium",
     "Klopot, Podgorica",
     "O.Š Radojica Perović",
-    "History of Podgorica",
     "Capital of Montenegro",
     "Podgorica, Montenegro",
     "Podgorica City Assembly",
@@ -4426,10 +4337,10 @@
     "Harbin City",
     "Harbin, China",
     "Harbin weather",
-    "History of Harbin",
     "Harbin, Manchuria",
     "Harbin, Manchukuo",
-    "Cuisine of Harbin"
+    "Cuisine of Harbin",
+    "Harbin, Heilongjiang"
    ],
    "rank": 4
   },
@@ -4470,8 +4381,8 @@
     "Poona, India",
     "Pune weather",
     "Nanded, Pune",
-    "Culture of Pune",
-    "Museums in Pune"
+    "Museums in Pune",
+    "Pune, Maharashtra"
    ],
    "rank": 4
   },
@@ -4507,13 +4418,13 @@
     "Greater Jaipur",
     "Evergreen School",
     "Jaipur, Rajasthan",
-    "Economy of Jaipur",
     "Tilak Public School",
     "Rawat Public School",
-    "Geography of Jaipur",
     "Education in Jaipur",
     "Jaipur, Jaipur State",
-    "Jaipur City, Rajasthan"
+    "Jaipur City, Rajasthan",
+    "Architecture of Jaipur",
+    "Rawat Public School, Pratap Nagar, Jaipur"
    ],
    "rank": 4
   },
@@ -4522,7 +4433,6 @@
    "aliases": [
     "Monrovia, Liberia",
     "Capital of liberia",
-    "History of Monrovia",
     "Pollution in Monrovia",
     "Monrovia City Corporation"
    ],
@@ -4544,8 +4454,8 @@
     "Lucknow cuisine",
     "Media in Lucknow",
     "Lucknowi cuisine",
-    "Economy of Lucknow",
-    "History of Lucknow"
+    "Cuisine of Lucknow",
+    "My Lucknow My Pride"
    ],
    "rank": 4
   },
@@ -4565,8 +4475,8 @@
     "Capital of Luxembourg",
     "Luxembourg, Luxemburg",
     "Luxembourg, Luxembourg",
-    "History of Luxembourg City",
-    "Luxembourg City, Luxembourg"
+    "Luxembourg City, Luxembourg",
+    "Public transport in Luxembourg City"
    ],
    "rank": 4
   },
@@ -4584,10 +4494,10 @@
     "Waterhouse District",
     "New Kingston, Jamaica",
     "St Hugh's Preparatory School",
-    "History of Kingston, Jamaica",
     "Meadowbrook Preparatory School",
     "Waterhouse district of Kingston",
-    "Law enforcement in Kingston, Jamaica"
+    "Law enforcement in Kingston, Jamaica",
+    "Waterhouse District,Kingston, Jamaica"
    ],
    "rank": 4
   },
@@ -4599,14 +4509,11 @@
     "Constituicao",
     "Porto, Portugal",
     "Oporto, Portugal",
-    "History of Porto",
     "Tourism in Porto",
     "Football in Porto",
     "Porto Municipality",
-    "Geography of Porto",
     "Architecture of Porto",
-    "Estrada da Circunvalação",
-    "List of people from Porto"
+    "Estrada da Circunvalação"
    ],
    "rank": 4
   },
@@ -4618,7 +4525,6 @@
     "Godthaab",
     "Nûk, Greenland",
     "Nuuk, Greenland",
-    "History of Nuuk",
     "Godthab Greenland",
     "Godthaab, Greenland",
     "Greenland's capitol",
@@ -4643,7 +4549,7 @@
     "Stalinobod",
     "Rudaki Park",
     "Kasabai Dushanbe",
-    "History of Dushanbe"
+    "Dushanbe, Tajikistan"
    ],
    "rank": 4
   },
@@ -4657,7 +4563,6 @@
     "Little Aden",
     "Aden, Yeman",
     "Aden, Craiter",
-    "History of Aden",
     "Aden Municipality"
    ],
    "rank": 4
@@ -4677,9 +4582,7 @@
     "Rangon Myanmar",
     "Yangon, Myanmar",
     "Yangoon Myanmar",
-    "Rangoon, Myanmar",
-    "History of Yangon",
-    "Economy of Yangon"
+    "Rangoon, Myanmar"
    ],
    "rank": 4
   },
@@ -4690,7 +4593,6 @@
     "Ekaterinodar",
     "Yekaterinodar",
     "Krasnodar, Russia",
-    "History of Krasnodar",
     "Krasnodar City Police"
    ],
    "rank": 4
@@ -4704,7 +4606,6 @@
     "Port Elzabeth",
     "Port Elizabeth",
     "Eastern Province Herald.",
-    "History of Port Elizabeth",
     "Herbert Hurd Primary School",
     "Port Elizabeth, South Africa",
     "Port Elizabeth, Eastern Cape",
@@ -4721,11 +4622,8 @@
     "Capital of Panama",
     "Panama City, Panama",
     "Marbella, Panama City",
-    "History of Panama City",
-    "Economy of Panama City",
     "Bellavista, Panama City",
     "Education in Panama City",
-    "Transport in Panama City",
     "Healthcare in Panama City",
     "Panama City, Rep of Panama",
     "Oxford International School",
@@ -4743,12 +4641,10 @@
     "Malé, Maldives",
     "Majeedhee magu",
     "Maale, Maldives",
-    "History of Malé",
     "Malé, Kaafu Atoll",
     "Malé City Council",
     "Capital of Maldives",
-    "Capital of the Maldives",
-    "List of people from Malé"
+    "Capital of the Maldives"
    ],
    "rank": 4
   },
@@ -4763,9 +4659,7 @@
     "San Juan, United States",
     "City of San Juan Bautista",
     "Andrew carneie middle school",
-    "City of San Juan, Puerto Rico",
-    "History of San Juan, Puerto Rico",
-    "Geography of San Juan, Puerto Rico"
+    "City of San Juan, Puerto Rico"
    ],
    "rank": 4
   },
@@ -4801,9 +4695,7 @@
     "Izmir Turkey",
     "Ismir, Turkey",
     "Media in İzmir",
-    "History of İzmir",
     "İzmir Municipality",
-    "Demographics of İzmir",
     "İzmir Büyükşehir Belediyesi",
     "Adıyamanı düzeltin izmir yapın",
     "İzmir Metropolitan Municipality"
@@ -4820,7 +4712,6 @@
     "Asmara, Ethiopia",
     "Asmara under Italy",
     "Capital of Eritrea",
-    "Geography of Asmara",
     "Asmara under Italian rule"
    ],
    "rank": 4
@@ -4829,12 +4720,10 @@
    "name": "Vaduz",
    "aliases": [
     "Faduts",
-    "History of Vaduz",
     "Vaduz, Leichenstein",
     "Vaduz, Liechtenstein",
     "Vaduz municipal council",
-    "Capital of Liechtenstein",
-    "List of people from Vaduz"
+    "Capital of Liechtenstein"
    ],
    "rank": 4
   },
@@ -4847,9 +4736,7 @@
     "Capital of Guyana",
     "Georgetown, Demerara",
     "Georgetown, British Guiana",
-    "Georgetown, British Guyana",
-    "History of Georgetown, Guyana",
-    "Geography of Georgetown, Guyana"
+    "Georgetown, British Guyana"
    ],
    "rank": 4
   },
@@ -4862,7 +4749,6 @@
     "Nuwākshūṭ",
     "Nuoakchott",
     "Capital of Mauritania",
-    "History of Nouakchott",
     "Nouakchott, Mauritania"
    ],
    "rank": 4
@@ -4883,8 +4769,7 @@
     "Crime in Antananarivo",
     "Tananarive, Madagascar",
     "Antananarivo Madagascar",
-    "History of Antananarivo",
-    "Geography of Antananarivo"
+    "Antananarivo-Renivohitra District"
    ],
    "rank": 4
   },
@@ -4904,8 +4789,8 @@
     "Bike to Work Week Victoria",
     "Capital of British Columbia",
     "Victoria, British Columbia, Canada",
-    "History of Victoria, British Columbia",
-    "Tourism in Victoria, British Columbia"
+    "Tourism in Victoria, British Columbia",
+    "Homelessness in Victoria, British Columbia"
    ],
    "rank": 4
   },
@@ -4975,7 +4860,6 @@
     "City of Port of Spain",
     "Port-o-Spain, Trinidad",
     "Port-of-Spain, Trinidad",
-    "History of Port of Spain",
     "Port of Spain City Corporation",
     "Capital of Trinidad and Tobago",
     "Port of Spain, Trinidad & Tobago"
@@ -4994,8 +4878,7 @@
     "Nepranytau",
     "Naypyidaw Burma",
     "Nay Pyi Taw City",
-    "Naypyidaw, Myanmar",
-    "History of Naypyidaw"
+    "Naypyidaw, Myanmar"
    ],
    "rank": 4
   },
@@ -5027,15 +4910,11 @@
     "In Agra",
     "Agra, India",
     "Agra newspapers",
-    "History of Agra",
-    "Economy of Agra",
     "Cuisine of Agra",
     "Education in Agra",
     "Agra, Uttar Pradesh",
     "Akbarabad, Uttar Pradesh",
-    "Milton Public School, Agra",
-    "List of tourist places in Agra",
-    "List of tourist attractions in Agra"
+    "Milton Public School, Agra"
    ],
    "rank": 4
   },
@@ -5048,12 +4927,8 @@
     "Port of Hakata",
     "Hukuoka, Hukuoka",
     "Fukuoka, Fukuoka",
-    "History of Fukuoka",
-    "Economy of Fukuoka",
     "Fukuoka City, Japan",
-    "Geography of Fukuoka",
     "Fukuoka, Fukuoka, Japan",
-    "List of museums in Fukuoka",
     "Fukuoka, Fukuoka Prefecture"
    ],
    "rank": 4
@@ -5068,9 +4943,7 @@
     "Names of Da Nang",
     "Đà Nẵng province",
     "Thanh pho Da Nang",
-    "History of Danang",
-    "Cuisine of Da Nang",
-    "Geography of Da Nang"
+    "Cuisine of Da Nang"
    ],
    "rank": 4
   },
@@ -5101,11 +4974,8 @@
     "Commune I",
     "Bamako, Mali",
     "Capital of Mali",
-    "History of Bamako",
-    "Geography of Bamako",
     "Bamako District, Mali",
-    "Bamako Capital District",
-    "List of people from Bamako"
+    "Bamako Capital District"
    ],
    "rank": 4
   },
@@ -5123,10 +4993,10 @@
     "City of Tijuana",
     "Crime in Tijuana",
     "Sports in Tijuana",
-    "Culture of Tijuana",
-    "Economy of Tijuana",
-    "History of Tijuana",
-    "Tourism in Tijuana"
+    "Tourism in Tijuana",
+    "Nightlife in Tijuana",
+    "Tijuana, Baja California",
+    "Manufacturing in Tijuana"
    ],
    "rank": 4
   },
@@ -5137,7 +5007,6 @@
     "La Capilla 525",
     "San Salvador, Ecuador",
     "Capital of El Salvador",
-    "History of San Salvador",
     "San Salvador, El Salvador",
     "San Salvador, San Salvador",
     "Torre 525 Avenida La Capilla"
@@ -5156,11 +5025,9 @@
     "Atteleia",
     "Adalia, Turkey",
     "Antalya, Turkey",
-    "History of Antalya",
     "Guzelbag Mahallesi",
     "Cuisine of Antalya",
     "Attalea in Pamphylia",
-    "Geography of Antalya",
     "Architecture of Antalya"
    ],
    "rank": 4
@@ -5197,7 +5064,6 @@
     "Cuisine of Monterrey",
     "La Sultana del Norte",
     "Monterrey, Nuevo Leon",
-    "Geography of Monterrey",
     "San Luis Rey de Francia",
     "Monterrey, Nuevo Leon Mexico"
    ],
@@ -5212,8 +5078,7 @@
     "Changzamthok",
     "Thimphu valley",
     "Thimphu, Bhutan",
-    "Capital of Bhutan",
-    "History of Thimphu"
+    "Capital of Bhutan"
    ],
    "rank": 4
   },
@@ -5227,10 +5092,7 @@
     "Andorra la Vella, AD",
     "Andorra Parish, Andorra",
     "Andorra la Vella, Andorra",
-    "History of Andorra la Vella",
-    "Parròquia d'Andorra la Vella",
-    "Geography of Andorra la Vella",
-    "List of people from Andorra la Vella"
+    "Parròquia d'Andorra la Vella"
    ],
    "rank": 4
   },
@@ -5307,7 +5169,6 @@
     "Conakry, Guinea",
     "Conakry weather",
     "Capital of Guinea",
-    "History of Conakry",
     "Conakry Governorate",
     "Conakry Special Zone",
     "Conakry Region, Guinea",
@@ -5330,10 +5191,10 @@
     "Guatemala Guatemala",
     "Capital of Guatemala",
     "Guatemala City, Guatemala",
-    "Economy of Guatemala City",
-    "Transport in Guatemala City",
     "Nueva Guatemala de la Asunción",
-    "Ciudad de Guatemala, Guatemala"
+    "Ciudad de Guatemala, Guatemala",
+    "Universities in Guatemala City",
+    "La Nueva Guatemala de la Asunción"
    ],
    "rank": 4
   },
@@ -5366,10 +5227,7 @@
     "Rammallah",
     "City of ramallah",
     "Ramallah, Palestine",
-    "History of Ramallah",
-    "Economy of Ramallah",
     "Ramallah Municipality",
-    "Demographics of Ramallah",
     "Israeli occupation of Ramallah",
     "Capital of the Palestinian territories"
    ],
@@ -5384,8 +5242,6 @@
     "Bello-Horizonte",
     "Belo Horizonte, Brazil",
     "Vista Alegre, Mina Gerais",
-    "History of Belo Horizonte",
-    "Geography of Belo Horizonte",
     "Vista Alegre, Belo Horizonte",
     "Belo Horizonte, Minas Gerais"
    ],
@@ -5405,8 +5261,6 @@
     "Capital of Kuwait",
     "Madīnat al-Kuwayt",
     "Kuwait City, Kuwait",
-    "History of Kuwait City",
-    "Geography of Kuwait City",
     "Kuwait City, The State of Kuwait"
    ],
    "rank": 4
@@ -5445,7 +5299,6 @@
     "Gabarone, Botswana",
     "Capital of Botswana",
     "New Canada, Botswana",
-    "Geography of Gaborone",
     "Orapa House, Gaborone",
     "Gaborone Private Hospital",
     "Gaborone Senior Secondary School"
@@ -5458,7 +5311,6 @@
     "Tarrawa",
     "Tarawa Atoll",
     "Tarawa, Kiribati",
-    "History of Tarawa",
     "Capital of Kiribati"
    ],
    "rank": 4
@@ -5473,10 +5325,7 @@
     "Yaunde Station",
     "Jaunde Station",
     "Yaounde, Cameroon",
-    "History of Yaoundé",
-    "Capital of Cameroon",
-    "Geography of Yaoundé",
-    "List of people from Yaoundé"
+    "Capital of Cameroon"
    ],
    "rank": 4
   },
@@ -5497,7 +5346,7 @@
     "Ragusa, Dalmatia",
     "Port of Dubrovnik",
     "Dubrovnik, Croatia",
-    "History of Dubrovnik"
+    "Old City of Dubrovnik"
    ],
    "rank": 4
   },
@@ -5508,7 +5357,6 @@
     "Manaus, Brazil",
     "Manaus weather",
     "Manaus, Amazonas",
-    "Geography of Manaus",
     "Paris of the Tropics",
     "Lugar de Barra do Rio Negro"
    ],
@@ -5585,7 +5433,6 @@
     "San jose canton",
     "Capital of Costa Rica",
     "San José de Costa Rica",
-    "History of San José, Costa Rica",
     "National Capital District of Costa Rica"
    ],
    "rank": 4
@@ -5600,7 +5447,6 @@
     "Al-Manamah",
     "Al Manamha",
     "Manama, Bahrain",
-    "History of Manama",
     "Capital of Bahrain"
    ],
    "rank": 4
@@ -5620,9 +5466,8 @@
     "Salvador, Bahia weather",
     "Salvador de Bahia, Brazil",
     "Salvador da Bahia, Brazil",
-    "Economy of Salvador, Bahia",
-    "History of Salvador, Bahia",
-    "São Salvador de Bahia de Todos os Santos"
+    "São Salvador de Bahia de Todos os Santos",
+    "São Salvador da Bahia de Todos os Santos"
    ],
    "rank": 5
   },
@@ -5637,8 +5482,7 @@
     "Cartajena de Indias",
     "Carthagena, Colombia",
     "Cartagena of the Indies",
-    "Cartagena de Indias, Colombia",
-    "Geography of Cartagena, Colombia"
+    "Cartagena de Indias, Colombia"
    ],
    "rank": 5
   },
@@ -5678,9 +5522,9 @@
     "Tsingtao, China",
     "Japanese Qingdao",
     "Qingdao, Shandong",
-    "History of Qingdao",
-    "Economy of Qingdao",
-    "Qingdao Prefecture"
+    "Qingdao Prefecture",
+    "The tourism in Qingdao",
+    "German-occupied Qingdao"
    ],
    "rank": 5
   },
@@ -5699,9 +5543,9 @@
     "El Hatillo, Honduras",
     "Crime in Tegucigalpa",
     "Tegucigalpa, Honduras",
-    "History of Tegucigalpa",
-    "Economy of Tegucigalpa",
-    "Religion in Tegucigalpa"
+    "Religion in Tegucigalpa",
+    "Education in Tegucigalpa",
+    "Transportation in Tegucigalpa"
    ],
    "rank": 5
   },
@@ -5715,8 +5559,7 @@
     "AlphaMax Academy",
     "Capital of Suriname",
     "Paramaribo, Surinam",
-    "Paramaribo, Suriname",
-    "History of Paramaribo"
+    "Paramaribo, Suriname"
    ],
    "rank": 5
   },
@@ -5736,8 +5579,8 @@
     "Bandar Seri Begawan weather",
     "Pulau Chermin Royal Cemetery",
     "Raja Isteri Girls High School",
-    "History of Bandar Seri Begawan",
-    "Geography of Bandar Seri Begawan"
+    "Bandar Seri Begawan, Brunei Muara",
+    "Sekolah Tinggi Perempuan Raja Isteri"
    ],
    "rank": 5
   },
@@ -5749,7 +5592,6 @@
     "Cancun mexico",
     "Canún, Mexico",
     "Cancún, Q. R.",
-    "History of Cancún",
     "Cancun, Quintana Roo",
     "Cancún City, Quintana Roo",
     "Cancun, Quintana Roo, Mexico"
@@ -5769,7 +5611,6 @@
     "Ndjamena Region",
     "Madīnat Injamīnā",
     "Ville de Ndjamena",
-    "History of N'Djamena",
     "Madīnat Injamīnā Region",
     "Ville de Ndjamena Region"
    ],
@@ -5780,7 +5621,6 @@
    "aliases": [
     "Bangî",
     "Bangui, CAR",
-    "History of Bangui",
     "Bangui, Central African Republic",
     "Capital of the Central African Republic"
    ],
@@ -5794,7 +5634,6 @@
     "Lusaka, Zambia",
     "Luzaka, Zambia",
     "Capital of Zambia",
-    "History of Lusaka",
     "Capital city of zambia",
     "Rockview university Zambia",
     "Pinewood Preparatory School, Lusaka"
@@ -5817,8 +5656,8 @@
     "Koobe, Hyoogo",
     "Iwaoka, Hyogo",
     "Ōwada Anchorage",
-    "History of Kobe",
-    "Kobe, Hyogo, Japan"
+    "Kobe, Hyogo, Japan",
+    "Kobe Metropolitan Area"
    ],
    "rank": 5
   },
@@ -5827,9 +5666,7 @@
    "aliases": [
     "Cannes.fr",
     "Cannes, France",
-    "History of Cannes",
-    "The weather in Cannes",
-    "List of people from Cannes"
+    "The weather in Cannes"
    ],
    "rank": 5
   },
@@ -5861,11 +5698,8 @@
     "Freetown Colony",
     "Freetown weather",
     "Freetown settlement",
-    "History of Freetown",
-    "Geography of Freetown",
     "Freetown, Sierra Leone",
-    "Capital of Sierra Leone",
-    "History of Freetown, Sierra Leone"
+    "Capital of Sierra Leone"
    ],
    "rank": 5
   },
@@ -5878,11 +5712,9 @@
     "Rostov ná Donu",
     "Rostów n. Donem",
     "Rostov-On-The-Don",
-    "History of Rostov",
     "Rostov on Don, Russia",
     "Rostov na Don, Russia",
     "Rostov Urban Settlement",
-    "History of Rostov-on-Don",
     "Rostov-on-Don Urban Okrug",
     "Rostov-na-Donu Urban Okrug",
     "The coat of arms of Rostov"
@@ -5898,7 +5730,6 @@
     "Krasnoiarsk",
     "Krasnoyarsk, Russia",
     "Krasnoyarsk, Siberia",
-    "History of Krasnoyarsk",
     "Krasnoyarsk Urban Okrug",
     "Coat of arms of Krasnoyarsk"
    ],
@@ -5910,9 +5741,7 @@
     "Dodoma City",
     "Dodoma weather",
     "Dodoma, Tanzania",
-    "History of Dodoma",
-    "Capital of Tanzania",
-    "Geography of Dodoma"
+    "Capital of Tanzania"
    ],
    "rank": 5
   },
@@ -5923,7 +5752,6 @@
     "Juba city",
     "Yuba, Sudan",
     "Juba, Sudan",
-    "History of Juba",
     "Juba, South Sudan",
     "Juba, Southern Sudan",
     "Capital of South Sudan"
@@ -5937,7 +5765,6 @@
     "Omsk, USSR",
     "Omsk, Russia",
     "Omsk province",
-    "History of Omsk",
     "Omsk Urban Okrug",
     "Omsk, Omsk Oblast",
     "Law and Economics Institute"
@@ -6009,10 +5836,10 @@
     "Samara, Russia",
     "Duma of Samara",
     "Samara City Duma",
-    "Economy of Samara",
     "Samara Urban Okrug",
     "Samara, Samara Oblast",
-    "Samara, Samarskaya oblast"
+    "Samara, Samarskaya oblast",
+    "Duma of Samara Urban Okrug"
    ],
    "rank": 5
   },
@@ -6028,12 +5855,12 @@
     "Ufa Subway",
     "Ufa, Russia",
     "Three Screws",
-    "History of Ufa",
     "Ufa Urban Okrug",
     "Ufa, Bashkortostan",
     "Demsky City District",
     "City of Three Screws",
-    "Kirovsky City District, Ufa"
+    "Kirovsky City District, Ufa",
+    "Leninsky City District, Ufa"
    ],
    "rank": 5
   },
@@ -6043,7 +5870,6 @@
     "Mbabne",
     "Mbabne, Swaziland",
     "Mbabane, Swaziland",
-    "History of Mbabane",
     "Capital of eSatini",
     "Capital of eSwatini",
     "Capital of Swaziland"
@@ -6058,7 +5884,6 @@
     "Saipan, MP",
     "Saipan Island",
     "Tangan-tangan",
-    "History of Saipan",
     "Whispering palms school",
     "Saipan, Northern Marianas",
     "Flora and fauna of Saipan",
@@ -6082,8 +5907,8 @@
     "Zhengzhou, Henan",
     "Capital of Henan",
     "Zhengzhou weather",
-    "Economy of Zhengzhou",
-    "Geography of Zhengzhou"
+    "Air pollution in Zhengzhou",
+    "Zhengzhou, Henan Province, China"
    ],
    "rank": 5
   },
@@ -6097,7 +5922,6 @@
     "City of Banjul",
     "Bathurst, Gambia",
     "Capital of Gambia",
-    "History of Banjul",
     "Banjul, The Gambia",
     "Greater Banjul Area",
     "Bathurst, The Gambia",
@@ -6115,13 +5939,11 @@
     "New Bhopal",
     "Bhopal City",
     "Bhopal, India",
-    "Economy of Bhopal",
     "Education in Bhopal",
     "Green city of India",
     "Bhopal, Madhya Pradesh",
     "Vrindavan nagar bhopal",
-    "Brindavan Nagar, Bhopal",
-    "List of tourist attractions in Bhopal"
+    "Brindavan Nagar, Bhopal"
    ],
    "rank": 5
   },
@@ -6141,8 +5963,8 @@
     "Port of Inchon",
     "Inchon, Incheon",
     "City of Incheon",
-    "History of Incheon",
-    "Economy of Incheon"
+    "Inchon, South Korea",
+    "Inch'on-Kwangyokshi"
    ],
    "rank": 5
   },
@@ -6162,8 +5984,8 @@
     "Sri Amritsar",
     "Amritsar, India",
     "Amritsar, Punjab",
-    "History of Amritsar",
-    "Amritsar, East Punjab"
+    "Amritsar, East Punjab",
+    "BBK DAV College for Women, Amritsar"
    ],
    "rank": 5
   },
@@ -6174,9 +5996,7 @@
     "City of Guayaquil",
     "Guayaquil, Guayas",
     "Guayaquil, Ecuador",
-    "History of Guayaquil",
     "Santiago de Guayaquil",
-    "Geography of Guayaquil",
     "Guayaquil, Guayas Province"
    ],
    "rank": 5
@@ -6209,7 +6029,6 @@
     "Port Nord-Ouest",
     "Port Louis Mauritius",
     "Capital of Mauritius",
-    "History of Port Louis",
     "Museums in Port Louis"
    ],
    "rank": 5
@@ -6223,10 +6042,8 @@
     "Nagpur, India",
     "Museums in Nagpur",
     "Cuisine of Nagpur",
-    "Economy of Nagpur",
     "Nagpur, Maharastra",
     "Nagpur, Maharashtra",
-    "Geography of Nagpur",
     "Education in Nagpur",
     "Rahate colony Nagpur",
     "Journalism in Nagpur",
@@ -6283,7 +6100,6 @@
     "Porto allegre",
     "Puerto Alegre",
     "Porto Alegre, Brazil",
-    "Geography of Porto Alegre",
     "Nightlife in Porto Alegre",
     "Porto Alegre, Rio Grande do Sul",
     "Porto Alegre, Rio Grande do Sul, Brazil"
@@ -6314,10 +6130,8 @@
     "Recife, Brazil",
     "Recife weather",
     "Recife cuisine",
-    "History of Recife",
     "Cuisine of Recife",
     "Recife, Pernambuco",
-    "Geography of Recife",
     "American School of Recife",
     "Escola Americana do Recife"
    ],
@@ -6338,9 +6152,9 @@
     "Tabriz, Iran",
     "Tauris, Iran",
     "Sports in Tabriz",
-    "History of Tabriz",
     "Cuisine of Tabriz",
-    "Tabriz city of firsts"
+    "Tabriz city of firsts",
+    "Universities in Tabriz"
    ],
    "rank": 5
   },
@@ -6351,8 +6165,6 @@
     "Doolish",
     "Capital of the Isle of Man",
     "Municipal Borough of Douglas",
-    "History of Douglas, Isle of Man",
-    "Geography of Douglas, Isle of Man",
     "Douglas Extension of Boundaries Act 1952",
     "Douglas Extension of Boundaries Act 1985"
    ],
@@ -6421,10 +6233,7 @@
     "Usumbura",
     "Bujumburu",
     "Bujumbura, Burundi",
-    "History of Bujumbura",
-    "Geography of Bujumbura",
-    "Bujumbura Ville, Burundi",
-    "List of mayors of Bujumbura"
+    "Bujumbura Ville, Burundi"
    ],
    "rank": 5
   },
@@ -6436,10 +6245,8 @@
     "Perm Metro",
     "Perm, USSR",
     "Perm, Siberia",
-    "History of Perm",
     "Perm Urban Okrug",
-    "Perm, Permskaya Oblast",
-    "Economy of Perm, Russia"
+    "Perm, Permskaya Oblast"
    ],
    "rank": 5
   },
@@ -6452,10 +6259,8 @@
     "Sendai Port",
     "Sendai, Japan",
     "Sendai, Miyagi",
-    "History of Sendai",
     "Museums in Sendai",
     "Sendai City, Japan",
-    "Geography of Sendai",
     "Sendai, Miyagi, Japan",
     "Sendai Metropolitan Area"
    ],
@@ -6509,8 +6314,7 @@
     "Tamavua",
     "Suva, Fiji",
     "Suva Harbor",
-    "Capital of Fiji",
-    "History of Suva"
+    "Capital of Fiji"
    ],
    "rank": 5
   },
@@ -6521,7 +6325,6 @@
     "Mallabo",
     "Santa Isabel",
     "Port Clarence",
-    "History of Malabo",
     "Estadio Interacional",
     "Estadio Internacional",
     "Malabo, Equatorial Guinea",
@@ -6538,7 +6341,6 @@
     "Cawnpore",
     "Kanpur Urban",
     "Kanpur, India",
-    "History of Kanpur",
     "Kanpur, Uttar Pradesh",
     "Kanpur metropolitan area",
     "Kanpur Mahanagar Bus Seva",
@@ -6558,11 +6360,8 @@
     "Acapulco, Mexico",
     "Acapulco de Juárez",
     "Acapulco, Guerrero",
-    "History of Acapulco",
     "Cuisine of Acapulco",
-    "Economy of Acapulco",
     "Tourism in Acapulco",
-    "Demographics of Acapulco",
     "Acapulco, Guerrero, Mexico"
    ],
    "rank": 5
@@ -6589,8 +6388,6 @@
     "City of Changsha",
     "Capital of Hunan",
     "Cuisine of Changsha",
-    "Geography of Changsha",
-    "List of people from Changsha",
     "The First High School of Changsha"
    ],
    "rank": 5
@@ -6603,8 +6400,7 @@
     "Libraville",
     "Baraka, Gabon",
     "Capital of Gabon",
-    "Libreville, Gabon",
-    "History of Libreville"
+    "Libreville, Gabon"
    ],
    "rank": 5
   },
@@ -6643,10 +6439,10 @@
     "Hawler city",
     "Arbil, Iraq",
     "Erbil, Iraq",
-    "History of Erbil",
     "The City of Erbil",
     "Hewlêr, Kurdistan",
-    "Erbil, Iraqi Kurdistan"
+    "Erbil, Iraqi Kurdistan",
+    "Erbil, Kurdistan Region"
    ],
    "rank": 5
   },
@@ -6661,7 +6457,6 @@
     "Rawal Pindee",
     "Rawalpindi, Punjab",
     "Rawalpindi, Pakistan",
-    "History of Rawalpindi",
     "Rawalpindi, Punjab, Pakistan",
     "Bahria Foundation School Sagri"
    ],
@@ -6715,7 +6510,6 @@
     "Mannagua",
     "Managua, Managua",
     "Managua, Nicaragua",
-    "History of Managua",
     "Museums in Managua",
     "Capital of Nicaragua",
     "Plaza de la Revolución, Managua",
@@ -6752,8 +6546,7 @@
     "Kolomotuʻa",
     "Capital of Tonga",
     "Nuku'alofa, Tonga",
-    "Nukualofa, Tongatabu",
-    "History of Nukuʻalofa"
+    "Nukualofa, Tongatabu"
    ],
    "rank": 5
   },
@@ -6784,7 +6577,6 @@
     "Thorshavn",
     "Tórshaven",
     "Torshavn, Faroe",
-    "History of Tórshavn",
     "Tórshavn, Faroe Islands",
     "Capital of the Faroe Islands"
    ],
@@ -6825,7 +6617,6 @@
     "Chelyabinsk, RUS",
     "Chelyabinsk, USSR",
     "Chelyabinsk, Russia",
-    "History of Chelyabinsk",
     "Chelyabinsky Urban Okrug",
     "Kurchatovsky City District, Chelyabinsk"
    ],
@@ -6838,7 +6629,6 @@
     "Chuquisaca",
     "Sucre, Bolivia",
     "Sucre, Oropeza",
-    "History of Sucre",
     "Sucre, Chuquisaca",
     "Historic City of Sucre",
     "Constitutional capital of Bolivia"
@@ -6856,7 +6646,6 @@
     "Sirinagar, India",
     "Srinagar, Kashmir",
     "Srinagar cable car",
-    "History of Srinagar",
     "Sheikh Bagh Cemetery",
     "Woodlands House School",
     "Srinagar, Jammu and Kashmir",
@@ -6918,7 +6707,6 @@
     "Yamossoukro",
     "Yamoussukro",
     "Yamoussoukrou",
-    "History of Yamoussoukro",
     "District of Yamoussoukro",
     "Yamoussoukro, Ivory Coast",
     "Yamoussoukro, Cote d'Ivoire",
@@ -6933,9 +6721,7 @@
     "Apia, Samoa",
     "Apia Harbor",
     "Apia Harbour",
-    "History of Apia",
-    "Capital of Samoa",
-    "Geography of Apia"
+    "Capital of Samoa"
    ],
    "rank": 5
   },
@@ -6944,9 +6730,7 @@
    "aliases": [
     "Lillongwe",
     "Lilongwe, Malawi",
-    "Capital of Malawi",
-    "History of Lilongwe",
-    "Demographics of Lilongwe"
+    "Capital of Malawi"
    ],
    "rank": 5
   },
@@ -6999,8 +6783,7 @@
     "Lomé, Togo",
     "Xédranawoe",
     "Kodjoviakopé",
-    "Capital of Togo",
-    "History of Lomé"
+    "Capital of Togo"
    ],
    "rank": 5
   },
@@ -7020,7 +6803,6 @@
     "Bhubaneswar, Odisha",
     "Bhubaneshwar, India",
     "Cuisine of Bhubaneswar",
-    "History of Bhubaneswar",
     "Education in Bhubaneswar"
    ],
    "rank": 5
@@ -7059,9 +6841,7 @@
     "Bussorah",
     "Al-Basrah",
     "Diriditis",
-    "Basra, Iraq",
-    "History of Basra",
-    "Demographics of Basra"
+    "Basra, Iraq"
    ],
    "rank": 5
   },
@@ -7073,9 +6853,7 @@
     "Fortaleza, Ceará",
     "Fortaleza, Brazil",
     "Fortaleza weather",
-    "New Lisbon, Brazil",
-    "History of Fortaleza",
-    "Geography of Fortaleza"
+    "New Lisbon, Brazil"
    ],
    "rank": 5
   },
@@ -7108,7 +6886,6 @@
     "Thua Thien",
     "Hue, Vietnam",
     "Thừa Thiên-Huế",
-    "History of Huế",
     "Thua Thien province",
     "Thua Thien-Hue province",
     "Public holidays in Thừa Thiên Huế"
@@ -7122,12 +6899,10 @@
     "Porto Praya",
     "Cidade da Praia",
     "Francisco Mendes",
-    "History of Praia",
     "Praia, Cape Verde",
     "Praia, Cabo Verde",
     "Capital of Cape Verde",
     "Francisco Mendes Airport",
-    "List of streets in Praia",
     "Praia, Cape Verde Islands",
     "Rua Fontes Pereira de Melo",
     "Praia, Santiago, Cape Verde",
@@ -7141,7 +6916,6 @@
    "aliases": [
     "Papeetee",
     "Papeete, Tahiti",
-    "History of Papeete",
     "Papeete, French Polynesia",
     "Capital of French Polynesia",
     "Papeete, Tahiti, French Polynesia"
@@ -7158,10 +6932,7 @@
     "North Guwahati",
     "Guwahati, Assam",
     "Guwahati, India",
-    "History of Guwahati",
-    "Climate of Guwahati",
     "Sanskriti The Gurukul",
-    "Geography of Guwahati",
     "North Guwahati, Assam",
     "Education in Guwahati",
     "Holy Child School Guwahati",
@@ -7176,8 +6947,6 @@
     "Cayena",
     "Cayenne, France",
     "Isle de Cayenne",
-    "History of Cayenne",
-    "Geography of Cayenne",
     "Cayenne, French Guiana",
     "Capital of French Guiana"
    ],
@@ -7191,8 +6960,6 @@
     "Capital of Barbados",
     "Bridgetown, Barbados",
     "Bridgetown, Barbadoes",
-    "History of Bridgetown",
-    "Geography of Bridgetown",
     "Bridgetown, British West Indies"
    ],
    "rank": 5
@@ -7213,8 +6980,8 @@
     "Thoonga Nagaram",
     "Madurai division",
     "Thoongaa Nagaram",
-    "Economy of Madurai",
-    "Mathura, Tamil Nadu"
+    "Mathura, Tamil Nadu",
+    "Madurai, Tamil Nadu"
    ],
    "rank": 5
   },
@@ -7231,11 +6998,11 @@
     "Crime in Gurgaon",
     "SCR Public School",
     "Gurugram, Haryana",
-    "History of Gurgaon",
     "Shopping in Gurgaon",
     "Architecture of Gurgaon",
     "Gurgaon, Haryana, India",
-    "Gurugram, Haryana, India"
+    "Gurugram, Haryana, India",
+    "SCR Public School Gurgaon"
    ],
    "rank": 5
   },
@@ -7252,7 +7019,6 @@
     "Sharjah city",
     "Asch-Schariqa",
     "City of Sharjah",
-    "History of Sharjah",
     "Sharjah, United Arab Emirates"
    ],
    "rank": 5
@@ -7292,10 +7058,10 @@
     "Hsiamen-Amoy",
     "Xiamen, China",
     "Xiamen, Fujian",
-    "History of Xiamen",
     "Cuisine of Xiamen",
-    "Economy of Xiamen",
-    "Tourism in Xiamen"
+    "Tourism in Xiamen",
+    "Xiamen Municipality",
+    "Government of Xiamen"
    ],
    "rank": 5
   },
@@ -7336,7 +7102,6 @@
     "Luoyang, Henan",
     "Luoyang, China",
     "Luo Prefecture",
-    "History of Luoyang",
     "Luoyang, Henan Province, China"
    ],
    "rank": 5
@@ -7348,7 +7113,6 @@
     "Majiro",
     "Majuro, MH",
     "Majuro Atoll",
-    "History of Majuro",
     "Majuro, Marshall Islands",
     "Capital of Marshall Islands",
     "Capital of the Marshall Islands"
@@ -7369,8 +7133,7 @@
     "Ningbo, China",
     "Ningbo campus",
     "Ningbo, Zhejiang",
-    "Ningbo Prefecture",
-    "Geography of Ningbo"
+    "Ningbo Prefecture"
    ],
    "rank": 5
   },
@@ -7411,8 +7174,8 @@
     "New Taipei District",
     "New Taipei City, Taiwan",
     "Zhuwei Elementary Schools",
-    "History of New Taipei City",
-    "Museums in New Taipei City"
+    "Museums in New Taipei City",
+    "New Taipei City, Chinese Taipei"
    ],
    "rank": 5
   },
@@ -7424,7 +7187,6 @@
     "Hogbonu",
     "Capital of benin",
     "Portonovo, Benin",
-    "History of Porto-Novo",
     "Porto Novo, Santo Antão, Cape Verde"
    ],
    "rank": 5
@@ -7434,7 +7196,6 @@
    "aliases": [
     "Bisau",
     "Bissau Region",
-    "History of Bissau",
     "Bissau, Guinea-Bissau",
     "Capital of Guinea-Bissau"
    ],
@@ -7446,7 +7207,6 @@
     "Maseau",
     "Masero, Lesotho",
     "Maseru, Lesotho",
-    "History of Maseru",
     "Capital of Lesotho"
    ],
    "rank": 5
@@ -7458,11 +7218,9 @@
     "Adaniya",
     "Adana, Turkey",
     "Adana Cuisine",
-    "History of Adana",
     "Museums in Adana",
     "Antiochia ad Sarum",
     "Adana degli Armeni",
-    "Geography of Adana",
     "Antiochia in Cilicia",
     "Adana Chamber of Commerce",
     "Armenian genocide in Adana"
@@ -7478,7 +7236,6 @@
     "Belmopan, Belize",
     "Capital of belize",
     "Salvapan, Belmopan",
-    "History of Belmopan",
     "San Martin, Belmopan",
     "Las Flores, Belmopan",
     "Maya Mopan, Belmopan",
@@ -7493,7 +7250,6 @@
    "aliases": [
     "S. Tomé",
     "Sao Thome",
-    "History of São Tomé",
     "Sao Tome, Sao Tome and Principe",
     "Capital of São Tomé and Príncipe"
    ],
@@ -7505,12 +7261,9 @@
     "Hargeysa",
     "Harghessa",
     "Hargeisa, Somalia",
-    "History of Hargeisa",
     "Hargeysa, Somaliland",
     "Hargeisa, Somaliland",
-    "Timeline of Hargeisa",
     "Capital of Somaliland",
-    "Geography of Hargeisa",
     "Hargeisa, Maroodi Jeex",
     "Hargeisa, Woqooyi Galbeed"
    ],
@@ -7530,10 +7283,9 @@
     "Djibouti District",
     "Djibouti djibouti",
     "Capital of Djibouti",
-    "History of Djibouti",
     "District of Djibouti",
     "Djibouti city weather",
-    "Geography of Djibouti"
+    "Djibouti Ville, Djibouti"
    ],
    "rank": 5
   },
@@ -7547,7 +7299,6 @@
     "Jodhpur, India",
     "Paota Bus Stand",
     "Jodhpur, Rajasthan",
-    "History of Jodhpur",
     "Loharon ki Gali, Jodhpur"
    ],
    "rank": 5
@@ -7565,11 +7316,11 @@
     "Gwangju, Korea",
     "City of Gwangju",
     "Kwangchu, Gwangju",
-    "History of Gwangju",
     "Kwangju-Kwangyokshi",
     "Gwangju Gwang'yeogsi",
     "Gwangju, South Korea",
-    "Gwangju Municipality"
+    "Gwangju Municipality",
+    "Gwangju Autonomous City"
    ],
    "rank": 5
   },
@@ -7582,8 +7333,7 @@
     "Bandung, Indonesia",
     "Bandung, West Java",
     "Bandung, West Jawa",
-    "Bandung, Jawa Barat",
-    "Geography of Bandung"
+    "Bandung, Jawa Barat"
    ],
    "rank": 5
   },
@@ -7597,7 +7347,6 @@
     "Belém weather",
     "Belém of Pará",
     "Estádio do Souza",
-    "Geography of Belém",
     "Belém do Pará, Brazil",
     "Estadio Francisco Vasques",
     "Archdiocese of Belem do Para",
@@ -7616,11 +7365,8 @@
     "Jinan City",
     "Jinan, China",
     "Jinan, Shandong",
-    "History of Jinan",
     "Cuisine of Jinan",
     "Museums in Jinan",
-    "Economy of Jinan",
-    "Geography of Jinan",
     "Capital of Shandong",
     "Air pollution in Jinan"
    ],
@@ -7636,9 +7382,7 @@
     "Città di San Marino",
     "Capital of San Marino",
     "San Marino, San Marino",
-    "History of City of San Marino",
     "City of San Marino, San Marino",
-    "Geography of City of San Marino",
     "San Marino Città Municipality, San Marino"
    ],
    "rank": 5
@@ -7653,12 +7397,10 @@
     "Fort Orange",
     "Tairnan Shyh",
     "Tainan, Taiwan",
-    "History of Tainan",
     "Museums in Tainan",
     "Cuisine of Tainan",
     "Tainan City, Taiwan",
-    "Tainan County, Taiwan",
-    "List of Tainan temples"
+    "Tainan County, Taiwan"
    ],
    "rank": 5
   },
@@ -7724,8 +7466,7 @@
     "St. John's, Saint John",
     "St. John's Antigua Light",
     "Capital of Antigua and Barbuda",
-    "Saint John's, Antigua and Barbuda",
-    "History of St. John's, Antigua and Barbuda"
+    "Saint John's, Antigua and Barbuda"
    ],
    "rank": 6
   },
@@ -7734,8 +7475,7 @@
    "aliases": [
     "Moroni, Comoros",
     "Capital of Comoros",
-    "Capital of the Comoros",
-    "History of Moroni, Comoros"
+    "Capital of the Comoros"
    ],
    "rank": 6
   },
@@ -7747,8 +7487,7 @@
     "Puerto Argentino",
     "Stanley Town Hall",
     "Port Stanley, Falkland Islands",
-    "Capital of the Falkland Islands",
-    "History of Stanley, Falkland Islands"
+    "Capital of the Falkland Islands"
    ],
    "rank": 6
   },
@@ -7759,10 +7498,7 @@
     "Argentina Cordoba",
     "Ferreyra, Córdoba",
     "Córdoba del Tucumán",
-    "Santa Isabel, Córdoba",
-    "History of Córdoba, Argentina",
-    "Geography of Córdoba, Argentina",
-    "List of people from Córdoba, Argentina"
+    "Santa Isabel, Córdoba"
    ],
    "rank": 6
   },
@@ -7773,8 +7509,7 @@
     "Porto-villa",
     "Vila, Vanuatu",
     "Port Vila, Vanuatu",
-    "Capital of Vanuatu",
-    "History of Port Vila"
+    "Capital of Vanuatu"
    ],
    "rank": 6
   },
@@ -7786,7 +7521,6 @@
     "Voronesh",
     "Voronyezh",
     "Voronezh, Russia",
-    "History of Voronezh",
     "Voronezh Urban Okrug"
    ],
    "rank": 6
@@ -7801,12 +7535,8 @@
     "Lanzhou, China",
     "Lanzhou, Gansu",
     "Capital of Gansu",
-    "History of Lanzhou",
     "Museums in Lanzhou",
-    "Economy of Lanzhou",
-    "Demographics of Lanzhou",
     "Air pollution in Lanzhou",
-    "List of museums in Lanzhou",
     "Lanzhou, Gansu Province, China",
     "Environmental issues in Lanzhou"
    ],
@@ -7820,8 +7550,7 @@
     "Ranchimon",
     "Ranchi, India",
     "Ranchi, Bihar",
-    "Ranchi, Jharkhand",
-    "Economy of Ranchi"
+    "Ranchi, Jharkhand"
    ],
    "rank": 6
   },
@@ -7837,9 +7566,6 @@
     "Tung-kun District",
     "Dongguan Prefecture",
     "Dongguan, Guangdong",
-    "History of Dongguan",
-    "Economy of Dongguan",
-    "Geography of Dongguan",
     "Chien Mei village, Dongguan"
    ],
    "rank": 6
@@ -7854,12 +7580,10 @@
     "Buddavaram",
     "Vijayawada, India",
     "Vijayawada climate",
-    "History of Vijayawada",
     "Bank Colony,Vijayawada",
     "Education in Vijayawada",
     "Vijaywada, Andhra Pradesh",
     "Vijayawada, Andhra Pradesh",
-    "Demographics of Vijayawada",
     "Vijayawada Urban Agglomeration",
     "Vijayawada Metropolitan Region"
    ],
@@ -7870,10 +7594,7 @@
    "aliases": [
     "Kamerunstadt",
     "Cameroons Town",
-    "Douala, Cameroon",
-    "History of Douala",
-    "Geography of Douala",
-    "List of people from Douala"
+    "Douala, Cameroon"
    ],
    "rank": 6
   },
@@ -7890,7 +7611,6 @@
     "Puebla of Zaragoza",
     "Puebla, Pue., Mexico",
     "Puebla de los Ángeles",
-    "History of Puebla City",
     "Puebla de Zaragoza, PUE",
     "Heróica Puebla de Zaragoza",
     "Coat of arms of Puebla de Zaragoza"
@@ -7931,10 +7651,7 @@
     "Hamilton, Bermuda",
     "Capital of Bermuda",
     "Flag of Hamilton, Bermuda",
-    "History of Hamilton, Bermuda",
-    "Hamilton Municipality, Bermuda",
-    "Geography of Hamilton, Bermuda",
-    "List of people from Hamilton, Bermuda"
+    "Hamilton Municipality, Bermuda"
    ],
    "rank": 6
   },
@@ -7942,8 +7659,7 @@
    "name": "Ngerulmud",
    "aliases": [
     "Capital of Palau",
-    "Ngerulmud, Palau",
-    "History of Ngerulmud"
+    "Ngerulmud, Palau"
    ],
    "rank": 6
   },
@@ -7952,8 +7668,7 @@
    "aliases": [
     "Santa Cruz",
     "Santa Cruz, Bolivia",
-    "Santa Cruz de la Sierra, Bolivia",
-    "History of Santa Cruz de la Sierra"
+    "Santa Cruz de la Sierra, Bolivia"
    ],
    "rank": 6
   },
@@ -7962,7 +7677,6 @@
    "aliases": [
     "MP of Gorakhpur",
     "Gorakhpur, Uttar Pradesh",
-    "List of people from Gorakhpur",
     "Gorakhpur Municipal Corporation",
     "Uttar Pradesh State AYUSH University"
    ],
@@ -7974,8 +7688,6 @@
     "Kotonu",
     "Koutonou",
     "Cotonou, Benin",
-    "History of Cotonou",
-    "Geography of Cotonou",
     "Père-Aupiais Catholic College"
    ],
    "rank": 6
@@ -8009,10 +7721,7 @@
     "Hefei, China",
     "Hefei, Anhui",
     "Yicheng Prison",
-    "Capital of Anhui",
-    "History of Hefei",
-    "Economy of Hefei",
-    "Geography of Hefei"
+    "Capital of Anhui"
    ],
    "rank": 6
   },
@@ -8024,8 +7733,6 @@
     "Gwalior Jn.",
     "Morar, Gwalior",
     "Lashkar Gwalior",
-    "History of Gwalior",
-    "Economy of Gwalior",
     "Education in Gwalior",
     "Gwalior, Gwalior State",
     "Gwalior, Madhya Pradesh",
@@ -8039,9 +7746,7 @@
     "Port Zante",
     "Port of Basseterre",
     "Newtown, Basseterre",
-    "History of Basseterre",
     "Basseterre, Saint Kitts",
-    "Geography of Basseterre",
     "Basseterre, Saint Kitts & Nevis",
     "Capital of Saint Kitts and Nevis"
    ],
@@ -8059,7 +7764,6 @@
     "Quetta Pakistan",
     "Quetta, Balochistan",
     "Quetta, Baluchistan",
-    "Geography of Quetta",
     "Small Industrial Zone Quetta",
     "Quetta, Balochistan, Pakistan",
     "Quetta, Baluchistan, Pakistan",
@@ -8075,7 +7779,6 @@
     "Port-de-France",
     "Port of Nouméa",
     "Greater Nouméa",
-    "History of Nouméa",
     "Noumea, New Caledonia",
     "Capital of New Caledonia",
     "St Joseph Cathedral, Nouméa",
@@ -8088,11 +7791,6 @@
    "aliases": [
     "Goiânia, Goiás",
     "Goiânia, Brazil",
-    "History of Goiânia",
-    "Economy of Goiânia",
-    "Geography of Goiânia",
-    "Transport in Goiânia",
-    "Demographics of Goiânia",
     "Public transport in Goiânia"
    ],
    "rank": 6
@@ -8109,12 +7807,12 @@
     "Taejon, Daejeon",
     "City of Daejeon",
     "Taejon-Kwangyokshi",
-    "History of Daejeon",
     "Museums in Daejeon",
     "Taejon, South Korea",
     "Daejeon-Gwangyeoksi",
     "Daejeon Arts Center",
-    "Daejeon, South Korea"
+    "Daejeon, South Korea",
+    "Daejeon Gwang'yeogsi"
    ],
    "rank": 6
   },
@@ -8125,9 +7823,7 @@
     "Medan Plaza",
     "Medan, Sumatra",
     "Medan, Indonesia",
-    "History of Medan",
     "Cuisine of Medan",
-    "Geography of Medan",
     "Medan, North Sumatra",
     "Medan, North Sumatera"
    ],
@@ -8144,8 +7840,7 @@
     "District Ghaziabad",
     "Raj Nagar Extension",
     "Gaziabad, Uttar Pradesh",
-    "Ghaziabad, Uttar Pradesh",
-    "History of Ghaziabad, Uttar Pradesh"
+    "Ghaziabad, Uttar Pradesh"
    ],
    "rank": 6
   },
@@ -8165,8 +7860,7 @@
     "Kaifeng, Henan",
     "Ancient Daliang",
     "Zheng-Kai, China",
-    "Kaifeng prefecture",
-    "History of Kaifeng"
+    "Kaifeng prefecture"
    ],
    "rank": 6
   },
@@ -8180,9 +7874,7 @@
     "Ibadan, Nigeria",
     "Ibaden province",
     "Armies of Ibadan",
-    "History of Ibadan",
-    "Ibadan, Oyo State",
-    "List of people from Ibadan"
+    "Ibadan, Oyo State"
    ],
    "rank": 6
   },
@@ -8201,7 +7893,6 @@
     "Shree Someshwar Temple",
     "Shree Kapaleshwar Mahadev",
     "Chatrapati Shivaji Stadium",
-    "List of people from Nashik",
     "Chhatrapati Raje Sambhaji Stadium"
    ],
    "rank": 6
@@ -8213,9 +7904,7 @@
     "Kano, Kano",
     "Birnin Kano",
     "Kano, nigeria",
-    "History of Kano",
-    "Kano, Kano State",
-    "Geography of Kano"
+    "Kano, Kano State"
    ],
    "rank": 6
   },
@@ -8229,8 +7918,7 @@
     "Saint-Hélier",
     "Capital of Jersey",
     "St Helier, Jersey",
-    "Saint Helier, Jersey",
-    "History of Saint Helier"
+    "Saint Helier, Jersey"
    ],
    "rank": 6
   },
@@ -8243,10 +7931,8 @@
     "Ludhiyana",
     "Ludhiana, India",
     "Ludhiana, Punjab",
-    "History of Ludhiana",
     "Education in Ludhiana",
     "Ludhiana, Punjab, India",
-    "Demographics of Ludhiana",
     "Places of interest in Ludhiana",
     "Baba Jaswant Singh Dental College"
    ],
@@ -8264,12 +7950,12 @@
     "Belama, Belize City",
     "Collett, Belize City",
     "Freetown, Belize City",
-    "History of Belize City",
     "Southside, Belize City",
     "Northside, Belize City",
     "Pickstock, Belize City",
     "Yarborough, Belize City",
-    "King's Park, Belize City"
+    "King's Park, Belize City",
+    "Fort George, Belize City"
    ],
    "rank": 6
   },
@@ -8277,7 +7963,6 @@
    "name": "Castries",
    "aliases": [
     "Castries, St. Lucia",
-    "History of Castries",
     "Castries, Saint Lucia",
     "Capital of Saint Lucia"
    ],
@@ -8291,9 +7976,7 @@
     "Adamstown, Pitcairn",
     "Adamsdown, Pitcairn Island",
     "Adamstown, Pitcairn Island",
-    "Capital of the Pitcairn Islands",
-    "History of Adamstown, Pitcairn Islands",
-    "Geography of Adamstown, Pitcairn Islands"
+    "Capital of the Pitcairn Islands"
    ],
    "rank": 6
   },
@@ -8305,7 +7988,6 @@
     "Georgetown, Grenada",
     "Saint George's, Grenada",
     "St George's, West Indies",
-    "History of St. George's, Grenada",
     "St. George's Anglican Church, Grenada",
     "St. George's Anglican Church, Greneda"
    ],
@@ -8328,7 +8010,7 @@
     "Kuku Khoto",
     "Kuku-hoton",
     "Hu-ho-hao-t'e",
-    "History of Hohhot"
+    "Hohhot, Inner Mongolia"
    ],
    "rank": 6
   },
@@ -8338,7 +8020,6 @@
     "Punda",
     "Capital of Curaçao",
     "Willemstad, Curaçao",
-    "History of Willemstad",
     "Willemstad, Netherlands Antilles",
     "Capital of the Netherlands Antilles"
    ],
@@ -8350,8 +8031,7 @@
     "Manadalay",
     "Mandalay prison",
     "Mandalay, Burma",
-    "Mandalay Myanmar",
-    "History of Mandalay"
+    "Mandalay Myanmar"
    ],
    "rank": 6
   },
@@ -8363,10 +8043,7 @@
     "Foshan City",
     "Foshan, China",
     "Foshan prefecture",
-    "Foshan, Guangdong",
-    "History of Foshan",
-    "Economy of Foshan",
-    "Geography of Foshan"
+    "Foshan, Guangdong"
    ],
    "rank": 6
   },
@@ -8380,8 +8057,7 @@
     "Kotayon",
     "Kutaïssi",
     "Chuthaisi",
-    "Kutaisi, Georgia",
-    "History of Kutaisi"
+    "Kutaisi, Georgia"
    ],
    "rank": 6
   },
@@ -8392,7 +8068,6 @@
     "Saitama, Japan",
     "Saitama, Saitama",
     "Capital of Saitama",
-    "History of Saitama, Saitama",
     "Saitama, Saitama Prefecture"
    ],
    "rank": 6
@@ -8403,9 +8078,7 @@
     "Ariqipa",
     "Arikipa",
     "Areqepa",
-    "Arequipa, Peru",
-    "History of Arequipa",
-    "Geography of Arequipa"
+    "Arequipa, Peru"
    ],
    "rank": 6
   },
@@ -8424,9 +8097,9 @@
     "Guilin, China",
     "Guilin cuisine",
     "Guilin, Guangxi",
-    "History of Guilin",
     "Gumdrop Mountains",
-    "Economy of Guilin"
+    "Guilin rice noodles",
+    "Chinese city Guilin"
    ],
    "rank": 6
   },
@@ -8437,7 +8110,6 @@
     "Maarianhamina",
     "Portus Mariae",
     "Capital of Åland",
-    "History of Mariehamn",
     "St. George's Church, Mariehamn"
    ],
    "rank": 6
@@ -8451,9 +8123,7 @@
     "Port de Fort-de-France",
     "Fort-Royal, Martinique",
     "Fort-de-France, France",
-    "History of Fort-de-France",
     "Fort-de-France, Martinique",
-    "Geography of Fort-de-France",
     "Le Fort-de-France, Martinique"
    ],
    "rank": 6
@@ -8487,7 +8157,6 @@
     "Tskinvali",
     "Tzkhinvali",
     "Zhinvalvali",
-    "History of Tskhinvali",
     "Capital of South Ossetia"
    ],
    "rank": 6
@@ -8500,7 +8169,6 @@
     "Jabbalpur",
     "Jubbulpore",
     "Jabbulpore",
-    "History of Jabalpur",
     "Jabalpur, Madhya Pradesh",
     "Howrah - Jabalpur Express"
    ],
@@ -8517,7 +8185,6 @@
     "Ujungpandang",
     "Makassar City",
     "Names of Makassar",
-    "History of Makassar",
     "Makassar, Indonesia",
     "Makassar, South Sulawesi"
    ],
@@ -8537,10 +8204,9 @@
     "Shijiazhuang City",
     "Shijiazhuang, China",
     "Shijiazhuang, Hebei",
-    "History of Shijiazhuang",
     "Shijiazhuang Prefecture",
-    "Geography of Shijiazhuang",
-    "Shijiazhuang, Hebei Province"
+    "Shijiazhuang, Hebei Province",
+    "Air pollution in Shijiazhuang"
    ],
    "rank": 6
   },
@@ -8549,7 +8215,6 @@
    "aliases": [
     "Pallikir",
     "Palikkir",
-    "History of Palikir",
     "Capital of Micronesia",
     "Palikir, federated states of micronesia",
     "Capital of the Federated States of Micronesia"
@@ -8570,9 +8235,7 @@
     "Kawasaki, Kanagawa",
     "Kawasaki-shi",
     "Kawasaki City",
-    "Kawasaki, Japan",
-    "History of Kawasaki, Kanagawa",
-    "List of museums in Kawasaki, Kanagawa"
+    "Kawasaki, Japan"
    ],
    "rank": 6
   },
@@ -8619,7 +8282,6 @@
    "name": "Kingstown",
    "aliases": [
     "Kingston, St Vincent",
-    "History of Kingstown",
     "Kingstown, St Vincent",
     "Kingstown, Saint Vincent",
     "Kingstown, St. Vincent and the Grenadines",
@@ -8650,7 +8312,6 @@
    "aliases": [
     "Raipur, India",
     "MATS University",
-    "History of Raipur",
     "Raipur, Chattisgarh",
     "Salem English School",
     "Raipur, Chhattisgarh",
@@ -8666,8 +8327,7 @@
     "Jamestown, Saint Helena",
     "City of James Town",
     "Jamestown, St Helena",
-    "Capital of Saint Helena",
-    "History of Jamestown, Saint Helena"
+    "Capital of Saint Helena"
    ],
    "rank": 6
   },
@@ -8681,11 +8341,8 @@
     "Taiyuan, China",
     "Taiyuan, Shanxi",
     "Capital of Shanxi",
-    "History of Taiyuan",
     "Taiyuan Prefecture",
     "Tourism in Taiyuan",
-    "Economy of Taiyuan",
-    "Geography of Taiyuan",
     "Taiyuan City, Shanxi",
     "Air pollution in Taiyuan"
    ],
@@ -8696,7 +8353,6 @@
    "aliases": [
     "Wozo",
     "Roseau, Dominica",
-    "History of Roseau",
     "Capital of Dominica"
    ],
    "rank": 6
@@ -8714,7 +8370,6 @@
     "Suwon Airfield",
     "Suwon City Hall",
     "Suwon, Gyeonggi",
-    "History of Suwon",
     "Suwon, South Korea",
     "Maewon Middle School",
     "Sannam Elementary School",
@@ -8748,8 +8403,6 @@
    "aliases": [
     "Zapopan, Mexico",
     "Zapopan, Jalisco",
-    "History of Zapopan",
-    "Geography of Zapopan",
     "Zapopan, Jalisco, Mexico",
     "Zapopan Municipality, Jalisco"
    ],
@@ -8769,10 +8422,10 @@
     "Tairjong Shyh",
     "Taichung, Taiwan",
     "Greater Taichung",
-    "History of Taichung",
     "Museums in Taichung",
     "Taichung Municipality",
-    "Geography of Taichung"
+    "Taichung City, Taiwan",
+    "Taichung Special Municipality"
    ],
    "rank": 6
   },
@@ -8785,10 +8438,7 @@
     "Nanchang, Jianxi",
     "Northern Kiang-si",
     "Capital of Jiangxi",
-    "History of Nanchang",
-    "Economy of Nanchang",
-    "Nanchang Prefecture",
-    "Geography of Nanchang"
+    "Nanchang Prefecture"
    ],
    "rank": 6
   },
@@ -8801,8 +8451,7 @@
     "Saint Denis de Reunion",
     "Saint-Denis, La Réunion",
     "Saint-Clotilde, Réunion",
-    "Saint-Denis de la Réunion",
-    "History of Saint-Denis, Réunion"
+    "Saint-Denis de la Réunion"
    ],
    "rank": 6
   },
@@ -8835,11 +8484,8 @@
     "Aligarh, UP",
     "Aligarh city",
     "Aligarh,India",
-    "Economy of Aligarh",
     "Aligarh, Uttar Pradesh",
-    "South Point Public School",
-    "List of schools in Aligarh",
-    "History of Aligarh, Uttar Pradesh"
+    "South Point Public School"
    ],
    "rank": 6
   },
@@ -8852,9 +8498,6 @@
     "Nanning, China",
     "Nanning, Guangxi",
     "Capital of Guangxi",
-    "History of Nanning",
-    "Economy of Nanning",
-    "Geography of Nanning",
     "Nanning Liujing Industrial Park",
     "Nanning Overseas Chinese Investment Zone",
     "Nanning Qingxiu Mountain Resort/ Tourism Area"
@@ -8867,7 +8510,6 @@
     "Batam City",
     "Batam Island",
     "Batam, Indonesia",
-    "History of Batam",
     "Harbour Bay Mall"
    ],
    "rank": 6
@@ -8882,7 +8524,6 @@
     "Guiyang, China",
     "Guiyang, Guizhou",
     "Capital of Guizhou",
-    "History of Guiyang",
     "Cuisine of Guiyang"
    ],
    "rank": 6
@@ -8898,13 +8539,12 @@
     "Batang Hari Sembilan",
     "Palembang, Indonesia",
     "Tourism in Palembang",
-    "Economy of Palembang",
     "Religion in Palembang",
-    "Transport in Palembang",
     "Education in Palembang",
     "Advertising in Palembang",
     "Palembang, South Sumatra",
-    "Demographics of Palembang"
+    "Ethnic groups in Palembang",
+    "Transportation in Palembang"
    ],
    "rank": 6
   },
@@ -8925,7 +8565,7 @@
     "World Book Capital 2014",
     "Capital of Rivers State",
     "Port Harcourt metropolis",
-    "History of Port Harcourt"
+    "Nightlife in Port Harcourt"
    ],
    "rank": 6
   },
@@ -8940,7 +8580,6 @@
     "Elisabethville",
     "Lubumbashi, DRC",
     "Elizabethville, Congo",
-    "History of Lubumbashi",
     "Elisabethville District",
     "Lubumbashi, Haut-Katanga Province"
    ],
@@ -8960,10 +8599,10 @@
     "Haikou, China",
     "Haikou, Hainan",
     "Capital of Hainan",
-    "History of Haikou",
     "Tourism in Haikou",
-    "Economy of Haikou",
-    "Geography of Haikou"
+    "Education in Haikou",
+    "Hainan Middle School",
+    "Haikou Free Trade Zone"
    ],
    "rank": 6
   },
@@ -8977,7 +8616,6 @@
     "Chymkent",
     "Schymkent",
     "Shymkent District",
-    "History of Shymkent",
     "Shymkent, Kazakhstan"
    ],
    "rank": 6
@@ -8999,10 +8637,7 @@
     "Qingtang",
     "Xi'ning City",
     "Xining, Qinghai",
-    "History of Xining",
-    "Economy of Xining",
     "Capital of Qinghai",
-    "Geography of Xining",
     "Government of Xining",
     "Air pollution in Xining"
    ],
@@ -9015,10 +8650,8 @@
     "Benin, Nigeria",
     "Benin City, Nigeria",
     "Emotan Primary School",
-    "History of Benin City",
     "Benin City, Edo State",
     "Emotan Preparatory School",
-    "List of people from Benin City",
     "Nosakhare Model Educational Centre",
     "Environmental issues in Benin City"
    ],
@@ -9033,7 +8666,6 @@
     "Zhuhai City",
     "Zhuhai, China",
     "Zhuhai, Guangdong",
-    "Geography of Zhuhai",
     "Manufacturing in Zhuhai"
    ],
    "rank": 6
@@ -9050,10 +8682,8 @@
     "Tetuan, Zamboanga City",
     "Zamboanga, Philippines",
     "Zamboanga City, Mindanao",
-    "Economy of Zamboanga City",
     "Tourism in Zamboanga City",
     "Zamboanga, Zamboanga del Sur",
-    "Demographics of Zamboanga City",
     "Zamboanga City Seaweeds Industry",
     "Zamboanga City, Zamboanga del Sur"
    ],
@@ -9125,7 +8755,6 @@
     "Kitakyushu city",
     "Kitakyushu, Japan",
     "Kitakyûshû, Fukuoka",
-    "History of Kitakyushu",
     "Kitakyushu metropolian area",
     "Kitakyushu metropolitan area",
     "Center for Contemporary Art Kitakyushu",
@@ -9142,10 +8771,7 @@
     "Haiphong, Vietnam",
     "Hai Phong Province",
     "Thanh pho Hai Phong",
-    "Cuisine of Haiphong",
-    "History of Haiphong",
-    "Transport in Haiphong",
-    "List of people from Haiphong"
+    "Cuisine of Haiphong"
    ],
    "rank": 6
   },
@@ -9158,11 +8784,7 @@
     "Wuxi City",
     "Wuxi, China",
     "Wuxi, Jiangsu",
-    "History of Wuxi",
-    "Economy of Wuxi",
-    "Geography of Wuxi",
-    "Wuxi, Jiangsu province",
-    "List of administrative divisions of Wuxi"
+    "Wuxi, Jiangsu province"
    ],
    "rank": 6
   },
@@ -9175,7 +8797,6 @@
     "Pago Pago, AS",
     "Pago Pago, Samoa",
     "Panhg-oh Panhg-goh",
-    "History of Pago Pago",
     "Fusi, American Samoa",
     "Autapini, American Samoa",
     "Capital of American Samoa",
@@ -9195,7 +8816,6 @@
     "Maricaibo",
     "Zulianos F.C.",
     "Maracaibo, Venezuela",
-    "History of Maracaibo",
     "Zulianos Fútbol Club"
    ],
    "rank": 6
@@ -9212,8 +8832,6 @@
     "Gujranwala, Punjab",
     "Mayor of gujranwala",
     "Gujranwala, Pakistan",
-    "History of Gujranwala",
-    "Economy of Gujranwala",
     "Gujranwala, Punjab, Pakistan"
    ],
    "rank": 6
@@ -9231,11 +8849,10 @@
     "Wenzhou, China",
     "Wenzhou, Jiangsu",
     "Wenzhou, Zhejiang",
-    "History of Wenzhou",
-    "Economy of Wenzhou",
     "Tourism in Wenzhou",
-    "Geography of Wenzhou",
-    "Chinese opera in Wenzhou"
+    "Chinese opera in Wenzhou",
+    "Wenzhou, Zhejiang province",
+    "Industrial zones of Wenzhou"
    ],
    "rank": 6
   },
@@ -9252,11 +8869,11 @@
     "Thane, India",
     "Tana Mayambu",
     "Thane churches",
-    "History of Thane",
     "Brindaban Society",
     "Vrindavan Society",
     "Churches in Thane",
-    "Thana, Maharashtra"
+    "Thana, Maharashtra",
+    "Thane, Maharashtra"
    ],
    "rank": 6
   },
@@ -9273,8 +8890,7 @@
     "Leon de Las Aldamas Leon",
     "Leon, Guanajuato, Mexico",
     "Centro Familiar la Soledad",
-    "Sports in León, Guanajuato",
-    "History of León, Guanajuato"
+    "Sports in León, Guanajuato"
    ],
    "rank": 6
   },
@@ -9296,9 +8912,7 @@
     "Alofi North",
     "Alofi, Niue",
     "Capital of Niue",
-    "History of Alofi",
-    "Sir Roberts Wharf",
-    "Geography of Alofi"
+    "Sir Roberts Wharf"
    ],
    "rank": 6
   },
@@ -9309,7 +8923,6 @@
     "Kotah",
     "Maharao of Kota",
     "Rulers of Kota, Rajasthan",
-    "History of Kota, Rajasthan",
     "Kota (North) Municipal Corporation",
     "Kota (South) Municipal Corporation"
    ],
@@ -9326,8 +8939,6 @@
     "Shangtou City",
     "Shantou Prefecture",
     "Shantou, Guangdong",
-    "History of Shantou",
-    "Geography of Shantou",
     "Swatow, Guangdong, China",
     "Shantou, Guangdong Province"
    ],
@@ -9337,7 +8948,6 @@
    "name": "Moradabad",
    "aliases": [
     "Muradabad",
-    "History of Moradabad",
     "Moradabad, Uttar Pradesh",
     "Moradabad Municipal Corporation"
    ],
@@ -9345,9 +8955,7 @@
   },
   {
    "name": "Lobamba",
-   "aliases": [
-    "History of Lobamba"
-   ],
+   "aliases": [],
    "rank": 6
   },
   {
@@ -9361,13 +8969,13 @@
     "Kerkouk",
     "Kerkuek",
     "Bet Selok",
-    "History of Kirkuk",
     "Kurdish Jerusalem",
     "Kerkûk, Kurdistan",
     "Kirkuk, Kurdistan",
     "Karka d-Beth Slokh",
     "Jerusalem of the Kurds",
-    "Jerusalem of Kurdistan"
+    "Jerusalem of Kurdistan",
+    "Kerkûk, Başûrê Kurdistanê"
    ],
    "rank": 6
   },
@@ -9381,7 +8989,6 @@
     "Kota Semarang",
     "Bandeng presto",
     "Semarang, Indonesia",
-    "History of Semarang",
     "Cuisine of Semarang",
     "Semarang, Central Java"
    ],
@@ -9395,7 +9002,6 @@
     "Cettigne",
     "Cettinje",
     "Ljubotinj",
-    "History of Cetinje",
     "Cetinje, Montenegro"
    ],
    "rank": 6
@@ -9403,7 +9009,6 @@
   {
    "name": "Dhanbad",
    "aliases": [
-    "History of Dhanbad",
     "Dhanbad, Jharkhand",
     "City Center Dhanbad",
     "Saraswati Vidya Mandir Bhulinagar Dhanbad"
@@ -9429,8 +9034,7 @@
     "Sao Luiz de Maranhao",
     "São Luís de Maranhão",
     "São Luís do Maranhão",
-    "São Luís, Maranhão weather",
-    "History of São Luís, Maranhão"
+    "São Luís, Maranhão weather"
    ],
    "rank": 6
   },
@@ -9456,8 +9060,6 @@
     "Ningsia-hsien",
     "Yin-ch'uan-shih",
     "Capital of Ningxia",
-    "History of Yinchuan",
-    "Geography of Yinchuan",
     "Yinchuan, Ningxia, China"
    ],
    "rank": 6
@@ -9467,7 +9069,6 @@
    "aliases": [
     "Saharunpore",
     "S.M.Imam M.Ikram",
-    "History of Saharanpur",
     "Saharanpur, Uttar Pradesh",
     "Saharanpur Municipal Corporation"
    ],
@@ -9477,9 +9078,7 @@
    "name": "Trujillo",
    "aliases": [
     "Trujillo, Peru",
-    "Trujillo, La Libertad",
-    "History of Trujillo, Peru",
-    "List of museums in Trujillo, Peru"
+    "Trujillo, La Libertad"
    ],
    "rank": 6
   },
@@ -9488,7 +9087,6 @@
    "aliases": [
     "Can Tho City",
     "Can Tho province",
-    "History of Cần Thơ",
     "Phong Dinh province"
    ],
    "rank": 6
@@ -9511,9 +9109,7 @@
     "Harirah",
     "Howrah, India",
     "Towns of Howrah",
-    "History of Howrah",
     "Howrah, West Bengal",
-    "List of towns in Howrah",
     "Howrah - Gwalior Express"
    ],
    "rank": 6
@@ -9525,10 +9121,7 @@
     "Campinas Region",
     "Campinas, Brazil",
     "Campinas, São Paulo",
-    "History of Campinas",
-    "Geography of Campinas",
     "Seven Wonders of Campinas",
-    "List of mayors of Campinas",
     "Campinas, Sao Paulo, Brazil"
    ],
    "rank": 6
@@ -9542,10 +9135,7 @@
     "Zhongshan, China",
     "Sun Yat Sen City",
     "Zhongshan, Guangdong",
-    "History of Zhongshan",
-    "Economy of Zhongshan",
     "Tourism in Zhongshan",
-    "Geography of Zhongshan",
     "Manufacturing in Zhongshan",
     "Zhongshan County, Guangdong",
     "Chung Gwok village, Heungshan",
@@ -9560,7 +9150,6 @@
     "Kalookan City",
     "Caloocan City",
     "Tierra Nova Royale",
-    "History of Caloocan",
     "Camarin High School",
     "Barangay 79,Caloocan",
     "Barangays of Caloocan",
@@ -9610,7 +9199,6 @@
     "Mtsketa",
     "FC Mtskheta",
     "Mukhrani Mtskheta",
-    "History of Mtskheta",
     "Historical Monuments of Mtskheta"
    ],
    "rank": 6
@@ -9618,8 +9206,6 @@
   {
    "name": "Cockburn Town",
    "aliases": [
-    "History of Cockburn Town",
-    "Geography of Cockburn Town",
     "Capital of the Turks and Caicos Islands",
     "Cockburn Town, Turks and Caicos Islands"
    ],
@@ -9633,7 +9219,6 @@
     "Ummdurman",
     "Omdourman",
     "Omdurman, Sudan",
-    "History of Omdurman",
     "Basheer Mohamed Saeed Secondary School"
    ],
    "rank": 6
@@ -9669,12 +9254,9 @@
     "Yangzhou City",
     "Yangzhou, China",
     "Yangzhou, Jiangsu",
-    "History of Yangzhou",
     "Cuisine of Yangzhou",
     "Tourism in Yangzhou",
-    "Geography of Yangzhou",
-    "YangZhou, JiangSu province",
-    "List of schools in Yangzhou"
+    "YangZhou, JiangSu province"
    ],
    "rank": 6
   },
@@ -9706,10 +9288,7 @@
     "Salem, TN",
     "Salem, India",
     "Sinnappampatti",
-    "Geography of Salem",
-    "Cuisine of Salem, Tamil Nadu",
-    "History of Salem, Tamil Nadu",
-    "Geography of Salem, Tamil Nadu"
+    "Cuisine of Salem, Tamil Nadu"
    ],
    "rank": 6
   },
@@ -9724,8 +9303,6 @@
     "Changzhou City",
     "Changzhou, China",
     "Changzhou, Jiangsu",
-    "History of Changzhou",
-    "Economy of Changzhou",
     "Tourism in Changzhou",
     "Changzhou University",
     "Changzhou City, China"
@@ -9750,8 +9327,7 @@
     "Huichow",
     "Hui-chou",
     "Huizhou City",
-    "Huizhou, Guangdong",
-    "History of Huizhou"
+    "Huizhou, Guangdong"
    ],
    "rank": 6
   },
@@ -9765,9 +9341,6 @@
     "Xuzhou City",
     "Xuzhou, China",
     "Xuzhou, Jiangsu",
-    "History of Xuzhou",
-    "Economy of Xuzhou",
-    "Geography of Xuzhou",
     "Government of Xuzhou",
     "Xuzhou, Jiangsu Province",
     "Xuzhou No.1 Middle School"
@@ -9785,7 +9358,6 @@
     "Lungsod ng Tagig",
     "Martsa ng Taguig",
     "Lungsod ng Taguig",
-    "History of Taguig",
     "Taguig, Philippines",
     "Taguig, Metro Manila",
     "Taguig City, Philippines",
@@ -9805,9 +9377,6 @@
     "Chefoo, China",
     "Yantai, China",
     "Yantai, Shandong",
-    "History of Yantai",
-    "Economy of Yantai",
-    "Geography of Yantai",
     "Teng-chou Prefecture",
     "Government of Yantai",
     "Industrial zones of Yantai",
@@ -9832,7 +9401,6 @@
    "name": "Road Town",
    "aliases": [
     "Road Town, Tortola",
-    "History of Road Town",
     "Road Town, British Virgin Islands",
     "Capital of the British Virgin Islands"
    ],
@@ -9842,7 +9410,6 @@
    "name": "Depok",
    "aliases": [
     "Depok, Indonesia",
-    "History of Depok",
     "Depok, West Java",
     "Sundanese language in Depok"
    ],
@@ -9857,9 +9424,7 @@
     "Yiwu, Jinhua",
     "Yiwu, Zhejiang",
     "Wushang County",
-    "History of Yiwu",
-    "Yiwu Prefecture",
-    "Geography of Yiwu"
+    "Yiwu Prefecture"
    ],
    "rank": 7
   },
@@ -9873,7 +9438,6 @@
     "Datong City",
     "Datong, Shanxi",
     "Pingcheng County",
-    "History of Datong",
     "Datong Prefecture",
     "Tourism in Datong"
    ],
@@ -9888,8 +9452,6 @@
     "Tangshan City",
     "Tangshan, Hebei",
     "Tangshan, China",
-    "History of Tangshan",
-    "Geography of Tangshan",
     "Air pollution in Tangshan"
    ],
    "rank": 7
@@ -9904,8 +9466,6 @@
     "Cicigar hoton",
     "Qiqihar, China",
     "Ch'i-ch'i-ha-erh",
-    "History of Qiqihar",
-    "Geography of Qiqihar",
     "Qiqihar, Heilongjiang"
    ],
    "rank": 7
@@ -9920,9 +9480,6 @@
     "Fort-Bayard, China",
     "Zhangjiang,Guangdong",
     "Zhanjiang, Guangdong",
-    "History of Zhanjiang",
-    "Economy of Zhanjiang",
-    "Geography of Zhanjiang",
     "Fort-Bayard, French Indochina"
    ],
    "rank": 7
@@ -9944,8 +9501,6 @@
     "Taoyuan County",
     "Taoyuan City, Taiwan",
     "Taoyuan County, Taiwan",
-    "History of Taoyuan, Taiwan",
-    "Geography of Taoyuan, Taiwan",
     "Taoyuan County, Taiwan, Republic of China"
    ],
    "rank": 7
@@ -9957,7 +9512,6 @@
     "Tangerang City",
     "Kota Tangerang",
     "Tangerang, Banten",
-    "History of Tangerang",
     "Tangerang, Indonesia"
    ],
    "rank": 7
@@ -9985,9 +9539,6 @@
     "Deer city",
     "Baotou City",
     "Pao Tow Chien",
-    "History of Baotou",
-    "Economy of Baotou",
-    "Geography of Baotou",
     "Baotou, Inner Mongolia",
     "Saihantala Grasslands Park",
     "Saihantalah Grasslands Park"
@@ -9998,8 +9549,7 @@
    "name": "The Valley",
    "aliases": [
     "The Valley, Anguilla",
-    "Capital of Anguilla",
-    "History of The Valley, Anguilla"
+    "Capital of Anguilla"
    ],
    "rank": 7
   },
@@ -10012,7 +9562,6 @@
     "Jiangmen Town",
     "Jiangmen City",
     "Jiangmen, Guangdong",
-    "History of Jiangmen",
     "Jiangmen Prefecture"
    ],
    "rank": 7
@@ -10037,7 +9586,6 @@
     "Nezahualcóyotl, Mexico",
     "Nezahualcoyotl, Mexico State",
     "Nezahualcóyotl, State of Mexico",
-    "History of Ciudad Nezahualcóyotl",
     "Nezahualcóyotl Municipality, México"
    ],
    "rank": 7
@@ -10056,7 +9604,6 @@
     "Shaoxing, China",
     "Shanyin, Zhejiang",
     "Shaoxing, Zhejiang",
-    "History of Shaoxing",
     "Shanyin County, Zhejiang"
    ],
    "rank": 7
@@ -10075,8 +9622,7 @@
    "name": "Wuhu",
    "aliases": [
     "Wuhu City",
-    "Wuhu, Anhui",
-    "History of Wuhu"
+    "Wuhu, Anhui"
    ],
    "rank": 7
   },
@@ -10087,8 +9633,6 @@
     "Weihai City",
     "Weihai Garrison",
     "Weihai, Shandong",
-    "History of Weihai",
-    "Economy of Weihai",
     "Port Edward, China",
     "Wei Hai Wei station",
     "Port Edward, Shantung"
@@ -10101,7 +9645,6 @@
     "Nantung",
     "Nantong City",
     "Nantong, Jiangsu",
-    "History of Nantong",
     "Industrial zones of Nantong",
     "Nantong International School",
     "Nantong Special Administrative District",
@@ -10116,8 +9659,6 @@
     "Anshan, China",
     "Anshan, Liaoning",
     "Tourism of Anshan",
-    "History of Anshan",
-    "Geography of Anshan",
     "Population of Anshan",
     "The tenth of Anshan's Five-year Plan"
    ],
@@ -10127,8 +9668,7 @@
    "name": "Gustavia",
    "aliases": [
     "Gustavia, Saint-Barthélemy",
-    "Capital of Saint Barthélemy",
-    "History of Gustavia, Saint Barthélemy"
+    "Capital of Saint Barthélemy"
    ],
    "rank": 7
   },
@@ -10142,8 +9682,7 @@
     "Jilin Shi",
     "Kirin City",
     "Jilin, Jilin",
-    "Jilin City, Jilin",
-    "History of Jilin City"
+    "Jilin City, Jilin"
    ],
    "rank": 7
   },
@@ -10155,9 +9694,7 @@
     "Anyang City",
     "Anyang, China",
     "Anyang, Henan",
-    "History of Anyang",
-    "Tourism in Anyang",
-    "Economy of Anyang"
+    "Tourism in Anyang"
    ],
    "rank": 7
   },
@@ -10170,7 +9707,6 @@
     "Barquisimento",
     "Barquisimeto, Venezuela",
     "Feast of Divina Pastora",
-    "History of Barquisimeto",
     "Barquisimeto, Lara State",
     "Nueva Segovia de Barquisimeto"
    ],
@@ -10185,10 +9721,7 @@
     "Xianyang City",
     "Xianyang, China",
     "Xianyang, Shaanxi",
-    "History of Xianyang",
-    "Economy of Xianyang",
     "Xianyang Prefecture",
-    "Geography of Xianyang",
     "Government of Xianyang"
    ],
    "rank": 7
@@ -10203,10 +9736,7 @@
     "Baoding City",
     "Baoding, China",
     "Baoding, Hebei",
-    "History of Baoding",
-    "Baoding Prefecture",
-    "Economy of Baoding",
-    "List of people from Baoding"
+    "Baoding Prefecture"
    ],
    "rank": 7
   },
@@ -10219,8 +9749,7 @@
     "Hwaseong City",
     "Hwaseong County",
     "Hwangseong County",
-    "Hwaseong, Gyeonggi-do",
-    "History of Hwaseong, Gyeonggi"
+    "Hwaseong, Gyeonggi-do"
    ],
    "rank": 7
   },
@@ -10252,8 +9781,7 @@
     "Lini",
     "Yízhōu",
     "Linyi City",
-    "Linyi, Shandong",
-    "History of Linyi"
+    "Linyi, Shandong"
    ],
    "rank": 7
   },
@@ -10290,7 +9818,6 @@
     "Liu-Chou",
     "Liuzhou, China",
     "Liuzhou, Guangxi",
-    "History of Liuzhou",
     "LiuZhou Industrial Museum"
    ],
    "rank": 7
@@ -10304,7 +9831,6 @@
     "Jiangjiakou",
     "Chang-chia-k'ou",
     "Zhangjiakou, Hebei",
-    "History of Zhangjiakou",
     "Zhangjiakou Prefecture"
    ],
    "rank": 7
@@ -10325,9 +9851,7 @@
     "Shaou King",
     "Chao-Ch'ing",
     "Zhaoqing, China",
-    "Zhaoqing, Guangdong",
-    "History of Zhaoqing",
-    "Geography of Zhaoqing"
+    "Zhaoqing, Guangdong"
    ],
    "rank": 7
   },
@@ -10343,9 +9867,6 @@
     "Xiangyang City",
     "Xiangfan, China",
     "Xiangyang, Hubei",
-    "Economy of Xiangyang",
-    "History of Xiangyang",
-    "Geography of Xiangyang",
     "Government of Xiangyang"
    ],
    "rank": 7
@@ -10354,9 +9875,7 @@
    "name": "Brades",
    "aliases": [
     "Brades Estate",
-    "History of Brades",
     "Brades, Montserrat",
-    "Geography of Brades",
     "Capital of Montserrat"
    ],
    "rank": 7
@@ -10371,7 +9890,6 @@
     "Jiaxing City",
     "Jiaxing, China",
     "Jiaxing, Zhejiang",
-    "History of Jiaxing",
     "First Hospital of Jiaxing"
    ],
    "rank": 7
@@ -10388,8 +9906,7 @@
    "aliases": [
     "Taizhou, Zhejiang",
     "Taichow, Chekiang",
-    "Taizhou, Zhejiang, China",
-    "History of Taizhou, Zhejiang"
+    "Taizhou, Zhejiang, China"
    ],
    "rank": 7
   },
@@ -10399,9 +9916,7 @@
     "Ichang",
     "Itschang",
     "Yichang, China",
-    "Yichang, Hubei",
-    "History of Yichang",
-    "Geography of Yichang"
+    "Yichang, Hubei"
    ],
    "rank": 7
   },
@@ -10422,9 +9937,7 @@
     "Chin Kiang Foo",
     "Zhenjiang City",
     "Ching-kiang-foo",
-    "Zhenjiang, Jiangsu",
-    "History of Zhenjiang",
-    "Geography of Zhenjiang"
+    "Zhenjiang, Jiangsu"
    ],
    "rank": 7
   },
@@ -10444,7 +9957,6 @@
    "name": "Yongin",
    "aliases": [
     "Yongin-si",
-    "History of Yongin",
     "Yongin, South Korea"
    ],
    "rank": 7
@@ -10459,9 +9971,7 @@
     "Tsinhwangtao",
     "Qinhuangdao City",
     "Qinhuangdao, Hebei",
-    "Tangshan Prefecture",
-    "History of Qinhuangdao",
-    "Geography of Qinhuangdao"
+    "Tangshan Prefecture"
    ],
    "rank": 7
   },
@@ -10474,7 +9984,6 @@
     "Kanchou City",
     "Ganzhou City",
     "Ganzhou, Jiangxi",
-    "History of Ganzhou",
     "Tourism in Ganzhou"
    ],
    "rank": 7
@@ -10485,7 +9994,6 @@
     "Fushun City",
     "Hot Go Park",
     "Fushun, Liaoning",
-    "History of Fushun",
     "Hot Go Dreamworld",
     "Hot Go Spring Paradise"
    ],
@@ -10500,8 +10008,6 @@
     "Zibo, China",
     "Zibo cuisine",
     "Zibo, Shandong",
-    "History of Zibo",
-    "Geography of Zibo",
     "Education in Zibo"
    ],
    "rank": 7
@@ -10523,7 +10029,6 @@
     "Hinghua",
     "Putian County",
     "Putian, Fujian",
-    "Economy of Putian",
     "Putian Municipality"
    ],
    "rank": 7
@@ -10537,8 +10042,6 @@
     "Chao Tian Guo",
     "Weifang, China",
     "Weifang, Shandong",
-    "Culture of Weifang",
-    "History of Weifang",
     "Cuisine of Weifang"
    ],
    "rank": 7
@@ -10547,8 +10050,7 @@
    "name": "Nanyang",
    "aliases": [
     "Nanyang, Henan",
-    "Nanyang City",
-    "History of Nanyang, Henan"
+    "Nanyang City"
    ],
    "rank": 7
   },
@@ -10571,9 +10073,7 @@
     "Tsun-i",
     "Zunyi City",
     "Zunyi, Guizhou",
-    "History of Zunyi",
-    "Zunyi City, China",
-    "Geography of Zunyi"
+    "Zunyi City, China"
    ],
    "rank": 7
   },
@@ -10607,8 +10107,7 @@
     "Mowming",
     "Mouming",
     "Maoming City",
-    "Maoming, Guangdong",
-    "History of Maoming"
+    "Maoming, Guangdong"
    ],
    "rank": 7
   },
@@ -10634,8 +10133,7 @@
     "Chieh-yang",
     "Jieyang City",
     "Jieyang Prefecture",
-    "Jieyang, Guangdong",
-    "History of Jieyang"
+    "Jieyang, Guangdong"
    ],
    "rank": 7
   },
@@ -10645,9 +10143,6 @@
     "Yen-Ch'eng",
     "Yancheng City",
     "Yancheng, Jiangsu",
-    "History of Yancheng",
-    "Economy of Yancheng",
-    "Geography of Yancheng",
     "Government of Yancheng"
    ],
    "rank": 7
@@ -10659,7 +10154,6 @@
     "Chin-Hsien",
     "Cszinchjou",
     "Jinzhou, Liaoning",
-    "History of Jinzhou",
     "Tourism in Jinzhou"
    ],
    "rank": 7
@@ -10669,7 +10163,6 @@
    "aliases": [
     "Taching",
     "Daqing, China",
-    "History of Daqing",
     "Daqing, Heilongjiang",
     "Learn from Daqing in industry"
    ],
@@ -10702,8 +10195,6 @@
     "Ulaankhad",
     "Ch'ih-Feng",
     "Ulaɣanqada",
-    "History of Chifeng",
-    "Economy of Chifeng",
     "Chifeng, Inner Mongolia"
    ],
    "rank": 7
@@ -10713,9 +10204,7 @@
    "aliases": [
     "Héngzhōu",
     "Hengyang, Hunan",
-    "History of Hengyang",
-    "Tourism in Hengyang",
-    "Politics of Hengyang"
+    "Tourism in Hengyang"
    ],
    "rank": 7
   },
@@ -10728,8 +10217,7 @@
     "Shang-Ch'iu",
     "Guide, Henan",
     "Shangqiu, Henan",
-    "Ancient Suiyang",
-    "History of Shangqiu"
+    "Ancient Suiyang"
    ],
    "rank": 7
   },
@@ -10764,8 +10252,7 @@
     "Yuehyang",
     "Yo-Chow Fu",
     "Yueyang City",
-    "Yueyang, Hunan",
-    "History of Yueyang"
+    "Yueyang, Hunan"
    ],
    "rank": 7
   },
@@ -10779,7 +10266,6 @@
     "Bengboo",
     "Bengbu City",
     "Bengbu, Anhui",
-    "History of Bengbu",
     "Bengbu Public Security Bureau"
    ],
    "rank": 7
@@ -10787,8 +10273,7 @@
   {
    "name": "Nova Iguaçu",
    "aliases": [
-    "Nova Iguacu, Brazil",
-    "History of Nova Iguaçu"
+    "Nova Iguacu, Brazil"
    ],
    "rank": 7
   },
@@ -10801,7 +10286,6 @@
     "Qingjiang City",
     "Huai'an, China",
     "Huaian, Jiangsu",
-    "History of Huai'an",
     "Huai'an Prefecture",
     "Huai'an Municipality",
     "Huaiyin Middle School",
@@ -10819,14 +10303,14 @@
     "Mien-Yang",
     "Mianyang City",
     "Mianyang, Sichuan",
-    "History of Mianyang",
     "Anglicanism in Mianyang",
     "Catholicism in Mianyang",
     "Anglicanism in Mienchow",
     "Anglicanism in Miencheo",
     "Anglicanism in Mienyong",
     "Christianity in Mianyang",
-    "Christianity in Mienchow"
+    "Christianity in Mienchow",
+    "Protestantism in Mianyang"
    ],
    "rank": 7
   },
@@ -10855,7 +10339,6 @@
     "Changde City",
     "Changde, Hunan",
     "Changde, China",
-    "History of Changde",
     "Changde Prefecture"
    ],
    "rank": 7
@@ -10866,7 +10349,6 @@
     "Tai An Foo",
     "Tai'an City",
     "Taian, Shandong",
-    "History of Tai'an",
     "Tai'an County, Shandong"
    ],
    "rank": 7
@@ -10879,8 +10361,7 @@
     "Huzhou County",
     "Huzhou, China",
     "Wucheng, Huzhou",
-    "Huzhou, Zhejiang",
-    "History of Huzhou"
+    "Huzhou, Zhejiang"
    ],
    "rank": 7
   },
@@ -10913,9 +10394,6 @@
     "Hsin-Hsiang",
     "Xinxiang City",
     "Xinxiang, Henan",
-    "History of Xinxiang",
-    "Economy of Xinxiang",
-    "Geography of Xinxiang",
     "Pollution in Xinxiang",
     "Government of Xinxiang",
     "Apostolic Prefecture of Xinxiang"
@@ -10931,8 +10409,7 @@
     "Yibin, Sichuan",
     "Suifu, Sichuan",
     "Xuzhou, Sichuan",
-    "Suifu, Szechwan",
-    "History of Yibin"
+    "Suifu, Szechwan"
    ],
    "rank": 7
   },
@@ -10949,11 +10426,10 @@
     "Tsing-yuan County",
     "Tsing-yuen County",
     "Qingyuan, Guangdong",
-    "History of Qingyuan",
-    "Geography of Qingyuan",
     "Qingyuan Town, Liaoning",
     "Qingyuan, Qingyuan County",
-    "Qingyuan County, Guangdong"
+    "Qingyuan County, Guangdong",
+    "Qingyuan, Qingyuan County, Liaoning"
    ],
    "rank": 7
   },
@@ -10962,8 +10438,7 @@
    "aliases": [
     "Hsinyang",
     "Xinyang city",
-    "Xinyang, Henan",
-    "Geography of Xinyang"
+    "Xinyang, Henan"
    ],
    "rank": 7
   },
@@ -10972,8 +10447,7 @@
    "aliases": [
     "Tsining",
     "Chi-ning",
-    "Jining, Shandong",
-    "History of Jining"
+    "Jining, Shandong"
    ],
    "rank": 7
   },
@@ -10982,9 +10456,7 @@
    "aliases": [
     "Chu-Chou",
     "Zhuzhou, Hunan",
-    "Zhuzhou, China",
-    "Politics of Zhuzhou",
-    "Geography of Zhuzhou"
+    "Zhuzhou, China"
    ],
    "rank": 7
   },
@@ -10994,8 +10466,7 @@
     "Pen-Hsi",
     "Pen-ch'i",
     "Benxi City",
-    "Benxi, Liaoning",
-    "History of Benxi"
+    "Benxi, Liaoning"
    ],
    "rank": 7
   },
@@ -11005,8 +10476,7 @@
     "Luchou",
     "Luzhou, Sichuan",
     "Luchow, Sichuan",
-    "Luchow, Szechwan",
-    "History of Luzhou"
+    "Luchow, Szechwan"
    ],
    "rank": 7
   },
@@ -11042,11 +10512,7 @@
     "Xiangguo",
     "Xingtai City",
     "Xingtai, Hebei",
-    "History of Xingtai",
-    "Economy of Xingtai",
-    "Geography of Xingtai",
-    "Government of Xingtai",
-    "List of people from Xingtai"
+    "Government of Xingtai"
    ],
    "rank": 7
   },
@@ -11069,8 +10535,6 @@
     "Hubballi-Dharwad",
     "Hubballi Dharawada",
     "Hubballi-Dharwad, Karnataka",
-    "List of people from Hubli Dharwad",
-    "Notable people from Hubli Dharwad",
     "Hubli – Dharwad Municipal Corporation"
    ],
    "rank": 7
@@ -11081,8 +10545,7 @@
     "Paoki",
     "Pao-chi",
     "Baoji City",
-    "Baoji, Shaanxi",
-    "History of Baoji"
+    "Baoji, Shaanxi"
    ],
    "rank": 7
   },
@@ -11090,8 +10553,7 @@
    "name": "Touba",
    "aliases": [
     "Touba Mosquée",
-    "Touba, Senegal",
-    "History of Touba, Senegal"
+    "Touba, Senegal"
    ],
    "rank": 7
   },
@@ -11103,8 +10565,7 @@
     "Rizhao City",
     "Haiqu County",
     "Rizhao, China",
-    "Rizhao, Shandong",
-    "History of Rizhao"
+    "Rizhao, Shandong"
    ],
    "rank": 7
   },
@@ -11113,7 +10574,6 @@
    "aliases": [
     "Fuyang City",
     "Fuyang, Anhui",
-    "History of Fuyang",
     "Cuisine of Fuyang",
     "Jiangnan High School"
    ],
@@ -11129,16 +10589,13 @@
     "Green city",
     "Green cities",
     "Sustainable cities",
-    "Sustainable urban planning",
-    "List of sustainable cities"
+    "Sustainable urban planning"
    ],
    "rank": 7
   },
   {
    "name": "Liaocheng",
-   "aliases": [
-    "History of Liaocheng"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -11173,7 +10630,6 @@
     "Tsaochow",
     "Heze City",
     "Heze, Shandong",
-    "History of Heze",
     "Heze Prefecture"
    ],
    "rank": 7
@@ -11183,8 +10639,7 @@
    "aliases": [
     "Pingtingshan",
     "Pingdingshan City",
-    "Pingdingshan, Henan",
-    "History of Pingdingshan"
+    "Pingdingshan, Henan"
    ],
    "rank": 7
   },
@@ -11214,7 +10669,6 @@
     "Sutsien",
     "Suqian City",
     "Suqian, Jiangsu",
-    "History of Suqian",
     "Suqian Prefecture"
    ],
    "rank": 7
@@ -11225,8 +10679,7 @@
     "Nan-chung",
     "Shunkingfu",
     "Nanchong, China",
-    "Nanchong, Sichuan",
-    "History of Nanchong"
+    "Nanchong, Sichuan"
    ],
    "rank": 7
   },
@@ -11256,7 +10709,6 @@
     "Ch'ang-Chih",
     "Changzhi City",
     "Changzhi, Shanxi",
-    "History of Changzhi",
     "Pollution in Changzhi",
     "Air pollution in Changzhi"
    ],
@@ -11301,9 +10753,7 @@
     "Tsaochwang",
     "Tsao-Chuang",
     "Zaozhuang City",
-    "Zaozhuang, Shandong",
-    "History of Zaozhuang",
-    "Geography of Zaozhuang"
+    "Zaozhuang, Shandong"
    ],
    "rank": 7
   },
@@ -11323,7 +10773,6 @@
     "Dazhou City",
     "Dazhou, Sichuan",
     "Suiting, Sichuan",
-    "History of Dazhou",
     "Suiting, Szechwan",
     "Dazhou Xiwai Stadium"
    ],
@@ -11333,7 +10782,6 @@
    "name": "Statutory city",
    "aliases": [
     "Cities in Czechia",
-    "List of statutory cities",
     "Cities of the Czech Republic"
    ],
    "rank": 7

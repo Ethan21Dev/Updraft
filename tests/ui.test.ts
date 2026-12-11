@@ -63,6 +63,8 @@ describe('game screens', () => {
 
     vi.advanceTimersByTime(2_000);
     expect(text(app, '.final')).toBe('You reached 600 ft');
+    expect(text(app, '.share-preview')).toBe('🎈 Updraft: 600 ft\n▆');
+    expect(text(app, '.share-preview')).not.toContain('Nigersaurus');
     expect(text(app, '.results')).toContain('Nigersaurus');
   });
 

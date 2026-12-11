@@ -1,0 +1,1084 @@
+{
+ "id": "africa_countries",
+ "prompt": "Name a country in Africa",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-11",
+ "answers": [
+  {
+   "name": "Egypt",
+   "aliases": [
+    "EGY",
+    "Miṣr",
+    "Egipt",
+    "Eygpt",
+    "Ejipt",
+    "Kimet",
+    "Egpyt",
+    "Muṣur",
+    "Ejypt",
+    "Kemmet",
+    "AR Egypt",
+    "Sisi regime",
+    "Name of Egypt",
+    "Names of Egypt",
+    "State of Egypt"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "South Africa",
+   "aliases": [
+    "S Afr",
+    "Mzansi",
+    "S Africa",
+    "Soufrica",
+    "Zuidafrika",
+    "Zuid Africa",
+    "Suid-Afrika",
+    "Suid Africa",
+    "Seth efrika",
+    "South Africa's",
+    "Third Republic",
+    "Mzantsi Afrika",
+    "Ningizimu Afrika",
+    "Iningizimu Afrika",
+    "Azania/South Africa"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nigeria",
+   "aliases": [
+    "Agoi",
+    "Naija",
+    "Nigera",
+    "Nigerië",
+    "Nixeria",
+    "Chawaka",
+    "Negeria",
+    "Nigerea",
+    "Naìjírìà",
+    "Nijeriya",
+    "Naigeria",
+    "Nicheria",
+    "Nigeriya",
+    "Nigeeria",
+    "Nigerija"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ethiopia",
+   "aliases": [
+    "FDRE",
+    "Etiopia",
+    "Ityop'ia",
+    "Ethiopai",
+    "Æthiopia",
+    "Ītyōṗṗyā",
+    "Etheopia",
+    "Abysinna",
+    "Ethopian",
+    "Etiophia",
+    "Ethoipia",
+    "Eithopia",
+    "Ethiopioa",
+    "Ethiopean",
+    "AEthiopia"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Algeria",
+   "aliases": [
+    "Algery",
+    "Algérie",
+    "Algieria",
+    "Algeiria",
+    "Algerian State",
+    "Name of Algeria",
+    "Algeria country",
+    "Algerian country",
+    "Algerian Republic",
+    "Republic of Algeria",
+    "Etymology of Algeria",
+    "Subdivision of Algeria",
+    "Subdivisions of Algeria",
+    "Al-Jumhūrīyah al-Jazā’irīyah",
+    "People's Republic of Algeria"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Democratic Republic of the Congo",
+   "aliases": [
+    "DRC",
+    "DR Congo",
+    "Congo-Kinshasa",
+    "CKN",
+    "DRoC",
+    "DRotC",
+    "Congo-K",
+    "Congo DR",
+    "RD Congo",
+    "Big Congo",
+    "DRC Congo",
+    "Congo DRC",
+    "East Congo",
+    "Congo-Zaire"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Morocco",
+   "aliases": [
+    "Maroc",
+    "Moroco",
+    "Maroco",
+    "Moraco",
+    "Morroco",
+    "Marokko",
+    "Marocko",
+    "Norocco",
+    "Lmaġrib",
+    "Morocko",
+    "Morcoco",
+    "Morrocco",
+    "Al-Maġrib",
+    "Kingdom of Fez",
+    "Kingdom of Fes"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tanzania",
+   "aliases": [
+    "Tanznia",
+    "Tansania",
+    "Tanzanie",
+    "Taznania",
+    "Tanzinia",
+    "Tanzannia",
+    "U.R. Tanzania",
+    "Hunger in Tanzania",
+    "Republic of Tanzania",
+    "Tanganyika and Zanzibar",
+    "United Republic of Tanzania",
+    "Tanzania, United Republic of",
+    "Jamhuri ya Muungano wa Tanzania"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Burkina Faso",
+   "aliases": [
+    "Faso",
+    "Burkina",
+    "Burkino Faso",
+    "Berkina faso",
+    "Burkina Fasso",
+    "Bourkina Faso",
+    "Burkina Fatso",
+    "Burukina Faso",
+    "Burkina Fasoan",
+    "Bourkina-Fasso",
+    "Land of upright men",
+    "Hunger in Burkina Faso",
+    "Republic of Burkina Faso",
+    "Food security in Burkina Faso",
+    "Infrastructure in Burkina Faso"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Eritrea",
+   "aliases": [
+    "Ertra",
+    "Ertrea",
+    "Eritria",
+    "Eirtrea",
+    "Erythrea",
+    "Eriteria",
+    "Erythrée",
+    "Eritirea",
+    "Iritriya",
+    "Erithrea",
+    "Eritreah",
+    "Eritreya",
+    "Eruthraia",
+    "Hagere Ertra",
+    "Dawlat Iritriyá"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ghana",
+   "aliases": [
+    "Ghanan",
+    "Ghanna",
+    "Republic Ghana",
+    "State of Ghana",
+    "Ghana homeland",
+    "Republic of Ghana",
+    "Ghanaian Republic",
+    "The country Ghana",
+    "Etymology of Ghana",
+    "Ghana, West Africa",
+    "Bibliography of Ghana",
+    "Cybersecurity in Ghana",
+    "Fourth Republic of Ghana",
+    "National symbols of Ghana",
+    "Ghana independence history"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Madagascar",
+   "aliases": [
+    "Madgascar",
+    "Madagaskar",
+    "Madegascar",
+    "Madegasgar",
+    "Madagasgar",
+    "Madigascar",
+    "Magadascar",
+    "Island of the moon",
+    "Sport in Madagascar",
+    "Republic of Madagascar",
+    "Etymology of Madagascar",
+    "République de Madagascar",
+    "Repoblikan'i Madagasikara",
+    "First Republic of Madagascar",
+    "Infrastructure in Madagascar"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Somalia",
+   "aliases": [
+    "Somolia",
+    "Somaila",
+    "Somaliya",
+    "As-Sumal",
+    "Somallia",
+    "Soomaaliya",
+    "Somalia, Africa",
+    "Name of Somalia",
+    "Somali Independence",
+    "Environment of Somalia",
+    "Federal Republic of Somalia",
+    "The Independent Somali State",
+    "Natural resources in Somalia",
+    "Natural resources of Somalia",
+    "Jumhūrīyat aṣ-Ṣūmāl al-Fidirālīyah"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kenya",
+   "aliases": [
+    "North Kenya",
+    "Kenya-Africa",
+    "Name of Kenya",
+    "Jamhuri ya Kenya",
+    "Republic of Kenya",
+    "Etymology of Kenya",
+    "Child prostitution in Kenya"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sudan",
+   "aliases": [
+    "As-Sudan",
+    "The Soudan",
+    "North Sudan",
+    "Sudan proper",
+    "Sport in Sudan",
+    "Northern Sudan",
+    "Culture of Sudan",
+    "Sudan Foundation",
+    "Sudanese culture",
+    "Republic of Sudan",
+    "Sudanese Republic",
+    "Sudanese clothing",
+    "Environment of Sudan",
+    "Jumhūriyyat al-Sūdān",
+    "Jumhūriyyat as-Sūdān"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Libya",
+   "aliases": [
+    "Lybya",
+    "Libye",
+    "Libiya",
+    "Libiyah",
+    "Free Libya",
+    "State of Libya",
+    "Libyan Republic",
+    "Republic of Libya",
+    "Etymology of Libya",
+    "Free Democratic Libya",
+    "Largest cities in Libya",
+    "Islamic Republic of Libya"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tunisia",
+   "aliases": [
+    "Tounes",
+    "Tunisa",
+    "Tunesia",
+    "Tunisie",
+    "Tunnisia",
+    "Tounisiyya",
+    "Name of Tunisia",
+    "Ancient tunisia",
+    "Tunisian Republic",
+    "Classical tunisia",
+    "Republic of Tunisia",
+    "Etymology of Tunisia",
+    "Ethnic groups in Tunisia",
+    "Al-Jumhūriyya at-Tūnisiyya",
+    "Tunisia in the middle ages"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rwanda",
+   "aliases": [
+    "Ruanda",
+    "Ruando",
+    "Rwamda",
+    "Rwadna",
+    "Rawanda",
+    "Rwnanda",
+    "Riwanda",
+    "Rowanda",
+    "Rwandwa",
+    "Ruwanda",
+    "Rrwanda",
+    "U Rwanda",
+    "Rwandese Republic",
+    "Regions of Rwanda",
+    "Climate of Rwanda"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Angola",
+   "aliases": [
+    "Angloa",
+    "Angolia",
+    "Angolla",
+    "State of Angola",
+    "Sport in Angola",
+    "Angolan Republic",
+    "Republic of Angola",
+    "Etymology of Angola",
+    "República de Angola",
+    "Repubilika ya Ngola",
+    "Bibliography of Angola"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Zimbabwe",
+   "aliases": [
+    "Zimbawe",
+    "Zimbobwe",
+    "Zimbabue",
+    "Zimbabwae",
+    "Zimbabwei",
+    "Dzimbabwe",
+    "Zimbabzwe",
+    "Madzimbabwe",
+    "Zimbabwean food",
+    "Name of Zimbabwe",
+    "Nyika yeZimbabwe",
+    "Republic Zimbabwe",
+    "Women in Zimbabwe",
+    "Zimbabwean legends",
+    "Zimbabwean cuisine"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Namibia",
+   "aliases": [
+    "Nambam",
+    "Nambia",
+    "Namivia",
+    "Namibië",
+    "Nammibia",
+    "Namibian culture",
+    "Republik Namibia",
+    "Republic of Namibia",
+    "Republiek van Namibië",
+    "Namibiab Republiki dib",
+    "Republiki Namibiab dib",
+    "Rephaboliki ya Namibia",
+    "Ethnic groups in Namibia",
+    "Ethnic minorities in Namibia"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mauritius",
+   "aliases": [
+    "Mauritus",
+    "Mauritas",
+    "Maritius",
+    "Do-Cerne",
+    "Maurituis",
+    "Mauritias",
+    "Maruitius",
+    "Mauritious",
+    "Dina Arobi",
+    "Ile Maurice",
+    "Mauritius Island",
+    "Crime in mauritius",
+    "State of Mauritius",
+    "Island of Mauritius",
+    "Republic of Mauritius"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Uganda",
+   "aliases": [
+    "Ouganda",
+    "Ugandah",
+    "Unganda",
+    "Uganada",
+    "Ugandese",
+    "Ker Alur",
+    "Sports in Uganda",
+    "Republic of Uganda",
+    "Ugandan nationalism",
+    "Biodiversity of Uganda",
+    "Fourth Republic of Uganda",
+    "Lakes and rivers of Uganda"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mauritania",
+   "aliases": [
+    "Mrt.",
+    "Agawej",
+    "Gànnaar",
+    "Muritania",
+    "Moritania",
+    "Murutaane",
+    "Marutania",
+    "Mauritanie",
+    "Mūrītāniyā",
+    "Maruitania",
+    "Muritaniyah",
+    "Mauritainia",
+    "IR Mauritania",
+    "Mauritanian art",
+    "Mauritanian culture"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cape Verde",
+   "aliases": [
+    "Cabo Verde",
+    "C.Vd.",
+    "Cap Verde",
+    "Kap Verde",
+    "Kapverden",
+    "Capo Verde",
+    "Kabu verdi",
+    "Cape Verdes",
+    "Cape Verdian",
+    "Cape de Verde",
+    "Cape Verde Is.",
+    "Cabo Verde Is.",
+    "Cape Verde Islands",
+    "Name of Cape Verde",
+    "Cabo Verde Islands"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Eswatini",
+   "aliases": [
+    "Swaziland",
+    "Swatini",
+    "Swasiland",
+    "Swatiland",
+    "Eswantini",
+    "Weswatini",
+    "Eswatinni",
+    "Eswathini",
+    "Swazi Kingdom",
+    "Umbuso weSwatini",
+    "Umbuso waseSwatini",
+    "Swaziland/eSwatini",
+    "People of Swaziland",
+    "Health in Swaziland",
+    "Kingdom of eSwatini"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Botswana",
+   "aliases": [
+    "Botsuana",
+    "Bostwana",
+    "Botswanna",
+    "Country BWA",
+    "Khama's Country",
+    "Media of Botswana",
+    "Media in Botswana",
+    "Republic of Botswana",
+    "Lefatshe la Botswana",
+    "Botswana Independence",
+    "Batswanan independence",
+    "Mass media in Botswana",
+    "Conservation in Botswana",
+    "Infrastructure in Botswana",
+    "Nature conservation in Botswana"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Senegal",
+   "aliases": [
+    "Sengal",
+    "Senagal",
+    "Senegaal",
+    "Senegall",
+    "Art of Senegal",
+    "Réewum Senegaal",
+    "Sport in Senegal",
+    "Culture of Senegal",
+    "Senegalese culture",
+    "Republic of Senegal",
+    "Etymology of Senegal",
+    "Renndaandi Senegaali",
+    "Ndenndaandi Senegaal",
+    "République du Sénégal",
+    "Jumhūriyya al-Sinigāl"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cameroon",
+   "aliases": [
+    "Camerun",
+    "Camroon",
+    "Camaroon",
+    "Kameroen",
+    "Cameroom",
+    "Le Cameroun",
+    "The Cameroons",
+    "Africa in miniature",
+    "Republic of Cameroon",
+    "Republique du Cameroun",
+    "République De Cameroun",
+    "Independence of Cameroon",
+    "La République du Cameroun",
+    "United Republic of Cameroon",
+    "Federal Republic of Cameroon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Liberia",
+   "aliases": [
+    "Name of Liberia",
+    "Sport in Liberia",
+    "Liberian Republic",
+    "Liberian language",
+    "Republic of Liberia",
+    "Languages of Liberia",
+    "LIBERIA, West Africa",
+    "Health care in Liberia"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ivory Coast",
+   "aliases": [
+    "Cote d'Ivoire",
+    "Ivoirien",
+    "Cote Ivoire",
+    "Cote Divore",
+    "Cote d'Ivoir",
+    "Coat d'Ivory",
+    "Côte dÍviore",
+    "Cote d'lvoire",
+    "Côte d'Ivorie",
+    "Cote d.27Ivoire",
+    "Le Cote d'Ivoire",
+    "Art of Ivory Coast",
+    "Sport in Ivory Coast",
+    "Art of Cote d'Ivoire",
+    "Name of Côte d'Ivoire"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chad",
+   "aliases": [
+    "Tšād",
+    "Tchad",
+    "Tshād",
+    "Tschad",
+    "Art of Chad",
+    "Chad Republic",
+    "Culture of Chad",
+    "Chadian culture",
+    "Republic of Chad",
+    "Chadian Republic",
+    "Ǧumhūriyyat Tšād",
+    "Jumhūrīyat Tshād",
+    "Jumhūriyyat Tshād",
+    "République du Tchad",
+    "Dead heart of Africa"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Seychelles",
+   "aliases": [
+    "Seicheles",
+    "Sechelles",
+    "Sayshells",
+    "Seychells",
+    "Seycheles",
+    "Seyshells",
+    "Seichelles",
+    "Seychilles",
+    "Seyshelles",
+    "Saychelles",
+    "Seychellois art",
+    "Seychelle Islands",
+    "Seychelles Islands",
+    "Sport in Seychelles",
+    "Seychellois culture"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mozambique",
+   "aliases": [
+    "Mozambic",
+    "Mozambik",
+    "Msumbiji",
+    "Mozambico",
+    "Mozambiqe",
+    "Moçambique",
+    "Mosambique",
+    "Victory Day",
+    "Mozambique, Africa",
+    "State of Mozambique",
+    "Sport in Mozambique",
+    "Republic of Mozambique",
+    "Etymology of Mozambique",
+    "República de Moçambique",
+    "Corruption in Mozambique"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Benin",
+   "aliases": [
+    "Bennin",
+    "Beninese",
+    "Name of Benin",
+    "Benin Republic",
+    "Sport in Benin",
+    "Sports in Benin",
+    "Beninese culture",
+    "Culture of Benin",
+    "Republic of Bénin",
+    "Benin Peoples Rep",
+    "Etymology of Benin",
+    "République du Bénin",
+    "Prehistory of Benin",
+    "Ancient history of Benin",
+    "Precolonial history of Benin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Gambia",
+   "aliases": [
+    "Gamibia",
+    "Country GMB",
+    "Gambia, The",
+    "Smiling Coast",
+    "Art of Gambia",
+    "Gambian culture",
+    "Gambian language",
+    "Culture of Gambia",
+    "Republic of Gambia",
+    "Sport in The Gambia",
+    "Media of The Gambia",
+    "Culture of the Gambia",
+    "Republic of The Gambia",
+    "Divisions of The Gambia",
+    "Mass media in the Gambia"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mali",
+   "aliases": [
+    "Malinese",
+    "Sport in Mali",
+    "Energy in Mali",
+    "Malian Republic",
+    "Republic of Mali",
+    "République du Mali",
+    "Mali ka Fasojamana",
+    "Subdivisions of Mali",
+    "Gender equality in Mali",
+    "Renewable energy in Mali",
+    "Gender inequality in Mali",
+    "Electricity sector in Mali",
+    "Administrative divisions of Mali"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Equatorial Guinea",
+   "aliases": [
+    "EqG",
+    "Eqguin",
+    "E-Guinea",
+    "Eq. Guinea",
+    "Equatoguinea",
+    "Guinea-Malabo",
+    "Guiné Equatorial",
+    "Guinea Ecuatorial",
+    "Equatorial Guniea",
+    "Equitorial Guinea",
+    "Equatorial Guinée",
+    "Guinea Equatorial",
+    "Equitoreal guinea",
+    "Equatorial guiniea",
+    "Guinea Équatoriale"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Djibouti",
+   "aliases": [
+    "Jibuti",
+    "Yibuti",
+    "Djibuti",
+    "Djabuti",
+    "Jabooty",
+    "Djbouti",
+    "Jibouti",
+    "Yibouti",
+    "Jabuuti",
+    "Gabuuti",
+    "Yibuuti",
+    "Dijbouti",
+    "Dijibouti",
+    "Djiboutti",
+    "Gabuutih Ummuuno"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sierra Leone",
+   "aliases": [
+    "Salone",
+    "S/Leone",
+    "Serra leoa",
+    "Sierra leon",
+    "Siera leone",
+    "Serra Leone",
+    "Sierra Leome",
+    "Sierra lione",
+    "Sierre Leone",
+    "Seirra Leone",
+    "Sierra Leonne",
+    "Sierrra Leone",
+    "Sierra Leonian",
+    "Sierra Leoneon",
+    "Energy in Sierra Leone"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Burundi",
+   "aliases": [
+    "Urundi",
+    "Burundis",
+    "Burundia",
+    "Burrundi",
+    "Uburundi",
+    "Republic of Burundi",
+    "Genocide in Burundi",
+    "Republika y'Uburundi",
+    "République du Burundi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Zambia",
+   "aliases": [
+    "ZM",
+    "Zanbia",
+    "Zamibia",
+    "Zambian art",
+    "Law of Zambia",
+    "Name of Zambia",
+    "Zambian sports",
+    "Sport in Zambia",
+    "Zambian culture",
+    "Sports in Zambia",
+    "Culture of Zambia",
+    "Republic of Zambia",
+    "Etymology of Zambia",
+    "Health care in Zambia",
+    "Zambia's independence"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Niger",
+   "aliases": [
+    "Niiser",
+    "Law of Niger",
+    "Niger Republic",
+    "Seventh Republic",
+    "Jamhuriyar Nijar",
+    "Republic of Niger",
+    "Festivals in Niger",
+    "Republique du Niger",
+    "Republic of the Niger",
+    "Ethnic groups in Niger",
+    "Fifth Republic of Niger",
+    "Nigerien Fifth Republic"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "South Sudan",
+   "aliases": [
+    "RoSS",
+    "S Sudan",
+    "Jubanda",
+    "Sudan, South",
+    "South Soudan",
+    "Janūb as-Sūdān",
+    "Nilotic Republic",
+    "Southern Sudanese",
+    "Art of South Sudan",
+    "Climate of South Sudan",
+    "Republic of South Sudan",
+    "Censorship in South Sudan",
+    "Republic of Southern Sudan",
+    "South Sudan’s independence",
+    "Republic of the South Sudan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Central African Republic",
+   "aliases": [
+    "CAR",
+    "Centrafrique",
+    "Central African Rep",
+    "Rép. centrafricaine",
+    "Ködörösêse tî Bêafrîka",
+    "Central Africa Republic",
+    "République centrafricain",
+    "Republic of Ubangi-Shari",
+    "République Centrafricaine",
+    "Republic of Central Africa",
+    "Central African literature",
+    "Art of Central African Republic",
+    "Central African Republic culture",
+    "Sport in the Central African Republic",
+    "Sports in the Central African Republic"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Guinea",
+   "aliases": [
+    "Guinee",
+    "Guinean",
+    "Old Guinea",
+    "Art of Guinea",
+    "Guinea Conakry",
+    "Guinea-Conkary",
+    "Guinean culture",
+    "Independence Day",
+    "Culture of Guinea",
+    "Tourism in Guinea",
+    "Republic of Guinea",
+    "République de Guinée",
+    "Ethnic groups in Guinea",
+    "Natural resources of Guinea"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Republic of the Congo",
+   "aliases": [
+    "Congo",
+    "Congo-Brazzaville",
+    "RotC",
+    "Braza",
+    "Congo-B",
+    "R Congo",
+    "RO Congo",
+    "Rep Congo",
+    "West Congo",
+    "Congo, Rep.",
+    "Congo-Brazza",
+    "Little Congo",
+    "Rep of Congo",
+    "Republic Day",
+    "Ubanghi-Chari"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Togo",
+   "aliases": [
+    "Sport in Togo",
+    "Togo Republic",
+    "Health in Togo",
+    "Republic of Togo",
+    "Togolese Republic",
+    "Healthcare in Togo",
+    "République Togolaise",
+    "Ethnic groups in Togo",
+    "Flora and fauna of Togo",
+    "Administrative divisions of Togo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gabon",
+   "aliases": [
+    "Gabun",
+    "Sport in Gabon",
+    "Gabonese Republic",
+    "Republic of Gabon",
+    "Provinces of Gabon",
+    "République Gabonaise",
+    "Political culture of Gabon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lesotho",
+   "aliases": [
+    "Lesoto",
+    "Lestho",
+    "Lethoto",
+    "Leshoto",
+    "Losotho",
+    "Lesotoh",
+    "Lesohto",
+    "Lesothe",
+    "Leosotho",
+    "Art of Lesotho",
+    "Lesotho culture",
+    "'Muso oa Lesotho",
+    "Kingdom of Lesotho",
+    "Culture of Lesotho",
+    "Drought in Lesotho"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Malawi",
+   "aliases": [
+    "Art of Malawi",
+    "Malawi, Africa",
+    "Republic Malawi",
+    "Dziko la Malaŵi",
+    "Malawian culture",
+    "Culture of Malawi",
+    "Republic of Malawi",
+    "Dominion of Malawi",
+    "Ethnic groups in Malawi",
+    "The Warm Heart of Africa",
+    "Infrastructure in Malawi",
+    "Administrative divisions of Malawi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Comoros",
+   "aliases": [
+    "Comores",
+    "Komoren",
+    "Comoro Isles",
+    "Juzur al-Qumur",
+    "Union of Comoros",
+    "Comoros Republic",
+    "Udzima wa Komori",
+    "Comorian culture",
+    "Union des Comores",
+    "Law of the Comoros",
+    "Culture of Comoros",
+    "Comorian literature",
+    "Union of the Comoros",
+    "Archipel des Comores",
+    "Al-Ittiḥād al-Qumuriyy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Guinea-Bissau",
+   "aliases": [
+    "Guiné-Bissau",
+    "Guinea-Biss.",
+    "Giunea-bissau",
+    "Bissau-Guinea",
+    "Guinée-Bissau",
+    "Guinea-Bassau",
+    "Guinea Bissauan",
+    "Guinea Bissauans",
+    "Art of Guinea-Bissau",
+    "Guinea of Cape Verde",
+    "Sport in Guinea-Bissau",
+    "Bissau-Guinean culture",
+    "Culture of Guinea-Bissau",
+    "Republic of Guinea Bissau"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "São Tomé and Príncipe",
+   "aliases": [
+    "ST&P",
+    "STaP",
+    "Santomean",
+    "São Toméan",
+    "General Fonseco",
+    "Sao Tome Principe",
+    "E of Saint Thomas",
+    "Chocolate Islands",
+    "S. Tomé e Príncipe",
+    "Sao Tome e Principe",
+    "São Tomé y Principe",
+    "St Thomas and Prince",
+    "Sao Taome and Principe",
+    "São Thomé and Principe",
+    "San Thomé and Principe"
+   ],
+   "rank": 7
+  }
+ ]
+}

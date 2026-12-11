@@ -1,0 +1,8299 @@
+{
+ "id": "nba_players",
+ "prompt": "Name an NBA player",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-11",
+ "answers": [
+  {
+   "name": "LeBron James",
+   "aliases": [
+    "LeBron",
+    "King James",
+    "LBJ",
+    "LB23",
+    "LRMR",
+    "LeGOAT",
+    "Bron J",
+    "Labron",
+    "Lebrick",
+    "LBJ NBA",
+    "LeBronn",
+    "LeHubby",
+    "LeBonBon",
+    "Bron Bron",
+    "Bron James"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Michael Jordan",
+   "aliases": [
+    "MJ",
+    "Air Jordan",
+    "Wizards MJ",
+    "His Airness",
+    "Jordanesque",
+    "Juanita Vanoy",
+    "Jordan,Michael",
+    "Micheal Jordan",
+    "Michael Jordon",
+    "Deloris Jordan",
+    "Michael J. Jordan",
+    "His Royal Airness",
+    "James R. Jordan, Jr.",
+    "Michael Jeffrey Jordan",
+    "Michael Jeffery Jordan",
+    "Jordan"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kobe Bryant",
+   "aliases": [
+    "Kobe",
+    "Kobe b",
+    "Kobe 24",
+    "Mamba out",
+    "Kobe Brian",
+    "Kobe Bryan",
+    "Kobe Byrant",
+    "Kode bryant",
+    "Cobe Bryant",
+    "Kibe Bryant",
+    "Kobi Bryant",
+    "Koby Bryant",
+    "Black Mamba",
+    "Bryant, Kobe",
+    "Cobie Bryant",
+    "Bryant"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Shaquille O'Neal",
+   "aliases": [
+    "Shaq",
+    "DIESEL",
+    "Shaqtus",
+    "Shaquille",
+    "Shaqzilla",
+    "Joe Toney",
+    "DJ Diesel",
+    "Shaq oneal",
+    "Shaq O'Neil",
+    "Shaq Attack",
+    "Shaq's Size",
+    "Joseph Toney",
+    "Shack O'Neal",
+    "Shaquil oneal",
+    "Big aristotle",
+    "O'Neal"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Stephen Curry",
+   "aliases": [
+    "SC30",
+    "Sentenced",
+    "Stef Curry",
+    "Chef Curry",
+    "Steph Curry",
+    "Steve Curry",
+    "Steven Curry",
+    "Stefen Curry",
+    "Steph Currie",
+    "Stephy Curry",
+    "Stephan Curry",
+    "Curry, Stephen",
+    "Stephen Currie",
+    "Dell Curry Jr.",
+    "@StephenCurry30",
+    "Curry"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kevin Durant",
+   "aliases": [
+    "KD",
+    "KDurant",
+    "@KDTrey5",
+    "Durantula",
+    "Slim Reaper",
+    "Kevin Duran",
+    "Kevin Durrant",
+    "Durant, Kevin",
+    "My Next Chapter",
+    "Kevin W. Durant",
+    "You the real MVP",
+    "Kevin Wayne Durant",
+    "Triple-double cocaine bear",
+    "Durant"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Magic Johnson",
+   "aliases": [
+    "Magic",
+    "Earvin Johnson",
+    "Johnson, Magic",
+    "The Announcement",
+    "Earvin Johnson Jr.",
+    "Earvin Magic Johnson",
+    "Erving \"Magic\" Johnson",
+    "Earvin \"Magic\" Johnson Jr.",
+    "Magic Johnson Entertainment"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Giannis Antetokounmpo",
+   "aliases": [
+    "Giannis",
+    "Greek Freak",
+    "Akumpo",
+    "Giannis A",
+    "Antetokounmpo",
+    "Giannis Akumpo",
+    "Giannis Adetokubo",
+    "Giannis Adetokunbo",
+    "Ioannis Adetokoubo",
+    "Ioannis Adetokunbo",
+    "Giannis Adetokoubo",
+    "Ioannis Adetokoumbo",
+    "Giannis Antetokoubo",
+    "Yanis Antetokounmpo",
+    "Giánnēs Adétòkunbọ̀"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kareem Abdul-Jabbar",
+   "aliases": [
+    "Kareem",
+    "Lew Alcindor",
+    "Lew Alcinder",
+    "Lou Alcindor",
+    "Kareem Jabbar",
+    "Alcindor, Lew",
+    "Lewis Alcindor",
+    "F. Lewis Alcindor",
+    "Kereem Abdul Jabar",
+    "Kareem Abdul Jabar",
+    "Kareem Abdul-Jabari",
+    "Kareem Abdul-Jabaar",
+    "Abdul-Jabbar, Kareem",
+    "Ferdinand Lewis Alcindor",
+    "Ferdinand Lewis Alcinor Jr",
+    "Abdul-Jabbar"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Wilt Chamberlain",
+   "aliases": [
+    "Wilt",
+    "Wilt the Stilt",
+    "Wilt Chamberlin",
+    "Chamberlain, Wilt",
+    "Wilton Chamberlain",
+    "Wilton Norman Chamberlain",
+    "Russell–Chamberlain rivalry",
+    "Chamberlain–Russell rivalry",
+    "Personal life of Wilt Chamberlain",
+    "Chamberlain"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Larry Bird",
+   "aliases": [
+    "Bird 33",
+    "Bird, Larry",
+    "Larry Legend",
+    "Larry Joe Bird",
+    "Hick from French Lick",
+    "Bird"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Luka Dončić",
+   "aliases": [
+    "Luka",
+    "Luka Don",
+    "Luka magic",
+    "Luke Doncic",
+    "Luca Doncic",
+    "Dončić, Luka",
+    "Luka Doncich",
+    "Luka Doncits",
+    "Luka Doncitz",
+    "Luka Donchich",
+    "Luka Donchitch",
+    "Dončić"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dennis Rodman",
+   "aliases": [
+    "DRodman",
+    "The Worm",
+    "Denis Rodman",
+    "Dennis Rodmen",
+    "Rodman, Dennis",
+    "Bad as I Wanna Be",
+    "Dennis Keith Rodman",
+    "Rodman"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Charles Barkley",
+   "aliases": [
+    "Turrible",
+    "Chuckster",
+    "Sir Charles",
+    "Chuck Barkley",
+    "Charls barkley",
+    "Charles Barkly",
+    "Charles Barkey",
+    "Charles barkely",
+    "The Bread Truck",
+    "Barkley, Charles",
+    "Sir charles barkly",
+    "Sir charles barkely",
+    "Sir charles barkley",
+    "Charles Wade Barkley",
+    "Round Mound of Rebound",
+    "Barkley"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "James Harden",
+   "aliases": [
+    "@jharden13",
+    "Harden, James",
+    "Harden"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nikola Jokić",
+   "aliases": [
+    "Joker",
+    "Nicola Jokić",
+    "Nikola Yokic",
+    "Nickola Jokić",
+    "Jokić, Nikola",
+    "Nije moj Božić",
+    "Not my Christmas",
+    "To nije moj Božić",
+    "It's not my Christmas",
+    "Jokić"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Klay Thompson",
+   "aliases": [
+    "Klay Thomson",
+    "Thompson, Klay",
+    "Klay Alexander Thompson"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kyrie Irving",
+   "aliases": [
+    "Ȟéla",
+    "Nike Kyrie",
+    "Kyrie Erving",
+    "Kyrie Irvine",
+    "Kirie Irving",
+    "Kyree Irving",
+    "Irving, Kyrie",
+    "Kyrie Andrew Irving",
+    "Irving"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Victor Wembanyama",
+   "aliases": [
+    "Wemby",
+    "Wembanyama",
+    "Victor Wemby",
+    "Victor Wembayama",
+    "Victor Webanyama",
+    "Victor Wembenyama",
+    "Victor Wenbanyama",
+    "Viktor Wembanyama",
+    "Victor Webmanyama",
+    "Wembenyama, Victor",
+    "Wembanyama, Victor",
+    "Oh Mama Wembanyama",
+    "Victor Nonga Wembanyama-de Fautereau-Vassel"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Russell Westbrook",
+   "aliases": [
+    "@russwest44",
+    "Khelcey Barrs",
+    "Russ Westbrook",
+    "Honor the Gift",
+    "Russel Westbrook",
+    "Russell Wesbrook",
+    "Russell Westbrick",
+    "Khelcey Barrs III",
+    "Westbrook, Russell",
+    "Why Not? Foundation",
+    "Russell Westbrook Jr",
+    "Russell Westbrook III",
+    "Russell Westbrook Why Not? Foundation",
+    "Westbrook"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Allen Iverson",
+   "aliases": [
+    "More Iverson",
+    "Alan Iverson",
+    "Alen Iverson",
+    "Allan Iverson",
+    "Iverson, Allen",
+    "Allen Ezail Iverson",
+    "We Talkin ‘Bout Practice!",
+    "Iverson"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Blake Griffin",
+   "aliases": [
+    "The Blake Show",
+    "Griffin, Blake",
+    "Blake Austin Griffin",
+    "Double Cross with Blake Griffin",
+    "Griffin"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Carmelo Anthony",
+   "aliases": [
+    "'melo",
+    "Kross Over",
+    "Melo Anthony",
+    "Air Melo Line",
+    "Carmello Anthony",
+    "Carmelo anothony",
+    "Anthony, Carmelo",
+    "Kross Over Records",
+    "Carmelo Kyam Anthony",
+    "Kross Over Entertainment",
+    "Anthony"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dwyane Wade",
+   "aliases": [
+    "D-Wade",
+    "Flash",
+    "Dwyane",
+    "Dwane Wade",
+    "Duane Wade",
+    "Dwayne Wade",
+    "Dewayne Wade",
+    "Wade, Dwyane",
+    "Dwayne Tyrone Wade",
+    "Wade"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Yao Ming",
+   "aliases": [
+    "Yow Ming",
+    "Yoa ming",
+    "Yao Meng",
+    "Colin Pine",
+    "Yao Zhiyuan",
+    "Ming"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Damian Lillard",
+   "aliases": [
+    "Farewell",
+    "Dame Time",
+    "Dame Dolla",
+    "Goat Spirit",
+    "Dame Lillard",
+    "Damon Lillard",
+    "Damian Lilard",
+    "Damien Lillard",
+    "Damion Lillard",
+    "Lillard, Damian",
+    "Dame D.O.L.L.A. discography",
+    "Different On Levels the Lord Allowed",
+    "Lillard"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Steve Nash",
+   "aliases": [
+    "Nash, Steve",
+    "Stephen Nash",
+    "Steve John Nash",
+    "Steven John Nash",
+    "Stephen John Nash",
+    "Steve Nash Foundation",
+    "Nash"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Paul George",
+   "aliases": [
+    "PG-13",
+    "Playoff P",
+    "Pandemic P",
+    "George, Paul",
+    "George"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kawhi Leonard",
+   "aliases": [
+    "Kawhi",
+    "Kawhy",
+    "Waves",
+    "The Klaw",
+    "Culture Jam",
+    "Kawhi Lenard",
+    "Kawai Leonard",
+    "Kawhy Leonard",
+    "Kauai Leonard",
+    "Leonard, Kawhi",
+    "Kawaii Leonard",
+    "Everything Different",
+    "Leonard"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Chris Paul",
+   "aliases": [
+    "CP3",
+    "Point god",
+    "Paul, Chris",
+    "Christoper E. Paul",
+    "Christopher E. Paul",
+    "Christopher Emmanuel Paul",
+    "Paul"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Shai Gilgeous-Alexander",
+   "aliases": [
+    "SGA",
+    "Shaivonte Aician",
+    "Gilgeous-Alexander",
+    "Shay Gilgeous-Alexander",
+    "Shea Gilgeous-Alexander",
+    "Gilgeous-Alexander, Shai",
+    "Shaivonte Gilgeous-Alexander",
+    "Shaivonte Aician Gilgeous-Alexander"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Karl Malone",
+   "aliases": [
+    "Carl Malone",
+    "Malone, Karl",
+    "Mailman Malone",
+    "Karl Anthony Malone",
+    "Karl \"the Mailman\" Malone"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Tim Duncan",
+   "aliases": [
+    "Timmy D",
+    "Rim Duncan",
+    "Duncan, Tim",
+    "Timothy Duncan",
+    "Big Fundamental",
+    "Timothy T. Duncan",
+    "Tim Theodore Duncan",
+    "Timothy Theodore Duncan",
+    "Duncan"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Anthony Davis",
+   "aliases": [
+    "AD",
+    "Antony Davis",
+    "Street clothes",
+    "Davis, Anthony",
+    "Davis"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Lamar Odom",
+   "aliases": [
+    "Odom, Lamar",
+    "Odom"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Hakeem Olajuwon",
+   "aliases": [
+    "Dream shake",
+    "Akeem Olajuwon",
+    "Hakim Olajuwon",
+    "Hakeem the Dream",
+    "Olajuwon, Hakeem",
+    "Akeem \"The Dream\"",
+    "Hakeem A. Olajuwon",
+    "The Dream Olajuwon",
+    "Akeem Abdul Olajuwon",
+    "Hakeem Abdul Olajuwon",
+    "Akeem \"The Dream\" Olajuwon",
+    "Hakeem \"The Dream\" Olajuwon",
+    "Olajuwon"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jayson Tatum",
+   "aliases": [
+    "Jason Tatum",
+    "Tatum, Jayson",
+    "Jayson Christopher Tatum",
+    "Tatum"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Scottie Pippen",
+   "aliases": [
+    "Scott Pippen",
+    "Scotty Pippin",
+    "Scotty Pippen",
+    "Scottie Pippin",
+    "Pippen, Scottie",
+    "No Tippin' Pippen",
+    "Scottie Pippen Sr.",
+    "Pippen"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kevin Garnett",
+   "aliases": [
+    "Kevin garnet",
+    "The Big Ticket",
+    "Garnett, Kevin",
+    "Garnett"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Bill Russell",
+   "aliases": [
+    "Bill Russel",
+    "Bill Rusell",
+    "Russell rule",
+    "Russell, Bill",
+    "Bill Russell's rule",
+    "Bill Felton Russell",
+    "William Felton Russell",
+    "Legacy of Bill Russell"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dirk Nowitzki",
+   "aliases": [
+    "Dirk",
+    "Dirk N",
+    "Nowitzki",
+    "Dirkules",
+    "Dirty Dirk",
+    "Dirk Nowitski",
+    "Dirk Novitzki",
+    "Dirk Nowitzky",
+    "Dirk novitzkey",
+    "Silke Nowitzki",
+    "Helga Nowitzki",
+    "Nowitzki, Dirk",
+    "Dirk Nowitzski",
+    "Helga Bredenbröcker",
+    "Dirk Werner Nowitzki"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jaylen Brown",
+   "aliases": [
+    "Jalen Brown",
+    "Jaylin Brown",
+    "Brown, Jaylen",
+    "Brown"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dwight Howard",
+   "aliases": [
+    "Royce Reed",
+    "Dwightmare",
+    "Howard, Dwight",
+    "Dwight David Howard",
+    "Howard"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ja Morant",
+   "aliases": [
+    "Ja Moran",
+    "Temetrius",
+    "Morant, Ja",
+    "Tee Morant",
+    "Jah Morant",
+    "Jamel Morant",
+    "Temetrius Morant",
+    "Temetrius Ja Morant",
+    "Temetrius Jamel Morant",
+    "Morant"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jalen Brunson",
+   "aliases": [
+    "Brunson, Jalen",
+    "Jalen Marquis Brunson",
+    "Brunson"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Tony Parker",
+   "aliases": [
+    "TP",
+    "Parker, Tony",
+    "Alexandra Paressant",
+    "Parker"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Gilbert Arenas",
+   "aliases": [
+    "Agent 0",
+    "Gil Arenas",
+    "Gilbertology",
+    "No chill gil",
+    "Adidas gil zero",
+    "Arenas, Gilbert",
+    "Gilbert Jay Arenas",
+    "Gilbert Jay Arenas, Jr.",
+    "Arenas"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kevin Love",
+   "aliases": [
+    "Love, Kevin",
+    "Love"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Devin Booker",
+   "aliases": [
+    "Dbook",
+    "Devon Booker",
+    "Booker, Devin",
+    "Devin Armani Booker",
+    "Booker"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Muggsy Bogues",
+   "aliases": [
+    "Muggsy",
+    "Mugsy bogues",
+    "Mugsy boages",
+    "Tyrone Bogues",
+    "Mugsey Bogues",
+    "Bogues, Mugsy",
+    "Tyrone Curtis Bogues",
+    "Tyrone Curtis \"Muggsy\" Bogues",
+    "Bogues"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Peja Stojaković",
+   "aliases": [
+    "Predrag Kinis",
+    "Peđa Stojaković",
+    "Peja Stoyakovic",
+    "Peda Stojakovic",
+    "Peja Stojakevic",
+    "Stojaković, Peja",
+    "Pedja Stojakovic",
+    "Predrag Stojakovic",
+    "Petza Stogiakovits",
+    "Predrag Stogiakovits",
+    "Prentragk Stogiakovits",
+    "Prentragk \"Petza\" Stogiakovits",
+    "Stojaković"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jeremy Lin",
+   "aliases": [
+    "JLin",
+    "Linsanity",
+    "Lín Shūháo",
+    "Lin, Jeremy",
+    "Jeremie Lin",
+    "Jeremy Shu-How Lin"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Derrick Rose",
+   "aliases": [
+    "DRose",
+    "Derek Rose",
+    "Derrek Rose",
+    "Rose, Derrick",
+    "Derrick Martell Rose",
+    "The Windy City Assassin",
+    "Rose"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jason Kidd",
+   "aliases": [
+    "J-kidd",
+    "Jason Kid",
+    "Kidd, Jason",
+    "Jason Frederick Kidd",
+    "Kidd"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Karl-Anthony Towns",
+   "aliases": [
+    "KAT",
+    "Karl Towns",
+    "Carl Towns",
+    "Karl-Anthony",
+    "Carl Anthony Towns",
+    "Towns, Karl-Anthony",
+    "Towns"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Joel Embiid",
+   "aliases": [
+    "Embiid",
+    "Joe Embid",
+    "Joel Embid",
+    "Joe Embiid",
+    "Joel Embede",
+    "Joel Embeed",
+    "Embiid, Joel",
+    "Joel Hans Embiid"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Lonzo Ball",
+   "aliases": [
+    "Zo Ball",
+    "Lonzo Bal",
+    "Lonso Ball",
+    "Alonzo Ball",
+    "Ball, Lonzo",
+    "Lonzo Anderson Ball"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Draymond Green",
+   "aliases": [
+    "Draymon",
+    "Draymond",
+    "Drayman Green",
+    "Draymon Green",
+    "Daymond Green",
+    "Green, Draymond",
+    "Draymond Green Sr.",
+    "Draymond Jamal Green",
+    "The Draymond Green Show",
+    "Draymond Jamal Green Sr."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kristaps Porziņģis",
+   "aliases": [
+    "KP6",
+    "Porzingis",
+    "Tingis Pingis",
+    "Tingus Pingus",
+    "The Unicorn NBA",
+    "Porziņģis, Kristaps"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jimmy Butler",
+   "aliases": [
+    "Himmy Butler",
+    "Jimmie Butler",
+    "Butler, Jimmy",
+    "Jimmy buckets",
+    "Playoff Jimmy",
+    "Himmy Buckets",
+    "Kaitlin Nowak",
+    "Jimmy Butler III",
+    "You can’t win without me!",
+    "Butler"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "LaMelo Ball",
+   "aliases": [
+    "Lamelo",
+    "Melo Ball",
+    "LaMelo LaFrance"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Julius Erving",
+   "aliases": [
+    "Dr j",
+    "Dr Jay",
+    "Doctor J",
+    "Doctor Jay",
+    "Julius Irving",
+    "Erving, Julius",
+    "Julius W. Erving",
+    "Julius Winfield Erving",
+    "Julius Winfield Erving II",
+    "Erving"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Amar'e Stoudemire",
+   "aliases": [
+    "Amar'e",
+    "Amare stoudamire",
+    "Amare Stoudemaire",
+    "Stoudemire, Amar'e",
+    "Yahoshafat Ben Avraham",
+    "Amaré Casares Stoudemire",
+    "Amare Carsares Stoudemire",
+    "Amar'e Carsares Jehoshaphat Stoudemire",
+    "Stoudemire"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Steve Kerr",
+   "aliases": [
+    "Stevie Kerr",
+    "Kerr, Steve",
+    "Stephen Douglas Kerr",
+    "Stephen Douglas \"Steve\" Kerr",
+    "Kerr"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "John Stockton",
+   "aliases": [
+    "Stockton, John",
+    "John Houston Stockton",
+    "Stockton"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Isiah Thomas",
+   "aliases": [
+    "Thomas, Isiah",
+    "Isiah L Thomas",
+    "Isiah Thomas III",
+    "Isiah Lord Thomas",
+    "Isiah L Thomas III",
+    "Isiah \"Zeke\" Thomas",
+    "Isiah Lord Thomas III",
+    "Isiah Thomas the Third",
+    "Isiah L Thomas the Third",
+    "Isiah Lord Thomas the Third"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Phil Jackson",
+   "aliases": [
+    "Phil Jacksin",
+    "Jackson, Phil",
+    "Philip Douglas Jackson",
+    "Jackson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dikembe Mutombo",
+   "aliases": [
+    "Mutombo",
+    "Mutumbo",
+    "Dikembe",
+    "Mount Mutombo",
+    "Dkembe motumbo",
+    "Dikembe Mutumbo",
+    "Dikembi Mutombo",
+    "Mutombo, Dikembe",
+    "Dikembe Mutombo M. M. Jean-Jacques Wamutombo"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Patrick Ewing",
+   "aliases": [
+    "Pat Ewing",
+    "Ewing, Patrick",
+    "Patrick Aloysius Ewing",
+    "Patrick Ewing's Coaching Career",
+    "Ewing"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rudy Gobert",
+   "aliases": [
+    "Gobert, Rudy",
+    "Rudy Golbert",
+    "Gobert-Bourgarel",
+    "The Stifle Tower",
+    "Rudy Gobert-Bourgarel",
+    "Gobert"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pete Maravich",
+   "aliases": [
+    "Maravich",
+    "Pete Mavarich",
+    "Pete merovich",
+    "Josh Maravich",
+    "Pete Marivich",
+    "Peter Maravich",
+    "Maravich, Pete",
+    "Pistol Pete Maravich",
+    "Pistol Pete's Homework Basketball"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Enes Kanter Freedom",
+   "aliases": [
+    "Enos Kanter",
+    "Enes Canter",
+    "Enes Kantor",
+    "Enes Kanter",
+    "Enes Freedom",
+    "Freedom, Enes",
+    "Freedom"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Vince Carter",
+   "aliases": [
+    "Vinsanity",
+    "Wince Carter",
+    "Carter, Vince",
+    "Vincent Carter",
+    "Air Canada Carter",
+    "Vincent Lamar Carter",
+    "Half Man Half Amazing",
+    "Carter"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bam Adebayo",
+   "aliases": [
+    "Bam Adabayo",
+    "Adebayo, Bam",
+    "Edrice Adebayo",
+    "Edrice \"Bam\" Adebayo",
+    "Adebayo"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "DeMar DeRozan",
+   "aliases": [
+    "DMDR",
+    "DeRozan",
+    "Demar derozen",
+    "DeMar DeRosan",
+    "DeRozan, DeMar",
+    "DeMar Darnell DeRozan"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ben Simmons",
+   "aliases": [
+    "Simmons, Ben",
+    "Benjamin David Simmons",
+    "Simmons"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tracy McGrady",
+   "aliases": [
+    "T Mac",
+    "Tracie McGrady",
+    "McGrady, Tracy",
+    "Clarenda Harris",
+    "Tracy Lamar McGrady",
+    "Tracy Lamar McGrady Jr",
+    "McGrady"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jrue Holiday",
+   "aliases": [
+    "Jrue",
+    "Dru Holiday",
+    "Jru Holiday",
+    "Drew Holiday",
+    "Drue Holiday",
+    "Jrue Holliday",
+    "Holiday, Jrue",
+    "Jrue Randall Holiday",
+    "Holiday"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Chris Bosh",
+   "aliases": [
+    "Cris Bosh",
+    "Bosh Spice",
+    "Bosh, Chris",
+    "Christopher Bosh",
+    "Christopher Wesson Bosh",
+    "Bosh"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jerry West",
+   "aliases": [
+    "JWest",
+    "The Logo",
+    "NBA logos",
+    "N.B.A. logo",
+    "Jerome West",
+    "West, Jerry",
+    "Jerry Alan West",
+    "Jerome Alan West",
+    "Zeke from Cabin Creek"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tyrese Haliburton",
+   "aliases": [
+    "Haliban",
+    "Haliburton, Tyrese",
+    "Tyrese Halliburton",
+    "Haliburton"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Paul Pierce",
+   "aliases": [
+    "Paul Peirce",
+    "Pierce, Paul",
+    "Paul Anthony Pierce",
+    "Pierce"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dražen Petrović",
+   "aliases": [
+    "Drazen Petrovich",
+    "Petrović"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ray Allen",
+   "aliases": [
+    "Allen, Ray",
+    "Walter Ray Allen",
+    "Allen"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "David Robinson",
+   "aliases": [
+    "D-Rob",
+    "Robinson, David",
+    "David Maurice Robinson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Domantas Sabonis",
+   "aliases": [
+    "Sabonis Kid",
+    "Baby Sabonis",
+    "Domas Sabonis",
+    "Damontas sabonis",
+    "Sabonis, Domantas"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bill Walton",
+   "aliases": [
+    "Bil Walton",
+    "Walton, Bill",
+    "William Walton III",
+    "William Theodore Walton",
+    "William Theodore Walton III",
+    "Walton"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pau Gasol",
+   "aliases": [
+    "Pao Gasol",
+    "Paul Gasol",
+    "Gasol, Pau",
+    "Adrià Gasol",
+    "Pau Gasol i Sáez"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Zion Williamson",
+   "aliases": [
+    "Zion Williams",
+    "Williamson, Zion",
+    "Zion Lateef Williamson",
+    "Williamson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Carlos Boozer",
+   "aliases": [
+    "Carlos Austin Boozer, Jr.",
+    "Carlos Boozer free agency controversy",
+    "Boozer"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Donovan Mitchell",
+   "aliases": [
+    "Spida Mitchell",
+    "Donovan Mitchel",
+    "Donavan Mitchell",
+    "Donovon Mitchell",
+    "Mitchell, Donovan",
+    "Mitchell"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Manute Bol",
+   "aliases": [
+    "Manut bol",
+    "Minute Bol",
+    "Bol, Manute",
+    "Manute Bowl",
+    "Dinka Dunker",
+    "Ring True Foundation"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Metta Sandiford-Artest",
+   "aliases": [
+    "Artest",
+    "My World",
+    "Ron artest",
+    "Tru Warrior",
+    "World Peace",
+    "Artest, Ron",
+    "Panda Friend",
+    "Metta Artest",
+    "Ronald Artest",
+    "Ron Artest II",
+    "Ron Artest Jr.",
+    "Meta World Peace",
+    "Metta Worldpeace",
+    "The Pandas Friend",
+    "Artest Media Group",
+    "Sandiford-Artest"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Anthony Edwards",
+   "aliases": [
+    "Antman",
+    "Ant Edwards",
+    "Edwards"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Trae Young",
+   "aliases": [
+    "Ice trae",
+    "Tra Young",
+    "Tre Young",
+    "Tray Young",
+    "Trey Young",
+    "Young, Trae",
+    "Rayford Young"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Moses Malone",
+   "aliases": [
+    "Malone, Moses"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Reggie Miller",
+   "aliases": [
+    "Knick Killer",
+    "Miller, Reggie",
+    "Reginald Miller",
+    "Reginald Wayne Miller",
+    "Miller"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Doc Rivers",
+   "aliases": [
+    "Doc River",
+    "Dock Rivers",
+    "Glen Rivers",
+    "Rivers, Doc",
+    "Glenn Rivers",
+    "Glenn Anton Rivers",
+    "Glenn \"Doc\" Rivers",
+    "Rivers"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ben Wallace",
+   "aliases": [
+    "Ben Camey Wallace"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Gary Payton",
+   "aliases": [
+    "Gary Peyton",
+    "Payton, Gary",
+    "Gary Payton Sr.",
+    "Gary Dwayne Payton",
+    "Payton"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Chauncey Billups",
+   "aliases": [
+    "Mr Big Shot",
+    "Chauncy Billups",
+    "Billups, Chauncey",
+    "Chauncey Ray Billups",
+    "Billups"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Andrew Wiggins",
+   "aliases": [
+    "Maple Jordan",
+    "Wiggins, Andrew",
+    "Wiggins"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pat Riley",
+   "aliases": [
+    "Riley, Pat",
+    "Patrick James Riley",
+    "Riley"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Arvydas Sabonis",
+   "aliases": [
+    "Daddy Sabonis",
+    "Arvidas Sabonis",
+    "Sabonis, Arvydas"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Joe Johnson",
+   "aliases": [
+    "Iso Joe"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rajon Rondo",
+   "aliases": [
+    "Rajon Rando",
+    "Rajan Rondo",
+    "Rondo, Rajon",
+    "The amazing rondo",
+    "Rondo"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "DeMarcus Cousins",
+   "aliases": [
+    "Boogy Cousins",
+    "Boogie Cousins",
+    "Boogey Cousins",
+    "DeMarcus Cousin",
+    "DaMarcus Cousins",
+    "Cousins, DeMarcus",
+    "DeMarcus Amir Cousins",
+    "Cousins"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Cade Cunningham",
+   "aliases": [
+    "Cunningham, Cade",
+    "Cunningham"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Cooper Flagg",
+   "aliases": [
+    "Cooper Flag",
+    "Flagg, Cooper",
+    "Flagg"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dennis Schröder",
+   "aliases": [
+    "Dennis Schroeder",
+    "Dennis Schrooder",
+    "Schröder, Dennis",
+    "Dennis Mike Schröder",
+    "Schröder"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tiago Splitter",
+   "aliases": [
+    "Tiago Splitter Beims",
+    "Splitter"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tyrese Maxey",
+   "aliases": [
+    "Mad Maxey",
+    "Tyrese Maxie",
+    "Maxey, Tyrese",
+    "Maxey"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Andre Iguodala",
+   "aliases": [
+    "Iguodala",
+    "Iguadala",
+    "Andre Iguodola",
+    "Andre Iguadala",
+    "Iguodala, Andre"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "D'Angelo Russell",
+   "aliases": [
+    "DLo Russell",
+    "Deangelo Russell",
+    "Russell, D'Angelo"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Zach LaVine",
+   "aliases": [
+    "Zac LaVine",
+    "Zak LaVine",
+    "Zach Levin",
+    "Zach LeVine",
+    "Zack LaVine",
+    "LaVine, Zach",
+    "LaVine"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Isaiah Thomas",
+   "aliases": [
+    "Isaiah J Thomas",
+    "Isaiah Jamar Thomas"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Penny Hardaway",
+   "aliases": [
+    "Hardaway, Penny",
+    "Anferne Hardaway",
+    "Afernee Hardaway",
+    "Anthony Hardaway",
+    "Anfernee Hardaway",
+    "Anfernee Deon Hardaway",
+    "Anfernee Penny Hardaway",
+    "Anfernee Deon \"Penny\" Hardaway"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mario Hezonja",
+   "aliases": [
+    "Hezonja"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Manu Ginóbili",
+   "aliases": [
+    "Ginobli",
+    "Manu Ginobli",
+    "Ginóbili, Manu",
+    "Emanuel Ginobili",
+    "Obi Wan Ginobili",
+    "Emanuel David Ginobili",
+    "Emanuel David Ginóbili Maccari",
+    "Ginóbili"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Brook Lopez",
+   "aliases": [
+    "Brooke Lopez",
+    "Lopez, Brook",
+    "Lopez"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "JJ Redick",
+   "aliases": [
+    "Jj reddick",
+    "Redick, JJ",
+    "Jonathan Redick",
+    "Jonathan Clay Redick",
+    "Old Man and the Three",
+    "Jonathan Clay \"J. J.\" Redick",
+    "Redick"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tristan Thompson",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Bronny James",
+   "aliases": [
+    "Bronny",
+    "Bronny Jr",
+    "LeBron Jr",
+    "Brony James",
+    "Bronney James",
+    "Bronnie James",
+    "LeBron James Jr",
+    "James, LeBron Jr.",
+    "LeBron Raymone James Jr."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Andre Drummond",
+   "aliases": [
+    "Andre Drumond",
+    "Drummond, Andre",
+    "Drummond"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Iman Shumpert",
+   "aliases": [
+    "Shump",
+    "Shumpman",
+    "Shumpert"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kris Humphries",
+   "aliases": [
+    "Kris Nathan Humphries",
+    "Humphries"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Grant Hill",
+   "aliases": [
+    "Hill, Grant",
+    "Hill"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Al Horford",
+   "aliases": [
+    "Horford, Al",
+    "Al Horford Reynoso",
+    "Alfred Joel Horford Reynoso",
+    "Horford"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dominique Wilkins",
+   "aliases": [
+    "Dominique Wilkens",
+    "Wilkins, Dominique",
+    "Wilkins"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jason Williams",
+   "aliases": [
+    "Jason Chandler Williams"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Oscar Robertson",
+   "aliases": [
+    "Oscar Roberson",
+    "Robertson, Oscar",
+    "Oscar Palmer Robertson",
+    "Robertson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jamal Murray",
+   "aliases": [
+    "Jamaal Murray",
+    "Murray, Jamal",
+    "Jamal Murrray",
+    "Murray"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Julius Randle",
+   "aliases": [
+    "Randle, Julius",
+    "Randle"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kyle Lowry",
+   "aliases": [
+    "Kyle Lowery",
+    "Lowry, Kyle",
+    "Lowry"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rui Hachimura",
+   "aliases": [
+    "Hachimura",
+    "Hatimura Rui",
+    "Rui Hatimura",
+    "Rui Hachimara",
+    "Rui Hashimura",
+    "Hachimura Rui",
+    "Rui Hachimora"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rick Fox",
+   "aliases": [
+    "Fox, Rick",
+    "Ulrich Alexander Fox",
+    "Ulrich Alexander \"Rick\" Fox"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Deni Avdija",
+   "aliases": [
+    "Avdija"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Aaron Gordon",
+   "aliases": [
+    "Gordon, Aaron"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ron Harper",
+   "aliases": [
+    "Harper, Ron"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Robert Horry",
+   "aliases": [
+    "Bob Horry",
+    "Big Shot Bob",
+    "Big Shot Rob",
+    "Horry, Robert",
+    "Horry"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Alperen Şengün",
+   "aliases": [
+    "Şengün, Alperen",
+    "Alperen Shengun",
+    "Şengün"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bob Cousy",
+   "aliases": [
+    "Cousy",
+    "Cousy, Bob",
+    "Robert Cousy",
+    "Robert J. Cousy",
+    "Robert Joseph Cousy",
+    "Statue of Bob Cousy"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Chris Webber",
+   "aliases": [
+    "C-Webb",
+    "Mayce webber",
+    "Webber, Chris",
+    "Webber"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Seth Curry",
+   "aliases": [
+    "Curry, Seth"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Brandon Ingram",
+   "aliases": [
+    "Brandon Engram",
+    "Ingram, Brandon",
+    "Brandon Ingraham",
+    "Ingram"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "John Wall",
+   "aliases": [
+    "Jon Wall",
+    "Wall, John",
+    "Johnathan Wall",
+    "Wall"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rasheed Wallace",
+   "aliases": [
+    "Sheed",
+    "Sheed Wallace",
+    "Rashid Wallace",
+    "Wallace, Rasheed"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Joakim Noah",
+   "aliases": [
+    "Jo noah",
+    "Jokim Noah",
+    "Joekim Noah",
+    "Yoakim noah",
+    "Noah, Joakim",
+    "Joakim Simon Noah",
+    "Noah"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Clyde Drexler",
+   "aliases": [
+    "Drexler, Clyde",
+    "Clyde the glide",
+    "Drexler"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "James Worthy",
+   "aliases": [
+    "Worthy, James",
+    "Worthy"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gordon Hayward",
+   "aliases": [
+    "Gordon Heyward",
+    "Gordon Haywerd",
+    "Gordon Heywerd",
+    "Gordan Hayward",
+    "Gordon Daniel Hayward",
+    "Hayward"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Steven Adams",
+   "aliases": [
+    "Adams, Steven",
+    "Gabriella Adams-Gavet",
+    "Adams"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kentavious Caldwell-Pope",
+   "aliases": [
+    "KCP",
+    "Kentavious",
+    "Caldwell-Pope",
+    "Kentavious Pope",
+    "Kent Caldwell-Pope",
+    "Kentavious Caldwell",
+    "Kentavius Caldwell-Pope",
+    "Caldwell-Pope, Kentavious"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Marc Gasol",
+   "aliases": [
+    "Mark Gasol",
+    "Gasol, Marc",
+    "Marc Gasol Sáez"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Serge Ibaka",
+   "aliases": [
+    "Ibaka",
+    "Igor Ibaka",
+    "Serge Jonas Ibaka",
+    "Serge Jonas Hugo Ibaka"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Marcus Smart",
+   "aliases": [
+    "Smart, Marcus",
+    "Smart"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "DeAndre Jordan",
+   "aliases": [
+    "Jordan, DeAndre"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jalen Green",
+   "aliases": [
+    "Jaylen Green",
+    "Green, Jalen",
+    "Jalen Romande Green"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nick Young",
+   "aliases": [
+    "Swaggy P",
+    "Nik Young",
+    "Nic Young",
+    "Nick Yung",
+    "Nick Yiung",
+    "Young, Nick",
+    "Nick Aaron Young",
+    "Nicholas Aaron Young"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Shawn Bradley",
+   "aliases": [
+    "Bradley, Shawn",
+    "Shawn Paul Bradley"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "John Havlicek",
+   "aliases": [
+    "Hondo Havlicek",
+    "Havlicek, John",
+    "John Joseph Havlicek",
+    "John Joseph \"Hondo\" Havlicek",
+    "Havlicek"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Alonzo Mourning",
+   "aliases": [
+    "Alonzo morning",
+    "Mourning, Alonzo",
+    "Alonzo Harding Mourning, Jr.",
+    "Mourning"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Matt Barnes",
+   "aliases": [
+    "Matt Barns",
+    "Barnes, Matt"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Franz Wagner",
+   "aliases": [
+    "Wagner, Franz"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pascal Siakam",
+   "aliases": [
+    "Siakam",
+    "Spicy P",
+    "Pascal Siakan",
+    "Pascale Siakam",
+    "Siakam, Pascal"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Lauri Markkanen",
+   "aliases": [
+    "The Finnisher",
+    "Lauri Markanen",
+    "Lori Markkanen",
+    "Laurie Markkanen",
+    "Markkanen, Lauri",
+    "Lauri Elias Markkanen",
+    "Markkanen"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gheorghe Mureșan",
+   "aliases": [
+    "Ghiţă Mureşan",
+    "George Muresan",
+    "Ghorge Mueresan",
+    "Gheorge muresan",
+    "Georghe muresan",
+    "Gheorghe Mhureșan",
+    "Gheorghe Dumitru Mureşan",
+    "Mureșan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "OG Anunoby",
+   "aliases": [
+    "Ogugua",
+    "Anunoby",
+    "Ogugua Anunoby",
+    "Ogugua Anunoby Jr."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kyle Kuzma",
+   "aliases": [
+    "Kyle Kusma",
+    "Kyle Koosma",
+    "Kuzma, Kyle",
+    "Kuzma"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nikola Vučević",
+   "aliases": [
+    "Nik Vucevic",
+    "Vučević, Nikola",
+    "Vučević"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Michael Beasley",
+   "aliases": [
+    "Mike Beasley",
+    "Beasley, Michael",
+    "Michael Paul Beasley Jr."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Elgin Baylor",
+   "aliases": [
+    "Baylor, Elgin",
+    "Elgin Gay Baylor",
+    "Baylor"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jordan Poole",
+   "aliases": [
+    "Jordan Pool",
+    "Poole party",
+    "Poole, Jordan",
+    "Jordan Anthony Poole",
+    "Poole"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "aliases": [
+    "MPJ",
+    "Michael Porter",
+    "Porter, Michael Jr."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kevin McHale",
+   "aliases": [
+    "McHale"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Delonte West",
+   "aliases": [
+    "Delonte Maurice West"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Greg Oden",
+   "aliases": [
+    "Sad Oden",
+    "Oden, Greg",
+    "Gregory Oden",
+    "Oden"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Deandre Ayton",
+   "aliases": [
+    "DominAyton",
+    "Andre Ayton",
+    "Ayton, Deandre",
+    "Ayton"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Austin Reaves",
+   "aliases": [
+    "Austin Reeves",
+    "Reaves, Austin",
+    "Austin Tyler Reaves",
+    "Reaves"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bill Bradley",
+   "aliases": [
+    "Bradley Bill",
+    "Senator Bradley",
+    "William W Bradley",
+    "William Warren Bradley",
+    "William Walter Bradley"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jamal Crawford",
+   "aliases": [
+    "Jamaal Crawford",
+    "Aaron Jamal Crawford",
+    "Crawford"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "George Mikan",
+   "aliases": [
+    "Mikan, George",
+    "George Lawrence Mikan",
+    "Mikan, George Lawrence",
+    "George Lawrence Mikan, Jr.",
+    "Mikan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Scottie Barnes",
+   "aliases": [
+    "Scotty Barnes",
+    "Scottie Barns",
+    "Barnes, Scottie",
+    "Scott Wayne Barnes"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Toni Kukoč",
+   "aliases": [
+    "Toni Kucoc",
+    "Tony Kukoc",
+    "Tony Kucoc",
+    "Kukoč, Toni",
+    "Toni Kuckoč",
+    "Kukoč"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Robert Parish",
+   "aliases": [
+    "Parish, Robert",
+    "Robert Lee Parish",
+    "Parish"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Baron Davis",
+   "aliases": [
+    "B-Diddy",
+    "Boom dizzle",
+    "Davis, Baron",
+    "Barron Davis",
+    "Baron Walter Louis Davis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Derek Fisher",
+   "aliases": [
+    "DFISH",
+    "0.4 shot",
+    "Gloria Govan",
+    "Derek Fischer",
+    "Fisher, Derek",
+    "Derrick Fisher",
+    "The Fish That Saved LA",
+    "Fisher"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jeff Teague",
+   "aliases": [
+    "Teague, Jeff",
+    "Jeffrey Teague"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bogdan Bogdanović",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Rick Barry",
+   "aliases": [
+    "Barry, Rick",
+    "Rick Barry III",
+    "Richard F. Barry",
+    "Richard Francis Barry III",
+    "Richard Francis Dennis Barry III",
+    "Richard (Rick) Francis Dennis Barry III"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "De'Aaron Fox",
+   "aliases": [
+    "Swipa",
+    "Deaaron",
+    "Dearon Fox",
+    "Darron Fox",
+    "Darren Fox",
+    "Fox, De'Aaron"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jordan Clarkson",
+   "aliases": [
+    "Clarkson, Jordan",
+    "Clarkson"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kemba Walker",
+   "aliases": [
+    "Walker, Kemba",
+    "Cardiac Kemba"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Harrison Barnes",
+   "aliases": [
+    "Barnes, Harrison",
+    "Harrison Bryce-Jordan Barnes"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "JaVale McGee",
+   "aliases": [
+    "Javale",
+    "McGee, JaVale",
+    "McGee"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Christian Laettner",
+   "aliases": [
+    "Laettner",
+    "Laettner, Christian",
+    "Christian Donald Laettner"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tyler Herro",
+   "aliases": [
+    "Tyler Hero",
+    "Herro, Tyler",
+    "Katya Elise Henry",
+    "Herro"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jason Collins",
+   "aliases": [
+    "Collins, Jason",
+    "Jason Paul Collins"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Anthony Bennett",
+   "aliases": [
+    "Bennett"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Khris Middleton",
+   "aliases": [
+    "Kris Middleton",
+    "Cris Middleton",
+    "Chris Middleton",
+    "Middleton, Khris",
+    "Khristian Middleton",
+    "James Khristian Middleton",
+    "Middleton"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fred VanVleet",
+   "aliases": [
+    "Fred VanFleet",
+    "VanVleet, Fred",
+    "Fredd VanVleet",
+    "Fred VanVleet Sr.",
+    "VanVleet"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Walt Frazier",
+   "aliases": [
+    "Clyde Frazier",
+    "Frazier, Walt",
+    "Walter Frazier",
+    "Walt Clyde Frazier",
+    "Frazier"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Derrick White",
+   "aliases": [
+    "Darrick White"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Stephon Marbury",
+   "aliases": [
+    "Stefon Marbury",
+    "Stefan Marbury",
+    "Stephan Marbury",
+    "Stephen Marbury",
+    "Marbury, Stephon",
+    "Marbury"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mike Conley",
+   "aliases": [
+    "Mike Conley Jr.",
+    "Conley, Mike, Jr.",
+    "Michael Alex Conley",
+    "Michael \"Mike\" Alex Conley, Jr.",
+    "Conley"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Juancho Hernangómez",
+   "aliases": [
+    "Juan Hernangómez"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Paolo Banchero",
+   "aliases": [
+    "Paolo Bancero",
+    "Banchero, Paolo",
+    "Banchero"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bradley Beal",
+   "aliases": [
+    "BEB Sr.",
+    "Brad Beal",
+    "Beal, Bradley",
+    "Bradley Beale",
+    "Bradley Biehl",
+    "Beal"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Malik Beasley",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Tobias Harris",
+   "aliases": [
+    "Harris, Tobias"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Josh Hart",
+   "aliases": [
+    "Josh Heart",
+    "Hart, Josh",
+    "Hart"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tacko Fall",
+   "aliases": [
+    "Taco Fall",
+    "Tako Fall",
+    "Elhadji Fall",
+    "Elhadji Tacko Fall",
+    "Fall"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Boban Marjanović",
+   "aliases": [
+    "Boban Marjanovć",
+    "Marjanović"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Josh Giddey",
+   "aliases": [
+    "Josh Gidey",
+    "Josh Giddy",
+    "Giddey, Josh",
+    "Joshua Giddey",
+    "Giddey"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Richard Jefferson",
+   "aliases": [
+    "Jefferson, Richard",
+    "Richard Allen Jefferson"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Chris Mullin",
+   "aliases": [
+    "Mullin, Chris",
+    "Christopher Paul Mullin",
+    "Mullin"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Vlade Divac",
+   "aliases": [
+    "Divac",
+    "Divac, Vlade",
+    "Vlade Divach",
+    "Vlade Divats",
+    "Vlade Divatz"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nate Robinson",
+   "aliases": [
+    "Kryptonate",
+    "Nathaniel Cornelius Robinson"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ricky Rubio",
+   "aliases": [
+    "La Pistola",
+    "Rick Rubio",
+    "Ricard Rubio",
+    "Ricard Rubio i Vives",
+    "Rubio"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dell Curry",
+   "aliases": [
+    "Del Curry",
+    "Dell Currie",
+    "Curry, Dell",
+    "Wendell Curry",
+    "Wardell Curry I",
+    "Wendell Stephen Curry",
+    "Wardell Stephen Curry I"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Markelle Fultz",
+   "aliases": [
+    "Markel Fultz",
+    "Markell Fultz",
+    "Fultz"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "J. R. Smith",
+   "aliases": [
+    "Earl Smith III",
+    "Earl \"J. R.\" Smith"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dillon Brooks",
+   "aliases": [
+    "Dylan Brooks",
+    "Dilon Brooks",
+    "Brooks, Dillon"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Chet Holmgren",
+   "aliases": [
+    "Holmgren, Chet",
+    "Holmgren"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nickeil Alexander-Walker",
+   "aliases": [
+    "Nickeil",
+    "Nickeil Walker",
+    "Alexander-Walker",
+    "Nickeil Alexander",
+    "Nickel Alexander-Walker",
+    "Alexander-Walker, Nickeil"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Deron Williams",
+   "aliases": [
+    "D-Will",
+    "Daron Williams",
+    "Williams, Deron",
+    "Deron Michael Williams"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mikal Bridges",
+   "aliases": [
+    "Mikhal Bridges",
+    "Bridges, Mikal",
+    "Mickael Bridges",
+    "Mikhail Bridges",
+    "Brooklyn Bridges"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Collin Sexton",
+   "aliases": [
+    "Young Bull",
+    "Colin Sexton",
+    "Sexton"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Norman Powell",
+   "aliases": [
+    "Norm Powell",
+    "Norman Powel",
+    "Powell, Norman"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kelly Olynyk",
+   "aliases": [
+    "Olynyk, Kelly",
+    "Olynyk"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jonas Valančiūnas",
+   "aliases": [
+    "Valanciunas"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kyle Korver",
+   "aliases": [
+    "Kirk Korver",
+    "Traded for a copy machine",
+    "Korver"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Patrick Beverley",
+   "aliases": [
+    "Pat Bev",
+    "Pat Beverly",
+    "Pat Beverley",
+    "Patrick Beverly",
+    "Beverley, Patrick",
+    "Beverley"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Alex Caruso",
+   "aliases": [
+    "Carushow",
+    "Alex Crusoe",
+    "Caruso, Alex",
+    "Caruso"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jason Richardson",
+   "aliases": [
+    "J-Rich",
+    "Jaxon Richardson",
+    "Jason Anthoney Richardson",
+    "Jason Anthoney \"J-Rich\" Richardson"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Danny Green",
+   "aliases": [
+    "Daniel Richard Green"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bob McAdoo",
+   "aliases": [
+    "McAdoo, Bob",
+    "McAdoo"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mike Bibby",
+   "aliases": [
+    "Bibby, Mike",
+    "Michael Bibby",
+    "Bibby"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tim Hardaway",
+   "aliases": [
+    "Tim Hardway",
+    "Hardaway, Tim",
+    "Timothy Duane Hardaway",
+    "Timothy Duane \"Tim\" Hardaway"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Matisse Thybulle",
+   "aliases": [
+    "Thybulle",
+    "Matise Thybulle",
+    "Thybulle, Matisse",
+    "Matisse Vincent Thybulle"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Buddy Hield",
+   "aliases": [
+    "Hield, Buddy",
+    "Chavano Hield",
+    "Hield"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bob Pettit",
+   "aliases": [
+    "Bob Petit",
+    "Bob Petite",
+    "Bob Petitt",
+    "Pettit, Bob",
+    "Robert E. Lee Pettit",
+    "Robert E. Lee \"Bob\" Pettit",
+    "Pettit"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Isaiah Hartenstein",
+   "aliases": [
+    "Hartenstein"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rick Carlisle",
+   "aliases": [
+    "Rick Carlyle",
+    "Richard Preston Carlisle",
+    "Carlisle"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Luc Longley",
+   "aliases": [
+    "Luke Longley",
+    "Lucien James Longley",
+    "Lucien James \"Luc\" Longley",
+    "Longley"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Moritz Wagner",
+   "aliases": [
+    "Mo Wagner",
+    "Moe Wagner",
+    "Victor Moritz Wagner"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jabari Parker",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Andrew Bogut",
+   "aliases": [
+    "Bogut",
+    "Boget",
+    "Andrew Boget",
+    "Bogut, Andrew"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tony Allen",
+   "aliases": [
+    "Tony Allen basketball"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Luguentz Dort",
+   "aliases": [
+    "Lu Dort",
+    "Luguentz",
+    "Lou Dort",
+    "Lu Dortz",
+    "Lugentz Dort",
+    "Dort, Luguentz",
+    "Luguentz Dortz",
+    "Dort"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jermaine O'Neal",
+   "aliases": [
+    "Jermaine O'Neil",
+    "O'Neal, Jermaine"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shawn Kemp",
+   "aliases": [
+    "Sean Kemp",
+    "Reign Man",
+    "Shaun Kemp",
+    "Kemp, Shawn",
+    "Kemp"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "CJ McCollum",
+   "aliases": [
+    "CJ McCallum",
+    "CJ McCollom",
+    "McCollum, CJ",
+    "C.J. McCollumn",
+    "Pull Up with CJ McCollum",
+    "McCollum"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Brian Scalabrine",
+   "aliases": [
+    "Scallenge",
+    "Scalabrine",
+    "White Mamba",
+    "Scalabrine, Brian"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Thanasis Antetokounmpo",
+   "aliases": [
+    "Thanasis Adetokunbo",
+    "Thanasis Adetokoubo",
+    "Thanassis Adetokunbo",
+    "Thanasis Adetokoumbo",
+    "Thanasis Antetokoubo",
+    "Thanasis Atentokoumpo",
+    "Athanasios Adetokoubo",
+    "Thanasis Antetokoumpo",
+    "Thanassis Antetokoumpo",
+    "Antetokounmpo, Thanasis",
+    "Athanasios Antetokounmpo"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "John Wooden",
+   "aliases": [
+    "Jon Wooden",
+    "Wooden, John",
+    "Coach Wooden",
+    "Johnny Wooden",
+    "John R. Wooden",
+    "Coach John Wooden",
+    "John Robert Wooden",
+    "Wizard of Westwood",
+    "Pyramid of Success",
+    "Wooden"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Udonis Haslem",
+   "aliases": [
+    "Udonis",
+    "Udonis Haslam",
+    "Haslem"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Patty Mills",
+   "aliases": [
+    "Mills, Patty",
+    "Patrick Mills",
+    "Mills"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jusuf Nurkić",
+   "aliases": [
+    "Nurkic",
+    "Jusef Nurkic"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kevin Porter Jr.",
+   "aliases": [
+    "KPJ",
+    "Kevin Porter"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shawn Marion",
+   "aliases": [
+    "Sean Marion",
+    "Shaun Marion",
+    "Marion, Shawn",
+    "Shawn D. Marion",
+    "Shawn Dwayne Marion",
+    "Marion"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "George Gervin",
+   "aliases": [
+    "Gervin",
+    "Gervin, George"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Darko Miličić",
+   "aliases": [
+    "The human victory cigar",
+    "Miličić"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Zach Randolph",
+   "aliases": [
+    "Z-bo",
+    "Zack Randolph",
+    "Randolph, Zach",
+    "Randolph"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tyson Chandler",
+   "aliases": [
+    "Chandler, Tyson",
+    "Tyson Cleotis Chandler",
+    "Chandler"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dwight Powell",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Lou Williams",
+   "aliases": [
+    "Lou Will",
+    "Williams, Lou",
+    "Louis Williams"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jalen Rose",
+   "aliases": [
+    "Jaylen Rose",
+    "Rose, Jalen",
+    "Jalen and Jacoby"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kendrick Perkins",
+   "aliases": [
+    "Perkins, Kendrick"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jalen Williams",
+   "aliases": [
+    "Williams, Jalen"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Luol Deng",
+   "aliases": [
+    "Luol",
+    "Lul Deng",
+    "Lol Deng",
+    "Luol Dang",
+    "Lull Deng",
+    "Deng, Luol",
+    "Deng"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jonathan Kuminga",
+   "aliases": [
+    "Kuminga",
+    "Jon Kuminga",
+    "John Kuminga",
+    "Jonathan Cuminga",
+    "Kuminga, Jonathan"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kwame Brown",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Brandon Jennings",
+   "aliases": [
+    "Jennings"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jerami Grant",
+   "aliases": [
+    "Jerami",
+    "Jeremi Grant",
+    "Jeramy Grant",
+    "Jeramie Grant"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Zach Edey",
+   "aliases": [
+    "Zach Edy",
+    "Zach Edee",
+    "Zach Edie",
+    "Zack Edey",
+    "Zach Eady",
+    "Edey, Zach",
+    "Edey"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Trey Lyles",
+   "aliases": [
+    "Lyles"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Danilo Gallinari",
+   "aliases": [
+    "Gallinari"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "LaMarcus Aldridge",
+   "aliases": [
+    "Marcus Aldridge",
+    "Lamarcus aldrige",
+    "LaMarcus Alridge",
+    "Lemarcus Aldridge",
+    "Aldridge, LaMarcus",
+    "Aldridge"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "RJ Barrett",
+   "aliases": [
+    "RJ Barret",
+    "Barrett, RJ",
+    "Barrett"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Payton Pritchard",
+   "aliases": [
+    "Payton Prichard",
+    "Peyton Prichard",
+    "Peyton Pritchard",
+    "Pritchard"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Victor Oladipo",
+   "aliases": [
+    "Oladipo, Victor",
+    "Victor Oladipo Jr.",
+    "Oladipo"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kenyon Martin",
+   "aliases": [
+    "Martin, Kenyon",
+    "Kenyon Lee Martin"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dejounte Murray",
+   "aliases": [
+    "Dejounte",
+    "Murray, Dejounte"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "James Wiseman",
+   "aliases": [
+    "James Weisman",
+    "Wiseman, James",
+    "James Monteinez Wiseman",
+    "Wiseman"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wes Unseld",
+   "aliases": [
+    "Unseld",
+    "Unseld, Wes",
+    "Wesley Unseld",
+    "Westley Unseld",
+    "Westley Sissel Unseld",
+    "Westley Sissel \"Wes\" Unseld"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Joe Dumars",
+   "aliases": [
+    "Dumars, Joe",
+    "Dumars"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Larry Johnson",
+   "aliases": [
+    "Larry Demetric Johnson"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Andrew Bynum",
+   "aliases": [
+    "Bynum, Andrew",
+    "Bynum"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Caron Butler",
+   "aliases": [
+    "Tough juice",
+    "James Caron Butler"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Robin Lopez",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Matthew Dellavedova",
+   "aliases": [
+    "Delly",
+    "Dellavedova",
+    "Outback Jesus",
+    "Matt Dellavedova",
+    "Dellavedova, Matthew"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Darius Garland",
+   "aliases": [
+    "Garland, Darius",
+    "Garland"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Grayson Allen",
+   "aliases": [
+    "Grayson Allan",
+    "Greyson Allen"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Andrei Kirilenko",
+   "aliases": [
+    "Andre Kirilenko",
+    "Andrey Kirilenko",
+    "Kirilenko, Andrei",
+    "Andrei Gennadyevich Kirilenko",
+    "Kirilenko"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Marko Jarić",
+   "aliases": [
+    "Marco Jaric",
+    "Marko Latsis",
+    "Jarić"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Horace Grant",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Joe Ingles",
+   "aliases": [
+    "Ingles"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Evan Mobley",
+   "aliases": [
+    "Mobley, Evan",
+    "Mobley"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tim Hardaway Jr.",
+   "aliases": [
+    "Hardaway, Tim Jr."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Don Nelson",
+   "aliases": [
+    "Nelson, Don"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mitchell Robinson",
+   "aliases": [
+    "Mitchel Robinson"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Zaza Pachulia",
+   "aliases": [
+    "Pachulia",
+    "Zaur Pachulia",
+    "Zaza Patchulia",
+    "Pachulia, Zaza",
+    "Zsazsa Pachulia"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jeff Green",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Bol Bol",
+   "aliases": [
+    "Bowl Bowl",
+    "Bol Bol Bol",
+    "Bol Manute Bol"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Evan Fournier",
+   "aliases": [
+    "Fournier"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Brandon Roy",
+   "aliases": [
+    "B Roy",
+    "Branden Roy",
+    "Brandin Roy",
+    "Roy, Brandon"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Larry Brown",
+   "aliases": [
+    "Lawrence Harvey Brown",
+    "Lawrence Harvey \"Larry\" Brown"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Brent Barry",
+   "aliases": [
+    "Brent Berry",
+    "Brent Robert Barry"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shareef Abdur-Rahim",
+   "aliases": [
+    "Sharif Abdul Rahim",
+    "Shareef Abdul-Rahim",
+    "Abdur-Rahim, Shareef",
+    "Curse of Shareef Abdur-Rahim",
+    "Abdur-Rahim"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Zaccharie Risacher",
+   "aliases": [
+    "Zaccharie",
+    "Zachary Risacher",
+    "Zacharie Risacher",
+    "Risacher, Zaccharie",
+    "Risacher"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Spud Webb",
+   "aliases": [
+    "Spud Web",
+    "Webb, Spud",
+    "Anthony Spud Webb",
+    "Anthony Jerome Webb",
+    "Anthony Jerome \"Spud\" Webb",
+    "Webb"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Doug McDermott",
+   "aliases": [
+    "McBuckets",
+    "Doug McBuckets",
+    "McDermott, Doug",
+    "Douglas McDermott",
+    "Douglas Richard McDermott",
+    "McDermott"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Evan Turner",
+   "aliases": [
+    "Turner, Evan",
+    "Evan Marcel Turner"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mark Eaton",
+   "aliases": [
+    "Mark Eton",
+    "Marc Eaton",
+    "Mark Eatin",
+    "Eaton, Mark",
+    "Mark E. Eaton",
+    "Eaton"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Walker Kessler",
+   "aliases": [
+    "Walker Kesler",
+    "Kessler, Walker",
+    "Kessler"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Chris Andersen",
+   "aliases": [
+    "Andersen, Chris",
+    "Chris \"Birdman\" Anderson",
+    "Chris \"Birdman\" Andersen",
+    "Christopher Claus Andersen",
+    "Andersen"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Richard Hamilton",
+   "aliases": [
+    "Rip Hamilton",
+    "Richard \"Rip\" Hamilton",
+    "Hamilton"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jaren Jackson Jr.",
+   "aliases": [
+    "The Alliteration",
+    "The Block Panther",
+    "Jackson, Jaren Jr."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ralph Sampson",
+   "aliases": [
+    "Sampson, Ralph",
+    "Ralph Lee Sampson Jr.",
+    "Sampson"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ime Udoka",
+   "aliases": [
+    "Udoka, Ime",
+    "Udoka"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bill Laimbeer",
+   "aliases": [
+    "Laimbeer",
+    "Bill Lambeer",
+    "Bill Lamebeer",
+    "Laimbeer, Bill"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kyle Anderson",
+   "aliases": [
+    "Li Kaier",
+    "Kyle Forman Anderson"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sam Cassell",
+   "aliases": [
+    "Samuel James Cassell",
+    "Cassell"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tayshaun Prince",
+   "aliases": [
+    "Tayshaun",
+    "Tayshawn Prince",
+    "Tayshaun Durell Prince"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Luke Walton",
+   "aliases": [
+    "Walton, Luke",
+    "Luke Theodore Walton"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Derrick Coleman",
+   "aliases": [
+    "Derrick D Coleman",
+    "Coleman"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Willis Reed",
+   "aliases": [
+    "Willis Reid",
+    "Reed, Willis",
+    "Willis Reed Jr."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Doug Christie",
+   "aliases": [
+    "Doug Christy",
+    "Christie, Doug",
+    "Douglas Christie",
+    "Christie"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ivica Zubac",
+   "aliases": [
+    "Zubac"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Glen Davis",
+   "aliases": [
+    "Baby davis",
+    "Big Baby Davis",
+    "Ronald Glen Davis",
+    "Glen \"Big Baby\" Davis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Landry Shamet",
+   "aliases": [
+    "Shamet"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dalton Knecht",
+   "aliases": [
+    "Dalton Knect",
+    "Knecht, Dalton",
+    "Dalton Kinecht",
+    "Knecht"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tyronn Lue",
+   "aliases": [
+    "Ty Lu",
+    "Ty Lue",
+    "Tyronn",
+    "Tyron Lue",
+    "Tyrone Lue",
+    "Lue, Tyronn",
+    "Tyronn Jamar Lue"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sandro Mamukelashvili",
+   "aliases": [
+    "Mamukelashvili",
+    "Alexander Mamukelashvili"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Detlef Schrempf",
+   "aliases": [
+    "Schrempf",
+    "Schrempf, Detlef"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Alexis Ajinça",
+   "aliases": [
+    "Ajinça"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sasha Vujačić",
+   "aliases": [
+    "Saša Vujačič",
+    "Aleksandar Vujacic",
+    "Aleksandar \"Saša\" Vujačič",
+    "Vujačić"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Donte DiVincenzo",
+   "aliases": [
+    "Dante DiVincenzo",
+    "DiVincenzo"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jerry Stackhouse",
+   "aliases": [
+    "Stackhouse, Jerry",
+    "Stackhouse"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Danny Ainge",
+   "aliases": [
+    "Ainge, Danny",
+    "Ainge"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Zydrunas Ilgauskas",
+   "aliases": [
+    "Ilgauskas",
+    "Zydrunas Ilgauskis",
+    "Zydrunas Ilgasukas",
+    "Zydraunas Ilgauskas"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dyson Daniels",
+   "aliases": [
+    "Daniels, Dyson",
+    "The Great Barrier Thief",
+    "Daniels"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Miles Bridges",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Mahmoud Abdul-Rauf",
+   "aliases": [
+    "Mahmoud Abdur-Rauf",
+    "Abdul-Rauf, Mahmoud",
+    "Chris Wayne Jackson",
+    "Abdul-Rauf"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Stephon Castle",
+   "aliases": [
+    "Steph Castle",
+    "Stefon Castle",
+    "Castle"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Spencer Haywood",
+   "aliases": [
+    "Haywood, Spencer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dave Cowens",
+   "aliases": [
+    "David Cowens",
+    "Cowens, Dave",
+    "David William Cowens",
+    "Cowens"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jameer Nelson",
+   "aliases": [
+    "Nelson, Jameer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Elton Brand",
+   "aliases": [
+    "Alton Brand",
+    "Brand, Elton",
+    "Elton Tyron Brand",
+    "Brand"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Aleksandar Vezenkov",
+   "aliases": [
+    "Alex Vezenkov",
+    "Alex Vezenkof",
+    "Aleks Vezenkov",
+    "Aleks Vezenkof",
+    "Sasha Vezenkof",
+    "Sašha Vezenkov",
+    "Alexis Vezenkov",
+    "Alexander Vezenkov",
+    "Alexander Vezenkof",
+    "Aleksandar Vezenkof",
+    "Aleksandros Vezenkov",
+    "Vezenkov"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dennis Johnson",
+   "aliases": [
+    "Johnson, Dennis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Brandon Clarke",
+   "aliases": [
+    "Branden Clarke",
+    "Brandin Clarke",
+    "Clarke, Brandon",
+    "Clarke"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lenny Wilkens",
+   "aliases": [
+    "Lenny Wilkins",
+    "Wilkens, Lenny",
+    "Lennie Wilkens",
+    "Leonard Wilkens",
+    "Leonard Randolph Wilkens",
+    "Leonard Randolph \"Lenny\" Wilkens",
+    "Wilkens"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kevon Looney",
+   "aliases": [
+    "Kevon Loney",
+    "Kevin Looney",
+    "Kevon Loonie",
+    "Kevin Loonie",
+    "Kevan Looney",
+    "Looney, Kevon",
+    "Kevon Grant Looney",
+    "Looney"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jakob Pöltl",
+   "aliases": [
+    "Poeltl",
+    "Jacob Poltl",
+    "Jakob Poeltl",
+    "Jacob Poeltl",
+    "Pöltl"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jason Terry",
+   "aliases": [
+    "Jason Eugene Terry",
+    "Terry"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kenny Smith",
+   "aliases": [
+    "Smith, Kenny",
+    "Kenny \"the Jet\" Smith",
+    "Kenneth \"The Jet\" Smith",
+    "Kenneth (Kenny) \"The Jet\" Smith"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jaden Ivey",
+   "aliases": [
+    "Ivey"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jimmer Fredette",
+   "aliases": [
+    "Jimmer",
+    "Jimo Dashen",
+    "Jim Fredette",
+    "Jimmer Fredete",
+    "Jimmer Ferdette",
+    "Fredette, Jimmer",
+    "Whitney Wonnacott",
+    "Fredette"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rick Adelman",
+   "aliases": [
+    "Adelman, Rick",
+    "Richard Leonard \"Rick\" Adelman",
+    "Adelman"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Elvin Hayes",
+   "aliases": [
+    "Hayes, Elvin",
+    "Elvin Ernest Hayes"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Terry Rozier",
+   "aliases": [
+    "Terry Rozier III",
+    "Rozier"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Malcolm Brogdon",
+   "aliases": [
+    "Brogdon, Malcolm",
+    "Brogdon"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Garrett Temple",
+   "aliases": [
+    "Garret Temple",
+    "Garett Temple",
+    "Temple"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tyreke Evans",
+   "aliases": [
+    "Tyreek Evans",
+    "Tyreke Jamir Evans",
+    "Evans"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "AJ Dybantsa",
+   "aliases": [
+    "Dybantsa",
+    "Anicet Dybantsa",
+    "Anicet \"AJ\" Dybantsa"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kelly Oubre Jr.",
+   "aliases": [
+    "Kelly Oubre",
+    "Oubre"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Eric Gordon",
+   "aliases": [
+    "Erik Gordon",
+    "Gordon, Eric"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "John Salley",
+   "aliases": [
+    "John Sally",
+    "Salley, John",
+    "John Thomas Salley",
+    "John Thomas \"Spider\" Salley",
+    "I Can't Believe You Said That",
+    "Salley"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Goran Dragić",
+   "aliases": [
+    "Dragić, Goran",
+    "Dragić"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Myles Turner",
+   "aliases": [
+    "Miles Turner",
+    "Turner, Myles"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jared McCain",
+   "aliases": [
+    "Jared Dane McCain",
+    "McCain"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rudy Gay",
+   "aliases": [
+    "Rudy Carlton Gay",
+    "Rudy Carlton Gay, Jr."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Naz Reid",
+   "aliases": [
+    "Nazreon",
+    "Nazreon Reid",
+    "Reid"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Monta Ellis",
+   "aliases": [
+    "Montay Ellis",
+    "Ellis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ben Gordon",
+   "aliases": [
+    "BG7",
+    "Gordon, Ben"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Earl Monroe",
+   "aliases": [
+    "Monroe, Earl",
+    "Pearl Monroe",
+    "Earl the Pearl",
+    "Vernon Earl Monroe"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Davion Mitchell",
+   "aliases": [
+    "Daveon Mitchell",
+    "Mitchell, Davion"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Marvin Bagley III",
+   "aliases": [
+    "Marvin Bagley",
+    "Bagley, Marvin III",
+    "Bagley"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Reggie Lewis",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Jahlil Okafor",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "David Lee",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Stacey King",
+   "aliases": [
+    "Ronald Stacey King"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bobby Portis",
+   "aliases": [
+    "Bob Portis",
+    "Portis, Bobby",
+    "Bobby Portis Jr",
+    "Portis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Guerschon Yabusele",
+   "aliases": [
+    "Yabusele"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nate Archibald",
+   "aliases": [
+    "Tiny Archibald",
+    "Archibald, Nate",
+    "Nate \"Tiny\" Archibald",
+    "Archibald"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Andrea Bargnani",
+   "aliases": [
+    "Bargnani",
+    "Andrea Bargani",
+    "Bargnani, Andrea"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mitch Richmond",
+   "aliases": [
+    "Richmond, Mitch",
+    "Richmond"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dylan Harper",
+   "aliases": [
+    "Dillon Harper"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Duncan Robinson",
+   "aliases": [
+    "Robinson, Duncan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mo Williams",
+   "aliases": [
+    "Maurice Williams"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jaden McDaniels",
+   "aliases": [
+    "McDaniels"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kevin Huerter",
+   "aliases": [
+    "Huerter"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Georges Niang",
+   "aliases": [
+    "George Niang",
+    "Niang"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Juwan Howard",
+   "aliases": [
+    "Juwon Howard",
+    "Jawan Howard",
+    "Howard, Juwan",
+    "Juwan Antonio Howard"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bojan Bogdanović",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Shaun Livingston",
+   "aliases": [
+    "Sean Livingston",
+    "Shawn Livingston",
+    "Shaun Livingstone",
+    "Shaun P Livingston",
+    "Shaun Patrick Livingston",
+    "Livingston"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "O. J. Mayo",
+   "aliases": [
+    "Ovinton Mayo",
+    "Ovinton J'Anthony Mayo",
+    "Ovinton J'Anthony \"O. J.\" Mayo",
+    "Mayo"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sviatoslav Mykhailiuk",
+   "aliases": [
+    "Svi Mykhailiuk",
+    "Sviatoslav Yuriyovych Mykhailiuk",
+    "Mykhailiuk"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jabari Smith Jr.",
+   "aliases": [
+    "Jabari Smith II"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Joe Bryant",
+   "aliases": [
+    "Jellybean Bryant",
+    "Kobe Bryant's dad",
+    "Kobe Bryant's father",
+    "Joe \"Jellybean\" Bryant"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bruce Brown",
+   "aliases": [
+    "Bruce Brown Jr."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Trevor Ariza",
+   "aliases": [
+    "Trever Ariza",
+    "Ariza, Trevor",
+    "Trevor Anthony Ariza",
+    "Ariza"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Emeka Okafor",
+   "aliases": [
+    "Chukwuemeka Okafor",
+    "Chukwuemeka Noubuisi Okafor",
+    "Chukwuemeka Ndubuisi Okafor",
+    "Chukwuemeka Noubuisi \"Emeka\" Okafor"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mason Plumlee",
+   "aliases": [
+    "Mason Plumley",
+    "Plumlee, Mason",
+    "Mason Alexander Plumlee"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Montrezl Harrell",
+   "aliases": [
+    "Trez",
+    "Montrezl",
+    "Montrez Harrell",
+    "Montrel Harrell",
+    "Harrell, Montrezl",
+    "Harrell"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "John Collins",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Amen Thompson",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Shane Battier",
+   "aliases": [
+    "Battier, Shane",
+    "Shane Courtney Battier",
+    "Battier"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nicolas Batum",
+   "aliases": [
+    "Nic Batum",
+    "Nik Batum",
+    "Nick Batum",
+    "Nicholas Batum",
+    "Batum"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Šarūnas Marčiulionis",
+   "aliases": [
+    "Sarunas Marculionis",
+    "Raimondas Šarūnas Marčiulionis",
+    "Marčiulionis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jalen Johnson",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Luka Garza",
+   "aliases": [
+    "Luke Garza",
+    "Garza, Luka",
+    "Garza"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lance Stephenson",
+   "aliases": [
+    "Born ready",
+    "Lance Stevenson",
+    "Stephenson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nikola Jović",
+   "aliases": [
+    "Jović"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Josh Smith",
+   "aliases": [
+    "J-Smoove"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Steve Francis",
+   "aliases": [
+    "Francis, Steve",
+    "Stevie Francis",
+    "Stevie Franchise",
+    "Steve D'Shawn Francis",
+    "Francis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Marcus Camby",
+   "aliases": [
+    "Camby, Marcus",
+    "Marcus D. Camby",
+    "Camby"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Brandin Podziemski",
+   "aliases": [
+    "Brandin Podemski",
+    "Brandon Podziemski",
+    "Branden Podziemski",
+    "Podziemski"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dean Wade",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Keldon Johnson",
+   "aliases": [
+    "Keldin Johnson",
+    "Kelden Johnson",
+    "Keldon Wilder Johnson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mike Miller",
+   "aliases": [
+    "Let it fly energy"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hedo Türkoğlu",
+   "aliases": [
+    "Hedo",
+    "Turkolu",
+    "Hedo Tuerkoglu",
+    "Hidayet Turkoglu",
+    "Hidajet Turkoglu",
+    "Hidayet Tuerkoglu",
+    "Hidajet Ramićević",
+    "Hidayet \"Hedo\" Türkoğlu",
+    "Hidayet \"Hedo\" Tuerkoglu",
+    "Türkoğlu"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kon Knueppel",
+   "aliases": [
+    "Knueppel"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cedi Osman",
+   "aliases": [
+    "Jedi Osman",
+    "Osman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Danté Exum",
+   "aliases": [
+    "Exum"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Taj Gibson",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Desmond Bane",
+   "aliases": [
+    "Desmond Bain",
+    "Desmond Baine",
+    "Bane"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mo Bamba",
+   "aliases": [
+    "Mohamed Bamba",
+    "Mo Fakaba Bamba",
+    "Mohamed Fakaba Bamba",
+    "Bamba"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Antawn Jamison",
+   "aliases": [
+    "Anton Jamison",
+    "Antwan Jamison",
+    "Antoine Jamison",
+    "Jamison, Antawn",
+    "Antawn Cortez Jamison",
+    "Jamison"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "V. J. Edgecombe",
+   "aliases": [
+    "The Generator",
+    "Valdez Edgecombe",
+    "Valdez Drexel Edgecombe",
+    "Valdez Drexel Edgecombe Jr.",
+    "Edgecombe"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Larry Nance Jr.",
+   "aliases": [
+    "Nance, Larry Jr."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bismack Biyombo",
+   "aliases": [
+    "Biyombo",
+    "Bismack",
+    "Bismarck Biyombo",
+    "Bismack Biyombo Sumba"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jarrett Allen",
+   "aliases": [
+    "Jarret Allen",
+    "Jarrett Allan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jerry Sloan",
+   "aliases": [
+    "Brian Sloan",
+    "Jerry Slone",
+    "Sloan, Brian",
+    "Sloan, Jerry",
+    "Jerry Sloane",
+    "Gerald Sloan",
+    "Original Bull",
+    "Gerald Eugene Sloan",
+    "Sloan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario Chalmers",
+   "aliases": [
+    "Chario malmers",
+    "Almario Vernard Chalmers",
+    "Almario Vernard \"Mario\" Chalmers",
+    "Chalmers"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nerlens Noel",
+   "aliases": [
+    "Nerlens",
+    "Noel"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Malik Monk",
+   "aliases": [
+    "Monk"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nate Thurmond",
+   "aliases": [
+    "Thurmond, Nate",
+    "Nathaniel Thurmond",
+    "Nathaniel \"Nate\" Thurmond",
+    "Thurmond"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "J. J. Barea",
+   "aliases": [
+    "Jj berea",
+    "José Barea",
+    "Jose Juan Barea",
+    "Jose Juan Barea Mora",
+    "Barea"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Marques Johnson",
+   "aliases": [
+    "Johnson, Marques"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Stephen Jackson",
+   "aliases": [
+    "S-Jax",
+    "Jackson, Stephen",
+    "Stephen Jesse Jackson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Isaiah Stewart",
+   "aliases": [
+    "Isiah Stewart",
+    "Stewart"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Brandon Miller",
+   "aliases": [
+    "Jamea Harris",
+    "Jamea Jonae Harris"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Eddie Johnson",
+   "aliases": [
+    "Eddie A Johnson",
+    "Eddie Arnet Johnson",
+    "Edward Arnet Johnson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ausar Thompson",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Glen Rice",
+   "aliases": [
+    "Glenn Rice",
+    "Rice, Glen",
+    "Glen A. Rice",
+    "Glen Anthony Rice",
+    "Rice"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dave Bing",
+   "aliases": [
+    "David Bing",
+    "Bing Steel",
+    "Bing, Dave",
+    "Bing"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Šarūnas Jasikevičius",
+   "aliases": [
+    "Sharas",
+    "Jasikevicius",
+    "Saras Jasikevicius"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Austin Rivers",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Jaxson Hayes",
+   "aliases": [
+    "Jaxon Hayes",
+    "Jackson Hayes",
+    "Jaxson Reed Hayes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ed Davis",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Lonnie Walker IV",
+   "aliases": [
+    "Lonny Walker",
+    "Lonnie Walker",
+    "Lonny Walker IV",
+    "Walker, Lonnie IV",
+    "Lonnie Walker IIII"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jae Crowder",
+   "aliases": [
+    "Jay Crowder",
+    "Crowder"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "P. J. Tucker",
+   "aliases": [
+    "Tucker, P. J.",
+    "Anthony Tucker Jr.",
+    "Anthony Leon Tucker",
+    "Anthony \"P. J.\" Tucker",
+    "Tucker"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "P. J. Washington",
+   "aliases": [
+    "P.J. Washington Jr.",
+    "Washington"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hassan Whiteside",
+   "aliases": [
+    "Whiteside"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jerry Lucas",
+   "aliases": [
+    "Lucas, Jerry",
+    "Jerry Ray Lucas",
+    "Lucas"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Yaxel Lendeborg",
+   "aliases": [
+    "Yaxel",
+    "Lendeborg, Yaxel",
+    "Lendeborg"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cory Joseph",
+   "aliases": [
+    "Corey Joseph",
+    "Joseph"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gary Payton II",
+   "aliases": [
+    "Young Glove",
+    "Gary Payton Jr.",
+    "Payton, Gary II"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jay Williams",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sam Bowie",
+   "aliases": [
+    "Bowie, Sam",
+    "Samuel Paul Bowie",
+    "Bowie"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lorenzen Wright",
+   "aliases": [
+    "Sherra Wright",
+    "Sherra Wright-Robinson",
+    "Lorenzen Vern-Gagne Wright"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nikola Mirotić",
+   "aliases": [
+    "Mirotić"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cam Reddish",
+   "aliases": [
+    "Cam Redish",
+    "Kam Reddish",
+    "Cameron Reddish",
+    "Reddish"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Doug Collins",
+   "aliases": [
+    "Paul D. Collins",
+    "Paul Douglas Collins"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Markieff Morris",
+   "aliases": [
+    "Markieff",
+    "Keef Morris",
+    "Markief Morris",
+    "Markiev Morris",
+    "Markeef Morris",
+    "Markeeff Morris",
+    "Markeiff Morris"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Adrian Dantley",
+   "aliases": [
+    "Dantley",
+    "Dantley, Adrian",
+    "Adrian Delano Dantley"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Junior Bridgeman",
+   "aliases": [
+    "Junior Bridgman",
+    "Junior Bridgemen",
+    "Ulysses Bridgeman",
+    "Ulysses Lee Bridgeman",
+    "Ulysses Bridgeman Jr.",
+    "Ulysses Lee Bridgeman Jr.",
+    "Ulysses Lee \"Junior\" Bridgeman",
+    "Heartland Coca-Cola Bottling Company",
+    "Bridgeman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hasheem Thabeet",
+   "aliases": [
+    "Thabeet",
+    "Hasheem",
+    "Hashim Thabit Manka"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Michael Carter-Williams",
+   "aliases": [
+    "Carter-Williams",
+    "Carter-Williams, Michael"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Billy Donovan",
+   "aliases": [
+    "Billy D",
+    "Donovan, Billy",
+    "William John Donovan",
+    "William John Donovan Jr.",
+    "Donovan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Brandon Knight",
+   "aliases": [
+    "Knight"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mike Woodson",
+   "aliases": [
+    "Woodson, Mike",
+    "Michael Dean Woodson",
+    "Michael \"Mike\" Dean Woodson",
+    "Woodson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "David Thompson",
+   "aliases": [
+    "David O'Neil Thompson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Anfernee Simons",
+   "aliases": [
+    "Afernee Simons",
+    "Anferne Simons",
+    "Anfernee Simon",
+    "Anfernee Simmons",
+    "Simons"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Clint Capela",
+   "aliases": [
+    "Clint Capella",
+    "Clint Cappella",
+    "Clint N'Dumba-Capela",
+    "Capela"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dario Šarić",
+   "aliases": [
+    "Šarić"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alex English",
+   "aliases": [
+    "English, Alex",
+    "English"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Leandro Barbosa",
+   "aliases": [
+    "Brazilian Blur",
+    "Leandrinho Barbosa",
+    "Leandro Mateus Barbosa",
+    "Leandro \"Leandrinho\" Barbosa",
+    "Barbosa"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jo Jo White",
+   "aliases": [
+    "White, Jo Jo",
+    "Jojo Jojo White",
+    "Joseph Henry White"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Immanuel Quickley",
+   "aliases": [
+    "Quickley"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Aday Mara",
+   "aliases": [
+    "Mara, Aday",
+    "Aday Mara Gomez",
+    "Mara"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kris Dunn",
+   "aliases": [
+    "Khris Dunn",
+    "Dunn"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Vassilis Spanoulis",
+   "aliases": [
+    "Bill Spanoulis",
+    "Billy Spanoulis",
+    "Vasilis Spanoulis",
+    "Vasilios Spanoulis",
+    "Vasileios Spanoulis",
+    "Vassillis Spanoulis",
+    "Spanoulis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kevin Johnson",
+   "aliases": [
+    "Kevin Maurice Johnson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "John Amaechi",
+   "aliases": [
+    "John Ameche",
+    "John Amechi",
+    "Amaechi, John",
+    "John Ekwugha Amaechi",
+    "John Uzoma Ekwugha Amaechi",
+    "Amaechi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Scoot Henderson",
+   "aliases": [
+    "Scoota Henderson",
+    "Henderson, Scoot",
+    "Sterling Henderson",
+    "Henderson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Boris Diaw",
+   "aliases": [
+    "Diaw, Boris",
+    "Boris Diaw-Riffiod",
+    "Boris Babacar Diaw-Riffiod",
+    "Diaw"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Coby White",
+   "aliases": [
+    "Kobe White"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Adam Morrison",
+   "aliases": [
+    "Morrison, Adam",
+    "Adam John Morrison",
+    "Morrison"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rudy Tomjanovich",
+   "aliases": [
+    "Rudy t",
+    "Tomjanovich",
+    "Tomjanovich, Rudy"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "De'Andre Hunter",
+   "aliases": [
+    "Hunter"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Josh Green",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rafer Alston",
+   "aliases": [
+    "Skip 2 My Lou",
+    "Alston, Rafer",
+    "Skip to My Lou",
+    "Rafer Jamel Alston",
+    "Alston"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wendell Carter Jr.",
+   "aliases": [
+    "Wendell Carter",
+    "Wendall Carter",
+    "Wendall Carter Jr."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Byron Scott",
+   "aliases": [
+    "Scott, Byron",
+    "Scott"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kendrick Nunn",
+   "aliases": [
+    "Kendrick Nun",
+    "Nunn, Kendrick",
+    "Nunn"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rashard Lewis",
+   "aliases": [
+    "Rashard Quovon Lewis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Drew Gooden",
+   "aliases": [
+    "Andrew Gooden",
+    "Andrew Melvin Gooden",
+    "Andrew Melvin Gooden III",
+    "Gooden"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kenneth Faried",
+   "aliases": [
+    "Ken Faried",
+    "Kenny Faried",
+    "Faried"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Yi Jianlian",
+   "aliases": [
+    "Yi Jianlin",
+    "Jianlian Yi",
+    "Yik Ginlyùn",
+    "Jianlian"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Latrell Sprewell",
+   "aliases": [
+    "Sprewell",
+    "Latrell Spreewell",
+    "Sprewell, Latrell",
+    "Lattrell Sprewell"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Marco Belinelli",
+   "aliases": [
+    "Belinelli",
+    "Marco Bellinelli",
+    "Marco Stefano Belinelli"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Earl Boykins",
+   "aliases": [
+    "Earl Antoine Boykins",
+    "Boykins"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kenny Anderson",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Kostas Antetokounmpo",
+   "aliases": [
+    "Antetokounmpo, Kostas"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mike Dunleavy Jr.",
+   "aliases": [
+    "Michael Joseph Dunleavy, Jr.",
+    "Dunleavy"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Charles Oakley",
+   "aliases": [
+    "Oakley, Charles",
+    "Oakley"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Antoine Walker",
+   "aliases": [
+    "Walker, Antoine"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cam Thomas",
+   "aliases": [
+    "Cameron Thomas"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nick Van Exel",
+   "aliases": [
+    "Nick the Quick",
+    "Nick Van Excel",
+    "Van Exel, Nick",
+    "Exel"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Onyeka Okongwu",
+   "aliases": [
+    "Okongwu"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Daniel Gafford",
+   "aliases": [
+    "Dan Gafford",
+    "Gafford, Daniel",
+    "Gafford"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mychal Thompson",
+   "aliases": [
+    "Thompson, Mychal"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Frank Kaminsky",
+   "aliases": [
+    "Kaminsky, Frank",
+    "Kaminsky"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Matt Harpring",
+   "aliases": [
+    "Harpring",
+    "Matthew Joseph Harpring"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Thon Maker",
+   "aliases": [
+    "Maker"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Damon Stoudamire",
+   "aliases": [
+    "Damon Stoudemire",
+    "Damon Lamon Stoudamire",
+    "Stoudamire"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ben McLemore",
+   "aliases": [
+    "Ben MacLemore",
+    "McLemore, Ben",
+    "Ben McLemore III",
+    "McLemore"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jalen Duren",
+   "aliases": [
+    "Duren"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cameron Johnson",
+   "aliases": [
+    "Cam Johnson",
+    "Johnson, Cameron"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Donovan Clingan",
+   "aliases": [
+    "Clingan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dion Waiters",
+   "aliases": [
+    "Deon Waiters",
+    "Waiters"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Scotty Pippen Jr.",
+   "aliases": [
+    "Scottie Pippen Jr",
+    "Pippen, Scotty Jr."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Carlos Arroyo",
+   "aliases": [
+    "Arroyo, Carlos",
+    "Carlos Alberto Arroyo Bermudez",
+    "Arroyo"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Luke Kennard",
+   "aliases": [
+    "Luke Kenard",
+    "Luke Kinnard",
+    "Kennard, Luke",
+    "Luke Douglas Kennard",
+    "Kennard"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cameron Payne",
+   "aliases": [
+    "Cam Payne",
+    "Payne"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jeremy Sochan",
+   "aliases": [
+    "Sochan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jordan Farmar",
+   "aliases": [
+    "Jordan Farmer",
+    "Jordan Robert Farmar",
+    "Farmar"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ty Jerome",
+   "aliases": [
+    "Jerome"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dolph Schayes",
+   "aliases": [
+    "Dolph Shays",
+    "Adolph Schayes",
+    "Adolph \"Dolph\" Schayes",
+    "Schayes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cliff Hagan",
+   "aliases": [
+    "Hagan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Eddy Curry",
+   "aliases": [
+    "Eddie Curry",
+    "Curry, Eddy",
+    "Eddy Curry Jr.",
+    "Eddy Curry Line"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Avery Bradley",
+   "aliases": [
+    "Bradley, Avery"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chris Kaman",
+   "aliases": [
+    "Kaman, Chris",
+    "Christopher Kaman",
+    "Christopher Zane Kaman",
+    "Kaman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cole Anthony",
+   "aliases": [
+    "Anthony, Cole"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tornike Shengelia",
+   "aliases": [
+    "Toko Shengelia",
+    "Shengelia"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ish Smith",
+   "aliases": [
+    "Ishmael Smith"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mike D'Antoni",
+   "aliases": [
+    "Mile D'Antoni",
+    "D'Antoni, Mike",
+    "Michael D'Antoni",
+    "D'Antoni"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mark Price",
+   "aliases": [
+    "Price, Mark",
+    "Price"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kirk Hinrich",
+   "aliases": [
+    "Kirk Hinrick",
+    "Kirk Heinrich",
+    "Kirk James Hinrich",
+    "Hinrich"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Neemias Queta",
+   "aliases": [
+    "Neemias",
+    "Queta"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bennedict Mathurin",
+   "aliases": [
+    "Ben Mathurin",
+    "Benedict Mathurin",
+    "Mathurin, Bennedict",
+    "Mathurin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "James Johnson",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Spencer Dinwiddie",
+   "aliases": [
+    "Spencer Dinwiddy",
+    "Spencer Dinwiddle",
+    "Dinwiddie"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Taurean Prince",
+   "aliases": [
+    "Taurean Waller-Prince"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gerald Wallace",
+   "aliases": [
+    "Gerald Jermaine Wallace"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Larry Hughes",
+   "aliases": [
+    "Hughes"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Shannon Brown",
+   "aliases": [
+    "Brown, Shannon"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dan Majerle",
+   "aliases": [
+    "Dan Marley",
+    "Thunder Dan",
+    "Majerle, Dan",
+    "Majerle"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gabe Vincent",
+   "aliases": [
+    "Gabe Nnamdi",
+    "Vincent, Gabe",
+    "Nnamdi Vincent",
+    "Gabriel Vincent",
+    "Gabe Vincent Nnamdi",
+    "Gabe Nnamdi Vincent",
+    "Vincent"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jaylin Williams",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Yuki Kawamura",
+   "aliases": [
+    "Kawamura"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Killian Hayes",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sam Jones",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Otto Porter Jr.",
+   "aliases": [
+    "Otto Porter",
+    "Porter, Otto, Jr.",
+    "Otto porter junior"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jarrett Jack",
+   "aliases": [
+    "Jarett jack",
+    "Jarrett Matthew Jack",
+    "Jack"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Brendan Haywood",
+   "aliases": [
+    "Brendan Todd Haywood"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Christian Braun",
+   "aliases": [
+    "Braun"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Frank Ntilikina",
+   "aliases": [
+    "Ntilikina",
+    "Ntilikina, Frank"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Max Strus",
+   "aliases": [
+    "Strus, Max",
+    "Strus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bernard King",
+   "aliases": [
+    "King, Bernard"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Danny Granger",
+   "aliases": [
+    "Granger, Danny",
+    "Granger"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jalen Smith",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Anthony Black",
+   "aliases": [
+    "Black"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Michael Redd",
+   "aliases": [
+    "Mike Redd",
+    "Redd, Michael",
+    "Redd"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tyus Jones",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tom Heinsohn",
+   "aliases": [
+    "Tom Heinson",
+    "Heinsohn, Tom",
+    "Tommy Heinsohn",
+    "Thomas Heinsohn",
+    "Thomas W. Heinsohn",
+    "Heinsohn"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nenê",
+   "aliases": [
+    "Nenê Hilario",
+    "Maybyner Hilario",
+    "Maybyner Rodney Hilário",
+    "Maybyner \"Nenê\" Hilário",
+    "Maybyner \"Nenê\" Rodney Hilário"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jarred Vanderbilt",
+   "aliases": [
+    "Jared Vanderbilt",
+    "Jarrod Vanderbilt",
+    "Jarrad Vanderbilt",
+    "Vanderbilt"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Marcin Gortat",
+   "aliases": [
+    "Gortat"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Eddie Jones",
+   "aliases": [
+    "Edward Charles Jones"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bison Dele",
+   "aliases": [
+    "Miles Dabord",
+    "Brian Williams",
+    "Brian Carson Williams",
+    "Dele"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Rik Smits",
+   "aliases": [
+    "Rik Smit",
+    "Rik Smitt",
+    "Rick Smits",
+    "Dunking Dutchman",
+    "Smits"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Christian Wood",
+   "aliases": [
+    "Christian Marquise Wood",
+    "Wood"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Andrew Nembhard",
+   "aliases": [
+    "Andrew William Nembhard"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "World B. Free",
+   "aliases": [
+    "World Free",
+    "Lloyd B. Free",
+    "Free, World B.",
+    "Free, Lloyd B.",
+    "Lloyd Bernard Free",
+    "Free"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bones Hyland",
+   "aliases": [
+    "Nah'Shon",
+    "Nah'Shon Hyland",
+    "Nah'Shon \"Bones\" Hyland",
+    "Hyland"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ayo Dosunmu",
+   "aliases": [
+    "Dosunmu"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Willy Hernangómez",
+   "aliases": [
+    "Guillermo Hernangómez"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "T. J. McConnell",
+   "aliases": [
+    "T. J. McConnel",
+    "McConnell"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Raymond Felton",
+   "aliases": [
+    "Ray Felton",
+    "Raymond Bernard Felton",
+    "Felton"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dennis Smith Jr.",
+   "aliases": [
+    "Dennis Smith",
+    "Smith, Dennis, Jr."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Charlie Villanueva",
+   "aliases": [
+    "Charlie V",
+    "Villanueva"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Joe Smith",
+   "aliases": [
+    "Joseph Leynard Smith"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Marcus Morris Sr.",
+   "aliases": [
+    "Marcus Morris",
+    "Markus Morris"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Billy Cunningham",
+   "aliases": [
+    "Cunningham, Billy",
+    "William John \"Billy\" Cunningham"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mac McClung",
+   "aliases": [
+    "Mac McLung",
+    "Mac MacClung",
+    "McClung, Mac",
+    "Matthew \"Mac\" McClung",
+    "McClung"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bruce Bowen",
+   "aliases": [
+    "Bowen"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Reggie Jackson",
+   "aliases": [
+    "Reginald Shon Jackson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alex Sarr",
+   "aliases": [
+    "Alex Sar",
+    "Sarr, Alex",
+    "Alexandre Sarr",
+    "Alexander Sarr",
+    "Sarr"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kevin Willis",
+   "aliases": [
+    "Willis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mark Aguirre",
+   "aliases": [
+    "Mark Aguire",
+    "Aguirre, Mark",
+    "Aguirre"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Vin Baker",
+   "aliases": [
+    "Baker, Vin",
+    "Baker"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Daniel Gibson",
+   "aliases": [
+    "Booby Gibson",
+    "Boobie Gibson",
+    "Gibson, Daniel",
+    "Daniel Hiram Gibson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Al Jefferson",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jock Landale",
+   "aliases": [
+    "Jack Landale",
+    "Landale"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Timofey Mozgov",
+   "aliases": [
+    "Tim Mozgov",
+    "Timothy Mozgov",
+    "Mozgov"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Michael Finley",
+   "aliases": [
+    "Finley, Michael",
+    "Michael Howard Finley",
+    "Finley"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ochai Agbaji",
+   "aliases": [
+    "Ochai",
+    "Agbaji, Ochai",
+    "Agbaji"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Festus Ezeli",
+   "aliases": [
+    "Ezeli",
+    "Festis Ezeli"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pablo Prigioni",
+   "aliases": [
+    "Prigioni"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Michael Olowokandi",
+   "aliases": [
+    "Olowokandi",
+    "Olowakandi",
+    "Mike Olowokandi",
+    "Michael Olowakandi",
+    "Olowokandi, Michael"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alex Len",
+   "aliases": [
+    "Olexiy Len",
+    "Oleksiy Len",
+    "Olexsiy Len"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ziaire Williams",
+   "aliases": [
+    "Ziaire",
+    "Zaire Williams"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dāvis Bertāns",
+   "aliases": [
+    "David Bertans",
+    "Bertāns, Dāvis",
+    "Bertāns"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Maxi Kleber",
+   "aliases": [
+    "Max Kleber",
+    "Maximilian Kleber",
+    "Kleber"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Paul Millsap",
+   "aliases": [
+    "Paul Milsap",
+    "Millsap, Paul",
+    "Millsap"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "David West",
+   "aliases": [
+    "David M West",
+    "David Moorer West"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chase Budinger",
+   "aliases": [
+    "Chase Andrew Budinger",
+    "Budinger"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Caris LeVert",
+   "aliases": [
+    "Caris LaVert",
+    "Karis LeVert",
+    "LeVert"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "K.C. Jones",
+   "aliases": [
+    "Jones, K. C."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Brad Daugherty",
+   "aliases": [
+    "Daugherty, Brad",
+    "Daugherty"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Vasilije Micić",
+   "aliases": [
+    "Vasa Micić",
+    "Micić"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Steve Alford",
+   "aliases": [
+    "Alford, Steve",
+    "Steve Allford",
+    "Stephen Todd Alford",
+    "Alford"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mark Jackson",
+   "aliases": [
+    "Jackson, Mark"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Rondae Hollis-Jefferson",
+   "aliases": [
+    "RHJ on Tour",
+    "Rondae Jefferson",
+    "Ronde Hollis-Jefferson",
+    "Hollis-Jefferson, Rondae",
+    "Hollis-Jefferson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Michael Kidd-Gilchrist",
+   "aliases": [
+    "Mike Gilchrist",
+    "Kidd-Gilchrist, Michael",
+    "Kidd-Gilchrist"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Anderson Varejão",
+   "aliases": [
+    "Anderson Varajao",
+    "Anderson França Varejão",
+    "Varejão"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Saddiq Bey",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Scott Brooks",
+   "aliases": [
+    "Scotty Brooks",
+    "Scottie Brooks",
+    "Scott William Brooks"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nic Claxton",
+   "aliases": [
+    "Nick Claxton",
+    "Nicolas Claxton",
+    "Nicholas Claxton",
+    "Claxton"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Wally Szczerbiak",
+   "aliases": [
+    "Sczerbiak",
+    "Szczerbiak",
+    "Wally Serbiak",
+    "Wally Szerbiak",
+    "Wally Sczerbiak",
+    "Wally Szcerbiak",
+    "Wally Szczcerbiak"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Luis Scola",
+   "aliases": [
+    "Luis Alberto Scola",
+    "Luis Alberto Scola Balvoa",
+    "Scola"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cedric Maxwell",
+   "aliases": [
+    "Cornbread Maxwell"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tyler Hansbrough",
+   "aliases": [
+    "Psycho T",
+    "Tyler Hansborough",
+    "Hansbrough, Tyler",
+    "Tyler Andrew Hansbrough",
+    "Andrew Tyler Hansbrough",
+    "Hansbrough"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Peyton Watson",
+   "aliases": [
+    "Payton Watson",
+    "Watson, Peyton"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "José Calderón",
+   "aliases": [
+    "Jose manuel calderon",
+    "Calderón"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Norm Nixon",
+   "aliases": [
+    "Nixon, Norm",
+    "Norman Nixon",
+    "Norman Ellard Nixon",
+    "Nixon"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Darryn Peterson",
+   "aliases": [
+    "Daryn Peterson",
+    "Darren Peterson",
+    "Darrin Peterson",
+    "Darryn Petersen",
+    "Peterson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Shane Larkin",
+   "aliases": [
+    "Larkin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bilal Coulibaly",
+   "aliases": [
+    "Coulibaly"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Devin Vassell",
+   "aliases": [
+    "Vassell"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nick Collison",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "De'Anthony Melton",
+   "aliases": [
+    "Mr. Do Something",
+    "Melton, De'Anthony",
+    "Melton"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Quentin Grimes",
+   "aliases": [
+    "Grimes"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Robert Covington",
+   "aliases": [
+    "Covington, Robert",
+    "Covington"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Terrence Ross",
+   "aliases": [
+    "Terence Ross",
+    "Terrance Ross",
+    "Ross"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Goga Bitadze",
+   "aliases": [
+    "Bitadze"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chandler Parsons",
+   "aliases": [
+    "Parsons"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fred Hoiberg",
+   "aliases": [
+    "Fredrick Kristian Hoiberg",
+    "Hoiberg"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Glenn Robinson",
+   "aliases": [
+    "Robinson, Glenn",
+    "Big Dog Robinson",
+    "Glenn Robinson, Jr.",
+    "Glenn \"Big Dog\" Robinson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cameron Boozer",
+   "aliases": [
+    "Cam Boozer",
+    "Boozer, Cameron",
+    "Cameron Sikander Boozer"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bob Lanier",
+   "aliases": [
+    "Lanier, Bob",
+    "Robert Jerry Lanier",
+    "Robert Jerry Lanier Jr.",
+    "Lanier"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Meyers Leonard",
+   "aliases": [
+    "Myers Lenard",
+    "Myers Leonard",
+    "Meyers Lenard",
+    "Leonard, Meyers"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Justin Anderson",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ty Lawson",
+   "aliases": [
+    "Tywon Lawson",
+    "Lawson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sam Perkins",
+   "aliases": [
+    "Samuel Bryce Perkins"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Talen Horton-Tucker",
+   "aliases": [
+    "Talen Horton",
+    "Talen Tucker",
+    "Horton-Tucker",
+    "Talen Tucker-Horton"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Matas Buzelis",
+   "aliases": [
+    "Buzelis",
+    "Buzelis, Matas"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sean Elliott",
+   "aliases": [
+    "Sean Elliot",
+    "Elliott, Sean",
+    "Elliott"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Steve Smith",
+   "aliases": [
+    "Steve Delano Smith",
+    "Steven Delano Smith",
+    "Steven (Steve) Delano Smith"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Precious Achiuwa",
+   "aliases": [
+    "Achiuwa",
+    "Achiuwa, Precious"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Aleksandar Đorđević",
+   "aliases": [
+    "Saša Đorđević",
+    "Sasa Dordevic",
+    "Sale Đorđević",
+    "Sasha Đorđević",
+    "Sasa Djordjevic",
+    "Sale Djordjevic",
+    "Sasha Djordjevic",
+    "Sasha Đjorđjević",
+    "Aleksandar Ðordevic",
+    "Aleksandar Dordevic",
+    "Aleksandar Djordjevic",
+    "Aleksander Djordjevic",
+    "Đorđević"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kevin Knox II",
+   "aliases": [
+    "Kevin Knox",
+    "Kevin Knox Jr.",
+    "Knox"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Miloš Teodosić",
+   "aliases": [
+    "Teodosić"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nikola Peković",
+   "aliases": [
+    "Peković"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Derrick Williams",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jake LaRavia",
+   "aliases": [
+    "Laravia"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Artis Gilmore",
+   "aliases": [
+    "Gilmore, Artis",
+    "Gilmore"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Aaron Wiggins",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jamaal Wilkes",
+   "aliases": [
+    "Jamal Wilks",
+    "Keith Wilks",
+    "Keith Wilkes",
+    "Jamal Wilkes",
+    "Jamaal Wilks",
+    "Jackson Wilkes",
+    "Wilkes, Jamaal",
+    "Jamaal Abdul-Lateef",
+    "Jackson Keith Wilkes",
+    "Wilkes"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Antonio McDyess",
+   "aliases": [
+    "McDyess"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chris Boucher",
+   "aliases": [
+    "Boucher"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Anthony Mason",
+   "aliases": [
+    "Mason"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Julian Champagnie",
+   "aliases": [
+    "Julian Champagne",
+    "Champagnie"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "A. C. Green",
+   "aliases": [
+    "Green, A. C.",
+    "A. C. Green Jr."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Vernon Maxwell",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jeff Hornacek",
+   "aliases": [
+    "Hornacek",
+    "Abby Hornacek",
+    "Jeffrey John Hornacek"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "John Starks",
+   "aliases": [
+    "Jon Starks",
+    "Jhon starks",
+    "Starks, John",
+    "Starks"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Patrick Williams",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Eric Bledsoe",
+   "aliases": [
+    "Erik Bledsoe",
+    "Bledsoe, Eric",
+    "Bledsoe"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Michael Cooper",
+   "aliases": [
+    "Cooper, Michael",
+    "Cooper"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Allan Houston",
+   "aliases": [
+    "Allan Wade Houston",
+    "Houston"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dino Rađa",
+   "aliases": [
+    "Dino Rada",
+    "Dino Radja",
+    "Dino Rađja"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Al-Farouq Aminu",
+   "aliases": [
+    "Farouk Aminu",
+    "Aminu, Al-Farouq",
+    "Aminu"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Toumani Camara",
+   "aliases": [
+    "Camara"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jose Alvarado",
+   "aliases": [
+    "Alvarado"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Derrick Jones Jr.",
+   "aliases": [
+    "Derrick Jones",
+    "Derek Jones Jr."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gary Trent Jr.",
+   "aliases": [
+    "Trent"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gary Harris",
+   "aliases": [
+    "Harris, Gary"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nik Stauskas",
+   "aliases": [
+    "Nic Stauskas",
+    "Nick Stauskas",
+    "Sauce Castillo",
+    "Nikolas Stauskas",
+    "Nikolaos Stauskas",
+    "Nicholas Nik Stauskas",
+    "Nikolaos Nik Stauskas",
+    "Nikolas Tomas Stauskas",
+    "Nicholas Tomas Stauskas",
+    "Nikolaos Tomas Stauskas",
+    "Nicholas Thomas Stauskas",
+    "Nikolaos Thomas Stauskas",
+    "Nikolas Tomas Nik Stauskas",
+    "Nicholas Tomas Nik Stauskas",
+    "Nikolaos Tomas Nik Stauskas",
+    "Stauskas"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Shaedon Sharpe",
+   "aliases": [
+    "Shaedon",
+    "Shaedon Sharp",
+    "Shadon Sharpe",
+    "Sharpe"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Džanan Musa",
+   "aliases": [
+    "Musa"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Maurice Cheeks",
+   "aliases": [
+    "Mo Cheeks",
+    "Cheeks, Maurice",
+    "Maurice Edward Cheeks",
+    "Maurice Edward \"Mo\" Cheeks",
+    "Cheeks"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nick Calathes",
+   "aliases": [
+    "Nik Kalathis",
+    "Nick Kalathis",
+    "Nikos Kalathis",
+    "Nicholas Calathes",
+    "Calathes"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Anthony Parker",
+   "aliases": [
+    "Parker, Anthony",
+    "Anthony Michael Parker"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cody Zeller",
+   "aliases": [
+    "Zeller"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Caleb Wilson",
+   "aliases": [
+    "Wilson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yuta Watanabe",
+   "aliases": [
+    "Watanabe Yuta",
+    "Yuuta Watanabe",
+    "Watanabe Yuuta",
+    "Watanabe"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Royce White",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tyler Dorsey",
+   "aliases": [
+    "Tyler Ntorsey",
+    "Tailer Ntorsey",
+    "Dorsey"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Edy Tavares",
+   "aliases": [
+    "Walter Tavares",
+    "Tavares"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Daniel Theis",
+   "aliases": [
+    "Daniel Tice",
+    "Theis, Daniel",
+    "Theis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gerald Green",
+   "aliases": [
+    "Green, Gerald"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bill Sharman",
+   "aliases": [
+    "Sharman, Bill",
+    "Bill W Sharman",
+    "William W Sharman",
+    "Bill Walton Sharman",
+    "William Walton Sharman",
+    "Sharman"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Santi Aldama",
+   "aliases": [
+    "Santiago Aldama",
+    "Santiago Aldama Toledo",
+    "Aldama"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ace Bailey",
+   "aliases": [
+    "Airious Bailey",
+    "Bailey"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Isaac Okoro",
+   "aliases": [
+    "Okoro"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Andre Miller",
+   "aliases": [
+    "Andre Lloyd Miller"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Luke Kornet",
+   "aliases": [
+    "Kornet, Luke",
+    "Kornet"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bruno Caboclo",
+   "aliases": [
+    "Caboclo"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Obi Toppin",
+   "aliases": [
+    "Oby Toppin",
+    "Obadiah Toppin",
+    "Toppin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Justise Winslow",
+   "aliases": [
+    "Winslow"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Thaddeus Young",
+   "aliases": [
+    "Tad Young",
+    "Thad Young",
+    "Thadeus Young",
+    "Young, Thaddeus",
+    "Thaddeus Charles Young"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Walt Bellamy",
+   "aliases": [
+    "Bellamy, Walt",
+    "Walt J. Bellamy",
+    "Walter Jones Bellamy",
+    "Bellamy"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Darryl Dawkins",
+   "aliases": [
+    "Daryl Dawkins",
+    "Darrell Dawkins",
+    "Chocolate Thunder",
+    "Dawkins"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Avery Johnson",
+   "aliases": [
+    "Johnson, Avery",
+    "Avery DeWitt Johnson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Danny Manning",
+   "aliases": [
+    "Manning, Danny",
+    "Manning"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Corey Brewer",
+   "aliases": [
+    "Corey W. Brewer",
+    "Corey Wayne Brewer",
+    "Brewer"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "George Karl",
+   "aliases": [
+    "Karl, George",
+    "Karl"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Egor Dëmin",
+   "aliases": [
+    "Dëmin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "B. J. Armstrong",
+   "aliases": [
+    "Armstrong"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Josh Howard",
+   "aliases": [
+    "Joshua Howard",
+    "Bryson Howard",
+    "Joshua Jay Howard"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Earl Watson",
+   "aliases": [
+    "Watson, Earl",
+    "Earl Joseph Watson Jr."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Keegan Murray",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Matt Bonner",
+   "aliases": [
+    "Bonner"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jamal Mashburn",
+   "aliases": [
+    "Mashburn"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sam Dekker",
+   "aliases": [
+    "Sam Deker",
+    "Sam Decker",
+    "Dekker"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shabazz Napier",
+   "aliases": [
+    "Shabaz Napier",
+    "Napier"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Devin Harris",
+   "aliases": [
+    "Devin Lamar Harris"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Christian Koloko",
+   "aliases": [
+    "Koloko"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gradey Dick",
+   "aliases": [
+    "Gradey",
+    "Grady Dick",
+    "Dick"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wayman Tisdale",
+   "aliases": [
+    "Face to Face",
+    "Waymon Tisdale",
+    "Wayman Lawrence Tisdale",
+    "Tisdale"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Darius Miles",
+   "aliases": [
+    "Darius LaVar Miles",
+    "Miles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jalen Suggs",
+   "aliases": [
+    "Jalen Sugs",
+    "Jaylen Suggs",
+    "Suggs, Jalen",
+    "Suggs"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joe Harris",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "James Jones",
+   "aliases": [
+    "James Andrew Jones"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Paul Arizin",
+   "aliases": [
+    "Arizin",
+    "Arizin, Paul"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Adem Bona",
+   "aliases": [
+    "Adam Bona",
+    "Ike Okoro",
+    "Bona, Adem",
+    "Ikechukwu Okoro",
+    "Bona"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cedric Ceballos",
+   "aliases": [
+    "Ceballos, Cedric",
+    "Ceballos"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ajay Mitchell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mehmet Okur",
+   "aliases": [
+    "Memo Okur",
+    "Okur"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sidney Moncrief",
+   "aliases": [
+    "Sydney Moncrief",
+    "Moncrief, Sidney",
+    "Moncrief"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rob Dillingham",
+   "aliases": [
+    "Dillingham, Rob",
+    "Robert Dillingham",
+    "Dillingham"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "André Roberson",
+   "aliases": [
+    "André Robeson",
+    "Roberson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Elfrid Payton",
+   "aliases": [
+    "Elfrid Payton, Jr."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Roy Hibbert",
+   "aliases": [
+    "Hibbert, Roy",
+    "Roy Denzil Hibbert",
+    "Hibbert"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Brandon Bass",
+   "aliases": [
+    "Bass"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "George Hill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Keith Van Horn",
+   "aliases": [
+    "Horn"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Leonard Miller",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kyle Singler",
+   "aliases": [
+    "Singler"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rick Mahorn",
+   "aliases": [
+    "Rick Myhorn",
+    "Ricky Mahorn",
+    "Derrick Allen Mahorn",
+    "Derrick (Rick) Allen Mahorn",
+    "Mahorn"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hal Greer",
+   "aliases": [
+    "Greer, Hal",
+    "Harold Greer",
+    "Harold Everett Greer",
+    "Greer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Greg Monroe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Calvin Murphy",
+   "aliases": [
+    "Murphy, Calvin",
+    "Murphy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Marquis Teague",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alvin Robertson",
+   "aliases": [
+    "Alvin Cyrrale Robertson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pat Connaughton",
+   "aliases": [
+    "Pat Connaghton",
+    "Pat Conaughton",
+    "Connaughton, Pat",
+    "Connaughton"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jim Jackson",
+   "aliases": [
+    "Jimmy Jackson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Quincy Acy",
+   "aliases": [
+    "Acy, Quincy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nemanja Nedović",
+   "aliases": [
+    "Nedović"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Channing Frye",
+   "aliases": [
+    "Channing Fry",
+    "Channing Thomas Frye",
+    "Frye"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jaime Jaquez Jr.",
+   "aliases": [
+    "Jaime Jaquez",
+    "Jamie Jaquez",
+    "Jaimie Jaquez",
+    "Jaime Jacquez",
+    "Jamie Jaquez Jr.",
+    "Jaquez, Jaime Jr.",
+    "Jaimie Jaquez Jr.",
+    "Jaquez"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Reggie Theus",
+   "aliases": [
+    "Theus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Emmanuel Mudiay",
+   "aliases": [
+    "Mudiay",
+    "Emanuel Mudiay",
+    "Emmanuel Moutier"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Al Harrington",
+   "aliases": [
+    "Albert Harrington",
+    "Albert (Al) Harrington",
+    "Harrington"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Predrag Danilović",
+   "aliases": [
+    "Sasa Danilovic",
+    "Sasha Danilovic",
+    "Danilović"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Charlie Ward",
+   "aliases": [
+    "Charly Ward",
+    "Ward"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aron Baynes",
+   "aliases": [
+    "Aron Baines",
+    "Aaron Baynes",
+    "Aaron Baines",
+    "Baynes"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Simone Fontecchio",
+   "aliases": [
+    "Fontecchio"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jeremy Lamb",
+   "aliases": [
+    "Jeremy Emmanuel Lamb",
+    "Lamb"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Isaiah Joe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dorian Finney-Smith",
+   "aliases": [
+    "Finney-Smith",
+    "Dorian Finney",
+    "Dorien Finney-Smith",
+    "Dorian Lawrence Finney-Smith"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gail Goodrich",
+   "aliases": [
+    "Gale Goodrich",
+    "Gayle Goodrich",
+    "Goodrich, Gail",
+    "Goodrich"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rudy Fernández",
+   "aliases": [
+    "Rodolfo Fernández Farrés",
+    "Fernández"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ersan İlyasova",
+   "aliases": [
+    "İlyasova"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Torrey Craig",
+   "aliases": [
+    "Tory Craig",
+    "Torry Craig",
+    "Torey Craig",
+    "Torrie Craig",
+    "Craig"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nick Anderson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Norris Cole",
+   "aliases": [
+    "Cole"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Marcelinho Huertas",
+   "aliases": [
+    "Marcelo Huertas",
+    "Huertas, Marcelo",
+    "Marcelo Tieppo Huertas",
+    "Marcelo \"Marcelinho\" Tieppo Huertas",
+    "Huertas"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Thomas Robinson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dan Issel",
+   "aliases": [
+    "Issel, Dan",
+    "Dan Issell",
+    "Daniel Issel",
+    "Daniel Paul Issel",
+    "Issel"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jonathan Isaac",
+   "aliases": [
+    "Jon Isaac",
+    "Isaac, Jon",
+    "Jonathan Issac",
+    "Isaac, Jonathan",
+    "Johnathan Isaac",
+    "Isaac"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dereck Lively II",
+   "aliases": [
+    "Derek Lively",
+    "Dereck Lively",
+    "Derrick Lively",
+    "Derek Lively II",
+    "Dereck Lively Jr.",
+    "Derrick Lively II",
+    "Lively"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Theo Ratliff",
+   "aliases": [
+    "Theophilus Curtis Ratliff",
+    "Ratliff"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nate McMillan",
+   "aliases": [
+    "Nate MacMillan",
+    "Nathaniel McMillan",
+    "McMillan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jimmy Walker",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Raja Bell",
+   "aliases": [
+    "Bell Raja",
+    "Bell"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Maurice Stokes",
+   "aliases": [
+    "Stokes, Maurice",
+    "Stokes"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Raul Neto",
+   "aliases": [
+    "Raulzinho",
+    "Raulzinho Neto",
+    "Raul Togni Neto",
+    "Raul \"Raulzinho\" Neto",
+    "Raul \"Raulzinho\" Togni Neto",
+    "Neto"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Quinn Cook",
+   "aliases": [
+    "Quin Cook",
+    "Cook, Quinn",
+    "Quinn Alexander Cook",
+    "Cook"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Caleb Martin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wesley Matthews",
+   "aliases": [
+    "Wesley Mathews",
+    "Wesly Matthews",
+    "Wes Matthews Jr.",
+    "Wesley Matthews, Jr.",
+    "Matthews"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Isaac Bonga",
+   "aliases": [
+    "Bonga"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Clifford Robinson",
+   "aliases": [
+    "Cliff Robinson",
+    "Clifford R. Robinson",
+    "Clifford Ralph Robinson",
+    "Clifford \"Cliff\" Ralph Robinson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lionel Hollins",
+   "aliases": [
+    "Hollins, Lionel",
+    "Hollins"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Facundo Campazzo",
+   "aliases": [
+    "Campazzo",
+    "Facu Campazzo",
+    "Facundo Campazo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Justin Holiday",
+   "aliases": [
+    "Justin Holliday"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jason Caffey",
+   "aliases": [
+    "Jason Andre Caffey",
+    "Caffey"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jared Dudley",
+   "aliases": [
+    "Dudley"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Corey Kispert",
+   "aliases": [
+    "Kispert",
+    "Cory Kispert",
+    "Corey Kisspert"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Darvin Ham",
+   "aliases": [
+    "Darwin Ham",
+    "Ham, Darvin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Baylor Scheierman",
+   "aliases": [
+    "Scheierman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dragan Bender",
+   "aliases": [
+    "Bender"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "T. J. Warren",
+   "aliases": [
+    "Warren"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dorell Wright",
+   "aliases": [
+    "Dorrell Wright"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Thabo Sefolosha",
+   "aliases": [
+    "Sefolosha",
+    "Tabo Sefolosha",
+    "Thabo Sefalosha"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Josh Jackson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Connie Hawkins",
+   "aliases": [
+    "Hawkins, Connie",
+    "Cornelius Hawkins",
+    "Hawkins"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Darren Collison",
+   "aliases": [
+    "Collison, Darren"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Javaris Crittenton",
+   "aliases": [
+    "Javaris",
+    "Jarvis Crittenton",
+    "Javaris C. Crittenton",
+    "Javaris Cortez Crittenton",
+    "Crittenton"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kevin Martin",
+   "aliases": [
+    "K-Mart (basketball)"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jan Veselý",
+   "aliases": [
+    "Jan Veseli",
+    "Veselý"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Samaki Walker",
+   "aliases": [
+    "Samaki Ijuma Walker"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Brad Miller",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ronny Turiaf",
+   "aliases": [
+    "Rony Turiaf",
+    "Ronnie Turiaf",
+    "Turiaf"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Terance Mann",
+   "aliases": [
+    "Terance Man",
+    "Terrance Mann",
+    "Mann"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Thomas Bryant",
+   "aliases": [
+    "Bryant, Thomas",
+    "Thomas Jermaine Bryant"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ryan Anderson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Miles Plumlee",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Robert Williams III",
+   "aliases": [
+    "Robert Williams",
+    "Williams, Robert, III"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Damion Lee",
+   "aliases": [
+    "Damon Lee",
+    "Damien Lee"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mike James",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ryan Nembhard",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Juan Carlos Navarro",
+   "aliases": [
+    "JC Navarro",
+    "Juan Carlos Navarro Feijoo",
+    "Navarro"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Derrick Favors",
+   "aliases": [
+    "Derek Favors",
+    "Favors"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joshua Primo",
+   "aliases": [
+    "Josh Primo",
+    "Primo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nigel Hayes-Davis",
+   "aliases": [
+    "Nigel Hayes",
+    "Hayes-Davis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jason Kapono",
+   "aliases": [
+    "Kapono, Jason",
+    "Jason Alan Kapono",
+    "Kapono"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Malachi Flynn",
+   "aliases": [
+    "Malachy Flynn"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Reed Sheppard",
+   "aliases": [
+    "Reed Shepard",
+    "Reid Sheppard",
+    "Isaiah Reed Sheppard",
+    "Sheppard"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jerian Grant",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moses Moody",
+   "aliases": [
+    "Moody"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aaron Holiday",
+   "aliases": [
+    "Aron Holiday",
+    "Arron Holiday",
+    "Holiday, Aaron",
+    "Aaron Holliday",
+    "Aaron Shawn Holiday"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sebastian Telfair",
+   "aliases": [
+    "Telfair"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Trey Burke",
+   "aliases": [
+    "Trey Burk",
+    "Tray Burke",
+    "Burke, Trey",
+    "Burke"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pero Antić",
+   "aliases": [
+    "Pero Antik",
+    "Antić"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mookie Blaylock",
+   "aliases": [
+    "Mookie Baylock",
+    "Daron Oshay Blaylock",
+    "Daron Oshay \"Mookie\" Blaylock",
+    "Blaylock"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Donatas Motiejūnas",
+   "aliases": [
+    "Motiejūnas"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lorenzo Brown",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Carsen Edwards",
+   "aliases": [
+    "Carsen Edward",
+    "Carson Edwards"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "John Konchar",
+   "aliases": [
+    "Konchar, John",
+    "Konchar"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kurt Rambis",
+   "aliases": [
+    "Rambis",
+    "Curt Rambis",
+    "Kurt Rambus",
+    "Kirt Rambis",
+    "Kirk Rambis",
+    "Kurt Rhombus",
+    "Rambis, Kurt",
+    "Kyriakos Rambidis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Steve Blake",
+   "aliases": [
+    "Blake, Steve",
+    "Steven Hanson Blake",
+    "Blake"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Scott Skiles",
+   "aliases": [
+    "Skiles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nemanja Bjelica",
+   "aliases": [
+    "Bjelica"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Darius Acuff Jr.",
+   "aliases": [
+    "Acuff jr",
+    "Darius Acuff",
+    "Acuff"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Paul Westphal",
+   "aliases": [
+    "Westphal, Paul",
+    "Paul Douglas Westphal",
+    "Westphal"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Willie Cauley-Stein",
+   "aliases": [
+    "Cauley-Stein",
+    "Willie Cauley",
+    "Willie Caluey-Stein"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kyshawn George",
+   "aliases": [
+    "Kyshawn",
+    "Keyshawn George"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rodrigue Beaubois",
+   "aliases": [
+    "Roddy Beaubois",
+    "Beaubois"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sim Bhullar",
+   "aliases": [
+    "Bhullar"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "D. J. Augustin",
+   "aliases": [
+    "Dj augustine",
+    "Augustin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Javonte Green",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Collin Gillespie",
+   "aliases": [
+    "Gillespie"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nikola Topić",
+   "aliases": [
+    "Topić"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Quentin Richardson",
+   "aliases": [
+    "Qrich",
+    "Quentin L. Richardson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joe Alexander",
+   "aliases": [
+    "Alexander, Joe",
+    "Alexander"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tony Snell",
+   "aliases": [
+    "Tony Rena Snell",
+    "Tony Rena Snell, Jr.",
+    "Snell"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nico Mannion",
+   "aliases": [
+    "Nico Manion",
+    "Niko Mannion",
+    "Niccolo Mannion",
+    "Mannion"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Josh Okogie",
+   "aliases": [
+    "Okogie"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jared Sullinger",
+   "aliases": [
+    "Sullinger"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eddie House",
+   "aliases": [
+    "House"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Timothé Luwawu-Cabarrot",
+   "aliases": [
+    "Luwawu",
+    "Cabarrot",
+    "Timothe Luwawu",
+    "Luwawu-Cabarrot",
+    "Timothé Cabarrot",
+    "Timothé Luwawu-Cabarot",
+    "Timothy Luwawu-Cabarrot",
+    "Luwawu-Cabarrot, Timothé"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sam Merrill",
+   "aliases": [
+    "Merrill"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fat Lever",
+   "aliases": [
+    "Lever, Fat",
+    "Lafayette Lever",
+    "Lever"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bill Cartwright",
+   "aliases": [
+    "Cartwright, Bill",
+    "Cartwright"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bob Love",
+   "aliases": [
+    "Love, Bob",
+    "Butterbean Love",
+    "Robert Earl Love"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Omri Casspi",
+   "aliases": [
+    "Omri Kaspi",
+    "Omri Casppi",
+    "Omri Moshe Casspi",
+    "Casspi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Monty Williams",
+   "aliases": [
+    "Monte Wiliiams",
+    "Williams, Monty",
+    "Tavares Montgomery Williams"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cason Wallace",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Micheal Ray Richardson",
+   "aliases": [
+    "Micheal Richardson",
+    "Sugar Ray Richardson",
+    "Michael Ray Richardson",
+    "Michael Ray \"Sugar\" Richardson",
+    "Micheal Ray \"Sugar\" Richardson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Furkan Korkmaz",
+   "aliases": [
+    "Korkmaz"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alexey Shved",
+   "aliases": [
+    "Alexei Shved",
+    "Aleksey Shved",
+    "Aleksei Shved",
+    "Alexey Viktorovich Shved",
+    "Aleksei Viktorovich Shved",
+    "Shved"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nando de Colo",
+   "aliases": [
+    "De Colo",
+    "Colo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kel'el Ware",
+   "aliases": [
+    "Kelel",
+    "Ware"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "R. J. Hampton",
+   "aliases": [
+    "Hampton"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aaron Nesmith",
+   "aliases": [
+    "Nesmith"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Trajan Langdon",
+   "aliases": [
+    "Alaskan Assassin",
+    "Langdon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dwayne Bacon",
+   "aliases": [
+    "Bacon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vladimir Radmanović",
+   "aliases": [
+    "Radmanović"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jamaal Magloire",
+   "aliases": [
+    "Jamal Maglore",
+    "Jamal Magloire",
+    "Jamaal Maglore",
+    "Jamal Magliore",
+    "Magloire"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Grant Williams",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Paul Reed",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tyrone Hill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tristan da Silva",
+   "aliases": [
+    "Silva"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Derek Harper",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cody Williams",
+   "aliases": [
+    "Williams, Cody"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rodney Rogers",
+   "aliases": [
+    "Rogers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cam Whitmore",
+   "aliases": [
+    "Cameron Whitmore",
+    "Whitmore"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rony Seikaly",
+   "aliases": [
+    "Seikaly",
+    "Rony Sakalis",
+    "Roni Sakalis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Devonte' Graham",
+   "aliases": [
+    "Devonte'",
+    "Graham"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Courtney Lee",
+   "aliases": [
+    "Courtney Le"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rodney Hood",
+   "aliases": [
+    "Hood"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ryan Rollins",
+   "aliases": [
+    "Rollins"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Greivis Vásquez",
+   "aliases": [
+    "Vásquez"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stanley Johnson",
+   "aliases": [
+    "Karen Taylor",
+    "Stanley Johnson Jr.",
+    "Stanley Herbert Johnson Jr."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Quinten Post",
+   "aliases": [
+    "Post"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joffrey Lauvergne",
+   "aliases": [
+    "Lauvergne"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Terrence Shannon Jr.",
+   "aliases": [
+    "Terence Shannon",
+    "Terrence Shannon",
+    "Terence Shannon Jr.",
+    "Shannon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Luc Mbah a Moute",
+   "aliases": [
+    "Lrmam",
+    "Mbah a Moute",
+    "Mbah a Moute, Luc",
+    "Luke Mbah a Moute",
+    "Luc richard mbah a moute",
+    "Moute"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Charles Bassey",
+   "aliases": [
+    "Charles Basey",
+    "Bassey"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Larry Nance",
+   "aliases": [
+    "Nance, Larry",
+    "Larry Nance, Sr."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Walter Herrmann",
+   "aliases": [
+    "Walter Herrman",
+    "Herrmann, Walter",
+    "Herrmann"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jonny Flynn",
+   "aliases": [
+    "Johnny Flynn"
+   ],
+   "rank": 7
+  }
+ ]
+}

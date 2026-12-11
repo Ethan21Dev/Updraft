@@ -1,0 +1,7808 @@
+{
+ "id": "dinosaurs",
+ "prompt": "Name a dinosaur",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-11",
+ "answers": [
+  {
+   "name": "Tyrannosaurus",
+   "aliases": [
+    "T. rex",
+    "Tyrannosaurus rex",
+    "T rax",
+    "LACM 23844",
+    "Dynamosaurus",
+    "Dinotyrannus",
+    "Tyranosaurus",
+    "TMP97.12.229",
+    "Manospondylus",
+    "Tyrannosauris",
+    "Tyrannosuarus",
+    "Tyrranosaurus",
+    "T. mcraeensis",
+    "Tyrannosaurus x",
+    "Tyrannosauruses"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Spinosaurus",
+   "aliases": [
+    "Spino",
+    "Spynosaurus",
+    "Spinosaurus marocannus",
+    "Spinosaurus aegypticus",
+    "Spinosaurus maroccanus",
+    "Spinosaurus aegyptiacus",
+    "Spinosaurus vs. Tyrannosaurus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Stegosaurus",
+   "aliases": [
+    "Sophie",
+    "Diracodon",
+    "Stegosarus",
+    "S. stenops",
+    "Stegasaurus",
+    "Stagasaurus",
+    "Stegosauruses",
+    "Stegosaurus duplex",
+    "Diracodon laticeps",
+    "Sophie stegosaurus",
+    "Stegosaurus stenops",
+    "Stegosaurus armatus",
+    "Stegosaurus sulcatus",
+    "Stegosaurus laticeps",
+    "Stegosaurus ungulatus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Velociraptor",
+   "aliases": [
+    "Raptor",
+    "Ovoraptor",
+    "Velicraptor",
+    "Velocoraptor",
+    "Velocirapter",
+    "V. osmolskae",
+    "Velociraptors",
+    "Veliciraptors",
+    "V. mongoliensis",
+    "Velociraptor galtuul",
+    "Ovoraptor djadochtari",
+    "Velociraptor osmolskae",
+    "Velociraptor vadarostrum",
+    "Velociraptor djadokhtari",
+    "Velociraptor mongoliensis"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Triceratops",
+   "aliases": [
+    "Triceratop",
+    "Ugrosaurus",
+    "T. prorsus",
+    "Tricerotops",
+    "Triceretops",
+    "Sterrholophus",
+    "Triceratopses",
+    "Bison alticornis",
+    "Ugrosaurus olsoni",
+    "Ceratops horridus",
+    "Diceratus hatcheri",
+    "Triceratops galeus",
+    "Triceratops elatus",
+    "Triceratops ingens",
+    "Triceratops prorsus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Archaeopteryx",
+   "aliases": [
+    "Urvogel",
+    "Griphornis",
+    "Jurapteryx",
+    "Archioptryx",
+    "Archaeornis",
+    "Archeopteryx",
+    "Archæopteryx",
+    "Archaeoptryx",
+    "Griphosaurus",
+    "Archaeoptrix",
+    "Archeopterix",
+    "Archyopterix",
+    "Archaeopterix",
+    "Jurassic bird",
+    "Archaeopteryxes"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Allosaurus",
+   "aliases": [
+    "Allosaur",
+    "AMNH 324",
+    "Alosaurus",
+    "AMNH 6128",
+    "USNM 4734",
+    "USNM 8367",
+    "Empaterias",
+    "Epantherias",
+    "Alice Saurus",
+    "A. europaeus",
+    "Allosauruses",
+    "Madsenius trux",
+    "Polar allosaur",
+    "Allosaurus anax",
+    "Allosaurus ferox"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Brachiosaurus",
+   "aliases": [
+    "Toni",
+    "Braciasaurus",
+    "Brachosaurus",
+    "Brachyosaurus",
+    "Brachiosauruses",
+    "Brachiosaurus sp.",
+    "Astrodon altithorax",
+    "Brachiosaurus nougaredi",
+    "Brachiosaurus altithorax",
+    "Brachiosaurus (Brachiosaurus) altithorax"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ankylosaurus",
+   "aliases": [
+    "NMC 8880",
+    "AMNH 5895",
+    "AMNH 5866",
+    "AMNH 5214",
+    "Anklosaurus",
+    "Anklyosaurus",
+    "Ankylosaurus magniventris"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Giganotosaurus",
+   "aliases": [
+    "Giganatosaurus",
+    "Giganotosaurus carolinii",
+    "Carcharodontosaurus carolinii"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Diplodocus",
+   "aliases": [
+    "Seismosaur",
+    "Diplodicus",
+    "Seismosaurs",
+    "Seismosaurus",
+    "Seismozauras",
+    "Diplodocuses",
+    "Diplodocus longus",
+    "Seismosaurus halli",
+    "Diplodocus hallorum",
+    "Diplodocus carnegii",
+    "Diplodocus carnegiei",
+    "Diplodocus lacustris",
+    "Seismosaurus hallorum"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Carnotaurus",
+   "aliases": [
+    "Carnotaur",
+    "Carnotaurus satrei",
+    "Carnotaurus sastrei"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Argentinosaurus",
+   "aliases": [
+    "Argentinosaur",
+    "Argentinasaurus",
+    "Argentinosaurus huinculensis"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Parasaurolophus",
+   "aliases": [
+    "Parasaur",
+    "Parasaurolophine",
+    "Parasaurolophines",
+    "Parasaurolophuses",
+    "Parasaurolophus walkeri",
+    "Parasaurolophus tubicen",
+    "Parasaurolophus cyrtocristatus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Coelophysis",
+   "aliases": [
+    "C./M./\"S.\"",
+    "Longosaurus",
+    "Ceolophysis",
+    "Coelurus bauri",
+    "Rioarribasaurus",
+    "Coelophysis bauri",
+    "Tanystrophaeus bauri",
+    "Coelurus longicollis",
+    "Longosaurus longicollis",
+    "New Mexico state fossil",
+    "Rioarribasaurus colberti",
+    "Tanystrophaeus willistoni"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dilophosaurus",
+   "aliases": [
+    "Dilophosaur",
+    "Dilophosauridae",
+    "Megalosaurus wetherilli",
+    "Dilophosaurus wetherilli"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Iguanodon",
+   "aliases": [
+    "Iyanadon",
+    "Paulodon",
+    "Iguanadon",
+    "Hikanodon",
+    "Iguanoides",
+    "Iguanodons",
+    "Therosaurus",
+    "Iguanosaurus",
+    "Proiguanodon",
+    "Iguanasaurus",
+    "Iguanodon hilli",
+    "Iguanodon seelyi",
+    "Iguanodon anglicus",
+    "Iguanodon mantelli",
+    "Iguanodon ottigeri"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Apatosaurus",
+   "aliases": [
+    "Appatasaurus",
+    "Appatosaurus",
+    "Apatosauruses",
+    "Apatosaurus ajax",
+    "Apatosaurus louisae",
+    "Apatosaurus minimus",
+    "Apatosaurus laticollis"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Deinonychus",
+   "aliases": [
+    "YPM 5205",
+    "Deinychus",
+    "Dinonychus",
+    "Daptosaurus",
+    "Deinonychuses",
+    "Daptosaurus agilis",
+    "Deinonychus antirhopus",
+    "Deinonychus antirrhopus",
+    "Velociraptor antirrhopus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Pachycephalosaurus",
+   "aliases": [
+    "Tylosteus",
+    "USNM 7806",
+    "USNM 8795",
+    "USNM 12031",
+    "P. wyomingensis",
+    "Pacycephalosaurus",
+    "Tylosteus ornatus",
+    "Troodon wyomingensis",
+    "Pachycephalosaurus grangeri",
+    "Pachycephalosaurus reinheimeri",
+    "Pachycephalosaurus wyomingensis"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ceratosaurus",
+   "aliases": [
+    "USMN 4735",
+    "USNM 4735",
+    "Labrosaurus meriani",
+    "Labrosaurus sulcatus",
+    "Labrosaurus stechowi",
+    "Megalosaurus meriani",
+    "Ceratosaurus stechowi",
+    "Ceratosaurus nasicornis",
+    "Ceratosaurus roechlingi",
+    "Megalosaurus nasicornis",
+    "Ceratosaurus magnicornis",
+    "Ceratosaurus dentisulcatus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Carcharodontosaurus",
+   "aliases": [
+    "SGM-Din 1",
+    "Carcharosaurus",
+    "Charcharodontosarus",
+    "Megalosaurus saharicus",
+    "Megalosaurus africanus",
+    "Carcharodontosaurus saharicus",
+    "Carcharodontosaurus iguidensis",
+    "Carcharodontosaurus (Megalosaurus) saharicus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Compsognathus",
+   "aliases": [
+    "Symphopoda",
+    "Compsognathas",
+    "Composognathus",
+    "Compsognathinae",
+    "Compsognathus longipes",
+    "Compsognathus triassicus",
+    "Compsognathus corallestris"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Brontosaurus",
+   "aliases": [
+    "Elosaurus",
+    "Brontosaur",
+    "Brontosaurs",
+    "B. excelsus",
+    "Eobrontosaurus",
+    "Thunder lizard",
+    "Brontosauruses",
+    "Elosaurus parvus",
+    "Apatosaurus amplus",
+    "Apatosaurus parvus",
+    "Brontosaurus amplus",
+    "Brontosaurus parvus",
+    "Apatosaurus excelsus",
+    "Brontosaurus excelsus",
+    "Apatosaurus yahnahpin"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Megalosaurus",
+   "aliases": [
+    "Scrotum",
+    "Scrotum humanum",
+    "Megalosaurus conybeari",
+    "Megalosaurus cloacinus",
+    "Megalosaurus bucklandi",
+    "Megalosaurus bucklandii",
+    "Megalosaurus hungaricus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Baryonyx",
+   "aliases": [
+    "Baryonx",
+    "Baryonix",
+    "Barionix",
+    "Barionyx",
+    "Barryonyx",
+    "William Walker",
+    "Baryonyx walkeri"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Tarbosaurus",
+   "aliases": [
+    "T bataar",
+    "Jenghizkhan",
+    "Tarbosaurini",
+    "Maleevosaurus",
+    "Blanding-II-2",
+    "Shanshanosaurus",
+    "Tarbosaurus khaan",
+    "Tarbosaurus bataar",
+    "Jenghizkhanosaurus",
+    "Deinodon lancinator",
+    "Deinodon novojilovi",
+    "Tyrannosaurus bataar",
+    "Tarbosaurus efremovi",
+    "Deinodon periculosus",
+    "Gorgosaurus lancinator"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Acrocanthosaurus",
+   "aliases": [
+    "Acracanthus",
+    "Acrocanthosaurus atokensis"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Therizinosaurus",
+   "aliases": [
+    "Therizino",
+    "Theresienosaurus",
+    "Therizinosauruses",
+    "Therizinosaurus cheloniformis"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Edmontosaurus",
+   "aliases": [
+    "Ugrunaaluk",
+    "Thespesius edmontensis",
+    "Ugrunaaluk kuukpikensis",
+    "Thespesius edmontonensis",
+    "Anatosaurus edmontonensis",
+    "Edmontosaurus kuukpikensis"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Microraptor",
+   "aliases": [
+    "M. gui",
+    "Microrapter",
+    "Cryptovolans",
+    "M. zhaoianus",
+    "Microraptor gui",
+    "Cryptovolans pauli",
+    "Microraptor hanqingi",
+    "Microraptor zhaoianus",
+    "Sinornithosaurus zhaoi"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Albertosaurus",
+   "aliases": [
+    "AMNH 5432",
+    "Albertasaurus",
+    "Deinodon arctunguis",
+    "Deinodon sarcophagus",
+    "Albertosaurus arctunguis",
+    "Albertosaurus sarcophagus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Utahraptor",
+   "aliases": [
+    "Utahrapter",
+    "Utharaptor",
+    "Ultraraptor",
+    "Utahraptor kirklandi",
+    "Utahraptor spielbergi",
+    "Utahraptor ostrommaysi",
+    "Utahraptor ostromaysorum",
+    "Utahraptor Ostrommaysorum"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Troodon",
+   "aliases": [
+    "Trudy",
+    "Trooedon",
+    "Troodons",
+    "Alaskan Troodon",
+    "Troodon formosus",
+    "Alaskan troodont",
+    "Alaskan troodontid",
+    "Dromaeosaurus cristatus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Styracosaurus",
+   "aliases": [
+    "Ferrucutus",
+    "Rubeosaurus",
+    "Styracosaur",
+    "Styraccosaurus",
+    "Rubeosaurus ovatus",
+    "Ferrucutus cerastes",
+    "Styracosaurus ovatus",
+    "Styracosaurus parksi",
+    "Styracosaurus borealis",
+    "Styracosaurus albertensis"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Herrerasaurus",
+   "aliases": [
+    "PVSJ 407",
+    "Ischisaurus",
+    "Herrarasaurus",
+    "Herrerrasaurus",
+    "Frenguellisaurus",
+    "Ischisaurus cattoi",
+    "Herrerasaurus ischigualstensis",
+    "Herrerasaurus ischigualastensis",
+    "Hererrasaurus ischigualastensis"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Oviraptor",
+   "aliases": [
+    "Oviraptors",
+    "Fenestrosaurus",
+    "Oviraptor philoceratops"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Protoceratops",
+   "aliases": [
+    "Protoceratops andrewsi",
+    "Protoceratops hellenikorhinus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Psittacosaurus",
+   "aliases": [
+    "Psittacosaur",
+    "Protiguanodon",
+    "Pittacosaurus",
+    "Psittacosaurs",
+    "Psittacosaurid",
+    "Psittocosaurus",
+    "The Last Guard",
+    "Hongshanosaurus",
+    "Luanpingosaurus",
+    "Psittacosaurids",
+    "Psittacosauridae",
+    "Protiguanodontinae",
+    "Psittacosaurus houi",
+    "Hongshanosaurus houi",
+    "Psittacosaurus major"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Gallimimus",
+   "aliases": [
+    "Galimimus",
+    "Gallimimus bullatus",
+    "Ornithomimus bullatus",
+    "Struthiomimus bullatus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Gorgosaurus",
+   "aliases": [
+    "NMC 2120",
+    "TMP94.12.602",
+    "TMP91.36.500",
+    "Gorgosauruses",
+    "Deinodon libratus",
+    "Deinodon sternbergi",
+    "Laelaps incrassatus",
+    "Gorgosaurus libratus",
+    "Albertosaurus libratus",
+    "Gorgosaurus sternbergi"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Torvosaurus",
+   "aliases": [
+    "E. rex",
+    "Edmarka",
+    "Edmarka rex",
+    "Brontoraptor",
+    "Torvosaurus tanneri",
+    "Torvosaurus gurneyi"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nigersaurus",
+   "aliases": [
+    "Mesozoic cow",
+    "Nigersaurus taqueti",
+    "Dinosaur with 500 teeth"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Yutyrannus",
+   "aliases": [
+    "Yutyrannus huali"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Daspletosaurus",
+   "aliases": [
+    "NMC 8506",
+    "Tyrannosaurus torosus",
+    "Daspletosaurus torosus",
+    "Daspletosaurus horneri",
+    "Daspletosaurus wilsoni",
+    "Daspletosaurus tororsus",
+    "Daspletosaurus diadematus",
+    "Two Medicine tyrannosaurid"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Maiasaura",
+   "aliases": [
+    "Maiasaur",
+    "Mayasaurus",
+    "Maiasaurus",
+    "Montana state fossil",
+    "Maiasaura peeblesorum"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Deinocheirus",
+   "aliases": [
+    "Deinocherius",
+    "ZPALNo.Mgd-I/6",
+    "Deinocheirus mirificus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Plateosaurus",
+   "aliases": [
+    "Sellosaurus",
+    "Dimodosaurus",
+    "Platiosaurous",
+    "Plateosaurus ingens",
+    "Sellosaurus gracilis",
+    "Plateosaurus gracilis",
+    "Plateosaurus longiceps",
+    "Plateosaurus quenstedti",
+    "Gresslyosaurus robustus",
+    "Plateosaurus engelhardti",
+    "Plateosaurus plieningeri",
+    "Plateosaurus trossingensis"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Eoraptor",
+   "aliases": [
+    "Eoraptor lunensis"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Camarasaurus",
+   "aliases": [
+    "Caulodon",
+    "DMNH 2908",
+    "Morosaurus",
+    "Uintasaurus",
+    "Camerasaurus",
+    "Morosaurus lentus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Suchomimus",
+   "aliases": [
+    "Baryonyx tenerensis",
+    "Suchomimus tenerensis"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Alamosaurus",
+   "aliases": [
+    "Alamosaurus sanjuanensis"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kentrosaurus",
+   "aliases": [
+    "Kentrurosaurus",
+    "Doryphorosaurus",
+    "Kentrosaurus aethiopicus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Irritator",
+   "aliases": [
+    "Angaturama",
+    "Angaturama limai",
+    "Irritator challengeri"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Cryolophosaurus",
+   "aliases": [
+    "Elvisaur",
+    "Elvisaurus",
+    "Cryolophosaur",
+    "Cryolophosaurus ellioti",
+    "Cryolophosaurus elliotti"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Saurolophus",
+   "aliases": [
+    "Saurolophus osborni",
+    "Saurolophus angustirostris",
+    "Saurolophus kryschtofovici"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sauroposeidon",
+   "aliases": [
+    "Paluxysaurus",
+    "Superposeidon",
+    "Paluxysaurus jonesi",
+    "Sauroposeidon proteles"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sinosauropteryx",
+   "aliases": [
+    "GMV 2123",
+    "Sinsauropteryx",
+    "Sinosauropteryx sp.",
+    "Compsognathus prima",
+    "Sinosauropteryx prima",
+    "Sinosauropteryx lingyuanensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mamenchisaurus",
+   "aliases": [
+    "Mamenchisaurus youngi",
+    "Mamenchisaurus anyuensis",
+    "Mamenchisaurus constructus",
+    "Mamenchisaurus jingyanensis",
+    "Mamenchisaurus sincanadorum",
+    "Mamenchisaurus hochuanensis",
+    "Mamenchisaurus sinocanadorum",
+    "Mamenchisaurus sanjiangensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pachyrhinosaurus",
+   "aliases": [
+    "Pachyrhinosaurus lakustai",
+    "Pachyrhinosaurus perotorum",
+    "Pachyrhinosaurus canadensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Titanosaurus",
+   "aliases": [
+    "Titanosaurinae",
+    "Titanosaurus indicus",
+    "Titanosaurus blanfordi",
+    "Titanosaurus madagscariensis",
+    "Titanosaurus madagascariensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Majungasaurus",
+   "aliases": [
+    "Majungatholus",
+    "Majungatholis",
+    "Majungatholus atopus",
+    "Majungasaurus atopus",
+    "Megalosaurus crenatissimus",
+    "Majungasaurus crenatissimus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Torosaurus",
+   "aliases": [
+    "Torosaur",
+    "Taurosaur",
+    "Toromorph",
+    "Taurosaurus",
+    "Toroceratops",
+    "Torosaurus latus",
+    "Torosaurus gladius",
+    "Torosaurus utahensis",
+    "Arrhinoceratops utahensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Megaraptor",
+   "aliases": [
+    "Megaraptor namunhuaiquii"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Supersaurus",
+   "aliases": [
+    "Ultrasaur",
+    "Ultrasauros",
+    "Suprasaurus",
+    "Dystylosaurus",
+    "Jensenosaurus",
+    "Supersaurus vivianae",
+    "Dystylosaurus edwini",
+    "Ultrasauros macintoshi",
+    "Ultrasaurus macintoshi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Corythosaurus",
+   "aliases": [
+    "Pseudonaris",
+    "Pseudonares",
+    "Carinthasaurus",
+    "Corythosaurus casuarius",
+    "Corythosaurus excavatus",
+    "Corythosaurus bicristatus",
+    "Corythosaurus intermedius",
+    "Tetragonosaurus erectofrons",
+    "Procheneosaurus erectofrons",
+    "Corythosaurus brevicristatus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mapusaurus",
+   "aliases": [
+    "Mapusaurus raeae",
+    "Mapusaurus roseae",
+    "Giganotosaurus roseae"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Nanotyrannus",
+   "aliases": [
+    "N. lancensis",
+    "Nanotyrannos",
+    "Nannotyrannus",
+    "Larsonvenator",
+    "Nanotyrannidae",
+    "Gilmoretyrannus",
+    "Larsonvenatorini",
+    "Clevelanotyrannus",
+    "Nanotyrannosaurus",
+    "Deinodon lancensis",
+    "Aublysodon lancensis",
+    "Gorgosaurus lancensis",
+    "Nanotyrannus lethaeus",
+    "Larsonvenator elegans",
+    "Nanotyrannus lancensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dromaeosaurus",
+   "aliases": [
+    "Dromeosaurus",
+    "Deinodon falculus",
+    "Laelaps laevifrons",
+    "Laelaps explanatus",
+    "Deinodon explanatus",
+    "Deinodon laevifrons",
+    "Aublysodon explanatus",
+    "Dromaeosaurus falculus",
+    "Dryptosaurus laevifrons",
+    "Dryptosaurus explanatus",
+    "Paronychodon explanatus",
+    "Dromaeosaurus laevifrons",
+    "Dromaeosaurus explanatus",
+    "Dromaeosaurus albertensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ornithomimus",
+   "aliases": [
+    "Dromiceomimus",
+    "Ornithomiminae",
+    "Ornithomimus velox",
+    "Ornithomimus tenuis",
+    "Ornithomimus samueli",
+    "Dromiceiomimus samueli",
+    "Ornithomimus edmontonicus",
+    "Ornithomimus edmontonensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Achillobator",
+   "aliases": [
+    "Achillobator giganteus",
+    "Achillobator giganticus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Giraffatitan",
+   "aliases": [
+    "G. brancai",
+    "B. brancai",
+    "Ligomasaurus",
+    "Salimosaurus",
+    "Giraffititan",
+    "Wangonisaurus",
+    "Mtapaiasaurus",
+    "Abdallahsaurus",
+    "Blancocerosaurus",
+    "Giraffatitan brancai",
+    "Brachiosaurus fraasi",
+    "Brachiosaurus brancai",
+    "Brachiosaurus (Giraffatitan) brancai"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Euoplocephalus",
+   "aliases": [
+    "Euoplocephalus tutus",
+    "Stereocephalus tutus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hypsilophodon",
+   "aliases": [
+    "Hypsolophodon",
+    "Hypselophodon",
+    "Iguanodon foxii",
+    "Hypsilophodon foxi",
+    "Hypsilophodon foxii",
+    "Hypsilophodon wielandi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Lambeosaurus",
+   "aliases": [
+    "Procheneosaurus",
+    "Tetragonosaurus",
+    "Lambeosaurus lambei",
+    "Corythosaurus frontalis",
+    "Tetragonosaurus praeceps",
+    "Procheneosaurus praeceps",
+    "Lambeosaurus clavinitialis",
+    "Lambeosaurus magnicristatus",
+    "Tetragonosaurus cranibrevis",
+    "Lambeosaurus magnicristatum",
+    "Procheneosaurus cranibrevis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Gigantoraptor",
+   "aliases": [
+    "Gigantoraptor erlianensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Struthiomimus",
+   "aliases": [
+    "Ornithomimus altus",
+    "Struthiomimus altus",
+    "Ornithomimus sedens",
+    "Strutiomimus ingens",
+    "Struthiomimus sedens",
+    "Struthiomimus ingens",
+    "Struthiomimus currelli"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hadrosaurus",
+   "aliases": [
+    "Hadrosaurus minor",
+    "Hadrosaurus agilis",
+    "Ceratops paucidens",
+    "Hadrosaurus foulkii",
+    "Hadrosaurus foulkei",
+    "Hadrosaurus cavatus",
+    "Trachodon breviceps",
+    "Hadrosaurus breviceps",
+    "Hadrosaurus paucidens",
+    "Kritosaurus breviceps",
+    "Lambeosaurus paucidens"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Shantungosaurus",
+   "aliases": [
+    "Z. maximus",
+    "Huaxiaosaurus",
+    "Zhuchengosaurus",
+    "Zhuchengosaurus maximus",
+    "Huaxiaosaurus aigahtens",
+    "Shantungosaurus giganteus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dreadnoughtus",
+   "aliases": [
+    "Dreadnoutus",
+    "Dreadnaughtus",
+    "Dreadnaughtosaurus",
+    "Dreadnoughtus schrani"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tanystropheus",
+   "aliases": [
+    "Tribelesodon",
+    "Procerosaurus",
+    "Tanystrophaeus",
+    "Macroscelosaurus",
+    "Tanystropheus hydroides",
+    "Tribelesodon longobardicus",
+    "Tanystropheus longobardicus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ouranosaurus",
+   "aliases": [
+    "Ouranosaurus nigeriensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Abelisaurus",
+   "aliases": [
+    "Abelisaurus comahuensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Barosaurus",
+   "aliases": [
+    "Gordo",
+    "Barosaur",
+    "Barosauruses",
+    "Barosaurus lentus",
+    "Barosaurus affinis",
+    "Barosaurus africana"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rajasaurus",
+   "aliases": [
+    "Rajasaurus Narmadensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Scelidosaurus",
+   "aliases": [
+    "Scelidosauridae",
+    "Scelidosaurus harrisoni",
+    "Scelidosaurus harrisonii"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Postosuchus",
+   "aliases": [
+    "Postesukus",
+    "Postsuchus alisonae",
+    "Postosuchus alisonae",
+    "Postosuchus kirkpatricki"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Centrosaurus",
+   "aliases": [
+    "Eucentrosaurus",
+    "Monoclonius flexus",
+    "Monoclonius cutleri",
+    "Centrosaurus flexus",
+    "Centrosaurus apertus",
+    "Brachyceratops dawsoni",
+    "Monoclonius nasicornis",
+    "Centrosaurus nasicornus",
+    "Centrosaurus longirostris"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Saurophaganax",
+   "aliases": [
+    "Saurophanax",
+    "Allosaurus maximus",
+    "Saurophagus maximus",
+    "Saurophaganax maximus",
+    "Oklahoma's state fossil"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Edmontonia",
+   "aliases": [
+    "Chassternbergia",
+    "Edmontonia longiceps",
+    "Edmontonia rugosidens",
+    "Panoplosaurus longiceps",
+    "Panoplosaurus rugosidens",
+    "Chassternbergia rugosidens"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Alioramus",
+   "aliases": [
+    "Alioramus altai",
+    "Alioramus remotus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Concavenator",
+   "aliases": [
+    "Concavenator corcovatus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dryptosaurus",
+   "aliases": [
+    "Laelaps",
+    "Laelaps cristatus",
+    "Lælaps aquilunguis",
+    "Laelaps aquilunguis",
+    "Laelaps trihedrodon",
+    "Dryptosaurus aquilungus",
+    "Dryptosaurus aquilunguis",
+    "Megalosaurus aquilunguis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Massospondylus",
+   "aliases": [
+    "Leptospondylus",
+    "Pachyspondylus",
+    "Massospondylus browni",
+    "Massospondylus kaalae",
+    "Massospondylus harriesi",
+    "Massospondylus schwarzi",
+    "Massospondylus carinatus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tyrannotitan",
+   "aliases": [
+    "Tyrannotitan chubutensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bruhathkayosaurus",
+   "aliases": [
+    "Bruhathkayosaurus matleyi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Chasmosaurus",
+   "aliases": [
+    "Eoceratops",
+    "Chasmosaur",
+    "Chasmasaurus",
+    "Mojoceratops",
+    "Monoclonius belli",
+    "Chasmosaurus belli",
+    "Ceratops canadensis",
+    "Protorosaurus belli",
+    "Chasmosaurus kaiseni",
+    "Chasmosaurus priscus",
+    "Eoceratops canadensis",
+    "Mojoceratops perefina",
+    "Mojoceratops perifania",
+    "Monoclonius canadensis",
+    "Chasmosaurus brevirostris"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pyroraptor",
+   "aliases": [
+    "Pyroraptor olympius"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Heterodontosaurus",
+   "aliases": [
+    "Lycorhinus tucki",
+    "Ngwèrèegwùezeichè",
+    "Heterodontosaurus tucki"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tenontosaurus",
+   "aliases": [
+    "Eureodon",
+    "Tenantosaurus",
+    "Tenontosaurus dossi",
+    "Tenontosaurus tilletti"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Camptosaurus",
+   "aliases": [
+    "Camptonotus",
+    "Brachyrophus",
+    "Symphyrophus",
+    "Camptosaurid",
+    "Camptonotidae",
+    "Camptosauridae",
+    "Camptosauroidea",
+    "Camptonotus dispar",
+    "Camptosaurus dispar",
+    "Camptosaurus valdensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Amargasaurus",
+   "aliases": [
+    "Amargasaurus cazaui",
+    "Amargasaurus groeberi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Monolophosaurus",
+   "aliases": [
+    "IVP 84019",
+    "Jiangjunmiaosaurus",
+    "Monolophosaurus jiangi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Stygimoloch",
+   "aliases": [
+    "Stenotholus",
+    "Stigimolach",
+    "S. spinifer",
+    "Stenotholus kohleri",
+    "Stygimoloch spinifer",
+    "Pachycephalosaurus spinifer"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ornitholestes",
+   "aliases": [
+    "Ornitholestidae",
+    "Ornitholestinae",
+    "Coelurus hermanni",
+    "Ornitholestes hermanii",
+    "Ornitholestes hermanni"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sinornithosaurus",
+   "aliases": [
+    "NGMC 91",
+    "Sinornithosaurus haoiana",
+    "Sinornithosaurus milenii",
+    "Sinornithosaurus millenii",
+    "Sinornithosaurus milennii"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Afrovenator",
+   "aliases": [
+    "Afrovenator abakensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Gojirasaurus",
+   "aliases": [
+    "Godzillasaurus",
+    "Revueltoraptor",
+    "Gojirasaurus quayi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rugops",
+   "aliases": [
+    "Rugops primus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Yangchuanosaurus",
+   "aliases": [
+    "Szechuanoraptor",
+    "Yangchuanosaurus magnus",
+    "Szechuanosaurus zigongensis",
+    "Yangchuanosaurus zigongensis",
+    "Yangchuanosaurus shangyouensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Thescelosaurus",
+   "aliases": [
+    "Willo",
+    "Bugenasaura",
+    "Bugenasaura infernalis",
+    "Thescelosaurus garbani",
+    "Thescelosaurus garbanii",
+    "Thescelosaurus neglectus",
+    "Thescelosaurus edmontonensis",
+    "Thescelosaurus assiniboiensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Borealopelta",
+   "aliases": [
+    "Suncor nodosaur",
+    "Borealopelta markmitchelli"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Balaur bondoc",
+   "aliases": [
+    "Balaur"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Australovenator",
+   "aliases": [
+    "Dwarf allosaur",
+    "Australovenator wintonensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Zhuchengtyrannus",
+   "aliases": [
+    "Zhuchengtyrannus magnus",
+    "Tarbosaurus zhuchengensis",
+    "Tyrannosaurus zhuchengensis",
+    "Tyrannosaurus zhuchangensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Saltasaurus",
+   "aliases": [
+    "Saltosaurus",
+    "Saltasaurus loricatus",
+    "Saltasaurus australis",
+    "Titanosaurus robustus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ornithosuchus",
+   "aliases": [
+    "Dasygnathus longidens",
+    "Ornithosuchus longidens",
+    "Ornithosuchus woodwardi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dryosaurus",
+   "aliases": [
+    "Laosaurus altus",
+    "Dryosaurus altus",
+    "Dryosaurus elderae",
+    "Dryosaurus lettowvorbecki"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Guanlong",
+   "aliases": [
+    "Crown dragon",
+    "Guanlong wucaii",
+    "Guanlong wacaii",
+    "Monolophosaurus wucaii"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Austroraptor",
+   "aliases": [
+    "Austroraptor cabazai"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dilong paradoxus",
+   "aliases": [
+    "Dilong"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pentaceratops",
+   "aliases": [
+    "Pentaceratops aquilonius",
+    "Pentaceratops sternbergii",
+    "Pentaceratops fenestratus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Patagotitan",
+   "aliases": [
+    "Titanosaur",
+    "Patagtitan mayorum",
+    "Patagotitan mayorum"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mononykus",
+   "aliases": [
+    "Mononykus olecranus",
+    "Mononychus olecranus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Nanuqsaurus",
+   "aliases": [
+    "Nanuqsaurus hoglundi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Muttaburrasaurus",
+   "aliases": [
+    "Mootaburrasaurus",
+    "Muttaburrasaurus langdoni"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Masiakasaurus",
+   "aliases": [
+    "Masiakasaurus knopfleri",
+    "Masiakosaurus knopfleri"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Lythronax",
+   "aliases": [
+    "Gore king",
+    "King of gore",
+    "Lythronax argeste",
+    "Lythronax argestes",
+    "Waheap tyrannosaurid",
+    "Nipple Butte Tyrannosaur",
+    "Gore King of the Southwest"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sinraptor",
+   "aliases": [
+    "IVPP 10600",
+    "Sinraptor dongi",
+    "Sinraptor hepingensis",
+    "Yangchuanosaurus hepingensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Yi",
+   "aliases": [
+    "Yi qi",
+    "Y. qi",
+    "Yiqisaurus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Lesothosaurus",
+   "aliases": [
+    "Stormbergia",
+    "Lesothosauridae",
+    "Lesothosaurus diagnosticus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Minmi paravertebra",
+   "aliases": [
+    "Minmi",
+    "Minmi dinosaur",
+    "Minmi paravertebrata"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Leaellynasaura",
+   "aliases": [
+    "Leallynasaura",
+    "Leaellyn Rich",
+    "Leaellynosaura",
+    "Leaellynasaura amicagraphica"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Micropachycephalosaurus",
+   "aliases": [
+    "Micropachycephalosaurus hongtuyanensis"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bambiraptor",
+   "aliases": [
+    "Wes Linster",
+    "Bambiraptor feinbergi",
+    "Velociraptor feinbergi",
+    "Bambiraptor feinbergorum"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sinoceratops",
+   "aliases": [
+    "Sinoceratops zhuchengensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Neovenator",
+   "aliases": [
+    "Neovenator salerii",
+    "Megalosaurus salerii"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Xiphactinus",
+   "aliases": [
+    "X-fish",
+    "Unicerosaurus",
+    "Xiphactinus audax",
+    "Fish within a fish"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Eustreptospondylus",
+   "aliases": [
+    "Eustreptospondylus oxoniensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Amphicoelias",
+   "aliases": [
+    "A. altus",
+    "Amficelias",
+    "Probarodiplodocus",
+    "Amphicoelias altus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gastonia",
+   "aliases": [
+    "Gastonia burgei",
+    "Gastonia lorriemcwhinneyae"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dinosaur classification",
+   "aliases": [
+    "Dinosaur taxonomy",
+    "Benton classification",
+    "Taxaonomy of dinosaurs",
+    "Classification of dinosaurs",
+    "List of dinosaur classifications"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Beipiaosaurus",
+   "aliases": [
+    "Beipiaosaurus inexpectus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Achelousaurus",
+   "aliases": [
+    "Achelosaurus",
+    "Centrosaurus horneri",
+    "Achelousaurus horneri"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fukuiraptor",
+   "aliases": [
+    "Kitadanisaurus",
+    "Tsuchikurasaurus",
+    "Fukuiraptor kitadaniensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Stegoceras",
+   "aliases": [
+    "Hanssuesia",
+    "Hansseusia",
+    "Gravitholus",
+    "Ornatotholus",
+    "Troodon validus",
+    "Stegoceras browni",
+    "Stegoceras validum",
+    "Stegoceras validus",
+    "Troodon sternbergi",
+    "Ornatotholus browni",
+    "Gravitholus albertae",
+    "Hanssuesia sternbergi",
+    "Hansseusia sternbergi",
+    "Stegoceras sternbergi",
+    "Stegoceras novomexicanum"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Olorotitan",
+   "aliases": [
+    "Orolotitan",
+    "Olorotitan arharensi",
+    "Olorotitan arharensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Oxalaia",
+   "aliases": [
+    "Oxalaia quilombensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hypacrosaurus",
+   "aliases": [
+    "Podischion",
+    "Cheneosaurus",
+    "Hypacrosaurini",
+    "Hypacrosaurus altispinus",
+    "Hypacrosaurus stebingeri",
+    "Cheneosaurus tolmanensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Citipati",
+   "aliases": [
+    "Big Mamma",
+    "IGM 100/979",
+    "Citipati sp.",
+    "Citipati osmolskae"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Caudipteryx",
+   "aliases": [
+    "Caudipterix",
+    "Caudipteryx zoui",
+    "Caudipteryx dongi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Saurornitholestes",
+   "aliases": [
+    "TMP88.121.39",
+    "RTMP 81.19.97",
+    "RTMP 89.172.32",
+    "RTMP 94.172.32",
+    "Velociraptor langstoni",
+    "Saurornitholestes langstoni",
+    "Saurornitholestes sullivani"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tuojiangosaurus",
+   "aliases": [
+    "Tuojiangosaurus multispinus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dakotaraptor",
+   "aliases": [
+    "Dakotaraptor steini"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Proceratosaurus",
+   "aliases": [
+    "Megalosaurus bradleyi",
+    "Proceratosaurus bradleyi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Shunosaurus",
+   "aliases": [
+    "Shuosaurus",
+    "Shunosaurus lii"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Metriacanthosaurus",
+   "aliases": [
+    "Altispinax parkeri",
+    "Megalosaurus parkeri",
+    "Metriacanthosaurus parkeri"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Staurikosaurus",
+   "aliases": [
+    "Teyuwasu",
+    "Teyuwasu barbarenai",
+    "Staurikosaurus pricei"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Qianzhousaurus",
+   "aliases": [
+    "Pinocchio rex",
+    "Alioramus sinensis",
+    "Qianzhousaurus sinensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nodosaurus",
+   "aliases": [
+    "Nodosaurus coleii",
+    "Nodosaurus textilis",
+    "Hierosaurus sternbergi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Lagosuchus",
+   "aliases": [
+    "Lagosucha",
+    "Lagosuchia",
+    "Lagosuchidae",
+    "Lagosuchus talampayensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Einiosaurus",
+   "aliases": [
+    "Einosaurus",
+    "Styracosaurus makeli",
+    "Styracosaurus makaeli",
+    "Einiosaurus procurvicornis",
+    "Centrosaurus procurvicornis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sauropelta",
+   "aliases": [
+    "Peltosaurus",
+    "Sauropelta edwardsi",
+    "Sauropelta edwardsorum"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Scutellosaurus",
+   "aliases": [
+    "Scutellosaurus lawleri"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rapetosaurus",
+   "aliases": [
+    "Rapetosaur",
+    "Rapetosaurus krausei"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hylaeosaurus",
+   "aliases": [
+    "Vectensia",
+    "Hylosaurus",
+    "Hyaelosaurus",
+    "Hylaeosaurus oweni",
+    "Hylaeosaurus foxii",
+    "Hylaeosaurus armatus",
+    "Hylaeosaurus mantellii",
+    "Hylaeosaurus conybearei"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Huayangosaurus",
+   "aliases": [
+    "Huayangosaurus taibaii"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tsintaosaurus",
+   "aliases": [
+    "Qingdaosaurus",
+    "Tsintaosaurus spinorhinus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Magyarosaurus",
+   "aliases": [
+    "Titanosaurus dacus",
+    "Magyarosaurus dacus",
+    "Magyarosaurus transsylvanicus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Evolution of birds",
+   "aliases": [
+    "Bird evolution",
+    "Avian evolution",
+    "Prehistoric bird",
+    "Prehistoric birds",
+    "Prehistoric neornithine",
+    "Prehistoric neornithines"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Procompsognathus",
+   "aliases": [
+    "Procompsognathids",
+    "Procompsognathinae",
+    "Procompsognathus triassicus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Coelurus",
+   "aliases": [
+    "Coelurus agilis",
+    "Coelurus fragilis",
+    "Coelurus gracilis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Polacanthus",
+   "aliases": [
+    "Euacanthus",
+    "Polocanthus",
+    "Polacanthus foxii",
+    "Polacanthus becklesi",
+    "Euacanthus Vectianus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Vulcanodon",
+   "aliases": [
+    "Vulcanodon karibaenis",
+    "Vulcanodon karibaensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gigantosaurus",
+   "aliases": [
+    "Gigantasaurus",
+    "Gigantosaurus macronyx",
+    "Gigantosaurus megalonyx"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Europasaurus",
+   "aliases": [
+    "Europasaurus holgeri"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rahonavis",
+   "aliases": [
+    "Rahona ostromi",
+    "Rahonavis ostromi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Atrociraptor",
+   "aliases": [
+    "Atrociraptor marshalli"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Teratophoneus",
+   "aliases": [
+    "Teratophoneus curriei"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Aerosteon",
+   "aliases": [
+    "Aerosteon riocoloradense",
+    "Aerosteon riocoloradensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Miragaia longicollum",
+   "aliases": [
+    "Miragaia"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nyasasaurus",
+   "aliases": [
+    "Nyasaurus",
+    "Nyasasaurus parringtoni",
+    "Thecodontosaurus alophos"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Anchisaurus",
+   "aliases": [
+    "Ammosaurus",
+    "Yaleosaurus",
+    "Amphisaurus",
+    "Megadactylus",
+    "Anchisauridae",
+    "Ammosaurus major",
+    "Anchisaurus major",
+    "Anchisaurus solus",
+    "Anchisaurus colurus",
+    "Yaleosaurus colurus",
+    "Anchisaurus polyzelus",
+    "Amphisaurus polyzelus",
+    "Megadactylus polyzelus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Antarctopelta",
+   "aliases": [
+    "Antarticopelta",
+    "Antarctopelta oliveroi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Wuerhosaurus",
+   "aliases": [
+    "Stegosaurus homheni",
+    "Wuerhosaurus homheni",
+    "Wuerhosaurus ordosensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gryposaurus",
+   "aliases": [
+    "Gryposaur",
+    "Hadrosauravus",
+    "Gryposaurus alsatei",
+    "Gryposaurus latidens",
+    "Gryposaurus alstasei",
+    "Gryposaurus notabilis",
+    "Gryposaurus incurvimanus",
+    "Kritosaurus incurvimanus",
+    "Gryposaurus monumentensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bistahieversor",
+   "aliases": [
+    "Bisti beast",
+    "Bistahieversor sealeyi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Appalachiosaurus",
+   "aliases": [
+    "Appalachiosaurus montgomeriensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Charonosaurus",
+   "aliases": [
+    "Charonosaurus jiayinensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Paralititan",
+   "aliases": [
+    "Paralatitan",
+    "Paralititan stromeri"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kosmoceratops",
+   "aliases": [
+    "Kaiparowits new taxon A",
+    "Kosmoceratops richardsoni"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pinacosaurus",
+   "aliases": [
+    "Syrmosaurus",
+    "Viminicaudus",
+    "Ninghsiasaurus",
+    "Pinacosaurus grangeri",
+    "Syrmosaurus viminicaudus",
+    "Syrmosaurus viminocaudus",
+    "Pinacosaurus hilwitnorum",
+    "Pinacosaurus ninghsiensis",
+    "Heishansaurus pachycephalus",
+    "Syrmosaurus disparoserratus",
+    "Heishanosaurus pachycephalus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Liliensternus",
+   "aliases": [
+    "Liliensternus liliensterni",
+    "Halticosaurus liliensternus",
+    "Liliensternus lilliensterni"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Zuniceratops",
+   "aliases": [
+    "Zuniceratops christopheri"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Eotyrannus",
+   "aliases": [
+    "Fusinasus",
+    "Eutyrannus",
+    "Kittysaurus",
+    "Lengosaurus",
+    "Gavinosaurus",
+    "Eotyrannus lengi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Zalmoxes",
+   "aliases": [
+    "Onychosaurus",
+    "Zalmoxes robustus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Leptoceratops",
+   "aliases": [
+    "Leptoceratops gracilis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Deltadromeus",
+   "aliases": [
+    "Deltadromeus agilis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Aucasaurus",
+   "aliases": [
+    "Aucasaurus garridoi",
+    "Abelisaurus garridoi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Marasuchus",
+   "aliases": [
+    "Marasuchidae",
+    "Marasuchus lilloensis",
+    "Lagosuchus lilloensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Barapasaurus",
+   "aliases": [
+    "Barapasaurus tagorei"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sinosaurus",
+   "aliases": [
+    "Sinosaurus sinensis",
+    "Sinosaurus triassicus",
+    "Dilophosaurus sinensis",
+    "Sinosaurus shawanensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Alectrosaurus",
+   "aliases": [
+    "Alectrosaurus olseni"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Elaphrosaurus",
+   "aliases": [
+    "Elaphrosaurus bambergi",
+    "Elaphrosaurus bambergii"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Raptorex",
+   "aliases": [
+    "LH PV18",
+    "Raptorex kriegsteini"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ichthyovenator",
+   "aliases": [
+    "Ichthyovenator laosensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Epidexipteryx",
+   "aliases": [
+    "Hushiyaolong",
+    "Epidexipteryx hui"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Anchiornis",
+   "aliases": [
+    "Anchiornis huxleyi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Diabloceratops",
+   "aliases": [
+    "Diabloceratops eatoni",
+    "Albertaceratops eatoni"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Adasaurus",
+   "aliases": [
+    "Adasaurus mongoliensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Thecodontosaurus",
+   "aliases": [
+    "Thecodontosaur",
+    "Thecodontosaurs",
+    "Thecodontosaurus minor",
+    "Thecodontosaurus dubius",
+    "Thecodontosaurus antiquus",
+    "Thecodontosaurus subcylindrodon"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nasutoceratops",
+   "aliases": [
+    "Nasutuceratops",
+    "Nasutoceratops titusi",
+    "Nasutuceratops titusi",
+    "Kaiparowits new taxon C",
+    "Kaiparowits centrosaurine A"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Segnosaurus",
+   "aliases": [
+    "Segnosaurus galbinensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Saltopus",
+   "aliases": [
+    "Saltopus elginensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Zupaysaurus",
+   "aliases": [
+    "Zupaysaurus rougieri"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dakosaurus",
+   "aliases": [
+    "Dacosaurus",
+    "D. maximus",
+    "Dakosaurina",
+    "Dakosaurus maximus",
+    "Dakosaurus lapparenti",
+    "Dakosaurus andiniensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Altispinax",
+   "aliases": [
+    "Becklespinax",
+    "Altispinax dunkeri",
+    "Becklespinax altispinax",
+    "Acrocanthosaurus altispinax",
+    "Altispinax lydekkerhueneorum"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Buitreraptor",
+   "aliases": [
+    "Buiteraptor",
+    "Buitreraptor gonzalezorum"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bahariasaurus",
+   "aliases": [
+    "Bahariasaurus ingens"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Halszkaraptor",
+   "aliases": [
+    "Halszkaraptor escuilliei"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nothronychus",
+   "aliases": [
+    "Nothorhynchus",
+    "Nothronychus graffami",
+    "Nothronychus mckinleyi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mussaurus",
+   "aliases": [
+    "Mussaurus patagonicus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Futalognkosaurus",
+   "aliases": [
+    "Futalongkosaurus",
+    "Futalognkosaurus dukei"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Scipionyx",
+   "aliases": [
+    "Ciro",
+    "Italoraptor",
+    "Italosaurus",
+    "Scipionyx samniticus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Isisaurus",
+   "aliases": [
+    "Isasaurus",
+    "Isisaurus colberti",
+    "Titanosaurus colberti"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pisanosaurus",
+   "aliases": [
+    "Pisanosauridae",
+    "Pisanosaurus merti",
+    "Pisanosaurus mertii"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dubreuillosaurus",
+   "aliases": [
+    "Calvadosaurus",
+    "Dubreuillosaurus valesdunensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Saichania",
+   "aliases": [
+    "Saichania chulsanensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Homalocephale",
+   "aliases": [
+    "Homalocephalidae",
+    "Homalocephale calathocercos"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Megapnosaurus",
+   "aliases": [
+    "Syntarsus",
+    "Big dead lizard",
+    "Syntarsus rhodesiensis",
+    "Coelophysis rhodesiensis",
+    "Megapnosaurus rhodesiensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Titanoceratops",
+   "aliases": [
+    "Titanoceratops ouranos"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Chilesaurus",
+   "aliases": [
+    "Chilesaurus diegosuarezi",
+    "Chilesaurus diegosaurezi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Longisquama",
+   "aliases": [
+    "Longisquama insignis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Maip",
+   "aliases": [
+    "Maip macrothorax"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Archaeoraptor",
+   "aliases": [
+    "Archeoraptor",
+    "Piltdown Bird",
+    "Piltdown Chicken",
+    "Archaeoraptor liaoningensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dracorex",
+   "aliases": [
+    "Dracorex hogwartsia"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gasosaurus",
+   "aliases": [
+    "Gasosaurus constructus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Puertasaurus",
+   "aliases": [
+    "Puertasaurus reuili"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Aardonyx",
+   "aliases": [
+    "A. celestae",
+    "Aardonyx celestae"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ultrasaurus",
+   "aliases": [
+    "Ultrasaurus tabriensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ampelosaurus",
+   "aliases": [
+    "Ampelosaurus atacis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hesperosaurus",
+   "aliases": [
+    "Stegosaurus mjosi",
+    "Hesperosaurus mjosi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sinotyrannus",
+   "aliases": [
+    "Sinotyrannus kazuoensis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Chilantaisaurus",
+   "aliases": [
+    "Kirantaisaurus",
+    "Chilantaisaurus tashuikouensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Aegyptosaurus",
+   "aliases": [
+    "Aegyptosaurus baharijensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dicraeosaurus",
+   "aliases": [
+    "Issasaurus",
+    "Mtotosaurus",
+    "Nyorosaurus",
+    "Nyororosaurus",
+    "Selimanosaurus",
+    "Dicraeosaurus sattleri",
+    "Dicraeosaurus hansemanni"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bajadasaurus",
+   "aliases": [
+    "Bajadasaurus pronuspinax"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Microceratus",
+   "aliases": [
+    "Microceratus gobiensis",
+    "Microceratops gobiensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Eotriceratops",
+   "aliases": [
+    "Triceratops xerinsularis",
+    "Eotriceratops xerinsularis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Avimimus",
+   "aliases": [
+    "Avimimid",
+    "Avimimidae",
+    "Avimimus portentosus",
+    "Avimimus nemegtensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Agathaumas",
+   "aliases": [
+    "Agathaumas milo",
+    "Agathaumas sylvestris"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tarchia",
+   "aliases": [
+    "Tarchia teresae",
+    "Tarchia gigantea",
+    "Tarchia kielanae",
+    "Tarchia giganteus",
+    "Tarchia tumanovae",
+    "Dyoplosaurus giganteus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Eodromaeus",
+   "aliases": [
+    "Eodromaeus murphi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Unenlagia",
+   "aliases": [
+    "Unenlagia paynemili",
+    "Unenlagia comahuensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Cristatusaurus",
+   "aliases": [
+    "Cristatusaurus lapparenti"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Omeisaurus",
+   "aliases": [
+    "Omeisaurus jiaoi",
+    "Omeisaurus puxiani",
+    "Omeisaurus maoianus",
+    "Omeisaurus fuxiensis",
+    "Omeisaurus tianfuensis",
+    "Omeisaurus junghsiensis",
+    "Omeisaurus luoquanensis",
+    "Omeisaurus changshouensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Siamosaurus",
+   "aliases": [
+    "Sinopliosaurus",
+    "Siamosaurus suteethorni",
+    "Sinopliosaurus fusuiensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Aquilops",
+   "aliases": [
+    "Aquilops americanus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Oryctodromeus",
+   "aliases": [
+    "Oryctodromens",
+    "Oryctodromens cubilaris",
+    "Oryctodromeus cubicularis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Monoclonius",
+   "aliases": [
+    "Monoclonius lowei",
+    "Monoclonius fissus",
+    "Monoclonius crassus",
+    "Monoclonius dawsoni",
+    "Agathaumas sphenocerus",
+    "Monoclonius sphenocerus",
+    "Monoclonius recurvicornis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Skorpiovenator",
+   "aliases": [
+    "Scorpiovenator",
+    "Skorpiovenator bustingorryi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pelecanimimus",
+   "aliases": [
+    "Pelicanimimus",
+    "Pelecanimimus polydon",
+    "Pelecanimimus polyodon"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dracovenator",
+   "aliases": [
+    "Dracovenator regenti"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Brachytrachelopan",
+   "aliases": [
+    "Bracytrachelopan mesai",
+    "Brachytrachelopan mesai"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Piatnitzkysaurus",
+   "aliases": [
+    "Piatnitzkysaurus floresi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Chirostenotes",
+   "aliases": [
+    "Macrophalangia",
+    "RTMP 92.36.448",
+    "C. pergracilis",
+    "Caenagnathus sternbergi",
+    "Chirostenotes pergracilis",
+    "Macrophalangia canadensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Changyuraptor",
+   "aliases": [
+    "Changyuraptor yangi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Zuul",
+   "aliases": [
+    "Zuul crurivastator"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gigantspinosaurus",
+   "aliases": [
+    "Gigantspinosaurus sichuanensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sigilmassasaurus",
+   "aliases": [
+    "Spinosaurus B",
+    "Sigilmassasaurus brevicollis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nemegtosaurus",
+   "aliases": [
+    "Nemegtosaurus mongoliensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yinlong",
+   "aliases": [
+    "Yinlong downsi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kritosaurus",
+   "aliases": [
+    "Kritosaurus navajovius",
+    "Nectosaurus navajovius"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Spicomellus",
+   "aliases": [
+    "Spicomellus afer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Astrodon",
+   "aliases": [
+    "Astrodonius",
+    "Pleurocoelus",
+    "Astrodontaurus",
+    "Pleurocoelidae",
+    "Astrodon johnstoni",
+    "Pleurocoelus nanus",
+    "Pleurocoelus altus",
+    "Pleurocoelus valdensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mantellisaurus",
+   "aliases": [
+    "Dollodon",
+    "Vectisaurus",
+    "Mantellodon",
+    "Heterosaurus",
+    "Proplanicoxa",
+    "Sphenospondylus",
+    "Dollodon seelyi",
+    "Dollodon bampingi",
+    "Proplanicoxa galtoni",
+    "Vectisaurus valdensis",
+    "Mantellodon carpenteri",
+    "Mentellodon carpenteri",
+    "Sphenospondylus gracilis",
+    "Iguanodon atherfieldensis",
+    "Heterosaurus neocomiensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Opisthocoelicaudia",
+   "aliases": [
+    "Opisthocoelicauda",
+    "Opisthocoelicaudia skarzynskii"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Archaeornithomimus",
+   "aliases": [
+    "Ornithomimus asiaticus",
+    "Archaeornithomimus asiaticus",
+    "Archaeornithomimus bissektensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jobaria",
+   "aliases": [
+    "Jobaria tiguidensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shuvuuia",
+   "aliases": [
+    "Shuuvuia",
+    "Shuvuuia deserti"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Brachylophosaurus",
+   "aliases": [
+    "Leonardo",
+    "Nate Murphy",
+    "Brachylophosaurus goodwini",
+    "Brachylophosaurus canadensis",
+    "Brachylophosaurus peeblesorum"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Siamotyrannus",
+   "aliases": [
+    "Siamotyrannus isanensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Aurornis",
+   "aliases": [
+    "Aurornis xui"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kryptops",
+   "aliases": [
+    "Kryptops palaios"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Anchiceratops",
+   "aliases": [
+    "Anchiceratops ornatus",
+    "Anchiceratops longirostris"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Stegouros",
+   "aliases": [
+    "Stegourus",
+    "Stegouros elengassen"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Juravenator",
+   "aliases": [
+    "Borsti",
+    "Juravenator starki"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Siats",
+   "aliases": [
+    "Siats meekerorum"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lufengosaurus",
+   "aliases": [
+    "Tawasaurus",
+    "Lufengocephalus",
+    "Lufengosaurus huenei",
+    "Lufengosaurus magnus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Orodromeus",
+   "aliases": [
+    "Orodromeus makelai",
+    "Orodromeus minimus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rebbachisaurus",
+   "aliases": [
+    "Rebbachisaurus garasbae",
+    "Rebbachisaurus tamesnensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Acheroraptor",
+   "aliases": [
+    "Acheroraptor temertyorum",
+    "Acheroraptor termeryorum"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Noasaurus",
+   "aliases": [
+    "Noasaurus leali"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Labocania",
+   "aliases": [
+    "Labocania anomala",
+    "Labocania aguillonae"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Stokesosaurus",
+   "aliases": [
+    "Stokesosaurus clevelandi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Scleromochlus",
+   "aliases": [
+    "Schleromochlus",
+    "Scleromochlidae",
+    "Scleromochlus taylori"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Saurornithoides",
+   "aliases": [
+    "Ornithoides",
+    "Saurornithoides mongoliensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bagaceratops",
+   "aliases": [
+    "G. minutus",
+    "Lamaceratops",
+    "Magnirostris",
+    "Gobiceratops",
+    "Platyceratops",
+    "Magnirostris dodsoni",
+    "Gobiceratops minutus",
+    "Platyceratops tatarinovi",
+    "Lamaceratops tereschenkoi",
+    "Bagaceratops rozhdeventskyi",
+    "Bagaceratops rozhdestvenskyi",
+    "Bagaceratops rozhdestventskyi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Albertaceratops",
+   "aliases": [
+    "Albertaceratops nesmoi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ceratops",
+   "aliases": [
+    "Proceratops",
+    "Ceratopsinae",
+    "Ceratops montanus",
+    "Ceratops alticornis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lokiceratops",
+   "aliases": [
+    "Lokiceratops rangiformis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Diamantinasaurus",
+   "aliases": [
+    "Diamantinasaurus matildae"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Xiaotingia",
+   "aliases": [
+    "Xiaotingia zhengi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Chungkingosaurus",
+   "aliases": [
+    "Chungkingosaurus jiangbeiensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Limusaurus",
+   "aliases": [
+    "L. inextricabilis",
+    "Limusaurus inextricabilis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Prenocephale",
+   "aliases": [
+    "Prenocephale prenes"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sarcosaurus",
+   "aliases": [
+    "Liassaurus",
+    "Sarcosaurus woodi",
+    "Liassaurus huenei",
+    "Sarcosaurus andrewsi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Antarctosaurus",
+   "aliases": [
+    "Antarctosaurus giganteus",
+    "Antarctosaurus jaxarticus",
+    "Antarctosaurus jaxartensis",
+    "Antarctosaurus brasiliensis",
+    "Antarctosaurus wichmannianus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Coelurosauravus",
+   "aliases": [
+    "Daedalosaurus",
+    "Gracilisaurus",
+    "Weigeltosaurus",
+    "Coelurosauravus elivensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lurdusaurus",
+   "aliases": [
+    "Gravisaurus",
+    "Lurdusaurus arenatus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Regaliceratops",
+   "aliases": [
+    "Regaliceratops peterhewsi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Marshosaurus",
+   "aliases": [
+    "Marshosaurus bicentismus",
+    "Marshosaurus bicentesimus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Agujaceratops",
+   "aliases": [
+    "Agujaceratops mavericus",
+    "Chasmosaurus mariscalensis",
+    "Agujaceratops mariscalensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Riojasaurus",
+   "aliases": [
+    "Strenusaurus",
+    "Riojasaurus incertus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hesperonychus",
+   "aliases": [
+    "Hesperonychus elizabethae"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ekrixinatosaurus",
+   "aliases": [
+    "Ekrixinatosaurus novasi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Chindesaurus",
+   "aliases": [
+    "Chindesaurus bryansmalli"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Incisivosaurus",
+   "aliases": [
+    "Incisivosaurus gauthieri"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lusotitan",
+   "aliases": [
+    "Lusotitan atalaiensis",
+    "Brachiosaurus atalaiensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Alvarezsaurus",
+   "aliases": [
+    "Alvarezsaurus calvoi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Falcarius",
+   "aliases": [
+    "Geminiraptor",
+    "Falcarius utahensis",
+    "Falcarius utahenisis",
+    "Geminiraptor suarezarum"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Scansoriopteryx",
+   "aliases": [
+    "Epidendrosaurus",
+    "Scansoriopteryx heilmanni",
+    "Epidendrosaurus ninchengensis",
+    "Epidendrosaurus ningchengensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Poposaurus",
+   "aliases": [
+    "Lythrosuchus",
+    "Lythrosaurus",
+    "Poposaurus gracilis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Altirhinus",
+   "aliases": [
+    "Altirhinus kurzanovi",
+    "Iguanodon orientalis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hyperodapedon",
+   "aliases": [
+    "Scaphonyx",
+    "Paradapedon",
+    "Paradapeton",
+    "Stenometopon",
+    "Hyperodepedon",
+    "Paradapedon huxleyi",
+    "Hyperodapedon huenei",
+    "Hyperodapedon huxleyi",
+    "Hyperodapedon gordoni",
+    "Hyperodapedon fischeri",
+    "Hyperodapedon tikiensis",
+    "Hyperodapedon sanjuanensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Meraxes",
+   "aliases": [
+    "Meraxes gigas",
+    "Campanas carcharodontosaurid"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jakapil",
+   "aliases": [
+    "Jakapil kaniukura"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Melanorosaurus",
+   "aliases": [
+    "Roccosaurus",
+    "Melanorosaurus readi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ostafrikasaurus",
+   "aliases": [
+    "Ostifrikasaurus",
+    "Ostafrikasaurus crassiserratus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nanosaurus",
+   "aliases": [
+    "Drinker",
+    "Othnielia",
+    "DMNH 21716",
+    "Nanosauridae",
+    "Drinker nisti",
+    "Othnielia rex",
+    "Othnielosaurus",
+    "Nanosaurus rex",
+    "Nanosaurus agilis",
+    "Laosaurus consors",
+    "Othnielosaurus consors"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lessemsaurus",
+   "aliases": [
+    "Lessemsaurus sauropoides"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tameryraptor",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Telmatosaurus",
+   "aliases": [
+    "Hecatasaurus",
+    "Orthomerus transsylvanicus",
+    "Limnosaurus transsylvanicus",
+    "Telmatosaurus transylvanicus",
+    "Telmatosaurus transsylvanicus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Avaceratops",
+   "aliases": [
+    "Avaceratops lammersi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Utahceratops",
+   "aliases": [
+    "Utahceratops gettyi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Liaoningosaurus",
+   "aliases": [
+    "Liaoningosaurus paradoxus",
+    "Lianoningosaurus paradoxus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Aratasaurus",
+   "aliases": [
+    "Aratasaurus museunacionali"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Barsboldia",
+   "aliases": [
+    "Umarsaurus",
+    "Barsboldia sicinskii"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Agustinia",
+   "aliases": [
+    "Agustiniidae",
+    "Agustinia ligabuei"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Udanoceratops",
+   "aliases": [
+    "Udanoceratops tischovi",
+    "Udanoceratops tschizhoi",
+    "Udanoceratops tschzhovi",
+    "Udanoceratops tchizhovi",
+    "Udanoceratops tschizhovi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Alxasaurus",
+   "aliases": [
+    "Alxasauridae",
+    "Alxasaurus elsitaiensis",
+    "Alxasaurus elesitaiensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Zhenyuanlong",
+   "aliases": [
+    "Zhenyuanlong suni"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Arrhinoceratops",
+   "aliases": [
+    "Anchiceratops brachyops",
+    "Arrhinoceratops brachyops"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nedoceratops",
+   "aliases": [
+    "Diceratus",
+    "Diceratops",
+    "Nedoceratops hatcheri"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rhabdodon",
+   "aliases": [
+    "Rhabdodon priscus",
+    "Onychosaurus hungaricus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Prosaurolophus",
+   "aliases": [
+    "Prosaurolophus maximus",
+    "Prosaurolophus blackfeetensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Glacialisaurus",
+   "aliases": [
+    "Glacialisaurus hammeri"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Anodontosaurus",
+   "aliases": [
+    "Anodontosaurus lambei",
+    "Anodontosaurus inceptus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Zephyrosaurus",
+   "aliases": [
+    "Zephyrosaurus schaffi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Crichtonsaurus",
+   "aliases": [
+    "Crichtonsaurus bohlini",
+    "Crichtonsaurus benxiensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Protorosaurus",
+   "aliases": [
+    "Protorosaurid",
+    "Proterosaurus",
+    "Protorosauridae",
+    "Protorosaurus speneri"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Panoplosaurus",
+   "aliases": [
+    "Panoplosaurus mirus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Aeolosaurus",
+   "aliases": [
+    "Eolosaurus",
+    "Aeolosaurus rionegrinus",
+    "Aeolosaurus colhuehuapensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Stenonychosaurus",
+   "aliases": [
+    "Avisapiens",
+    "Troodon inequalis",
+    "Avisapiens saurotheos",
+    "Stenonychosaurus inequalis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Haplocanthosaurus",
+   "aliases": [
+    "Haplocanthus",
+    "Haplocanthosauridae",
+    "Haplocanthus priscus",
+    "Haplocanthosaurus delfsi",
+    "Haplocanthosaurus priscus",
+    "Haplocanthosaurus utterbacki"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gobisaurus",
+   "aliases": [
+    "Gobisaurus domoculus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kileskus",
+   "aliases": [
+    "Kileskus aristotocus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tanycolagreus",
+   "aliases": [
+    "Tanycolagreus topwilsoni"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tianyulong",
+   "aliases": [
+    "Tianyulong confuciusi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Xiongguanlong",
+   "aliases": [
+    "Xiongguanlong baimoensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Erlikosaurus",
+   "aliases": [
+    "Erlicosaurus",
+    "Erlikosaurus andrewsi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Juratyrant",
+   "aliases": [
+    "Juratyrant langhami",
+    "Stokesosaurus langhami"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Orkoraptor",
+   "aliases": [
+    "Orkoraptor burkei"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pycnonemosaurus",
+   "aliases": [
+    "Pycnonemosaurus nevesi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wannanosaurus",
+   "aliases": [
+    "Wannanosaurus yansiensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Talarurus",
+   "aliases": [
+    "Talarurusaurus",
+    "Talarurus plicatospineus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Segisaurus",
+   "aliases": [
+    "Segisaurinae",
+    "Segisaurus halli"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Turiasaurus",
+   "aliases": [
+    "Riodevasaurus",
+    "Turiasaurus riodevensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Futabasaurus",
+   "aliases": [
+    "Futaba-ryu",
+    "Wellesisaurus",
+    "Futabasuzukiryu",
+    "Futabasaurus suzukii",
+    "Wellesisaurus sudzuki"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fukuisaurus",
+   "aliases": [
+    "Fukuisaurus tetoriensis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Andesaurus",
+   "aliases": [
+    "Andesauridae",
+    "Andesauroidea",
+    "Andesaurus delgadoi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Arizonasaurus",
+   "aliases": [
+    "Arizonasaurus babbitti"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lourinhanosaurus",
+   "aliases": [
+    "Allosaurus antunesi",
+    "Lourinhanosaurus antunesi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Latenivenatrix",
+   "aliases": [
+    "Latenivenatrix mcmasterae"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Machimosaurus",
+   "aliases": [
+    "Ephoenosaurus",
+    "Madrimosaurus",
+    "Machinosaurus",
+    "Machimosaurus rex",
+    "Machimosaurus hugii",
+    "Machimosaurus mosae",
+    "Machimosaurus buffetauti"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Parksosaurus",
+   "aliases": [
+    "Parksosaurus warreni",
+    "Parksosaurus warrenae",
+    "Thescelosaurus warreni"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Agilisaurus",
+   "aliases": [
+    "Agilisaurus louderbacki"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Coahuilaceratops",
+   "aliases": [
+    "Coahuilaceratops magnacuerna"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tsaagan",
+   "aliases": [
+    "Tsaagan mangas"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Amurosaurus",
+   "aliases": [
+    "Sahaliyania",
+    "Amurosaurus riabinini",
+    "Sahaliyania elunchunorum"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alaskacephale",
+   "aliases": [
+    "A. gangloffi",
+    "Alaskocephale",
+    "Alaskacephale gangloffi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nagatitan",
+   "aliases": [
+    "Nagatitan chaiyaphumensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pegomastax",
+   "aliases": [
+    "Pegomastax africana",
+    "Pegomastax africanus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Acanthopholis",
+   "aliases": [
+    "Acantopholis horrida",
+    "Acanthopholis horrida",
+    "Acanthopholis horridus",
+    "Acanthopholis eucercus",
+    "Acanthopholis platypus",
+    "Acanthopholis keepingi",
+    "Acanthopholis hughesii",
+    "Sygonosaurus macrocercus",
+    "Syngonosaurus macrocercus",
+    "Acanthopholis stereocercus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Indosuchus",
+   "aliases": [
+    "Indosuchus raptorius"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Abrictosaurus",
+   "aliases": [
+    "Lycorhinus consors",
+    "Abrictosaurus consors"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nanshiungosaurus",
+   "aliases": [
+    "Nanshungosauridae",
+    "Nanshiungosauridae",
+    "Nanshiungosaurus bohlini",
+    "Nanshiungosaurus brevispinus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tethyshadros",
+   "aliases": [
+    "Tethyshadros insularis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Indosaurus",
+   "aliases": [
+    "Indosaurus matleyi",
+    "Megalosaurus matleyi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ajkaceratops",
+   "aliases": [
+    "Mochlodon vorosi",
+    "Ajkaceratops kozmai"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Struthiosaurus",
+   "aliases": [
+    "Crataeomus",
+    "Hoplosaurus",
+    "Pleuropeltus",
+    "Rhodanosaurus",
+    "Danubiosaurus",
+    "Leipsanosaurus",
+    "Pleuropeltis suessi",
+    "Hoplosaurus ischyrus",
+    "Danubiosaurus anceps",
+    "Leipsanosaurus noricus",
+    "Crataeomus lepidophorus",
+    "Crataeomus pawlowitschii",
+    "Struthiosaurus austriacus",
+    "Rhodanosaurus lugdunensis",
+    "Rhodanosaurus ludgunensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bactrosaurus",
+   "aliases": [
+    "Bakesaurus",
+    "Paraiguanadon",
+    "Paraiguanodon",
+    "Bactrosaurus johnsoni",
+    "Bactrosaurus prynadai",
+    "Bactrosaurus kysylkumensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lexovisaurus",
+   "aliases": [
+    "Lexovisaurus durobrivensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Scolosaurus",
+   "aliases": [
+    "Scolosaurus cutleri",
+    "Scolosaurus thronus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sphaerotholus",
+   "aliases": [
+    "Sphaerotholus lyonsi",
+    "Troodon edmontonensis",
+    "Sphaerotholus goodwini",
+    "Stegoceras edmontonense",
+    "Sphaerotholus triregnum",
+    "Sphaerotholus bucholtzae",
+    "Sphaerotholus buchholtzae",
+    "Sphaerotholus edmontonense",
+    "Prenocephale edmontonensis",
+    "Sphaerotholus edmontonensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Saturnalia tupiniquim",
+   "aliases": [
+    "Saturnalia"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ceratosuchops",
+   "aliases": [
+    "Hell heron",
+    "Ceratosuchops inferodios"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dynamoterror",
+   "aliases": [
+    "Dynamoterror dynastes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Silesaurus",
+   "aliases": [
+    "Silesaurus opolensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Euhelopus",
+   "aliases": [
+    "Helopus",
+    "Helopus zdanskyi",
+    "Euhelopus zdanskyi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dinheirosaurus",
+   "aliases": [
+    "Supersaurus lourinhanensis",
+    "Dinheirosaurus lourinhanensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Genyodectes",
+   "aliases": [
+    "Genyodectes serus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Atlasaurus",
+   "aliases": [
+    "Atlasaurus imelakai",
+    "Atlasaurus imelakei"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Anserimimus",
+   "aliases": [
+    "Anserimimus planinychus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Xuanhanosaurus",
+   "aliases": [
+    "Xuanhanosaurus qilixiaensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Eoabelisaurus",
+   "aliases": [
+    "Eoabelisaurus mefi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Abydosaurus",
+   "aliases": [
+    "Abydosaurus mcintoshi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Zuolong",
+   "aliases": [
+    "Zuolong salleei"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Avisaurus",
+   "aliases": [
+    "Avisaurus gloriae",
+    "Avisaurus darwini",
+    "Avisaurus archibaldi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kuru kulla",
+   "aliases": [
+    "Kuru",
+    "Airakoraptor"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Taurovenator",
+   "aliases": [
+    "Taurovenator violantei"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Garudimimus",
+   "aliases": [
+    "Garudimimus brevipes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tianyuraptor",
+   "aliases": [
+    "STM1–3",
+    "Tianyuraptor ostromi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tarascosaurus",
+   "aliases": [
+    "Tarascosaur",
+    "Tarascosaurus salluvicus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Spinophorosaurus",
+   "aliases": [
+    "Spinophorosaurus nigerensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Yunnanosaurus",
+   "aliases": [
+    "Y. robustus",
+    "Yunnanosauridae",
+    "Yunnanosaurus huangi",
+    "Yunnanosaurus youngi",
+    "Yunnanosaurus robustus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alwalkeria",
+   "aliases": [
+    "Alickmeron",
+    "Walkeria maleriensis",
+    "Alwalkeria maleriensis",
+    "Alickmeron maleriensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Harpymimus",
+   "aliases": [
+    "Harpymimidae",
+    "Harpymimus okladnikovi",
+    "Harpymimus oklandnikovi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Antrodemus",
+   "aliases": [
+    "Antrodemus valens",
+    "Allosaurus valens",
+    "Megalosaurus valens",
+    "Poekilopleuron valens",
+    "Poicilopleuron valens"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Magnapaulia",
+   "aliases": [
+    "Titanolambia",
+    "Magnapaulia laticauda",
+    "Magnapaulia laticaudus",
+    "Lambeosaurus laticaudus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pareiasaurus",
+   "aliases": [
+    "Pareiasuchus",
+    "Pareiosaurus",
+    "Pareiasaurus serridens",
+    "Pareiasuchus peringueyi",
+    "Pareiasuchus nasicornis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Khankhuuluu",
+   "aliases": [
+    "Khankhuuluu mongoliensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Xenotarsosaurus",
+   "aliases": [
+    "Xenotarsosaurus bonapartei"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sciurumimus",
+   "aliases": [
+    "Sciurimimus",
+    "Sciuromimus",
+    "Xaveropterus",
+    "Sciurumimus albersdoerferi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Atlascopcosaurus",
+   "aliases": [
+    "Atlascopcosaurus loadsi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jainosaurus",
+   "aliases": [
+    "Jainosaurus septentrionalis",
+    "Antarctosaurus septentrionalis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Patagosaurus",
+   "aliases": [
+    "Patagosaurus fariasi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rapator",
+   "aliases": [
+    "Rapator ornitholestoides"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Isanosaurus",
+   "aliases": [
+    "Isanosaurus attavipachi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Variraptor",
+   "aliases": [
+    "Variraptor mechinorum"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Animantarx",
+   "aliases": [
+    "Animantarx ramaljonesi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nqwebasaurus",
+   "aliases": [
+    "Nqwebasaurus thwazi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dromiceiomimus",
+   "aliases": [
+    "Struthiomimus samueli",
+    "Ornithomimus brevitertius",
+    "Struthiomimus brevitertius",
+    "Dromiceiomimus brevitertius"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chuandongocoelurus",
+   "aliases": [
+    "Chuandongocoelurus primitivus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Adratiklit",
+   "aliases": [
+    "Adratiklit boulahfa"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Medusaceratops",
+   "aliases": [
+    "Medusaceratops lokii",
+    "Albertaceratops lokii"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sinocalliopteryx",
+   "aliases": [
+    "Sinocalliopteryx gigas"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Iberospinus",
+   "aliases": [
+    "Iberospinus natarioi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Vagaceratops",
+   "aliases": [
+    "Vagaceratops irvinensis",
+    "Chasmosaurus irvinensis",
+    "Chasmosaurus irviniensis",
+    "Kosmoceratops irvinensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kulindadromeus",
+   "aliases": [
+    "Daurosaurus",
+    "INREC K3/109",
+    "Kulindapteryx",
+    "Lepidocheirosaurus",
+    "Kulindadromeus zabaikalicus",
+    "Lepidocheirosaurus natatilis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Saltriovenator",
+   "aliases": [
+    "Saltriosaurus",
+    "Saltriovenator zanellai"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Microvenator",
+   "aliases": [
+    "Megadontosaurus",
+    "Microvenator celer",
+    "Microvenator celar"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chialingosaurus",
+   "aliases": [
+    "Chialingosaurus kuani"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Spinostropheus",
+   "aliases": [
+    "Elaphrosaurus gautieri",
+    "Spinostropheus gautieri"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Protoavis",
+   "aliases": [
+    "Protoaves",
+    "Protoavidae",
+    "Praeornithurae",
+    "Protoaviformes",
+    "Protoavis texensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Invictibellatrix",
+   "aliases": [
+    "Invictibellatrix amberina"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Magnosaurus",
+   "aliases": [
+    "Magnosaurus nethercombensis",
+    "Megalosaurus nethercombensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Vallibonavenatrix",
+   "aliases": [
+    "Vallibonavenatrix cani"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Aublysodon",
+   "aliases": [
+    "Deinodon amplus",
+    "Aublysodon amplus",
+    "Aublysodon grandis",
+    "Deinodon cristatus",
+    "Deinodon lateralis",
+    "Aublysodon mirandus",
+    "Stygivenator amplus",
+    "Aublysodon cristatus",
+    "Manospondylus amplus",
+    "Tyrannosaurus amplus",
+    "Aublysodon lateralis",
+    "Stygivenator cristatus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fruitadens",
+   "aliases": [
+    "Fruitadens haagarorum"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sauroniops",
+   "aliases": [
+    "Sauroniops pachytholus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mahakala omnogovae",
+   "aliases": [
+    "Mahakala"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mymoorapelta",
+   "aliases": [
+    "Mymoorapelta maysi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Archaeoceratops",
+   "aliases": [
+    "Archaeoceratopsidae",
+    "Archaeoceratops oshimai",
+    "Archaeoceratops yujingziensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Thanos simonattoi",
+   "aliases": [
+    "Thanos",
+    "Thanos dinosaur"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Trachodon",
+   "aliases": [
+    "Trachodons",
+    "Trachodontinae",
+    "Trachodon atavus",
+    "Trachodon selwyni",
+    "Trachodon mirabilis",
+    "Trachodon longiceps",
+    "Hadrosaurus mirabilis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Richardoestesia",
+   "aliases": [
+    "Ricardoestesia",
+    "Ricardoestesia gilmorei",
+    "Richardoestesia gilmorei",
+    "Ricardoestesia isosceles",
+    "Richardoestesia isosceles"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Suzhousaurus",
+   "aliases": [
+    "Suzhousaurus megatherioides"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Haolong",
+   "aliases": [
+    "Haolong dongi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Abrosaurus",
+   "aliases": [
+    "Abrosaurus dongpoi",
+    "Abrosaurus dongpoensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Squalodon",
+   "aliases": [
+    "Squalodon atlanticus",
+    "Squalodon calvertensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Emausaurus",
+   "aliases": [
+    "Emausaurus ernsti"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Asiatyrannus",
+   "aliases": [
+    "Asiatyrannus xui"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Qantassaurus",
+   "aliases": [
+    "Quantassaurus",
+    "Qantassaurus intrepidus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Serendipaceratops",
+   "aliases": [
+    "Serendipaceratops arthurcclarkei"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Malawisaurus",
+   "aliases": [
+    "Tornieria dixeyi",
+    "Malawisaurus dixeyi",
+    "Gigantosaurus dixeyi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Koreaceratops",
+   "aliases": [
+    "Koreaceratops hwaseongensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Deinodon",
+   "aliases": [
+    "Deinodontinae",
+    "Deinodon grandis",
+    "Laelaps falculus",
+    "Deinodon horridus",
+    "Laelaps hazenianus",
+    "Deinodon hazenianus",
+    "Deinodon incrassatus",
+    "Ornithomimus grandis",
+    "Dryptosaurus kenabekides"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Linheraptor",
+   "aliases": [
+    "Linheraptor exquisitus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Panphagia",
+   "aliases": [
+    "Panphagia protos"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alcovasaurus",
+   "aliases": [
+    "Natronasaurus",
+    "Miragaia longispinus",
+    "Stegosaurus longispinus",
+    "Alcovasaurus longispinus",
+    "Kentrosaurus longispinus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Berthasaura",
+   "aliases": [
+    "Berthasaura leopoldinae"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Laquintasaura",
+   "aliases": [
+    "MBLUZ P.5017",
+    "MBLUZ S.5018",
+    "Laquintasaura venezuelae"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Paranthodon",
+   "aliases": [
+    "Paranthodon owenii",
+    "Paranthodon africanus",
+    "Palaeoscincus africanus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nipponosaurus",
+   "aliases": [
+    "Nipponosaurus sachalinensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ambopteryx",
+   "aliases": [
+    "Ambopteryx longibrachium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Caihong",
+   "aliases": [
+    "Caihong juji"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wendiceratops",
+   "aliases": [
+    "Wendiceratops pinhornensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Camarillasaurus",
+   "aliases": [
+    "Camarillasaurus cirugedae"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Iguanacolossus",
+   "aliases": [
+    "Iguanocolossus",
+    "Iguanacolossus fortis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Aralosaurus",
+   "aliases": [
+    "Aralosaurus tubiferous",
+    "Aralosaurus tuberiferus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Haplocheirus",
+   "aliases": [
+    "Haplocheirus sollers"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Secernosaurus",
+   "aliases": [
+    "Secernosaurus koerneri"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ulughbegsaurus",
+   "aliases": [
+    "The Bissekty Giant"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Asfaltovenator",
+   "aliases": [
+    "Asfaltovenator vialidadi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Veterupristisaurus",
+   "aliases": [
+    "Veterupristisaurus milneri"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Shri",
+   "aliases": [
+    "Shri devi",
+    "Shri rapax",
+    "Ichabodcraniosaurus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sinovenator",
+   "aliases": [
+    "Sinovenator changii",
+    "Sinovenator changiae"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dysalotosaurus",
+   "aliases": [
+    "Dysalotosaurus lettowvorbecki"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Joaquinraptor",
+   "aliases": [
+    "Joaquinraptor casali"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Suskityrannus",
+   "aliases": [
+    "Zunityrannus",
+    "Zuni tyrannosaur",
+    "Zuni coelurosaur",
+    "Suskityrannus hazelae",
+    "Zuni Basin Tyrannosaur"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Taniwhasaurus",
+   "aliases": [
+    "Yezosaurus",
+    "Lakumasaurus",
+    "Taniwhasaurus oweni",
+    "Yezosaurus mikasaensis",
+    "Lakumasaurus antarcticus",
+    "Taniwhasaurus mikasaensis",
+    "Taniwhasaurus antarcticus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jaxartosaurus",
+   "aliases": [
+    "Yaxartosaurus",
+    "Jaxartosaurus aralensis",
+    "Jaxartasaurus fuyuensis",
+    "Jaxartosaurus fuyuensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kotasaurus",
+   "aliases": [
+    "Kotasaurus yamanpalliensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gualicho",
+   "aliases": [
+    "Nototyrannus",
+    "Gualicho shinyae"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Arkansaurus",
+   "aliases": [
+    "Arkanosaurus",
+    "Arkansas dinosaur",
+    "Arkansaurus fridayi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Conchoraptor",
+   "aliases": [
+    "Conchoraptor gracilis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nuthetes",
+   "aliases": [
+    "Nuthetes destructor"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dracoraptor",
+   "aliases": [
+    "Dracoraptor hanigani"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Eocursor",
+   "aliases": [
+    "Dawn runner",
+    "Eocursor parvus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dyoplosaurus",
+   "aliases": [
+    "Dyoplosaurus acutosquameus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Piveteausaurus",
+   "aliases": [
+    "Priveteausaurus",
+    "Piveteausaurus divesensis",
+    "Proceratosaurus divesensis",
+    "Eustreptospondylus divesensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Timurlengia",
+   "aliases": [
+    "Timurlengia Euotica"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Santanaraptor",
+   "aliases": [
+    "Santanaraptor placidus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Protarchaeopteryx",
+   "aliases": [
+    "Protoarchaeopteryx",
+    "Protarchaeopteryx robusta"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Xenoceratops",
+   "aliases": [
+    "Xenoceratops foremostensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Eocarcharia",
+   "aliases": [
+    "Eocarcharia dinops"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Velocisaurus",
+   "aliases": [
+    "Velocisaurus unicus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Velafrons",
+   "aliases": [
+    "Velafrons coahuilensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Teratosaurus",
+   "aliases": [
+    "Cladeiodon",
+    "Kladeisteriondon",
+    "Teratosaurus minor",
+    "Teratosaurus suevicus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wiehenvenator",
+   "aliases": [
+    "Monster von Minden",
+    "Wiehenvenator albati",
+    "Das monster von minden"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Goyocephale",
+   "aliases": [
+    "Goyocephale lattimorei"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jinfengopteryx",
+   "aliases": [
+    "Jinfengopteryx elegans"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Enigmosaurus",
+   "aliases": [
+    "Enigmosauridae",
+    "Enigmosaurus mongolensis",
+    "Enigmosaurus mongoliensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Beishanlong",
+   "aliases": [
+    "Beishanlong grandis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Suchosaurus",
+   "aliases": [
+    "Suchosaurus girardi",
+    "Crocodylus cultridens",
+    "Suchosaurus leavidens",
+    "Suchosaurus cultridens",
+    "Crocodylus (Suchosaurus) cultridens"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Antetonitrus",
+   "aliases": [
+    "Antetonitrus ingenipes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Poekilopleuron",
+   "aliases": [
+    "Poikilopleuron",
+    "Poicilopleuron",
+    "Poekilopleuron bucklandii"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tromerosaurus",
+   "aliases": [
+    "Tromerosaurus solumons"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Turanoceratops",
+   "aliases": [
+    "Turanoceratops tardabilis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Aoniraptor",
+   "aliases": [
+    "Aoniraptor libertatem"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Byronosaurus",
+   "aliases": [
+    "Byranjaffia",
+    "IGM 100 972",
+    "IGM 100/974",
+    "Byronosaurus jaffei",
+    "IGM 100/972 and IGM 100/974"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Aletopelta",
+   "aliases": [
+    "Aletopelta coombsi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Duriavenator",
+   "aliases": [
+    "Walkersaurus",
+    "Duriavenator hesperis",
+    "Megalosaurus hesperis",
+    "Walkersaurus hesperis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Aristosuchus",
+   "aliases": [
+    "Aristosuchus pusillis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Claosaurus",
+   "aliases": [
+    "Claosaurus agilis",
+    "Claosaurus affinis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ojoceratops",
+   "aliases": [
+    "Ojoceratops fowleri"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Zanabazar junior",
+   "aliases": [
+    "Zanabazar",
+    "Saurornithoides junior"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sonorasaurus",
+   "aliases": [
+    "Chihuahuasaurus",
+    "Sonorasaurus thompsoni"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Asilisaurus",
+   "aliases": [
+    "Asilisaurus kongwe"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Limaysaurus",
+   "aliases": [
+    "Limaysaurus tessonei",
+    "Rebbachisaurus tessonei"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Draconyx",
+   "aliases": [
+    "Draconyx loureiroi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Prenoceratops",
+   "aliases": [
+    "Prenoceratops pieganensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Zby",
+   "aliases": [
+    "Zby atlanticus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Guaibasaurus",
+   "aliases": [
+    "Guaibasaurus candelariensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Parvicursor",
+   "aliases": [
+    "Parvicursor remotus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Buriolestes",
+   "aliases": [
+    "Buriolestes schultzi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Aorun",
+   "aliases": [
+    "Aorun zhaoi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Linhenykus",
+   "aliases": [
+    "Linhenykus monodactylus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Amazonsaurus",
+   "aliases": [
+    "Amazonsaurus maranhensis",
+    "Amazonsaurus maranhanensis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Streptospondylus",
+   "aliases": [
+    "Megalosaurus cuvieri",
+    "Streptospondylus altdorfensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Khaan",
+   "aliases": [
+    "Khaan mckennai"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nemegtomaia",
+   "aliases": [
+    "Nemegtia barsboldi",
+    "Citipati barsboldi",
+    "Nemegtomaia barsboldi",
+    "Conchoraptor barsboldi",
+    "Ajancingenia barsboldi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tornieria",
+   "aliases": [
+    "Mohammadisaurus",
+    "Tornieria africana",
+    "Tornieria gracilis",
+    "Barosaurus gracilis",
+    "Barosaurus africanus",
+    "Gigantosaurus africanus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pelorosaurus",
+   "aliases": [
+    "Colossosaurus",
+    "Pelorosaurus brevis",
+    "Cetiosaurus conybeari",
+    "Pelorosaurus becklesii",
+    "Pelorosaurus conybearei"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Unaysaurus",
+   "aliases": [
+    "Unaysaurus tolentinoi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ilokelesia",
+   "aliases": [
+    "Ilokelesia aguagrandensis",
+    "Ilokelesia aguadagradensis",
+    "Ilokelesia aguadagrandensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Riparovenator",
+   "aliases": [
+    "Riparovenator milnerae"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bagaraatan",
+   "aliases": [
+    "Bagaraatan ostromi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Heyuannia",
+   "aliases": [
+    "\"Ingenia\"",
+    "Ajancingenia",
+    "Heyuannia huangi",
+    "Ingenia yanshini",
+    "Heyuannia yanshini",
+    "Ajancingenia yanshini"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Shaochilong",
+   "aliases": [
+    "Alashansaurus",
+    "Shaochilong maortuensis",
+    "Chilantaisaurus maortuensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Siamraptor",
+   "aliases": [
+    "Siamraptor suwati"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ruyangosaurus",
+   "aliases": [
+    "Ruyangosaurus giganteus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ozraptor",
+   "aliases": [
+    "Ozraptor subotaii"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bonitasaura",
+   "aliases": [
+    "Bonitasaura salgadoi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yuxisaurus",
+   "aliases": [
+    "Yuxisaurus kopchicki"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pectinodon",
+   "aliases": [
+    "Troodon bakkeri",
+    "Pectinodon bakkeri",
+    "Troodon asiamericanus",
+    "Pectinodon asiamericanus",
+    "Saurornithoides asiamericanus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Elopteryx",
+   "aliases": [
+    "Elopterygidae",
+    "Elopteryginae",
+    "Elopteryx nopcsai"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Musango",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Graciliraptor",
+   "aliases": [
+    "Graciliraptor lujiatunensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Janenschia",
+   "aliases": [
+    "J. robusta",
+    "Nteregosaurus",
+    "Janenschia robusta",
+    "Gigantosaurus robustus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Valdosaurus",
+   "aliases": [
+    "Valdosaurus dextrapoda",
+    "Dryosaurus canaliculatus",
+    "Valdosaurus canaliculatus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Huaxiagnathus",
+   "aliases": [
+    "Huaxiasaurus",
+    "Huaxiagnathus orientalis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Montanoceratops",
+   "aliases": [
+    "MOR 542",
+    "AMNH 5464",
+    "AMNH 5244",
+    "Leptoceratops cerorhynchus",
+    "Montanoceratops cerorhynchus",
+    "Montanoceratops cerorhynchos"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mirischia",
+   "aliases": [
+    "Mirischia asymmetrica"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Adamantisaurus",
+   "aliases": [
+    "Adamantisaurus mezzalirai"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Quaesitosaurus",
+   "aliases": [
+    "Questosaurus",
+    "Qaesitosaurus",
+    "Questiosaurus",
+    "Q. orientalis",
+    "Quaesitosaurus orientalis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Australotitan",
+   "aliases": [
+    "Bananabendersaurus",
+    "Australotitan cooperensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Coronosaurus",
+   "aliases": [
+    "Coronasaurus",
+    "Centrosaurus brinkmani",
+    "Coronosaurus brinkmani"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tawa hallae",
+   "aliases": [
+    "Tawa",
+    "T. hallae"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Aviatyrannis",
+   "aliases": [
+    "Aviatyrannis jurassica"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Murusraptor",
+   "aliases": [
+    "Murusraptor barrosaensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Minotaurasaurus",
+   "aliases": [
+    "Minotaurasaurus ramachandrani"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tratayenia",
+   "aliases": [
+    "Tratayenia rosalesi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Brachyceratops",
+   "aliases": [
+    "Brachyceratops montanus",
+    "Brachyceratops montanensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Imperobator",
+   "aliases": [
+    "Naze dromaeosaur",
+    "Imperobator antarcticus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Eolambia",
+   "aliases": [
+    "Eohadrosaurus",
+    "Eolambia caroljonesa"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fabrosaurus",
+   "aliases": [
+    "Fabrosaurus australis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Geosaurus",
+   "aliases": [
+    "Brachytaenius",
+    "G. lapparenti",
+    "Ltliminosaurus",
+    "Halilimnosaurus",
+    "Lltliminosaurus",
+    "Lacerta gigantea",
+    "Geosaurus grandis",
+    "Geosaurus giganteus",
+    "Geosaurus lapparenti"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Wintonotitan",
+   "aliases": [
+    "Witonotitan",
+    "Wintonsaurus",
+    "Wintonosaurus",
+    "Witonotitan wattsi",
+    "Wintonotitan wattsi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Condorraptor",
+   "aliases": [
+    "Condorraptor currumili"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jiangjunosaurus",
+   "aliases": [
+    "Jiangjunosaurus junggarensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Berberosaurus",
+   "aliases": [
+    "Berbersaurus",
+    "Berbersaurus liassicus",
+    "Berberosaurus liassicus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Edmontosaurus annectens",
+   "aliases": [
+    "Anatotitan",
+    "Anatosaurus",
+    "Anatotitan copei",
+    "Anatosaurus copei",
+    "Diclonius mirabilis",
+    "Trachodon annectens",
+    "Claosaurus annectens",
+    "Thespesius annectens",
+    "Anatosaurus annectens",
+    "Anatosaurus longiceps",
+    "Hadrosaurus longiceps",
+    "Thespesius saskatchewanensis",
+    "Anatosaurus saskatchewanensis",
+    "Edmontosaurus saskatchewanensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gasparinisaura",
+   "aliases": [
+    "Gasparinisaura cincosaltensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dongbeititan",
+   "aliases": [
+    "Dongbeititan dongi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ornithodesmus",
+   "aliases": [
+    "Ornithodesmus cluniculus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tatankaceratops",
+   "aliases": [
+    "Tatankaceratops sacrisonorum"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Albalophosaurus",
+   "aliases": [
+    "Albalophosaurus yamaguchiorum"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Corythoraptor",
+   "aliases": [
+    "Corythoraptor jacobsi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fukuivenator",
+   "aliases": [
+    "Fukuivenator paradoxus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Barilium",
+   "aliases": [
+    "Torilion",
+    "Sellacoxa",
+    "Kukufeldia",
+    "Sellacoxa pauli",
+    "Torilion dawsoni",
+    "Barilium dawsoni",
+    "Iguanodon dawsoni",
+    "Kukufeldia tilgatensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Acristavus",
+   "aliases": [
+    "Acristavus gagslarsoni"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Achillesaurus",
+   "aliases": [
+    "Achillesaurus manazzonei"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Augustynolophus",
+   "aliases": [
+    "Saurolophus morrisi",
+    "Augustynolophus morrisi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chenanisaurus",
+   "aliases": [
+    "Chenanisaurus barbaricus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jeholosaurus",
+   "aliases": [
+    "Jeholosaurus shangyuanensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Koreanosaurus",
+   "aliases": [
+    "Koreanosaurus boseongensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Arcovenator",
+   "aliases": [
+    "Arcovenator escotae"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dromaeosauroides",
+   "aliases": [
+    "Danish dinosaur",
+    "Dromaeosauroides bornholmensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Infernogallus",
+   "aliases": [
+    "Infernogallus jamesi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Elmisaurus",
+   "aliases": [
+    "Elmisaurus rarus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Echinodon",
+   "aliases": [
+    "Sauraechmodon",
+    "Saurechinodon",
+    "Sauraechinodon",
+    "Echinodon becklesii"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Erliansaurus",
+   "aliases": [
+    "Erliansaurus bellamus",
+    "Erliansaurus bellamanus",
+    "Erlianosaurus bellamanus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lagerpeton",
+   "aliases": [
+    "Lagerpeton chanarensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mei long",
+   "aliases": [
+    "Mei"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kunbarrasaurus",
+   "aliases": [
+    "Minmi sp.",
+    "Kunbarrasaurus ieversi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kamuysaurus",
+   "aliases": [
+    "Mukawaryu",
+    "Kamuysaurus japonicus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Neuquensaurus",
+   "aliases": [
+    "N. australis",
+    "Saltasaurus robustus",
+    "Titanosaurus australis",
+    "Neuquensaurus robustus",
+    "Neuquensaurus australis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Adeopapposaurus",
+   "aliases": [
+    "Adeopapposaurus mognai"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Podokesaurus",
+   "aliases": [
+    "Podokeesaurus",
+    "Podokeosaurus",
+    "Coelophysis holyokensis",
+    "Podokesaurus holyokensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Denversaurus",
+   "aliases": [
+    "Edmontonia schlessmani",
+    "Denversaurus schlessmani",
+    "Denverosaurus schlessmani"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alpkarakush",
+   "aliases": [
+    "Alpkarakush kyrgyzicus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cedarpelta",
+   "aliases": [
+    "Bilbeyhallorum",
+    "Cedarpelta bilbeyhallorum"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cetiosauriscus",
+   "aliases": [
+    "Cetiosauriscus stewarti"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jingshanosaurus",
+   "aliases": [
+    "Jingshanosaurus xinwaensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bravoceratops",
+   "aliases": [
+    "Bravoceratops polyphemus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ferenceratops",
+   "aliases": [
+    "Zalmoxes shqiperorum",
+    "Ferenceratops shqiperorum"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Neuquenraptor",
+   "aliases": [
+    "Araucanoraptor",
+    "Neuquenraptor argentinus",
+    "Araucanoraptor argentinyus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ajnabia",
+   "aliases": [
+    "Ajnabia odysseus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Rinconraptor",
+   "aliases": [
+    "Rinconraptor pipoae"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Anzu wyliei",
+   "aliases": [
+    "Anzu",
+    "Anzu wyliel",
+    "Hell chicken",
+    "Hell's chicken",
+    "Chicken from hell"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Quilmesaurus",
+   "aliases": [
+    "Quilmesaurus curriei"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pantydraco",
+   "aliases": [
+    "Pantydraco caducus",
+    "Thecodontosaurus caducus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Timimus",
+   "aliases": [
+    "Timimus hermani"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bashanosaurus",
+   "aliases": [
+    "Bashanosaurus primitivus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Aragosaurus",
+   "aliases": [
+    "Aragosaurus ischiatus",
+    "Aragosaurus ischiaticus",
+    "Camarasaurus ischiaticus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chaoyangsaurus",
+   "aliases": [
+    "Chaoyangosaurus",
+    "Chaoyangsaurus youngi",
+    "Chaoyangosaurus youngi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Rinchenia",
+   "aliases": [
+    "Rinchenia mongoliensis",
+    "Oviraptor mongoliensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Duonychus",
+   "aliases": [
+    "Duonychus tsogtbaatari"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Zavacephale",
+   "aliases": [
+    "Zavacephale rinpoche"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Vayuraptor",
+   "aliases": [
+    "Vayuraptor nongbualamphuensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Phuwiangvenator",
+   "aliases": [
+    "Phuwiangvenator yaemniyomi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Acrotholus",
+   "aliases": [
+    "Acrocephale",
+    "Acrotholus audeti"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Shuvosaurus",
+   "aliases": [
+    "Chatterjeea",
+    "Chatterjeea elegans",
+    "Shuvosaurus inexpectatus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yaverlandia",
+   "aliases": [
+    "Yaverlandia bitholus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dineobellator",
+   "aliases": [
+    "Dineobellator notohesperus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Betasuchus",
+   "aliases": [
+    "Betasuchus bredai",
+    "Megalosaurus bredai"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Epachthosaurus",
+   "aliases": [
+    "Epachtosaurus",
+    "Epachthosaurinae",
+    "Epachthosaurus sciuttoi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Euskelosaurus",
+   "aliases": [
+    "Euskelosaurus browni",
+    "Plateosaurus stormbergensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tylocephale",
+   "aliases": [
+    "Tylocephale gilmorei"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kayrasaurus",
+   "aliases": [
+    "Kayrasaurus changliensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Rahiolisaurus",
+   "aliases": [
+    "Rahiolisaurus gujaratensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kakuru",
+   "aliases": [
+    "Kakuru kujani"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nyana rooiwalensis",
+   "aliases": [
+    "Nyana"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Rhoetosaurus",
+   "aliases": [
+    "Rhaetosaurus",
+    "Rheteosaurus",
+    "Rhoetosaurus brownei"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lariosaurus",
+   "aliases": [
+    "Deirosaurus",
+    "Eupodosaurus",
+    "Micronothosaurus",
+    "Nothosaurus youngi",
+    "Lariosaurus balsami",
+    "Lariosaurus curionii",
+    "Lariosaurus stensioi",
+    "Nothosaurus juvenilis",
+    "Lariosaurus valceresii",
+    "Lariosaurus xingyiensis",
+    "Nothosaurus winkelhorsti",
+    "Lariosaurus hongguoensis",
+    "Micronothosaurus stensioi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Abditosaurus",
+   "aliases": [
+    "Abditosaurus kuehnei"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Arenysaurus",
+   "aliases": [
+    "Arenysaurus ardevoli"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dahalokely",
+   "aliases": [
+    "Dahalokely tokana"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Paludohadros",
+   "aliases": [
+    "Paludohadros proudlovii"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Austrocheirus",
+   "aliases": [
+    "Austrocheirus isasii"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Doolysaurus",
+   "aliases": [
+    "Doolysaurus huhmini"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sinornithomimus",
+   "aliases": [
+    "Sinornithomimus dongi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Graciliceratops",
+   "aliases": [
+    "Graciliceratops gobiensis",
+    "Graciliceratops mongoliensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Callovosaurus",
+   "aliases": [
+    "Callovosaurus leedsi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Erectopus",
+   "aliases": [
+    "Erectopus superbus",
+    "Erectopus sauvagei",
+    "Megalosaurus superbus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Wakinosaurus",
+   "aliases": [
+    "Wakinosaurus satoi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Spinops",
+   "aliases": [
+    "Spinops sternbergorum"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Anabisetia",
+   "aliases": [
+    "Anabisetia saldiviai"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Caenagnathus",
+   "aliases": [
+    "Caenagnathus collinsi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Amygdalodon",
+   "aliases": [
+    "Amygdalodon patagonicus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Notocolossus",
+   "aliases": [
+    "Notocolossus gonzalezparejasi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Thyreosaurus",
+   "aliases": [
+    "Thyreosaurus atlasicus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pedopenna",
+   "aliases": [
+    "Pedopenna daohugouensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Efraasia",
+   "aliases": [
+    "Efraasia minor"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Peloroplites",
+   "aliases": [
+    "Peloroplites cedrimontanus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Koleken",
+   "aliases": [
+    "Koleken inakayali"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Norellraptor",
+   "aliases": [
+    "Norellraptor barsboldi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kerberosaurus",
+   "aliases": [
+    "Kerberosaurus manakini"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yanornis",
+   "aliases": [
+    "Archaeovolans",
+    "Aberratiodontus",
+    "Yanornis martini",
+    "Aberratiodontuidae",
+    "Yanornis guozhangi",
+    "Aberratiodontus wui",
+    "Aberratiodontuiformes",
+    "Yanornis chaoyangensis",
+    "Archaeovolans repatriatus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lusovenator",
+   "aliases": [
+    "Lusovenator santosi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ubirajara jubatus",
+   "aliases": [
+    "Ubirajara"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Phuwiangosaurus",
+   "aliases": [
+    "Phuwiangosaurus sirindhornae"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Daemonosaurus",
+   "aliases": [
+    "Daemonosaurus chauliodus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Abdarainurus",
+   "aliases": [
+    "Abdarainurus barsboldi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sarahsaurus",
+   "aliases": [
+    "Sarahsaurus aurifontanalis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Probactrosaurus",
+   "aliases": [
+    "Probactrosaurus gobiensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hippodraco",
+   "aliases": [
+    "Hippodraco scutodens"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Camposaurus",
+   "aliases": [
+    "Camposaurus arizonensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Spectrovenator",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Agnosphitys",
+   "aliases": [
+    "Agnostiphys",
+    "Agnosphytis",
+    "Agnosphitys cromhallensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Spiclypeus",
+   "aliases": [
+    "Spiclypeus shipporum"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Neimongosaurus",
+   "aliases": [
+    "Neimongosaurus yangi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Galeamopus",
+   "aliases": [
+    "Diplodocus hayi",
+    "Galeamopus hayi",
+    "Galeamopus pabsti",
+    "Galeamopus shellensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Auroraceratops",
+   "aliases": [
+    "Auroraceratops rugosus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Talos sampsoni",
+   "aliases": [
+    "Talos"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ingentia",
+   "aliases": [
+    "Ingenia prima",
+    "Ingentia prima"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kank",
+   "aliases": [
+    "Kank australis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Stellasaurus",
+   "aliases": [
+    "Stellasaurus ancellae"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Itemirus",
+   "aliases": [
+    "Itemirus medullaris"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kaatedocus",
+   "aliases": [
+    "Kaatedocus siberi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ligabueino",
+   "aliases": [
+    "Ligabueino andesi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Loricatosaurus",
+   "aliases": [
+    "Stegosaurus priscus",
+    "Lexovisaurus leedsi",
+    "Loricatosaurus priscus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Iliosuchus",
+   "aliases": [
+    "Iliosuchus incognitus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nomingia",
+   "aliases": [
+    "Nomingia gobiensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sanjuansaurus",
+   "aliases": [
+    "Sanjuansaurus gordilloi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ahvaytum",
+   "aliases": [
+    "Ahvaytum bahndooiveche"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Patagonykus",
+   "aliases": [
+    "Patagonykus puertai",
+    "Patagonykus peuratai"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yurgovuchia",
+   "aliases": [
+    "Yurgovuchia doellingi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Paronychodon",
+   "aliases": [
+    "Paronychodon lacustris"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Shanag",
+   "aliases": [
+    "Shanag ashile"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Borogovia",
+   "aliases": [
+    "Borogovia gracilicrus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hesperornithoides",
+   "aliases": [
+    "WDC DML 001",
+    "Hesperornithoides miessleri"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alnashetri",
+   "aliases": [
+    "Alnashetri cerropoliciensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bicharracosaurus",
+   "aliases": [
+    "Bicharracosaurus dionidei"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Albertonykus",
+   "aliases": [
+    "Albertonykus borealis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Eucnemesaurus",
+   "aliases": [
+    "Aliwalia",
+    "Aliwalia rex",
+    "Eucnemosaurus",
+    "Eucnemesaurus fortis",
+    "Eucnemesaurus entaxonis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Eosinopteryx",
+   "aliases": [
+    "Eosinopteryx brevipenna"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kelmayisaurus",
+   "aliases": [
+    "Kelmayisaurus gigantus",
+    "Kelmayisaurus petrolicus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Vespersaurus",
+   "aliases": [
+    "Vespersaurus paranaensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yamaceratops",
+   "aliases": [
+    "Yamaceratops dorngobiensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Stenopelix",
+   "aliases": [
+    "Stenopelix valdensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Blikanasaurus",
+   "aliases": [
+    "Blikanasauridae",
+    "Blikanasaurus cromptoni"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yanbeilong",
+   "aliases": [
+    "Yanbeilong ultimus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Acantholipan",
+   "aliases": [
+    "Acantholipan gonzalezi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mercuriceratops",
+   "aliases": [
+    "Mercuriceratops gemini"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Austroposeidon",
+   "aliases": [
+    "Austroposeidon magnificus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Xenovenator",
+   "aliases": [
+    "Xenovenator espinosai"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Liaoceratops",
+   "aliases": [
+    "Liaoceratops yanzigouensis",
+    "Liaoceratops yangzigouensis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dracopelta",
+   "aliases": [
+    "Dracopelta zbyszewskii"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Brontomerus",
+   "aliases": [
+    "Brontomerus mcintoshi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kurupi itaata",
+   "aliases": [
+    "Kurupi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Argyrosaurus",
+   "aliases": [
+    "Argyrosaurus superbus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Morrosaurus",
+   "aliases": [
+    "Morrosaurus antarcticus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Velocipes",
+   "aliases": [
+    "Velocipes guerichi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Afromimus",
+   "aliases": [
+    "Afromimus tenerensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mexidracon",
+   "aliases": [
+    "Mexidracon longimanus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Archaeodontosaurus",
+   "aliases": [
+    "Archaeodontosaurus descouensi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jinbeisaurus",
+   "aliases": [
+    "Jinbeisaurus wangi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nedcolbertia",
+   "aliases": [
+    "Nedcolbertia justinhofmanni",
+    "Nedcolbertia justinhoffmanii"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sinornithoides",
+   "aliases": [
+    "Sinornithoides youngi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Razanandrongobe",
+   "aliases": [
+    "Razanandrongobe sakalavae"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eshanosaurus",
+   "aliases": [
+    "Eshanosaurus deguchiianus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pterolestes",
+   "aliases": [
+    "Pterolestes fenex"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gnathovorax",
+   "aliases": [
+    "Gnathovorax cabreirai"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Paludititan",
+   "aliases": [
+    "UBB NVM1",
+    "Paludititan nalatzensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tachiraptor",
+   "aliases": [
+    "Tachiraptor admirabilis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Equijubus",
+   "aliases": [
+    "Equijubus normani"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bradycneme",
+   "aliases": [
+    "Bradycneme draculae"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Suuwassea",
+   "aliases": [
+    "Suuwassea emilieae"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fukuititan",
+   "aliases": [
+    "Fukuititan nipponensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Asiaceratops",
+   "aliases": [
+    "Asiaceratops sulcidens",
+    "Microceratops sulcidens",
+    "Asiaceratops salsopaludalis",
+    "Asiaceratops salsupaludalis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lanzhousaurus",
+   "aliases": [
+    "Lanzhousaurus magnidens"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Austrosaurus",
+   "aliases": [
+    "Austrosaurus mckillopi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pararhabdodon",
+   "aliases": [
+    "Parhabdodon",
+    "Pararhabdodon isonesis",
+    "Pararhabdodon isonense",
+    "Pararhabdodon isonensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Savannasaurus",
+   "aliases": [
+    "Savannasaurus elliottorum"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Akainacephalus",
+   "aliases": [
+    "Akainacephalus johnsoni"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Colepiocephale",
+   "aliases": [
+    "Stegoceras lambei",
+    "Colepiocephale lambei"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Niobrarasaurus",
+   "aliases": [
+    "Hierosaurus coleii",
+    "Niobrarasaurus coleii"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Adelolophus",
+   "aliases": [
+    "Adelolophus hutchisoni"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dakotadon",
+   "aliases": [
+    "Dakotodon",
+    "Dakotadon lakotaensis",
+    "Iguanodon lakotaensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Machairoceratops",
+   "aliases": [
+    "Machairoceratops cronusi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Amargatitanis",
+   "aliases": [
+    "Amargatitan",
+    "Amargatitanis macni"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jinzhousaurus",
+   "aliases": [
+    "Jinzhousaurus yangi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ahshislepelta",
+   "aliases": [
+    "Ahshislepelta minor"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lapparentosaurus",
+   "aliases": [
+    "Lapparentosaurus madagascariensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Beibeilong",
+   "aliases": [
+    "Baby Louie",
+    "Beibeilong sinensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kol ghuva",
+   "aliases": [
+    "Kol"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Patagopelta",
+   "aliases": [
+    "Patagopelta cristata",
+    "Argentinian ankylosaur"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dasosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Leshansaurus",
+   "aliases": [
+    "Leshansaurus qianweiensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mansourasaurus",
+   "aliases": [
+    "Mansourasaurus shahinae"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Trinisaura",
+   "aliases": [
+    "Trinisaura santamartaensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Genusaurus",
+   "aliases": [
+    "Genusaurus sisteronis",
+    "Genusaurus sisterornis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aepyornithomimus",
+   "aliases": [
+    "Aepyornithomimus tugrikinensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Coloradisaurus",
+   "aliases": [
+    "Coloradia",
+    "Coloradisaurus brevis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Isaberrysaura",
+   "aliases": [
+    "Isaberrysaura mollensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gondwanatitan",
+   "aliases": [
+    "Gonwanatitan",
+    "Gondwanatitan faustoi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hypsibema",
+   "aliases": [
+    "Hypsibema crassicauda",
+    "Hypsibema Lophorhothon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gilmoreosaurus",
+   "aliases": [
+    "Gilmoreosaurus mongoliensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Luanchuanraptor",
+   "aliases": [
+    "Luanchuanraptor henanensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Algoasaurus",
+   "aliases": [
+    "Algoasaurus bauri"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tazoudasaurus",
+   "aliases": [
+    "Tazoudasaurus naimi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Llukalkan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zhuchengceratops",
+   "aliases": [
+    "Zhuchengceratops inexpectus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Caseosaurus",
+   "aliases": [
+    "Caseosaurus crosbyensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cryptarcus",
+   "aliases": [
+    "Cryptarcus russelli",
+    "Chasmosaurus russeli",
+    "Chasmosaurus russelli"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Natovenator",
+   "aliases": [
+    "Natovenator polydontus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Talenkauen",
+   "aliases": [
+    "Talenkauen santacrucensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tyrannomimus",
+   "aliases": [
+    "Tyrannomimus fukuiensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yehuecauhceratops",
+   "aliases": [
+    "Yehuecauhceratops mudei"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yandusaurus",
+   "aliases": [
+    "Yubasaurus",
+    "Hunhosaurus",
+    "Yandusaurus hongheensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Histriasaurus",
+   "aliases": [
+    "Histriasaurus boscarolli",
+    "Histriasaurus boscarollii"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yingshanosaurus",
+   "aliases": [
+    "Yingshanosaurus jichuanensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Xinjiangtitan",
+   "aliases": [
+    "Xinjiangtitan shanshanesis",
+    "Xinjiangtitan shanshanensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Protathlitis",
+   "aliases": [
+    "Protathlitis cinctorrensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chingkankousaurus",
+   "aliases": [
+    "Chingkankousaurus fragilis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bonapartenykus",
+   "aliases": [
+    "Bonapartenykus ultimus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shamosaurus",
+   "aliases": [
+    "Shamosaurus scutatus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lajasvenator",
+   "aliases": [
+    "Lajasvenator ascheriae"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Daurlong",
+   "aliases": [
+    "Daurlong wangi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bagualosaurus",
+   "aliases": [
+    "Bagualosaurus agudoensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chubutisaurus",
+   "aliases": [
+    "Chubutisaurus insignis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Leonerasaurus",
+   "aliases": [
+    "Leonerasaurus taquetrensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nodocephalosaurus",
+   "aliases": [
+    "Nodocephalosaur",
+    "Nodocephalosaurs",
+    "Nodocephalosaurus kirtlandensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tlatolophus",
+   "aliases": [
+    "Tlatolophus galorum"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bolong",
+   "aliases": [
+    "Bolong yixianensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ledumahadi",
+   "aliases": [
+    "Ledumahadi mafube"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wellnhoferia",
+   "aliases": [
+    "Solnhofen Specimen",
+    "Wellnhoferia grandis",
+    "Archaeopteryx grandis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cerasinops",
+   "aliases": [
+    "Cerasinops hodgskissi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Viavenator",
+   "aliases": [
+    "Viavenator exxoni"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Craterosaurus",
+   "aliases": [
+    "Craterosaurus pottonensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Szechuanosaurus",
+   "aliases": [
+    "Szechuanosaurus campi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wulong bohaiensis",
+   "aliases": [
+    "Wulong"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Newtonsaurus",
+   "aliases": [
+    "Zanclodon cambrensis",
+    "Newtonsaurus cambrensis",
+    "Megalosaurus cambrensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Beg tse",
+   "aliases": [
+    "Beg"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Enigmacursor",
+   "aliases": [
+    "Enigmacursor mollyborthwickae"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Trierarchuncus",
+   "aliases": [
+    "Trierarchuncus prairiensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eoneophron",
+   "aliases": [
+    "Eoneophron infernalis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Angulomastacator",
+   "aliases": [
+    "Angulomasticator",
+    "Angulomastacator daviesi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nipponopelta",
+   "aliases": [
+    "Nipponopelta yezoensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lycorhinus",
+   "aliases": [
+    "Lanasaurus",
+    "Lanasaurus scalpridens",
+    "Lycorhinus angustidens"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Teleocrater",
+   "aliases": [
+    "Teleocrater rhadinus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Macrogryphosaurus",
+   "aliases": [
+    "Macrogryphosaurus gondwanicus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rinconsaurus",
+   "aliases": [
+    "Rinconsaurus caudamirus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ptychotherates",
+   "aliases": [
+    "Ptychotherates bucculentus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pamparaptor",
+   "aliases": [
+    "Pamparaptor micros"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bothriospondylus",
+   "aliases": [
+    "Bothriospondylidae",
+    "Bothriospondylus suffossus",
+    "Bothriospondylus elongatus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hypselosaurus",
+   "aliases": [
+    "Hypselosaurus priscus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lourinhasaurus",
+   "aliases": [
+    "Apatosaurus alenquerensis",
+    "Camarasaurus alenquerensis",
+    "Lourinhasaurus alenquerensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Paraxenisaurus",
+   "aliases": [
+    "Paraxenisaurus normalensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Daxiatitan",
+   "aliases": [
+    "Gansutitan",
+    "Daxiatitan binglingi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Citipes",
+   "aliases": [
+    "Citipes elegans",
+    "Elmisaurus elegans",
+    "Ornithomimus elegans",
+    "Chirostenotes elegans",
+    "Leptorhynchos elegans"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Atlantosaurus",
+   "aliases": [
+    "Atlantosauridae",
+    "Atlantosaurus immanis",
+    "Titanosaurus montanus",
+    "Atlantosaurus montanus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Geranosaurus",
+   "aliases": [
+    "Geranosaurus atavus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Compsosuchus",
+   "aliases": [
+    "Compsosuchus solus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Camelotia",
+   "aliases": [
+    "Camelotia borealis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stygivenator",
+   "aliases": [
+    "Jordan theropod",
+    "Aublysodon molnari",
+    "Aublysodon molnaris",
+    "Stygivenator molnari"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Xiaosaurus",
+   "aliases": [
+    "Xiaosauridae",
+    "X. dashanpensis",
+    "Xiaosaurus dashanpensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shenzhousaurus",
+   "aliases": [
+    "Shenzhousaurus orientalis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lingwulong",
+   "aliases": [
+    "Lingwulong shenqi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jianchangosaurus",
+   "aliases": [
+    "Jianchangosaurus yixianensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Crichtonpelta",
+   "aliases": [
+    "Crichtonpelta benxiensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Xinjiangovenator",
+   "aliases": [
+    "Xinjiangovenator parvus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chromogisaurus",
+   "aliases": [
+    "Chromogisaurus novasi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mongolostegus",
+   "aliases": [
+    "Wuerhosaurus mongoliensis",
+    "Mongolostegus exspectabilis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Zapalasaurus",
+   "aliases": [
+    "Zapalasaurus bonapartei"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Riojavenatrix",
+   "aliases": [
+    "Riojavenatrix lacustris"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Huanghetitan",
+   "aliases": [
+    "Huanghetitanidae",
+    "Huanghetitan ruyangensis",
+    "Huanghetitan liujiaxiaensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bonapartesaurus",
+   "aliases": [
+    "Bonepartesaurus rionegrensis",
+    "Bonapartesaurus rionegrensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Anoplosaurus",
+   "aliases": [
+    "Anoplosaurus major",
+    "Anoplosaurus curtonotus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lophorhothon",
+   "aliases": [
+    "Lophorhothon atopus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Anteavis",
+   "aliases": [
+    "Anteavis crurilongus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Banji",
+   "aliases": [
+    "Banji long"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hypselospinus",
+   "aliases": [
+    "Wadhurstia",
+    "Huxleysaurus",
+    "Darwinsaurus",
+    "Iguanodon fittoni",
+    "Hypselospinus fittoni",
+    "Darwinsaurus evolutionis",
+    "Iguanodon hollingtoniensis",
+    "Huxleysaurus hollingtoniensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Erythrovenator",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Huadanosaurus",
+   "aliases": [
+    "Huadanosaurus sinensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gracilisuchus",
+   "aliases": [
+    "G. stipanicicorum",
+    "Gracilisuchus stipanicicorum"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Priconodon",
+   "aliases": [
+    "Priconodon crassus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Albertadromeus",
+   "aliases": [
+    "Albertadromeus syntarsus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jian changmaensis",
+   "aliases": [
+    "Jian"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Calamosaurus",
+   "aliases": [
+    "Calamosaur",
+    "Calamosaurus foxii",
+    "Calamospondylus foxi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rewasaurus",
+   "aliases": [
+    "Rewasaurus minori"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mendozasaurus",
+   "aliases": [
+    "Mendozasaurus neguyelap"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ignavusaurus",
+   "aliases": [
+    "Ignavusaurus rachelis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Zhongjianosaurus",
+   "aliases": [
+    "Zhongjianosaurus yangi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Erketu",
+   "aliases": [
+    "Erketu ellisoni"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Uberabatitan",
+   "aliases": [
+    "Uberabatitan ribeiroi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Amtocephale",
+   "aliases": [
+    "Amtocephale gobiensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kholumolumo",
+   "aliases": [
+    "Thotobolosaurus",
+    "Kholumolumosaurus",
+    "Maphutseng dinosaur",
+    "Kholumolumo ellenbergerorum",
+    "Kholumolumosaurus ellenbergorum",
+    "Kholumolumosaurus ellenbergerorum"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dandakosaurus",
+   "aliases": [
+    "Dandakosaurus indicus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mbiresaurus",
+   "aliases": [
+    "Mbiresaurus raathi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Europelta",
+   "aliases": [
+    "Europelta carbonensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Polyonax",
+   "aliases": [
+    "Polyonax mortuarius"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cardiodon",
+   "aliases": [
+    "Cardiodontidae",
+    "Cardiodon rugulosus",
+    "Cetiosaurus rugulosus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tangvayosaurus",
+   "aliases": [
+    "Tangvayosaurus hoffeti"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Niebla antiqua",
+   "aliases": [
+    "Niebla"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Archaeornithoides",
+   "aliases": [
+    "Archaeornithoides deinosauriscus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kinnareemimus",
+   "aliases": [
+    "Ginnareemimus",
+    "Kinnareemimus khonkaensis",
+    "Kinnareemimus khonkaenensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Laevisuchus",
+   "aliases": [
+    "Laevisuchus indicus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Urbacodon",
+   "aliases": [
+    "Urbacodon norelli",
+    "Urbacodon itemirensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hexing",
+   "aliases": [
+    "Hexing qingyi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Foskeia",
+   "aliases": [
+    "Vegagete ornithopod"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Zizhongosaurus",
+   "aliases": [
+    "Zizhongosaurus chuanchengensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ceratonykus",
+   "aliases": [
+    "Ceratonykus oculatus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Platytholus",
+   "aliases": [
+    "Platytholus clemensi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Phosphatotitan",
+   "aliases": [
+    "Phosphatotitan khouribgaensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Apatoraptor",
+   "aliases": [
+    "Apatoraptor pennatus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Uragasaurus",
+   "aliases": [
+    "Uragasaurus kalasinensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Arcusaurus",
+   "aliases": [
+    "Arcusaurus pereirabdalorum"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Seitaad",
+   "aliases": [
+    "Seitaad ruessi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Minqaria",
+   "aliases": [
+    "Minqaria bata"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kaijiangosaurus",
+   "aliases": [
+    "Kaijiangosaurus lini"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mochlodon",
+   "aliases": [
+    "Oligosaurus",
+    "Ornithomerus",
+    "Mochlodon suessi",
+    "Iguanodon suessii",
+    "Mochlodon robustus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dinevenator",
+   "aliases": [
+    "Dinevenator robustus",
+    "Saurornitholestes robustus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Losillasaurus",
+   "aliases": [
+    "Losillasaurus giganteus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Changzhousaurus",
+   "aliases": [
+    "Changzhousaurus sinensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Plesiolophus",
+   "aliases": [
+    "Plesiolophus warnerensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sarcolestes",
+   "aliases": [
+    "Sarcolestes leedsi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gongxianosaurus",
+   "aliases": [
+    "Gongxianosaurus shibeiensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ceratocaudia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Uteodon",
+   "aliases": [
+    "Uteodon aphanoecetes",
+    "Camptosaurus aphanoecetes"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Breviceratops",
+   "aliases": [
+    "Breviceratops kozlowskii",
+    "Protoceratops kozlowskii"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Demandasaurus",
+   "aliases": [
+    "Demandasaurus darwini"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Revueltosaurus",
+   "aliases": [
+    "Pekinosaurus",
+    "Pekinosaurus olseni",
+    "Revueltosaurus hunti",
+    "Revueltosaurus olseni",
+    "Revueltosaurus callenderi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Baiyinosaurus",
+   "aliases": [
+    "Baiyinosaurus baojiensis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sierraceratops",
+   "aliases": [
+    "Sierraceratops turneri"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Judiceratops",
+   "aliases": [
+    "Judiceratops tigris"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Koshisaurus",
+   "aliases": [
+    "Koshisaurus katsuyama"
+   ],
+   "rank": 7
+  }
+ ]
+}

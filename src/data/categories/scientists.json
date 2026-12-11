@@ -1,0 +1,9984 @@
+{
+ "id": "scientists",
+ "prompt": "Name a famous scientist",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-11",
+ "answers": [
+  {
+   "name": "Albert Einstein",
+   "aliases": [
+    "Einstein",
+    "Einstien",
+    "Einsetein",
+    "Einsteinian",
+    "A. Einstein",
+    "Dr Einstein",
+    "Alber Enstien",
+    "Albert Enstein",
+    "Albert Enstien",
+    "Albert Einstin",
+    "Alber Einstein",
+    "Albert eintein",
+    "Albert Einstien",
+    "Albert Eienstein",
+    "Einstein, Albert"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Isaac Newton",
+   "aliases": [
+    "The Net",
+    "I. Newton",
+    "Sir Newton",
+    "Isac Newton",
+    "Belton tree",
+    "Issac newton",
+    "Gravity tree",
+    "Newton, Isaac",
+    "Newton, Issac",
+    "Newton's tree",
+    "Sir Isaac Newton",
+    "Sir Isaak Newton",
+    "Sir Issac Newton",
+    "Isaacus Newtonus",
+    "Newtonian science",
+    "Newton"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Leonardo da Vinci",
+   "aliases": [
+    "Davinci",
+    "De vinci",
+    "Da Vincian",
+    "L. Da Vinci",
+    "Leo da vinci",
+    "Leonardo Abince",
+    "Leonard da Vinci",
+    "Léonard de Vinci",
+    "Leonard of Vinci",
+    "Leonardo de Vinci",
+    "Leonardo Davinchi",
+    "Leanardo da vinci",
+    "Leonardo Di Vinci",
+    "The Great Leonardo",
+    "Leonardo da Vinci Notebooks",
+    "Vinci"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nikola Tesla",
+   "aliases": [
+    "Tesla",
+    "N. Tesla",
+    "Đuka Mandić",
+    "Duka Mandic",
+    "Nicola Tesla",
+    "Nikoli Tesla",
+    "Nikola Telsa",
+    "Nikolai Tesla",
+    "Tesla, Nikola",
+    "Nichola Tesla",
+    "Milutin Tesla",
+    "Nikolas Tesla",
+    "Nicolas Tesla",
+    "Nicholas Tesla",
+    "Telegeodynamics"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Marie Curie",
+   "aliases": [
+    "Curie",
+    "Madame Curie",
+    "Mary curie",
+    "Skłodowska",
+    "Madam Curie",
+    "Marja Curie",
+    "Maria Curie",
+    "Curie, Marie",
+    "Maria Skłodowska",
+    "Maria Sklodowska",
+    "Marie Sklodowska",
+    "Skłodowska-Curie",
+    "Marie Sklodowska-Curie",
+    "Maria Sklodowska-Curie",
+    "Maria Skłodowska-Curie"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Alan Turing",
+   "aliases": [
+    "Turing",
+    "A. Turing",
+    "Turing, A.M.",
+    "A. M. Turing",
+    "Alan Turning",
+    "Allan Turing",
+    "Turing, Alan",
+    "Pryce's Buoy",
+    "Allen Touring",
+    "Alan M. Turing",
+    "Alan Mathison Turing",
+    "Alan Mathison Turing, OBE, FRS"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Sigmund Freud",
+   "aliases": [
+    "Freud",
+    "Frued",
+    "Froyd",
+    "Freudian",
+    "S. Freud",
+    "Sigmond Freud",
+    "Sigmund Frued",
+    "Sigmund froyd",
+    "Sigmund Fruid",
+    "Sigmund fraud",
+    "Siegmund Freud",
+    "Freud, Sigmund",
+    "Sigismund Freud",
+    "Dr. Sigmund Freud",
+    "Freudian philosophy"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Thomas Edison",
+   "aliases": [
+    "Edison",
+    "Tom Edison",
+    "Alva Edison",
+    "Tomas Edison",
+    "Thomas Edision",
+    "Edison, Thomas",
+    "Thomas A Edison",
+    "Tom alva edison",
+    "Thomas Alva Edison",
+    "Thomas Alba Edison",
+    "Wizard of Menlo Park",
+    "Thomas edison phonograph",
+    "Thomas edison the inventor",
+    "Biography of thomas edison"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Aristotle",
+   "aliases": [
+    "Aristole",
+    "Artisole",
+    "Aristote",
+    "Aristotel",
+    "Stagirite",
+    "Aristotles",
+    "Aristotole",
+    "Aristotele",
+    "Artistotle",
+    "Aristotelis",
+    "Arystoteles",
+    "Aristutalis",
+    "MrAristotle",
+    "Aristotélēs",
+    "The Stagyrite"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Galileo Galilei",
+   "aliases": [
+    "Galileo",
+    "Galilao",
+    "Galilio",
+    "Galaleo",
+    "Galeleo",
+    "Gallaleo",
+    "Gallileo",
+    "G. Galilei",
+    "Galileo Galiei",
+    "Galileo Galile",
+    "Galileo Galila",
+    "Gailieo Galilei",
+    "Galilei Galileo",
+    "Galileo Galilea",
+    "Galileo Galilay",
+    "Galilei"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Charles Darwin",
+   "aliases": [
+    "C darwin",
+    "CR Darwin",
+    "Darwin200",
+    "Mary Darwin",
+    "Chuck Darwin",
+    "Charels darwin",
+    "Darwin, Charles",
+    "Charles R Darwin",
+    "Www.darwin200.org.uk",
+    "Charles Robert Darwin",
+    "Charles Waring Darwin",
+    "Darwin"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Stephen Hawking",
+   "aliases": [
+    "Dr. Hawking",
+    "S.W. Hawking",
+    "Steven hawkin",
+    "Steve Hawking",
+    "Frank Hawking",
+    "Steven Hawking",
+    "Stephen hawkin",
+    "Isobel Hawking",
+    "Steveen Hawking",
+    "Steven Hawkings",
+    "Stephan hawking",
+    "Stephen Hauking",
+    "Stephen Hawkings",
+    "Hawking, Stephen",
+    "Steven W. Hawking",
+    "Hawking"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Johann Wolfgang von Goethe",
+   "aliases": [
+    "Göte",
+    "Göthe",
+    "Gœthe",
+    "Goethe",
+    "Goethe's",
+    "Goethean",
+    "Von Göthe",
+    "JW Goethe",
+    "Von goethe",
+    "More light!",
+    "Johann Goethe",
+    "J.W. von Goethe",
+    "Johann von Goethe",
+    "Johann Wolfgang Goethe",
+    "Johann Wolfgang von Gothe"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Benjamin Franklin",
+   "aliases": [
+    "B franklin",
+    "Franklinic",
+    "Ben Franklin",
+    "Ben Franlkin",
+    "Bin Franklin",
+    "Betty Diligent",
+    "Benj. Franklin",
+    "Bejamin franklin",
+    "Abigail Afterwit",
+    "Anthony Afterwit",
+    "Methuselah Trust",
+    "Alice Addertongue",
+    "Benjmain Franklin",
+    "Friend to the Poor",
+    "Franklin, Benjamin"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "René Descartes",
+   "aliases": [
+    "Descarte",
+    "Decartes",
+    "Descartes",
+    "Cartesius",
+    "Cartesium",
+    "Descartese",
+    "R. Descartes",
+    "Les Météores",
+    "Rene Descarte",
+    "Rene Decartes",
+    "Ren Descartes",
+    "Renée Descarte",
+    "Cartesian idea",
+    "Renée Descartes",
+    "Renes Descartes"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nicolaus Copernicus",
+   "aliases": [
+    "Kopernik",
+    "Copernicus",
+    "Kopernikus",
+    "Kopernicus",
+    "Capurnicas",
+    "N. Copernicus",
+    "Mikolaj Kopernik",
+    "Mikołaj Kopernik",
+    "Nikolas Kopernik",
+    "Nicolò Copernico",
+    "Niclas Koppernigk",
+    "Nicolas Copernicus",
+    "Niccolo Copernicus",
+    "Nicolus copernicus",
+    "Nicolai Copernicus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Archimedes",
+   "aliases": [
+    "Arcimedes",
+    "Arkimedes",
+    "Archemedes",
+    "Archemedis",
+    "Archamedes",
+    "Archimides",
+    "Archemides",
+    "Arcamedies",
+    "Archimidis",
+    "Archemedies",
+    "Archimedies",
+    "Archimeties",
+    "Archimedes of Syracuse",
+    "Archimedes scientific achievements"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ada Lovelace",
+   "aliases": [
+    "Lady Ada",
+    "Flyology",
+    "Ada Byron",
+    "Augusta King",
+    "Lady Lovelace",
+    "Augusta Lovelace",
+    "Augusta Ada King",
+    "Augusta Ada Byron",
+    "Ada Augusta Byron",
+    "Lady ada lovelace",
+    "Ada Byron Lovelace",
+    "Ada Lovelace Byron",
+    "Augusta A. Lovelace",
+    "Augusta Ada Lovelace",
+    "Ada Augusta Lovelace",
+    "Lovelace"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Leonhard Euler",
+   "aliases": [
+    "EuleR",
+    "Eulero",
+    "L. Euler",
+    "L. Eulero",
+    "Leonard Euler",
+    "Lenhard Euler",
+    "Eneström index",
+    "Katharina Gsell",
+    "Euler, Leonhard",
+    "Leonhardo Eulero",
+    "Leonhard P. Euler",
+    "Leonhard Paul Euler",
+    "Salome Abigail Gsell",
+    "Leonhard Euler/EB1911 biography"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "J. Robert Oppenheimer",
+   "aliases": [
+    "Openheimer",
+    "Oppenheimer",
+    "J Oppenheimer",
+    "J.R. Oppenheimer",
+    "Robert Openheimer",
+    "I am become Death",
+    "Oppie Oppenheimer",
+    "Julius Oppenheimer",
+    "Robert Oppenheimer",
+    "Now i am become death",
+    "Robert J. Oppenheimer",
+    "Julius R. Oppenheimer",
+    "J. Robbert Oppenheimer",
+    "Julius Robert Oppenheimer",
+    "Father of the atomic bomb"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Carl Linnaeus",
+   "aliases": [
+    "Linné",
+    "Linn.",
+    "Linneus",
+    "Linaeus",
+    "Linnæus",
+    "Lineaus",
+    "Linnaeus",
+    "Linneaus",
+    "Europeus",
+    "Von Linné",
+    "Rubescens",
+    "Carl Linné",
+    "Feral race",
+    "Monstrosus",
+    "Karl Linne"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Alfred Nobel",
+   "aliases": [
+    "Nobel, Alfred",
+    "Alfred Nobel's",
+    "Alfred B. Nobel",
+    "Alfred Bernhard Nobel",
+    "List of inventions by Alfred Nobel",
+    "Nobel"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Tim Berners-Lee",
+   "aliases": [
+    "TimBL",
+    "Tim Bernes Lee",
+    "T. Berners-Lee",
+    "Tim Burners Lee",
+    "Creator of HTML",
+    "Inventor of HTML",
+    "Sir Tim Berners-Lee",
+    "Timothy Berners-Lee",
+    "Dr. Tim Berners-Lee",
+    "Timothy John Berners-Lee",
+    "Sir Timothy John Berners-Lee",
+    "Berners-Lee"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Pythagoras",
+   "aliases": [
+    "Pifagor",
+    "Pitagora",
+    "Pythagora",
+    "Pyfagoras",
+    "Pytagoras",
+    "Pitagoras",
+    "Pythagorus",
+    "Pythagaros",
+    "Pythagoros",
+    "Pithagoras",
+    "Pythagoreas",
+    "Samian Sage",
+    "Pythagarous",
+    "Futhaghuras",
+    "Pythagoras of Samos"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Richard Feynman",
+   "aliases": [
+    "Ofey",
+    "Feynman",
+    "R. Feynman",
+    "Rp feynman",
+    "Feynmanian",
+    "R. Feynmann",
+    "Carl Feynman",
+    "Dick Feynman",
+    "Richard Finman",
+    "Richard Findman",
+    "Richard Finnman",
+    "Richard Fineman",
+    "Feynman richard",
+    "Great Explainer",
+    "Richard Fenyman"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Carl Friedrich Gauss",
+   "aliases": [
+    "Guass",
+    "Gauss",
+    "CF Gauss",
+    "Carl Gauß",
+    "Karl Gauss",
+    "Carl Gauss",
+    "C. F. Gauß",
+    "Carl F. Gauss",
+    "Friedrich gauss",
+    "Carl Friedrich Gauß",
+    "Karl Friedrich Gauß",
+    "Carl Frederich Gauss",
+    "Karl Friedrich Gauss",
+    "Carl Freidrich Gauss",
+    "Carl Friedrich Gausz"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Niels Bohr",
+   "aliases": [
+    "Bohr",
+    "Nils Bohr",
+    "Niel Bohr",
+    "Neil Bohr",
+    "Neils Bohr",
+    "Niehls Bohr",
+    "Bohr Festival",
+    "Ellen Adler Bohr",
+    "Niels H. D. Bohr",
+    "Niels Henrik Bohr",
+    "Niels Henrik David Bohr",
+    "Niels Henrick David Bohr"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Alexander Graham Bell",
+   "aliases": [
+    "Aleck Bell",
+    "Alexander G. Bell",
+    "Alexander gram bell",
+    "Alexander Graham Bel",
+    "Eliza Grace Symonds Bell",
+    "Mr. Watson, come here, I want to see you!",
+    "Bell"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Louis Pasteur",
+   "aliases": [
+    "Pasteur",
+    "L Pasteur",
+    "Pasteurism",
+    "Luis Pasteur",
+    "Louis Pastuer",
+    "Pasteur, Louis",
+    "Pasteur, Louis, 1822-1895"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Carl Sagan",
+   "aliases": [
+    "Sagan",
+    "Karl Sagan",
+    "Sagan unit",
+    "Sagan, Carl",
+    "Cosmos Store",
+    "Carl E. Sagan",
+    "Dr. Carl Sagan",
+    "Sagan's number",
+    "Carl Edward Sagan",
+    "Sagan, Carl Edward",
+    "Billions and billions"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Michael Faraday",
+   "aliases": [
+    "Faraday",
+    "Faradayan",
+    "M. Faraday",
+    "Faraday death",
+    "Sarah Barnard",
+    "Michael Farady",
+    "Michal Faraday",
+    "Micheal Faraday",
+    "Michael farraday",
+    "Faraday, Michael",
+    "Michael Faraday death",
+    "Death of Michael Faraday"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Avicenna",
+   "aliases": [
+    "Auicen",
+    "Avicena",
+    "Avecina",
+    "Avicene",
+    "Avisena",
+    "Ibnsina",
+    "Ibn Sena",
+    "Aviceena",
+    "Aviccena",
+    "Ebn sina",
+    "Ebnesina",
+    "Avisenna",
+    "Pur Sina",
+    "Avincenna",
+    "Ibnu Sina"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Erwin Schrödinger",
+   "aliases": [
+    "Schrodiger",
+    "Sherdinger",
+    "Shredinger",
+    "Shrodinger",
+    "Schrödinger",
+    "Schroginder",
+    "Shroedinger",
+    "Schrodenger",
+    "Schorindger",
+    "Schroedinger",
+    "Erwin Sherdinger",
+    "Erwin Shredinger",
+    "Ervin Sherdinger",
+    "Ervin Shredinger",
+    "Erwin Schrodinge"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Gottfried Wilhelm Leibniz",
+   "aliases": [
+    "Lebinz",
+    "Liebniz",
+    "Leibniz",
+    "Leibnizian",
+    "Von Leibniz",
+    "G.W. Leibniz",
+    "Leibnitzians",
+    "Leibnizianism",
+    "G. G. Leibnitz",
+    "GottfriedLeibniz",
+    "G. W. von Leibniz",
+    "System of Leibniz",
+    "Gottfried Leibnitz",
+    "Leibniz, System of",
+    "Gottfried Liebnitz"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Werner Heisenberg",
+   "aliases": [
+    "Hizenburg",
+    "Heisenburg",
+    "Hiesenberg",
+    "Heisenberg",
+    "Heizenberg",
+    "W. Heisenberg",
+    "Heisenberg affair",
+    "Werner Von Heisenberg",
+    "Werner Karl Heisenberg"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "John von Neumann",
+   "aliases": [
+    "Von Neuman",
+    "Von Neumen",
+    "Von newman",
+    "János Neumann",
+    "Neumann János",
+    "J. von Neumann",
+    "Jon van Newman",
+    "Jon von Neumann",
+    "John v. Neumann",
+    "John von Neuman",
+    "Neumann, John von",
+    "János von Neumann",
+    "Johann von Neumann",
+    "Johnny von Neumann",
+    "Janos Lajos Neumann",
+    "Neumann"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Enrico Fermi",
+   "aliases": [
+    "Fermi",
+    "Dr Fermi",
+    "Fermi, Enrico",
+    "Dr Enrico Fermi",
+    "Enrico Fermi Nobel Prize"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Al-Khwarizmi",
+   "aliases": [
+    "Algor",
+    "Kharazmi",
+    "Kwarizmi",
+    "Khwarizmi",
+    "Algoritmi",
+    "Algorismi",
+    "Algorizmi",
+    "Hovarezmi",
+    "Khwarazmi",
+    "Khwarezmi",
+    "Khawarizmi",
+    "Khowarizmi",
+    "Algaurizin",
+    "Al-Qarizmi",
+    "Algorithmi"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jane Goodall",
+   "aliases": [
+    "Jane goodal",
+    "Dame Goodall",
+    "Goodall, Jane",
+    "Jane's Journey",
+    "Valerie Goodall",
+    "Dame Jane Goodall",
+    "Jane Morris-Goodall",
+    "In the Shadow of Man",
+    "Valerie Jane Goodall",
+    "Valerie Morris-Goodall",
+    "Dame Jane Morris Goodall",
+    "Criticism of Jane Goodall",
+    "Valerie Jane Morris-Goodall",
+    "Dame Valerie Jane Morris Goodall",
+    "Baroness Jane van Lawick-Goodall",
+    "Goodall"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Euclid",
+   "aliases": [
+    "Euklid",
+    "Evclid",
+    "Eukleidēs",
+    "Euclid of Alexandria"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Blaise Pascal",
+   "aliases": [
+    "Pascal B",
+    "B. Pascal",
+    "Pascalian",
+    "Blaize Pascal",
+    "Pascal, Blaise",
+    "Amos Dettonville",
+    "Louis de Montalte",
+    "Pascal"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Max Planck",
+   "aliases": [
+    "Planck",
+    "Max Plank",
+    "Max Karl Ernst Ludwig Planck",
+    "Religious views of Max Planck"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Johannes Kepler",
+   "aliases": [
+    "Kepler",
+    "Kepplar",
+    "Kepeler",
+    "Kepeller",
+    "Keplerian",
+    "Dioptrice",
+    "Ch. Frisch",
+    "John Kepler",
+    "Johan Kepler",
+    "Johann Kepler",
+    "Nive Sexangula",
+    "Johannes Kelper",
+    "Kanones Pueriles",
+    "Christian Frisch",
+    "Kepler, Johannes"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Richard Dawkins",
+   "aliases": [
+    "Dawkinite",
+    "Dawkinsian",
+    "R. Dawkins",
+    "Dr. Dawkins",
+    "Prof Dawkins",
+    "Richard Dawkin",
+    "Dawkins, Richard",
+    "Richard Dawkings",
+    "Professor Dawkins",
+    "Dr. Richard Dawkins",
+    "Darwin's Rottweiler",
+    "Prof Richard Dawkins",
+    "Huxley Memorial Debate",
+    "Clinton Richard Dawkins",
+    "Professor Richard Dawkins",
+    "Dawkins"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Alexander Fleming",
+   "aliases": [
+    "A Fleming",
+    "Alex Fleming",
+    "Alexander Flemming",
+    "Fleming, Alexander",
+    "Flemming, Alexander",
+    "Sir Alexander Fleming",
+    "Sir Alexander Fleming Building",
+    "Fleming"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dmitri Mendeleev",
+   "aliases": [
+    "Mendelev",
+    "Mendeleev",
+    "Mendeleyev",
+    "Mendeleeve",
+    "Mendeléeff",
+    "Mendelejeff",
+    "Dmitri Medeleev",
+    "Dmitri Mendelev",
+    "Dmitry Mendeleev",
+    "Dimitri Mendelev",
+    "Dmitri Mendeleef",
+    "Dmitrii Mendeleev",
+    "Dmitry Mendeleyev",
+    "Dimitri Mendeleev",
+    "Mendeleev, Dmitry"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ptolemy",
+   "aliases": [
+    "Ptolomy",
+    "Plotemy",
+    "Ptolemey",
+    "Ptolomey",
+    "Potolemy",
+    "Analemma",
+    "Ptolemeus",
+    "Ptolemæus",
+    "Ptolemäus",
+    "Tolemaeus",
+    "Ptolemaeus",
+    "Claudius Ptolemy",
+    "Ptolemy's Optics",
+    "Astronomer Ptolemy",
+    "Claudius Ptolemaus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ernest Rutherford",
+   "aliases": [
+    "E. Rutherford",
+    "Rutherfordian",
+    "Lord Rutherford",
+    "Baron Rutherford",
+    "Ernest Ruthesford",
+    "Earnest Rutherford",
+    "Rutherford, Ernest",
+    "Sir Ernest Rutherford",
+    "Lord Ernest Rutherford",
+    "Lord earnest rutherford",
+    "Lord Rutherford of Nelson",
+    "Father of Nuclear Physics",
+    "Baron Rutherford of Nelson",
+    "Ernest Rutherford Lord Nelson",
+    "Lord Ernest Rutherford of Nelson",
+    "Rutherford"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "James Clerk Maxwell",
+   "aliases": [
+    "JC Maxwell",
+    "James C. Maxwell",
+    "James Clark Maxwell",
+    "Maxwell of Glenlair",
+    "Maxwell"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "C. V. Raman",
+   "aliases": [
+    "Venkata Raman",
+    "Sir C.V. Raman",
+    "C. Venkata Raman",
+    "Sir Venkata Raman",
+    "Chandrasekhara Raman",
+    "Chandrasekhara V. Raman",
+    "Chandrasekhara Venkataraman",
+    "Chandrasekhar Venkata Raman",
+    "Sir Chandrasekhara Venkata Raman",
+    "Raman"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tycho Brahe",
+   "aliases": [
+    "Tychonic",
+    "Tychonian",
+    "Tyco Brahe",
+    "Tyge Brahe",
+    "Tycho Brah",
+    "Tyge Ottesen",
+    "Tycho Brache",
+    "Tycho de Brahe",
+    "De nova stella",
+    "Tyge Ottesen Brahe",
+    "Tycho's observational astronomy",
+    "Brahe"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rosalind Franklin",
+   "aliases": [
+    "Double Helix",
+    "Rosalyn Franklin",
+    "Rosalind Frankin",
+    "Roslayn Franklin",
+    "Rosland Franklin",
+    "Rosalynd Franklin",
+    "Franklin, Rosalind",
+    "Rosalind E. Franklin",
+    "Rosland Elise Franklin",
+    "Rosalind Elsie Franklin",
+    "King's College DNA controversy",
+    "King's College London DNA Controversy"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hippocrates",
+   "aliases": [
+    "Hipocretes",
+    "Hypocretes",
+    "Hipocrates",
+    "Hippocratic",
+    "Hippokrates",
+    "Hippocrates II",
+    "Hippokrates of Kos",
+    "Hippocrates of Cos",
+    "Hippocrates of Kos",
+    "Father of Medicine",
+    "Father of western medicine",
+    "Hippocratic school of medicine"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Gregor Mendel",
+   "aliases": [
+    "Greg Mendel",
+    "G. J. Mendel",
+    "Johann Mendel",
+    "Father Mendel",
+    "Gregory mendel",
+    "Mendel, johann",
+    "Gregor J. Mendel",
+    "Mendelism Mendel",
+    "Mendel, Mendelism",
+    "Mendelian paradox",
+    "Gregor Johann Mendel",
+    "Johann Gregor Mendel",
+    "Mendel, Gregor Johann",
+    "Mendel"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Guglielmo Marconi",
+   "aliases": [
+    "Marconi",
+    "G Marconi",
+    "Marconigram",
+    "William Marconi",
+    "Marconi Wireless",
+    "1st Marquis of Marconi",
+    "Marconi Wireless Stations",
+    "Marchese Gugliemo Marconi",
+    "Guglielmo Marchese Marconi",
+    "Marchese Marconi Guglielmo",
+    "Marchese Guglielmo Marconi",
+    "Guglielmo Giovanni Maria Marconi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Paul Dirac",
+   "aliases": [
+    "Dirac",
+    "Pam Dirac",
+    "Paul durac",
+    "Dirac unit",
+    "Dirac, Paul",
+    "Paul A. Dirac",
+    "Paul A.M. Dirac",
+    "Dirac, P. A. M.",
+    "Paul Adrien Dirac",
+    "Paul Adrien Maurice",
+    "Paul Adrien Maurice Dirac",
+    "Dirac, Paul Adrien Maurice"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Wernher von Braun",
+   "aliases": [
+    "Maria von Braun",
+    "Werner von Braun",
+    "Warner Von Braun",
+    "Werher von Braun",
+    "Wehrner von Braun",
+    "Werner von Braughn",
+    "Dr. Wernher von Braun",
+    "Maria Luise von Quistorp",
+    "Wernher Manfred von Braun",
+    "Maria Luise Freifrau von Braun",
+    "Wernher Magnus Maximilian von Braun",
+    "Wernher Magnus Maximilian Freiherr von Braun",
+    "Braun"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Antoine Lavoisier",
+   "aliases": [
+    "Lavosier",
+    "Lavoisier",
+    "Laviosier",
+    "Levausier",
+    "Levoisier",
+    "Lavausier",
+    "A. Lavoisier",
+    "De Lavoisier",
+    "Lavoisierian",
+    "A.-L. Lavoisier",
+    "Antoine-Laurent",
+    "Antoine Lavosier",
+    "Antoine Lavoseir",
+    "Lavosier, Antoine",
+    "Antione Lavoisier"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hypatia",
+   "aliases": [
+    "Hipacia",
+    "Hipatia",
+    "Hypathia",
+    "Hyptachia",
+    "Murder of Hypatia",
+    "Hypatia Divine Pagan",
+    "Scraping with shells",
+    "Hypatia of alexandria",
+    "Hipatia of Alexandria",
+    "Hypathia of Alexandria",
+    "Hypatia of Alexandria in popular culture",
+    "Hypatia of Alexandria in art and culture"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "James Watt",
+   "aliases": [
+    "Watt, James",
+    "James Watt of Scotland",
+    "James Watt of Scottland",
+    "James Watt's Fire Engines Patent Act 1775",
+    "Watt"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Omar Khayyam",
+   "aliases": [
+    "Khayam",
+    "Xayyam",
+    "Khayyam",
+    "Omar Kyam",
+    "Omar Kayam",
+    "Al-Khayyam",
+    "Khayyamian",
+    "Omar khayam",
+    "Omar Kayyam",
+    "Ömer Hayyam",
+    "Omar Khayan",
+    "Umar Khayyam",
+    "Omar of Khayyam",
+    "Umar al-Khayyam",
+    "Omar al-Khayyami"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Alexander von Humboldt",
+   "aliases": [
+    "Humb.",
+    "A. v. H.",
+    "A. Humboldt",
+    "Humboldtian",
+    "A. v. Humboldt",
+    "A. von Humboldt",
+    "Baron de Humboldt",
+    "Alexander Humboldt",
+    "Alexander von Humbolt",
+    "Alejandro de Humboldt",
+    "Reinhardt von Haeften",
+    "Alexander von Humdoldt",
+    "Friedrich Heinrich Alexander",
+    "Baron Alexander von Humboldt",
+    "Friedrich Alexander Humboldt",
+    "Humboldt"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pierre Curie",
+   "aliases": [
+    "Curie, Pierre"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Wilhelm Röntgen",
+   "aliases": [
+    "Rontgen",
+    "W. C. Röntgen",
+    "Wilhem Röntgen",
+    "Konrad Rontgen",
+    "Willem Rontgen",
+    "Conrad röntgen",
+    "W. C. Roentgen",
+    "Wilhem Roentgen",
+    "Conrad roentgen",
+    "Wilhelm Roentgen",
+    "Willhelm Röntgen",
+    "Röntgen, Wilhelm",
+    "Wilhelm von Röntgen",
+    "Wilhelm von Roentgen",
+    "Wilhelm Conrad Rontgen"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Irène Joliot-Curie",
+   "aliases": [
+    "Irène Curie",
+    "Joliot-Curie, Irène"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Linus Pauling",
+   "aliases": [
+    "Pauling L",
+    "Pauling theory",
+    "Linus C. Pauling",
+    "Linus Carl Pauling",
+    "Pauling, Linus Carl",
+    "Pauling"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Max Born",
+   "aliases": [
+    "Born"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Eratosthenes",
+   "aliases": [
+    "Geography",
+    "Erastothenes",
+    "Eratosthanes",
+    "Erastosthenes",
+    "Eratnosthenes",
+    "Arrow toss the knees",
+    "Erastothenes of Cyrene",
+    "Eratosthenes of Cyrene",
+    "Eratosthenes of Kyrene",
+    "Eratosthenes of Alexandria",
+    "On the measure of the Earth",
+    "Eratosthenes \"Beta\" of Cyrene",
+    "Eratosthenes' arc measurement"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Edward Jenner",
+   "aliases": [
+    "Blossom",
+    "Dr. Jenner",
+    "Jenner, Edward",
+    "Sir Edward Jenner",
+    "Jenner"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "James Watson",
+   "aliases": [
+    "J.D. Watson",
+    "Watson, James",
+    "James D Watson",
+    "James Dewey Watson",
+    "Watson, James Dewey",
+    "Watson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Aryabhata",
+   "aliases": [
+    "Aryabhatt",
+    "Arjabatta",
+    "Aryabhatta",
+    "Aaryabhata",
+    "Aryabhata I",
+    "Aryabhata's relativity principle"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "J. J. Thomson",
+   "aliases": [
+    "JJ Thompson",
+    "J.J. Homson",
+    "Thomson, J. J.",
+    "Joseph J. Thomson",
+    "Sir J. J. Thomson",
+    "Thomson Experiment",
+    "Joseph J. Thompson",
+    "Joseph John Thomson",
+    "Joseph John Thomsom",
+    "Joseph John Thompson",
+    "Joseph James Thomson",
+    "Sir Joseph J. Thomson",
+    "Joseph James Thompson",
+    "Sir Joseph John Thomson",
+    "Joseph John \"J. J.\" Thomson",
+    "Thomson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pierre-Simon Laplace",
+   "aliases": [
+    "Laplace",
+    "De Laplace",
+    "Simon LaPlace",
+    "P.-S. Laplace",
+    "Pierre Laplace",
+    "P.S. de Laplace",
+    "Great Inequality",
+    "Pierr Simone Laplas",
+    "Laplacean correction",
+    "Laplace, Pierre-Simon",
+    "Pierre Simon de Laplace",
+    "Marquis de Laplace Pierre Simon",
+    "Pierre Simon Marquis de Laplace",
+    "Marquis De Pierre-Simon Laplace",
+    "Analytic theory of probabilities"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ivan Pavlov",
+   "aliases": [
+    "I. Pavlov",
+    "IP Pavlov",
+    "Pavlov, Ivan",
+    "Ivan P. Pavlov",
+    "Pavlovian reflex",
+    "Pavlovian response",
+    "Ivan Petrovich Pavlov",
+    "Ivan Petrovitch Pavlov",
+    "Pavlovian response mechanism",
+    "Pavlov"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jacques Cousteau",
+   "aliases": [
+    "Jack Cousteau",
+    "Jock Cousteau",
+    "Jaques Costeau",
+    "Jacque Cousteau",
+    "Jacques Custeau",
+    "Jaques Cousteau",
+    "Captain Cousteau",
+    "Cousteau Society",
+    "Jaques Yves Costue",
+    "Commandant Cousteau",
+    "Pierre-Yves Cousteau",
+    "The Cousteau Odyssey",
+    "Jacques Yves Cousteau",
+    "Cousteau"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Robert Hooke",
+   "aliases": [
+    "Hooke Medal",
+    "Hooke, Robert",
+    "Hooke"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rachel Carson",
+   "aliases": [
+    "Rachael Carson",
+    "Carson, Rachel",
+    "Rachel L. Carson",
+    "Rachel Louise Carson",
+    "Carson, Rachel Louise",
+    "Rachel Carson Elementary School",
+    "Carson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Fritz Haber",
+   "aliases": [
+    "Frits Haber",
+    "Haber"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Andrei Sakharov",
+   "aliases": [
+    "Sakarov",
+    "A. Sakharov",
+    "A.D. Sakharov",
+    "Andrei Sakarov",
+    "Andrey Sakharov",
+    "Andrej Sakharov",
+    "Andrei D. Sakharov",
+    "Andrey D. Sakharov",
+    "Andrei Dmitrievich Sakharov",
+    "Andrey Dmitrievich Sakharov",
+    "Andrey Dmitriyevich Sakharov",
+    "Andrei Dmitriyevich Sakharov",
+    "Ardrey Dmitriyevich Sakharov",
+    "Sakharov, Andrey Dmitrievich",
+    "Sakharov, Andrei Dmitriyevich",
+    "Sakharov"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Antonie van Leeuwenhoek",
+   "aliases": [
+    "Leewunhoek",
+    "Leeuenhoek",
+    "Leuewenhoek",
+    "Leeuwenhoek",
+    "Van Leeuwenhoek",
+    "Anton Leeuwenhoek",
+    "Antony Leeuwenhoek",
+    "Thonis Philipszoon",
+    "A. van Leeuwenhoek",
+    "Antoni leeuwenhoek",
+    "Anthony Leeuwenhoek",
+    "Antonie Leeuwenhoek",
+    "Antoine Leeuwenhoek",
+    "Anton Van Lowenhowek",
+    "Anton Van Luwenhowek"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "John Dalton",
+   "aliases": [
+    "Jn.Dalton",
+    "Dalton model",
+    "Dalton, John",
+    "Dalton theory",
+    "Dalton's model",
+    "Sir John Dalton",
+    "Dalton atomic theory",
+    "Dalton's atomic theory",
+    "Dalton's atomic hypothesis",
+    "Dalton"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Alessandro Volta",
+   "aliases": [
+    "A. Volta",
+    "Alexander Volta",
+    "Allesandro volta",
+    "Alessandra Volta",
+    "Alessandrino Volta",
+    "Count Volta Alessandro",
+    "Alessandro Count Volta",
+    "Alessandro Giuseppe Antonio Anastasio Volta",
+    "Volta"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Edwin Hubble",
+   "aliases": [
+    "E. Hubble",
+    "Hubble, Edwin",
+    "Edwin P. Hubble",
+    "Edwin Powell Hubble",
+    "Hubble, Edwin Powell",
+    "Hubble"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Roger Penrose",
+   "aliases": [
+    "Roger pennrose",
+    "Robert Penrose",
+    "Sir Roger Penrose",
+    "Penrose, Sir Roger",
+    "Sir Roger Penrose, OM, FRS",
+    "Penrose"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Subrahmanyan Chandrasekhar",
+   "aliases": [
+    "Chandrasakhar",
+    "S Chandrasekhar",
+    "S Chandrashekhar",
+    "Subrah. Chandrasekhar",
+    "Subramanyan Chandrasekhar",
+    "Subramanyam Chandrasekhar",
+    "Subramanyan Chandrashekar",
+    "Subramaniam Chandrasekhar",
+    "Subramanyam Chandrashekhar",
+    "Subrahmanyan Chandresekhar",
+    "Subrahmanian Chandrasekhar",
+    "Chandrasekhar, Subrahmanyan",
+    "Subrahamanyan Chandrasekhar",
+    "Padma Vibhushan Subrahmanyan Chandrasekhar",
+    "Chandrasekhar"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ibn al-Haytham",
+   "aliases": [
+    "Alazen",
+    "Alhacen",
+    "Halazen",
+    "Alhazen",
+    "Al-Baṣrī",
+    "Al-Misri",
+    "Alhaitham",
+    "Al-Haytham",
+    "Ibn Haytham",
+    "Ibn Haitham",
+    "Ibn Alhazen",
+    "Ibn Alhazan",
+    "Ib al haitham",
+    "Ibn al-Hayham",
+    "Ibn alhaitham"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Robert Koch",
+   "aliases": [
+    "Koch, Robert",
+    "H. H. Robert Koch",
+    "Heinrich Hermann Robert Koch",
+    "Koch"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Joseph Fourier",
+   "aliases": [
+    "Jean Fourier",
+    "J.B. Fourier",
+    "Baron Fourier",
+    "Fourier, Joseph",
+    "J. B. J. Fourier",
+    "Joseph, Baron Fourier",
+    "Jean-Baptiste Fourier",
+    "The Analytic Theory of Heat",
+    "Jean-Baptiste Joseph Fourier",
+    "Theorie analytique de la chaleur",
+    "Baron Fourier Jean Baptiste Joseph",
+    "Jean-Baptiste Joseph Baron Fourier",
+    "On the Propagation of Heat in Solid Bodies",
+    "Fourier"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "William Shockley",
+   "aliases": [
+    "W. B. Shockley",
+    "Shockley, William",
+    "William B. Shockley",
+    "William Bradford Shockley",
+    "William Bradford Shockley Jr.",
+    "Shockley"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Henri Poincaré",
+   "aliases": [
+    "Poincaré",
+    "H. Poincaré",
+    "Jules Poincare",
+    "Henri Poincarý",
+    "Poincaré, Henri",
+    "J Henri Poincaré",
+    "Science and Method",
+    "Jules-Henri Poincar",
+    "Jules-Henri Poincaré"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ernest Lawrence",
+   "aliases": [
+    "E. O. Lawrence",
+    "Lawrence, Ernest",
+    "Ernest O. Lawrence",
+    "Earnest O. Lawrence",
+    "Ernest Orlando Lawrence",
+    "Lawrence"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Christiaan Huygens",
+   "aliases": [
+    "Huyghens",
+    "Huyghenian",
+    "C. Huyghens",
+    "Cosmotheoros",
+    "Kosmotheoros",
+    "Christian Huyges",
+    "Christan Huygens",
+    "De vi Centrifuga",
+    "Christian Huygens",
+    "Christaan Huygens",
+    "Christian Huyghens",
+    "Christiian Huygens",
+    "Christiaan Huyghens",
+    "Discoverer of Titan",
+    "Christianus Hugenius",
+    "Huygens"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Paracelsus",
+   "aliases": [
+    "Parcelsus",
+    "Paraclesus",
+    "Paracelsan",
+    "Tria prima",
+    "Paracelcius",
+    "Theofrastus",
+    "Philippus Paracelsus",
+    "Phillippus Paracelsus",
+    "Phillip von Hohenheim",
+    "Theophrastus Paracelsus",
+    "Paracelsus, Theophrastus",
+    "Theophrast von Hohenheim",
+    "P. A. T. B. von Hohenheim",
+    "Philippus Aureolus Paracelsus",
+    "Paracelsus, Philippus Aureolus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Al-Biruni",
+   "aliases": [
+    "Biruni",
+    "Beruni",
+    "Alberuni",
+    "Al-Beroni",
+    "Abureihan",
+    "Abou-Ryhan",
+    "Al Bayroni",
+    "Abu Rayhan",
+    "Al-Barauni",
+    "Abu raihan",
+    "Alberonius",
+    "Abu al Biruni",
+    "Abu-Rayhan Beruni",
+    "Abu-Reyhan Biruni",
+    "Abu-Raihan Biruni"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Wolfgang Pauli",
+   "aliases": [
+    "W. Pauli",
+    "Pauli, Wolfgang",
+    "Wolfgang Ernst Pauli",
+    "Pauli"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Emmy Noether",
+   "aliases": [
+    "Nother",
+    "Emmy Nöther",
+    "Emma Noether",
+    "Emily Noether",
+    "Amalie Nöther",
+    "Emmie Noether",
+    "Noether, Emmy",
+    "Amalie Noether",
+    "Amalie Emmy Nöther",
+    "Amalie Emmy Noether",
+    "Emmy amalie Noether",
+    "Noether, Amalie Emmy",
+    "Noether"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Robert Boyle",
+   "aliases": [
+    "Boylean",
+    "Boyle, Robert",
+    "Sir Robert Boyle",
+    "The Hon Robert Boyle",
+    "Boyle"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Lev Landau",
+   "aliases": [
+    "L. Landau",
+    "LD Landau",
+    "Lew Landau",
+    "Lev D. Landau",
+    "Landau school",
+    "Lev Davidovich Landau",
+    "Lev Davydovitch Landau",
+    "Lav Davidovitsch Landau",
+    "Landau"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "William Herschel",
+   "aliases": [
+    "Herschelian",
+    "William Hershel",
+    "Wilhelm Herschel",
+    "Herschel, William",
+    "Frederick Herschel",
+    "William H. Herschel",
+    "Discoverer of Mimas",
+    "Sir William Herschel",
+    "Discoverer of Oberon",
+    "Discoverer of Uranus",
+    "Discoverer of Titania",
+    "Discoverer of Enceladus",
+    "Frederick William Herschel",
+    "Wilhelm Friedrich Herschel",
+    "Friedrich Wilhelm Herschel"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Lise Meitner",
+   "aliases": [
+    "L. Meitner",
+    "Lisa Meitner",
+    "Lise Mietner",
+    "Meitner, Lise",
+    "Elise Meitner",
+    "Meitner"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jonas Salk",
+   "aliases": [
+    "Salk",
+    "Jonah Salk",
+    "Jonas Saulk",
+    "Jonah Saulk",
+    "Jonas E. Salk",
+    "Jonas Edward Salk",
+    "Salk, Jonas Edward"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Lord Kelvin",
+   "aliases": [
+    "Baron Kelvin",
+    "William Kelvin",
+    "William Thomson",
+    "Sir William Thomson",
+    "Baron Kelvin of Largs",
+    "William Thomson Kelvin",
+    "William Thomas Thomson",
+    "Lord William Thomson Kelvin",
+    "William Thomson, Lord Kelvin",
+    "William Thomson, Baron Kelvin",
+    "William Thomson, 1st Baron Kelvin",
+    "William, 1st Baron Kelvin Thomson",
+    "Kelvin, William Thomson, 1st Baron",
+    "Thomson, William, 1st Baron Kelvin",
+    "William Thompson Baron Kelvin Of Largs",
+    "Kelvin"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Alfred Russel Wallace",
+   "aliases": [
+    "Wallacean",
+    "A R Wallace",
+    "Sarawak Law",
+    "Alfred Wallace",
+    "Wallace, A. R.",
+    "Russel Wallace",
+    "Russell Wallace",
+    "Alfred R. Wallace",
+    "A. Russell Wallace",
+    "Alfred Lord Wallace",
+    "Alfred Russell Wallace",
+    "Wallace, Alfred Russel",
+    "Russell Alfred Wallace",
+    "Alfred Russel Wallace, OM, FRS",
+    "Wallace, Alfred Russel, F.R.S., Ll.D., Etc.",
+    "Wallace"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Francis Crick",
+   "aliases": [
+    "F.H.C. Crick",
+    "Francis C. Crick",
+    "Francis H.C. Crick",
+    "Francis Harry Compton Crick",
+    "Crick"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Brahmagupta",
+   "aliases": [
+    "Brahmahgupta"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Grace Hopper",
+   "aliases": [
+    "Grace hooper",
+    "Admiral Hopper",
+    "Grace M. Hopper",
+    "Grace Murray Hopper",
+    "Grace Murray Hooper",
+    "Hopper, Grace Murray",
+    "Admiral Grace Hopper",
+    "Grace Brewster Hopper",
+    "Grace Brewster Murray",
+    "Rear Admiral Grace Hopper",
+    "Grace Brewster Murray Hopper",
+    "Hopper"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Satyendra Nath Bose",
+   "aliases": [
+    "SN bose",
+    "Satyen Bose",
+    "Satyendra Bose",
+    "Satyenda Nath Bose",
+    "Satyindra Nath Bose",
+    "Satyendra Nath Bosu",
+    "Satyandra Nath Bose",
+    "Bose"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ludwig Boltzmann",
+   "aliases": [
+    "Boltzmann",
+    "L. Boltzmann",
+    "Boltzmannian",
+    "Ludwig Botzmann",
+    "Ludwig boltzman",
+    "Ludwig Bolzmann",
+    "Ludwig Eduard Boltzmann"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Katherine Johnson",
+   "aliases": [
+    "Katherine Goble",
+    "Katherine Coleman",
+    "Katherine G. Johnson",
+    "Creola Katherine Coleman",
+    "Katherine Coleman Johnson",
+    "Katherine Coleman Goble Johnson",
+    "Johnson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Abdus Salam",
+   "aliases": [
+    "Dr Abdus Salam",
+    "Prof Dr Abdus Salam",
+    "Mohammad Abdus Salam",
+    "Muhammad Abdus Salam",
+    "Salam"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Joseph-Louis Lagrange",
+   "aliases": [
+    "Lagrange",
+    "Joseph Lagrange",
+    "LaGrange, Joseph-Louis",
+    "Joseph-Louis de Lagrange",
+    "Giuseppe Luigi Lagrangia",
+    "Giuseppe Lodovico Lagrange",
+    "Joseph Louis Comte Lagrange",
+    "Count Joseph-Louis Lagrange",
+    "Giuseppe Lodovico Lagrangia",
+    "Comte de Lagrange Joseph Louis",
+    "Joseph Louis, Comte de Lagrange",
+    "Giuseppe Lodovico Luigi Lagrangia",
+    "Giuseppe Ludovico De la Grange Tournier",
+    "Joseph-Louis, Comte de L'empire Lagrange"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Edward Teller",
+   "aliases": [
+    "Ed teller",
+    "Teller Ede",
+    "Ede Teller",
+    "Ege Teller",
+    "Teller Ege",
+    "Teller, Edward",
+    "Dr. Edward Teller",
+    "Teller"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ernst Haeckel",
+   "aliases": [
+    "Haeckel",
+    "Haeckelian",
+    "E.H. Haeckel",
+    "Ernst Häckel",
+    "Ernst Haekel",
+    "Ernest Häckel",
+    "Anthropogenie",
+    "Ernest Haeckel",
+    "Ernst von Haeckel",
+    "The Evolution of Man",
+    "Ernst Heinrich Haeckel",
+    "Pithecanthropus alalus",
+    "Haeckel, Ernst Heinrich",
+    "Ernst Heinrich Philipp August Haeckel",
+    "Ernst Heinrich Philipp August von Haeckel"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Aage Bohr",
+   "aliases": [
+    "Aage N. Bohr",
+    "Aage Niels Bohr",
+    "Aage Neils Bohr"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Amedeo Avogadro",
+   "aliases": [
+    "Avagadro",
+    "Amedeo Avocado",
+    "Amadeo Avogadro",
+    "Amadeo Avogradro",
+    "Avogadro, Amadeo",
+    "Conte di Quaregna e Ceretto",
+    "Amedeo, Conte de Quaregna Avogadro",
+    "Amedeo Avogadro, Conte De Quaregna",
+    "Avogadro, Amedeo, conte di Quaregna",
+    "Lorenzo Romano Amedeo Carlo Avogadro",
+    "Conte di Quaregna e Ceretto Avogadro Amedeo",
+    "Amedeo, Conte di Quaregna e Ceretto Avogadro",
+    "Avogadro, Amedeo, Conte di Quaregna e Ceretto",
+    "Avogadro"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Edmond Halley",
+   "aliases": [
+    "E. Halley",
+    "Edmund Haley",
+    "Edmund Halley",
+    "Halley, Edmond",
+    "Sir Edmond Halley",
+    "Sir Edmund Halley",
+    "Exploration of Halley",
+    "Exploration of Edmund Halley",
+    "Exploration of Edmond Halley",
+    "Halley"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Heinrich Hertz",
+   "aliases": [
+    "Hertz",
+    "H. Hertz",
+    "Hertzian antenna",
+    "Hertz oscillator",
+    "Heinrich Rudolf Hertz",
+    "Heinrich Rudolph Hertz",
+    "Hertz, Heinrich Rudolf",
+    "Heinrich Randolph Hertz"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "James Chadwick",
+   "aliases": [
+    "J. Chadwick",
+    "Chadwick, James",
+    "Sir James Chadwick",
+    "Chadwick"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Geoffrey Hinton",
+   "aliases": [
+    "G hinton",
+    "Geoff Hinton",
+    "AI Godfather",
+    "Jeffrey Hinton",
+    "Godfather of AI",
+    "Hinton, Geoffrey",
+    "Geoffrey E. Hinton",
+    "Geoffrey Everest Hinton",
+    "Hinton"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "John Bardeen",
+   "aliases": [
+    "Bardeen, John",
+    "Bardeen"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hans Bethe",
+   "aliases": [
+    "Hans Betha",
+    "Bethe, Hans",
+    "H. A. Bethe",
+    "Hans A. Bethe",
+    "Bethe, Hans A.",
+    "Hans Albrecht Bethe",
+    "Bethe, Hans Albrecht",
+    "Hans Albrecht Eduard Bethe",
+    "Bethe"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Neil deGrasse Tyson",
+   "aliases": [
+    "NdGT",
+    "N d Tyson",
+    "Neil Tyson",
+    "Niel tyson",
+    "Neil degrasse",
+    "Neil D. Tyson",
+    "DeGrasse Tyson",
+    "Black science man",
+    "Neil degrass tyson",
+    "Neil d'grass tyson",
+    "Niel Degrasse Tyson",
+    "Cyril deGrasse Tyson",
+    "Tyson"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Anders Celsius",
+   "aliases": [
+    "Celsius, Anders",
+    "Celsius"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Alfred Wegener",
+   "aliases": [
+    "Alfred wegner",
+    "Wegeners theory",
+    "Alfred L. Wegener",
+    "Alfred Lothar Wegener",
+    "Wegener"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Humphry Davy",
+   "aliases": [
+    "Humprey Davy",
+    "Humphrey Davy",
+    "Davy baronets",
+    "Humphrey Davey",
+    "Sir Humphry Davy",
+    "Sir Humphrey Davy",
+    "Humphry, Baronet Davy",
+    "Sir Humphry Davy, 1st Baronet",
+    "Davy"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Peter Higgs",
+   "aliases": [
+    "Peter Higs",
+    "Higgs, Peter",
+    "Peter W. Higgs",
+    "Peter Ware Higgs",
+    "Higgs"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Daniel Bernoulli",
+   "aliases": [
+    "Bernoulli, Daniel",
+    "Bernoulli"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jabir ibn Hayyan",
+   "aliases": [
+    "Gebir",
+    "Jabirean",
+    "Ibn jaber",
+    "Seventy Books",
+    "Book of Mercy",
+    "Jabir ibn-Hayyn",
+    "Jabir b. Hayyan",
+    "Jabir-Ibn-Hayan",
+    "Jaber Ibn Hayan",
+    "Gaber ibn Hayan",
+    "Book of Seventy",
+    "Jabir Ibn Haiyan",
+    "Jaber ibn Hayyan",
+    "Gaber ibn hayyan",
+    "Jābar ibn Hayyān",
+    "Hayyan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Louis de Broglie",
+   "aliases": [
+    "De Broglie",
+    "Louis Broglie",
+    "Louis De Broigle",
+    "7th duc de Broglie",
+    "Louis duc de Broglie",
+    "Count Louis De Broglie",
+    "Louis-Victor de Broglie",
+    "Pierre Louis de Broglie",
+    "Louis, 7th duc de Broglie",
+    "De Broglie internal clock",
+    "Louis-Victor-Pierre-Raymond",
+    "Prince de Broglie Louis Victor",
+    "Louis-Victor, 7e Duc de Broglie",
+    "Louis de Broglie, 7th Duke of Broglie",
+    "Louis Victor Pierre Raymond de Broglie",
+    "Broglie"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tu Youyou",
+   "aliases": [
+    "Youyou Tu",
+    "Youyou"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Georges Lemaître",
+   "aliases": [
+    "Abbé Lemaître",
+    "Lemaître, Georges",
+    "Abbe Georges Lemaitre",
+    "Georges-Henri Lemaitre",
+    "Georges Edouard Lemaître",
+    "Georges Henri Joseph Édouard Lemaître",
+    "Lemaître"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Henry Cavendish",
+   "aliases": [
+    "Cavendish, Henry",
+    "Cavendish balance",
+    "Sir henry cavendish",
+    "Cavendish"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Georg Ohm",
+   "aliases": [
+    "G. S. Ohm",
+    "George Ohm",
+    "Georg Simon Ohm",
+    "George Simon Ohm"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hendrik Lorentz",
+   "aliases": [
+    "H.Lorentz",
+    "Henry Lorentz",
+    "Hendrik Lorenz",
+    "Hendrick Lorentz",
+    "Lorentz, Hendrik",
+    "Hendrik A. Lorentz",
+    "Hendrik Antoon Lorentz",
+    "Hendrick Antoon Lorentz",
+    "Lorentz, Hendrik Antoon",
+    "Lorentz"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Daniel Gabriel Fahrenheit",
+   "aliases": [
+    "Fahrenheit",
+    "Gabriel Farenheit",
+    "Daniel Fahrenheit",
+    "Gabrielfahrenheit",
+    "Daniel Gabrile Farenheit",
+    "Daniel Gabriel Farenheit",
+    "Daniel Gabrile Fahrenheit",
+    "Gabriel Daniel Fahrenheit"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "James Prescott Joule",
+   "aliases": [
+    "J. Joule",
+    "J.P. Joule",
+    "James Joule",
+    "James P. Joule",
+    "Joule"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Joseph Priestley",
+   "aliases": [
+    "J Priestley",
+    "Joseph Priestly",
+    "Joseph Preistley",
+    "Priestley, Joseph",
+    "A Lover of the Gospel",
+    "A Lover of Peace and Truth",
+    "Priestley"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Eugene Wigner",
+   "aliases": [
+    "Wigner",
+    "EP Wigner",
+    "Jenő Wigner",
+    "Paul Wigner",
+    "Eugene P. Wigner",
+    "Wigner, Eugene P.",
+    "Eugene Paul Wigner"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Abu Bakr al-Razi",
+   "aliases": [
+    "Rasis",
+    "Rhazes",
+    "Rhases",
+    "Al-Rāzī",
+    "Al-Raze",
+    "Al-Rasi",
+    "Ibn Razi",
+    "Albubator",
+    "Ibn Zakaria",
+    "Ibn Zakariya",
+    "Sirr al-Asrar",
+    "Zakariya Razi",
+    "Zakariya al-Razi",
+    "Muhammad zakariya",
+    "The Sense of Smell"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jean-Baptiste Lamarck",
+   "aliases": [
+    "Lam.",
+    "Lamark",
+    "Lamarck",
+    "De Lamarck",
+    "Jean Lamarck",
+    "J. B. P. Lamarck",
+    "Chevalier de Lamarck",
+    "Jean-Baptiste Lamark",
+    "Lamarck, Chevalier de",
+    "Jean Baptiste Lemarck",
+    "Jean-Baptiste Lamarck's",
+    "Jean-Baptiste de Lamarck",
+    "Inherent progressive tendency",
+    "Jean Baptiste de Monet de Lamarck",
+    "Jean-Baptiste, chevalier de Lamarck"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Murray Gell-Mann",
+   "aliases": [
+    "Gell-Mann",
+    "Murray Gelman",
+    "Murray Gellman",
+    "Gell-Mann, Murray"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jennifer Doudna",
+   "aliases": [
+    "Jennifer A. Doudna",
+    "Jennifer Anne Doudna",
+    "Jennifer A. Doudna Cate",
+    "Doudna"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Henri Becquerel",
+   "aliases": [
+    "Henri Becqurel",
+    "Becquerel, Henri",
+    "Antoine Becquerel",
+    "Antoine H. Becquerel",
+    "Anton Henri Becquerel",
+    "Antoine Henri Becquerel",
+    "Becquerel, Antoine Henri",
+    "Becquerel"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "William Harvey",
+   "aliases": [
+    "Harveyan",
+    "Dr Harvey",
+    "De Generatione",
+    "Harvey, William",
+    "Harvey"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "André-Marie Ampère",
+   "aliases": [
+    "A.M. Ampere",
+    "Andre Ampere",
+    "André-Marie Ampè",
+    "Ampè, André-Marie",
+    "Andre Maria Ampere",
+    "Ampère, André Marie",
+    "André-Marie Ampère FRS",
+    "Ampère"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Frederick Banting",
+   "aliases": [
+    "Fred Banting",
+    "Freddie Banting",
+    "Frederic banting",
+    "Banting, Frederick",
+    "Frederick G. Banting",
+    "Sir Frederick Banting",
+    "Frederick Grant Banting",
+    "Sir Frederick Grant Banting",
+    "Banting, Sir Frederick Grant",
+    "Banting"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Otto Hahn",
+   "aliases": [
+    "Otto Han",
+    "Hahn, Otto",
+    "Hahn"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dorothy Hodgkin",
+   "aliases": [
+    "Dorothy Hogkin",
+    "Hodgkin, Dorothy",
+    "Dorothy Crowfoot",
+    "Dorothy Hodgkins",
+    "Dorothy C. Hodgkin",
+    "Dorothy M. Hodgkin",
+    "Dorothy M. Crowfoot",
+    "Dorothy Mary Hodgkin",
+    "Dorothy Mary Crowfoot",
+    "Dorothy Crowfoot Hodgin",
+    "Dorothy Crowfoot Hodgkin",
+    "Dorothy Crawfoot Hodgkin",
+    "Dorothy Hodgkin Fellowship",
+    "Dorothy Hodgkin Fellowships",
+    "Dorothy Mary Crowfoot Hodgkin",
+    "Hodgkin"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Alexander Borodin",
+   "aliases": [
+    "Borodin",
+    "Borodine",
+    "A. Borodin",
+    "Alexandr Borodin",
+    "Aleksandr Borodin",
+    "Aleksander Borodin",
+    "Alexander Borodine",
+    "Borodin, Alexander",
+    "Alexandr Porfirevich Borodin",
+    "Alexander Porfyrevich Borodin",
+    "Aleksandr Porfirevich Borodin",
+    "Alexander Porfirovich Borodin",
+    "Alexander Porfiryevich Borodin",
+    "Alexander Porfyrievich Borodin",
+    "Aleksandr Porfiryevich Borodin"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Thomas Henry Huxley",
+   "aliases": [
+    "T Huxley",
+    "Th huxley",
+    "Thomas Huxley",
+    "Leiotrichi race",
+    "Darwins Bulldog",
+    "Thomas H. Huxley",
+    "Thomas Henry Huxley PC FRS"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Yang Chen-Ning",
+   "aliases": [
+    "C N Yang",
+    "Frank Yang",
+    "Yang Zhenning",
+    "Franklin Yang",
+    "Yeng Zhenning",
+    "Chen Nin Yang",
+    "Chen-ning Yang",
+    "Chen-Ning Franklin Yang",
+    "Chen-Ning"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Joseph Lister",
+   "aliases": [
+    "Lister",
+    "Listerian",
+    "Listerism",
+    "Lord Lister",
+    "Baron Lister",
+    "Josef Lister",
+    "Lister, Joseph",
+    "Lister baronets",
+    "1st Baron Lister",
+    "Sir Joseph Lister",
+    "Joseph Baron Lister",
+    "Joseph Lister, Baron Lister",
+    "Joseph Lister, 1st Baron Lister",
+    "Lister, Joseph, 1st Baron Lister",
+    "Joseph, Baron Lister, of Lyme Regis Lister"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Svante Arrhenius",
+   "aliases": [
+    "Arhennius",
+    "Arrhenious",
+    "Greenhouse law",
+    "Svante arhenius",
+    "S. A. Arrhenius",
+    "Arrhenius, Svante",
+    "Svante a. arrhenius",
+    "Svante August Arrhenius",
+    "Arrhenius"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Donna Strickland",
+   "aliases": [
+    "Donna Theo Strickland",
+    "Strickland"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "International Astronomical Union",
+   "aliases": [
+    "IAU",
+    "UAI",
+    "WGPSN",
+    "CAP J",
+    "Iau.org",
+    "Proc IAU",
+    "Symp IAU",
+    "Trans IAU",
+    "IAU Colloq",
+    "CAP Journal",
+    "Highlights Astron",
+    "Comm Astron Public J",
+    "Proc Int Astron Union",
+    "Symp Int Astron Union",
+    "Trans Int Astron Union",
+    "Union"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Michio Kaku",
+   "aliases": [
+    "Dr. Kaku",
+    "Kaku Mitio",
+    "Mitio Kaku",
+    "Michio Kalu",
+    "Mishio Kaku",
+    "Muchio Kaku",
+    "Kaku Michio",
+    "Michiu kaku",
+    "Dr. Michio Kaku",
+    "Kaku"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Luis Walter Alvarez",
+   "aliases": [
+    "Luis W. Alvarez",
+    "Alvarez, Luis Walter",
+    "Alvarez"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Charles K. Kao",
+   "aliases": [
+    "C Kao",
+    "C K Kao",
+    "Gāo Kūn",
+    "Kao Kuen",
+    "Kuen Kao",
+    "K. C. Kao",
+    "Charles Kao",
+    "Charles Cow",
+    "Charles Kuen Kao",
+    "Kuen Charles Kao",
+    "Charles Kao Kuen",
+    "Sir Charles K. Kao",
+    "Sir Charles Kuen Kao"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Santiago Ramón y Cajal",
+   "aliases": [
+    "Ramón y Cajal",
+    "Santiago Cajal",
+    "S. Ramón y Cajal",
+    "Ramón y Cajal, Santiago",
+    "Cajal"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Steven Chu",
+   "aliases": [
+    "Jean Chu",
+    "Steve Chu",
+    "Zhū Dìwén",
+    "Chu Diwen",
+    "Chu Li-wen",
+    "Steven Zhu",
+    "Stephen Chu",
+    "Chu, Steven",
+    "Secretary Chu",
+    "Dr. Steven Chu"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ulugh Beg",
+   "aliases": [
+    "Ulugbeg",
+    "Ulughbek",
+    "Ulug Bek",
+    "Olōğ Beg",
+    "Ulug Beig",
+    "Ulugh Begh",
+    "Ulugh Beyg",
+    "Mirzo ulugbek",
+    "Mirza Ulugh Beg",
+    "Ulugh Beg Mirza",
+    "Jade dragon cup",
+    "Muhammad Tāraghay"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Paul Ehrlich",
+   "aliases": [
+    "Paul Elrich",
+    "Ehrlich paul",
+    "Horror autotoxicus",
+    "Ehrlich"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Heike Kamerlingh Onnes",
+   "aliases": [
+    "H K Onnes",
+    "Heike Onnes",
+    "Kammerlingh Onnes",
+    "H. Kamerlingh Onnes",
+    "Heike Kammerlingh Onnes",
+    "Onnes"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hans Christian Ørsted",
+   "aliases": [
+    "Ørsted",
+    "HC Oersted",
+    "H.C. Ørsted",
+    "H.C. Orsted",
+    "Hans Oersted",
+    "Hans Christian Orsted",
+    "Hans Christian Oersted",
+    "Hans Christian Øersted"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Thomas Young",
+   "aliases": [
+    "Young"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "David Gross",
+   "aliases": [
+    "D.J. Gross",
+    "Gross, David",
+    "David J. Gross",
+    "David Jonathan Gross",
+    "Gross"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Vera Rubin",
+   "aliases": [
+    "Rubin, Vera",
+    "Vera Cooper",
+    "Vera C. Rubin",
+    "Vera Cooper Rubin",
+    "Vera Florence Rubin",
+    "Vera Florence Cooper",
+    "Vera Florence Cooper Rubin",
+    "Rubin"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Konrad Lorenz",
+   "aliases": [
+    "K. Lorenz",
+    "Conrad Lorenz",
+    "Konrad Lorentz",
+    "Konrad Zacharias Lorenz",
+    "Lorenz, Konrad Zacharias",
+    "Lorenz"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Barbara McClintock",
+   "aliases": [
+    "Barb McClintock",
+    "Barbara mclintock",
+    "Eleanor McClintock",
+    "McClintock"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gustav Kirchhoff",
+   "aliases": [
+    "Kurchoff",
+    "Kirkhoff",
+    "Gustav Kirchoff",
+    "Gustov Kirchhoff",
+    "Gustaff Kirchhoff",
+    "Gustave Kirchhoff",
+    "Gustav R. Kirchhoff",
+    "Gustave R. Kirchhoff",
+    "Gustav Robert Kirchoff",
+    "Gustav Robert Kirchhoff",
+    "Gustav Robert Georg Kirchhoff",
+    "Kirchhoff's three laws of spectroscopy",
+    "Kirchhoff"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mikhail Lomonosov",
+   "aliases": [
+    "Lomonosov",
+    "Lomonosoff",
+    "M. Lomonosov",
+    "M.V.Lomonosov",
+    "Michael Lomonosov",
+    "Michail Lomonosov",
+    "Mikhail Lomonossov",
+    "Mikhail V. Lomonosov",
+    "Mikhail Vasilevich Lomonosov",
+    "Mikhail Vasilyevich Lomonosov",
+    "Mikhail Vasilievich Lomonosov"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "William Rowan Hamilton",
+   "aliases": [
+    "WR Hamilton",
+    "William Hamilton",
+    "William R Hamilton",
+    "William Royan Hamilton",
+    "Sir William Rowan Hamilton",
+    "Hamilton, Sir William Rowan",
+    "Hamilton Mathematics Institute",
+    "Hamilton"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Venki Ramakrishnan",
+   "aliases": [
+    "Venki",
+    "V ramakrishnan",
+    "Venkatraman Ramakrishnan",
+    "Ramakrishnan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Shuji Nakamura",
+   "aliases": [
+    "Nakamura Shuji",
+    "Syûzi Nakamura",
+    "Nakamura Syûzi",
+    "Shuuji Nakamura",
+    "Nakamura Shuuji",
+    "Two-flow reactor",
+    "Nakamura"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kip Thorne",
+   "aliases": [
+    "Kip Thorn",
+    "Kip S Thorne",
+    "Kip Stephen Thorne",
+    "Thorne time machine",
+    "Kip Thorne bet numerical relativitsts",
+    "Thorne"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Frederick Sanger",
+   "aliases": [
+    "Fred Sanger",
+    "Frederic Sanger",
+    "Sanger, Frederick",
+    "Sanger"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Glenn T. Seaborg",
+   "aliases": [
+    "G.T. Seaborg",
+    "Glen Seaborg",
+    "Glenn Seaborg",
+    "Glenn I. Seaborg",
+    "Chairman Seaborg",
+    "Seaborg, Glenn T.",
+    "Peter Glenn Seaborg",
+    "Glenn Teodor Sjöberg",
+    "Glenn Theodore Seaborg",
+    "Seaborg, Glenn Theodore",
+    "Seaborg"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "John Herschel",
+   "aliases": [
+    "John Herschell",
+    "Herschel, John",
+    "John F. Herschel",
+    "J. F. W. Herschel",
+    "Sir John Herschel",
+    "John F.W. Herschel",
+    "Sir J. F. W. Herschel",
+    "Sir John Herschel, 1st Bt",
+    "Sir John Herschel, 1st Baronet",
+    "John Frederick William Herschel",
+    "John Friedrich Wilhelm Herschel",
+    "Sir John Frederick William Herschel",
+    "John Frederick William Herschel, 1st Baronet"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Isidor Rabi",
+   "aliases": [
+    "I.I. Rabi",
+    "Isidor I. Rabi",
+    "Isadore I. Rabi",
+    "Isador Isaac Rabi",
+    "Isidor Issac Rabi",
+    "Isidor Isaac Rabi",
+    "Rabi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Chaim Weizmann",
+   "aliases": [
+    "Haim Weizman",
+    "Haim Weizmann",
+    "Chaim Weizman",
+    "Chaim Weitzman",
+    "Chaim Waitzman",
+    "Chaim Vaytsman",
+    "Khaim Veytsman",
+    "Hayyim Weizmann",
+    "Hayyim Weitzman",
+    "Chaim Weissmann",
+    "Chaim Weitzmann",
+    "Chayyim Vaytsman",
+    "Chaim Azriel Weizmann",
+    "Chayyim Azri'el Vaytsman",
+    "Khaim Evzorovich Veytsman",
+    "Weizmann"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Albert Hofmann",
+   "aliases": [
+    "Albet hoffman",
+    "Albert hofmman",
+    "Hofmann, Albert",
+    "Albert Hofmann - 90 years",
+    "Albert Hofmann Foundation",
+    "Hofmann"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "John William Strutt, 3rd Baron Rayleigh",
+   "aliases": [
+    "JW Strutt",
+    "Lord Rayleigh",
+    "John Rayleigh",
+    "3rd Baron Rayleigh",
+    "John William Strutt",
+    "Strutt, John William",
+    "John William Rayleigh",
+    "John Strutt, Lord Rayleigh",
+    "John William Strutt Rayleigh",
+    "John Strutt, 3rd Baron Rayleigh",
+    "John William Strutt, Lord Rayleigh",
+    "Lord Rayleigh, 3rd Baron of Terling Place",
+    "Rayleigh"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hermann von Helmholtz",
+   "aliases": [
+    "Helmhotz",
+    "Helmholtz",
+    "Hemlholtz",
+    "H. Helmholtz",
+    "Helmholtzian",
+    "Von Helmholtz",
+    "H. von Helmholtz",
+    "Hermann Helmholtz",
+    "Professor Helmholtz",
+    "Herman von Helmholtz",
+    "Hermann van helmholtz",
+    "H. L. F. von Helmholtz",
+    "Hermann Ludwig Von Helmholtz",
+    "Hermann Ludwig F. von Helmholtz",
+    "Hermann Ludwig Ferdinand von Helmholtz"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Har Gobind Khorana",
+   "aliases": [
+    "Khorana",
+    "Gobind Khorana",
+    "Khorana Program",
+    "H. Gobind Khorana",
+    "Hargobind Khurana",
+    "Professor Har Gobind Khorana"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Aristarchus of Samos",
+   "aliases": [
+    "Aristarchus Samios",
+    "Aristarch of Samos",
+    "Aristarchus of Sßmos",
+    "Aristarchos of Samos",
+    "Aristarchus of Sssmos",
+    "Samos"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hipparchus",
+   "aliases": [
+    "Hipparchos",
+    "Hipporchus",
+    "Hipparchus Rhodius",
+    "Hipparchus of Nicaea",
+    "Hipparchus of Rhodes",
+    "Greek astronomer Hipparchus",
+    "Against the Geography of Eratosthenes"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Francis Galton",
+   "aliases": [
+    "Galton",
+    "Galtonian",
+    "Kantsaywhere",
+    "Galton, Francis",
+    "Sir Francis Galton",
+    "Essays in Eugenics",
+    "Galton, Sir Francis",
+    "Sir Francis Galton's"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Steven Weinberg",
+   "aliases": [
+    "S. Weinberg",
+    "Steve Weinberg",
+    "Steven Weinburg",
+    "Stephen Weinberg",
+    "Weinberg, Steven",
+    "Weinberg"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Charles-Augustin de Coulomb",
+   "aliases": [
+    "Charles de Coulomb",
+    "Charles Augustin Coulomb",
+    "Coulomb"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jack Kilby",
+   "aliases": [
+    "Jack S. Kilby",
+    "Jack St Clair Kilby",
+    "Kilby"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Albert A. Michelson",
+   "aliases": [
+    "A A Michelson",
+    "Albert Michelson",
+    "Michelson, Albert A.",
+    "Albert Abraham Michelson",
+    "Michelson"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Claude Cohen-Tannoudji",
+   "aliases": [
+    "Tannoudji",
+    "Cohen-Tannoudji"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Georges Cuvier",
+   "aliases": [
+    "Cuvier",
+    "G. Cuvier",
+    "Baron Cuvier",
+    "George Cuvier",
+    "Baron Georges Cuvier",
+    "Georges, Baron Cuvier",
+    "Cuvier, Georges, Baron",
+    "Georges Leopold Cuvier",
+    "Georges Baron de Cuvier",
+    "Jean Léopold Nicolas Frédéric Cuvier",
+    "Georges Léopold Dagobert, Baron Cuvier",
+    "Georges Léopold Chrétien Frédéric Dagobert"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ahmed Zewail",
+   "aliases": [
+    "Zewail",
+    "Al-Zewail",
+    "Ahmed Zowail",
+    "Ahmed H Zewail",
+    "Ahmed Hassam Zewail",
+    "Ahmed Hassan Zewail"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "George Washington Carver",
+   "aliases": [
+    "G. W. Carver",
+    "George Carver",
+    "George W. Carver",
+    "G. Washington Carver",
+    "George Washigton Carver",
+    "Carver, George Washington",
+    "Carver"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Robert Millikan",
+   "aliases": [
+    "R. A. Millikan",
+    "Robert Millikin",
+    "Robert Milliken",
+    "Birth cry theory",
+    "Robert A. Millikan",
+    "Birth cry of atoms",
+    "Robert A. Milliken",
+    "Birth cries of atoms",
+    "Robert Andrews Millikan",
+    "Millikan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Evangelista Torricelli",
+   "aliases": [
+    "Torricellian",
+    "E. Torricelli",
+    "Evangelista Toricelli",
+    "Torricelli"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Frédéric Joliot-Curie",
+   "aliases": [
+    "Jean Joliot",
+    "Frédéric Joliot",
+    "Jean Joliot-Curie",
+    "Jean Frederic Joliot",
+    "Jean Frédéric Joliot-Curie",
+    "Frederic and Irene Joliot-Curie",
+    "Irène and Jean-Frédéric Joliot-Curie",
+    "Joliot-Curie, Irène and Jean-Frédéric"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Philipp Lenard",
+   "aliases": [
+    "Von Lenárd",
+    "Fülöp Lénárd",
+    "Lenard window",
+    "Phillip Lenard",
+    "Fueloep Lenard",
+    "Phillipp Lenard",
+    "Lenard, Philipp",
+    "Waterfall effect",
+    "Philipp von Lenard",
+    "Spray electrification",
+    "Filip Anton Eduard Lenard",
+    "Philip Eduard Anton Lenard",
+    "Philipp Eduard Anton Lenard",
+    "Philip Eduard Anton von Lenard",
+    "Philipp Eduard Anton von Lenard",
+    "Lenard"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Harold Urey",
+   "aliases": [
+    "Harry Urey",
+    "Urey ratio",
+    "Clayton Urey",
+    "Harold C. Urey",
+    "Harold Clayton Urey",
+    "Urey, Harold Clayton",
+    "Urey"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pyotr Kapitsa",
+   "aliases": [
+    "P. Kapitsa",
+    "Petr Kapitsa",
+    "Pjotr Kapica",
+    "Petr Kapitza",
+    "Peter Kapitza",
+    "Pyotr Kapitza",
+    "Peotr Kapitsa",
+    "Piotr Kapitza",
+    "Pjotr Kapitsa",
+    "P. L. Kapitsa",
+    "Kapitsa family",
+    "Kapitsa, Pyotr",
+    "Petr L. Kapitsa",
+    "Pyotr L. Kapitsa",
+    "Petr Leonidovich Kapitsa",
+    "Kapitsa"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Emmanuelle Charpentier",
+   "aliases": [
+    "Emmanuelle M. Charpentier",
+    "Emmanuelle Marie Charpentier",
+    "Charpentier"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Karl Landsteiner",
+   "aliases": [
+    "Landsteiner"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Maria Goeppert Mayer",
+   "aliases": [
+    "Maria Mayer",
+    "Mayer, Maria",
+    "Maria Göppert",
+    "Maria Goeppert",
+    "Goeppert-Mayer",
+    "Maria G. Mayer",
+    "Maria Göppert-Mayer",
+    "Maria Goeppart-Meyer",
+    "Goeppert-Mayer, Maria",
+    "Maria Gertrude Goeppert Mayer",
+    "Maria Gertruda Kate Goeppert Mayer",
+    "Mayer"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gerty Cori",
+   "aliases": [
+    "Gerti Cori",
+    "Gerty T. Cori",
+    "Gerty Radnitz",
+    "Gerty Theresa Cori",
+    "Gerty Radnitz Cori",
+    "Gerta Theresa Radnitz",
+    "Gerty Theresa Radnitz",
+    "Gerty Theresa Radnitz Cori",
+    "Carl; and Cori, Gerty Cori",
+    "Cori"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nicolas Léonard Sadi Carnot",
+   "aliases": [
+    "N. L. S. Carnot",
+    "Leonard Sadi Carnot",
+    "Sadi Nicolas Leonhard Carnot",
+    "Carnot"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Johannes Diderik van der Waals",
+   "aliases": [
+    "J. D. van der Waals",
+    "Johannes van der Waals",
+    "Johannes Diederik van Der Waals",
+    "Johannes Diederick van der Walls",
+    "Waals"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Katalin Karikó",
+   "aliases": [
+    "Karikó",
+    "Kati Kariko",
+    "Catalin Carico",
+    "Catalin Kariko",
+    "Karikó Katalin",
+    "Catalina Carico",
+    "Catalina Kariko"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Patrick Blackett",
+   "aliases": [
+    "Lord Blackett",
+    "Baron Blackett",
+    "P.M.S. Blackett",
+    "P.A.M. Blackett",
+    "Blackett, Patrick",
+    "Patrick M. Blackett",
+    "Blackett, Patrick M.",
+    "Patrick M.S. Blackett",
+    "Patrick Maynard Stuart",
+    "Patrick Maynard Stuart Blackett",
+    "Patrick Blackett, Baron Blackett",
+    "Blackett"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Luigi Galvani",
+   "aliases": [
+    "Galvani",
+    "Galvoni",
+    "Luigi Gavlani",
+    "Galvani, Luigi",
+    "Luigi galvanii",
+    "Galvani vs. Volta",
+    "Luigi Aloisio Galvani",
+    "Galvani’s landmarks in Bologna"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Lawrence Bragg",
+   "aliases": [
+    "William L. Bragg",
+    "Sir Lawrence Bragg",
+    "Lawrence William Bragg",
+    "William Lawrence Bragg",
+    "Sir William Lawrence Bragg",
+    "William Lawrence, Sir Bragg",
+    "Bragg, Sir William Lawrence",
+    "Bragg, William Lawrence, Sir"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Arthur Compton",
+   "aliases": [
+    "A h compton",
+    "Compton, Arthur",
+    "Arthur H. Compton",
+    "Arthur Holly Compton",
+    "Compton"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rudolf Virchow",
+   "aliases": [
+    "Virchow",
+    "RLK Virchow",
+    "Virchow's Law",
+    "Virchow's cell",
+    "Virchow's line",
+    "Rudolph Virchow",
+    "Virchow's angle",
+    "Law of biogenesis",
+    "Virchow's psammoma",
+    "Rudolf Carl Virchow",
+    "Rudolph Carl Virchow",
+    "Rudolf Ludwig Virchow",
+    "Virchow's cell theory",
+    "Omnis cellula e cellula",
+    "Virchow's metamorphosis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Frances Arnold",
+   "aliases": [
+    "Francis arnold",
+    "Frances H. Arnold",
+    "Frances Hamilton Arnold",
+    "Arnold"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Julian Schwinger",
+   "aliases": [
+    "J.Schwinger",
+    "Source theory",
+    "Julien Schwinger",
+    "Julian S. Schwinger",
+    "Julian Seymour Schwinger",
+    "Schwinger"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Freeman Dyson",
+   "aliases": [
+    "Freeman J. Dyson",
+    "Freeman John Dyson",
+    "List of things named after Freeman Dyson",
+    "Dyson"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kary Mullis",
+   "aliases": [
+    "Cary Mullis",
+    "Karry Mullis",
+    "Kerry Mullis",
+    "Kary B Mullis",
+    "Kary Banks Mullis",
+    "Dancing Naked in the Mind Field",
+    "Mullis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Carl Bosch",
+   "aliases": [
+    "Karl Bosch",
+    "Bosch"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Aziz Sancar",
+   "aliases": [
+    "Sancar"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Joseph Louis Gay-Lussac",
+   "aliases": [
+    "Gay Lussac",
+    "Louis Gay-Lussac",
+    "Joseph Gay-Lussac",
+    "Louis Joseph Gay-Lussac",
+    "Joseph-Louis Guy-Lussac"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Clyde Tombaugh",
+   "aliases": [
+    "Tombaugh",
+    "C. W. Tombaugh",
+    "Tombaugh, C. W.",
+    "Tombaugh, Clyde",
+    "Clyde W. Tombaugh",
+    "Tombaugh, Clyde W.",
+    "Discoverer of Pluto",
+    "Clyde William Tombaugh",
+    "Discoverer of 134340 Pluto"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yoshinori Ohsumi",
+   "aliases": [
+    "Yosinori Ôsumi",
+    "Ôsumi Yosinori",
+    "Yoshinori Ōsumi",
+    "Ōsumi Yoshinori",
+    "Yoshinori Oshumi",
+    "Ohsumi Yoshinori",
+    "Oosumi Yoshinori",
+    "Yoshinori Oosumi",
+    "Ohsumi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jocelyn Bell Burnell",
+   "aliases": [
+    "Jocelyn Bell",
+    "Jocelyn Burnell",
+    "Burnell, Jocelyn",
+    "Dame Jocelyn Bell",
+    "Susan Jocelyn Bell",
+    "Jocelyn Bell Burnel",
+    "Dame Jocelyn Bell Burnell",
+    "Susan Jocelyn Bell Burnell",
+    "Dame Susan Jocelyn Bell Burnell",
+    "Burnell"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Luc Montagnier",
+   "aliases": [
+    "Luc Montaigner",
+    "Jean Luc Montagnier",
+    "Montagnier"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nasir al-Din al-Tusi",
+   "aliases": [
+    "Ṭūsī",
+    "Nasir Tusi",
+    "Khaje nasir",
+    "Khwaja Nasir",
+    "Nasir Khwaja",
+    "Nasir al Tusi",
+    "Nasraddin Tusi",
+    "Khwaja-yi Tusi",
+    "Nasreddin Tusi",
+    "Nasiruddin Tusi",
+    "Muhaqqiq-i Tusi",
+    "Nasir Muhaqqiq-i",
+    "Khwaja Nasir Tusi",
+    "Nasir Al-Din Tusi",
+    "Khaje nasir toosi",
+    "al-Tusi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Élie Metchnikoff",
+   "aliases": [
+    "Metchnikoff",
+    "I. Mechnikov",
+    "Ilya Mechnikov",
+    "Eli Metchnikoff",
+    "I. I. Mechnikov",
+    "Metchnikoff Day",
+    "Ilya Metchnikoff",
+    "Elias Metchnikoff",
+    "Elie Metschnikoff",
+    "Metchnikoff, Élie",
+    "Ilya Ilyich Mechnikov",
+    "Ilya Ilyich Metchnikov",
+    "Ilya Ilyich Metchnikoff",
+    "Ilja Iljitsch Metschnikow"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tsung-Dao Lee",
+   "aliases": [
+    "T.D.Lee",
+    "Tsung Lee",
+    "Zhengdao Li",
+    "Li Zhengdao",
+    "Lee Tsung-dao"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Frank Wilczek",
+   "aliases": [
+    "F. Wilczek",
+    "Wilczek, Frank",
+    "Frank A. Wilczek",
+    "Frank Anthony Wilczek",
+    "Wilczek"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hideki Yukawa",
+   "aliases": [
+    "Yukawa Hideki",
+    "Heideki Yukawa",
+    "Yukawa"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ronald Fisher",
+   "aliases": [
+    "RA Fisher",
+    "Fisher, Ron",
+    "R. A. Fischer",
+    "Fisher, Ronald",
+    "Ronald A Fisher",
+    "Sir Ronald Fisher",
+    "Fisher, Sir Ronald",
+    "Ronald Aylmer Fisher",
+    "Sir Ronald Aylmer Fisher",
+    "Fisher, Sir Ronald Aylmer",
+    "Fisher"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Andre Geim",
+   "aliases": [
+    "Geim",
+    "Andrey Geim",
+    "Andrei Geim",
+    "Andre K. Geim",
+    "Andre Konstantin Geim"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gertrude B. Elion",
+   "aliases": [
+    "Trudy Elion",
+    "Gertrude Elion",
+    "Elion, Gertrude",
+    "Gertrude Bell Elion",
+    "Gertrude Belle Elion",
+    "Elion"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Barry Marshall",
+   "aliases": [
+    "Barry J. Marshall",
+    "Barry James Marshall",
+    "Marshall"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Max von Laue",
+   "aliases": [
+    "Laue",
+    "Von Laue",
+    "Max Laue",
+    "Max Theodor Laue",
+    "Max Theodor Felix von Laue"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hermann Weyl",
+   "aliases": [
+    "Weyl",
+    "H. Weyl",
+    "Hermann Klaus Hugo Weyl",
+    "List of topics named after Hermann Weyl"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Josiah Willard Gibbs",
+   "aliases": [
+    "W. Gibbs",
+    "Gibbsian",
+    "J.W. Gibbs",
+    "Josiah Gibbs",
+    "Willard Gibbs",
+    "Gibbs, Josiah",
+    "J Willard Gibbs",
+    "Josiah Willard Gibbs, Jr.",
+    "Gibbs"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Arnold Sommerfeld",
+   "aliases": [
+    "Sommerfeld",
+    "Arnold Johannes Sommerfeld",
+    "Arnold Johannes Wilhelm Sommerfeld",
+    "Sommerfeld, Arnold Johannes Wilhelm"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Christian Doppler",
+   "aliases": [
+    "Christian Johann Doppler",
+    "Johann Christian Doppler",
+    "Christian Andreas Doppler",
+    "Johann Christian Andreas Doppler",
+    "Doppler"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jöns Jacob Berzelius",
+   "aliases": [
+    "Berzelius",
+    "Berzelian",
+    "Jöns Berzelius",
+    "J. J. Berzelius",
+    "Jakob Berzelius",
+    "Joens Berzelius",
+    "Jacob Berzelius",
+    "Jons Jakob Berzelius",
+    "Johan Jakob Berzelius",
+    "Joens Jakob Berzelius",
+    "Joens Jacob Berzelius",
+    "Baron Berzelius J÷ns Jakob",
+    "Jöns Jakob, Baron Berzelius",
+    "Berzelius, Jöns Jakob, Baron",
+    "Joens Jakob, Baron Berzelius"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "William Ramsay",
+   "aliases": [
+    "William Ramsy",
+    "Ramsay, William",
+    "Sir William Ramsay",
+    "Ramsay"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Émilie du Châtelet",
+   "aliases": [
+    "Émilie Châtelet",
+    "Gabrielle-Émilie",
+    "Émily du Châtelet",
+    "Émily de Châtelet",
+    "Emily du Chatulay",
+    "Emily du Shatalay",
+    "Madame du Chatelet",
+    "Emilie de Chatelet",
+    "Marquise de Chatelet",
+    "Marquise du Châtelet",
+    "Gabrielle du Châtelet",
+    "Marquise de Du Châtelet",
+    "Gabrielle Émilie du Châtelet",
+    "Marquise Gabrielle du Châtelet",
+    "Gabrielle-Émilie Du Châtelet-Lomont",
+    "Châtelet"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fred Hoyle",
+   "aliases": [
+    "Sir Fred Hoyle",
+    "Hoyle, Sir Fred",
+    "Frederick Hoyle",
+    "Sir Fred Hoyle FRS",
+    "Sir Frederick Hoyle",
+    "Rejection of Earth-based abiogenesis",
+    "Hoyle"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Brian Josephson",
+   "aliases": [
+    "B. D. Josephson",
+    "Josephson, Brian",
+    "Brian D. Josephson",
+    "Brian David Josephson",
+    "Mind–Matter Unification Project",
+    "Josephson"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Joseph Rotblat",
+   "aliases": [
+    "Jozef Rotblat",
+    "Josef Rotblat",
+    "Rotblat, Joseph",
+    "Sir Józef Rotblat",
+    "Sir Joseph Rotblat",
+    "Professor Joseph Rotblat",
+    "Rotblat"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gerard 't Hooft",
+   "aliases": [
+    "G. 't Hooft",
+    "Gerardus T'Hooft",
+    "Hooft"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Felix Bloch",
+   "aliases": [
+    "Bloch"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Caroline Herschel",
+   "aliases": [
+    "C. Herschel",
+    "Lucretia Herschel",
+    "Carolyn Lucretia Herschel",
+    "Caroline Lucretia Herschel",
+    "Caroline Lucrezia Herschel",
+    "Karoline Lucretia Herschel"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "William Henry Bragg",
+   "aliases": [
+    "Sir Bragg",
+    "W H Bragg",
+    "William H. Bragg",
+    "Sir William Bragg",
+    "Sir William H. Bragg",
+    "Sir William Henry Bragg",
+    "William Henry, Sir Bragg",
+    "Bragg, William Henry, Sir"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Robert Bunsen",
+   "aliases": [
+    "Bunsen, Robert",
+    "Robert von Bunsen",
+    "Wilhelm von Bunsen",
+    "Robert Wilhelm Bunsen",
+    "Robert William Bunsen",
+    "Robert Wilhelm Eberhard Bunsen",
+    "Robert Wilhelm Eberhard von Bunsen",
+    "Bunsen"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Arthur Eddington",
+   "aliases": [
+    "Sir Eddington",
+    "A. S. Eddington",
+    "Eddington, Arthur",
+    "Fundamental theory",
+    "Arthur S. Eddington",
+    "Sir Arthur Eddington",
+    "Arthur Stanley Eddington",
+    "Stanley Arthur Eddington",
+    "Sir Arthur Stanley Eddington",
+    "Sir Arthur Stanley Eddington, OM, FRS",
+    "Eddington"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Maurice Wilkins",
+   "aliases": [
+    "M.H.F. Wilkins",
+    "Maurice Hugh Frederick Wilkins",
+    "Wilkins, Maurice Hugh Frederick",
+    "Wilkins"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Thomas Hunt Morgan",
+   "aliases": [
+    "Fly room",
+    "T H Morgan",
+    "Thomas H Morgan",
+    "The Theory of the Gene",
+    "Morgan"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ole Rømer",
+   "aliases": [
+    "Rømer",
+    "Ole Romer",
+    "O. Roemer",
+    "Ole Roemer",
+    "Olaf Romer",
+    "Olaus Rømer",
+    "Olaus Romer",
+    "Olaf Roemer",
+    "Oleg Roemer",
+    "Olaus Roemer",
+    "Olaues Roemer",
+    "Ole Christensen Rømer",
+    "Ole Christensen Romer",
+    "Ole Christensen Roemer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Justus von Liebig",
+   "aliases": [
+    "Liebig",
+    "Von Liebig",
+    "Justus Liebig",
+    "Justus Leibig",
+    "Baron von Liebig",
+    "Justus von Leibig",
+    "Justus Baron von Liebig",
+    "Justus Von, Baron Liebig",
+    "Justus Freiherr von Liebig",
+    "Justus von Liebig, Baron Liebig"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Leo Szilard",
+   "aliases": [
+    "Slizard",
+    "Leo Szeland",
+    "Szilárd leó",
+    "Leo Slizard",
+    "Szilard"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "David Baltimore",
+   "aliases": [
+    "Margot o'Toole",
+    "Baltimore, David",
+    "David L. Baltimore",
+    "Baltimore"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rudolf Clausius",
+   "aliases": [
+    "Clausius",
+    "Rudolph clausius",
+    "Rudolf Julius Emanuel Clausius",
+    "Clausius, Rudolf Julius Emanuel",
+    "Rudolf Julius Emmanuel Clausius",
+    "Rudolph Julius Emmanuel Clausius"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Carl Wilhelm Scheele",
+   "aliases": [
+    "Karl Scheele",
+    "Carl Scheele",
+    "Karl Wilhem Scheele",
+    "Karl Wilhelm Scheele",
+    "Carl Wilhelm Schelle",
+    "Scheele"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jagadish Chandra Bose",
+   "aliases": [
+    "JC Bose",
+    "Jagdish Bose",
+    "Jagadis Bose",
+    "Jagadish Bose",
+    "Sir Jagadis Bose",
+    "Jagdishchandra basu",
+    "Jagadischandra Bose",
+    "Jagadishchandra Bosu",
+    "Jagadis Chunder Bose",
+    "Jagdish Chandra Bose",
+    "Bhagawan Chandra Bose",
+    "Jagadish Chandra Basu",
+    "Sir Jagadis Chandra Bose",
+    "Sir Jagdish Chandra Basu",
+    "Bose, Sir Jagadis Chandra"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Charles Messier",
+   "aliases": [
+    "C/1764 A1",
+    "C/1763 S1",
+    "C/1766 E1",
+    "C/1771 G1",
+    "C/1773 T1",
+    "C/1780 U2",
+    "C/1788 W1",
+    "C/1798 G1",
+    "C/1793 S2",
+    "Comet Messier",
+    "Messier, Charles",
+    "Messier"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Edward Witten",
+   "aliases": [
+    "Ed Witten",
+    "E. Witten",
+    "Ed whitten",
+    "Edward whitten",
+    "Witten"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "John Cockcroft",
+   "aliases": [
+    "John Cockroft",
+    "Cockcroft, John",
+    "Cockcroft's Folly",
+    "Cockcroft's Follies",
+    "John Douglas Cockroft",
+    "John Douglas Cockcroft",
+    "Sir John Douglas Cockcroft",
+    "Cockcroft"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Howard Florey",
+   "aliases": [
+    "Lord Florey",
+    "Baron Florey",
+    "H. W. Florey",
+    "Sir Howard Florey",
+    "Lord Howard Florey",
+    "Howard Walter Florey",
+    "Sir Howard Walter Florey",
+    "Howard Florey, Baron Florey",
+    "Sir Howard Walter, Baron Florey",
+    "Florey, Sir Howard Walter, Baron",
+    "Howard Walter Florey, Baron Florey",
+    "Florey"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Oliver Heaviside",
+   "aliases": [
+    "Heaviside",
+    "O. Heaviside",
+    "Heaviside, Oliver"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Robert Edwards",
+   "aliases": [
+    "Rob Edwards",
+    "Robert G Edwards",
+    "Sir Robert Edwards",
+    "Sir Robert G. Edwards",
+    "Robert Geoffrey Edwards",
+    "Sir Robert Geoffrey Edwards",
+    "Robert Geoffrey Edwards CBE FRS",
+    "Edwards"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Chien-Shiung Wu",
+   "aliases": [
+    "C S Wu",
+    "Wu Jianxiong",
+    "Jianxiong Wu",
+    "Wu Chien-Shiung",
+    "Chein-Shiung Wu",
+    "Chien Shieng Wu"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "George Smoot",
+   "aliases": [
+    "Smoot, George",
+    "George F. Smoot",
+    "George F. Smoot III",
+    "George Fitzgerald Smoot",
+    "George Fitzgerald Smoot III",
+    "Smoot"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Stephen Jay Gould",
+   "aliases": [
+    "Gould",
+    "SJ Gould",
+    "Gould, S. J.",
+    "Steven j gulde",
+    "Steven J. Gould",
+    "Stephen j gould",
+    "Steven Jay Gould",
+    "Stephen Jay Gold",
+    "Gould, Stephen J."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "James Franck",
+   "aliases": [
+    "Franck, James",
+    "Franck"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jean Le Rond d'Alembert",
+   "aliases": [
+    "Dalambert",
+    "D'Alembert",
+    "D'Alembert's",
+    "Jean Alembert",
+    "Jean D'Alembert",
+    "J. le R. d'Alembert",
+    "J. L. R. d'Alembert",
+    "Jean de Rond d'Alembert",
+    "Jean Baptiste dAlembert",
+    "D'Alembert, Jean-le-Rond",
+    "Alembert, Jean le Rond d'",
+    "Jean Le Rond, dit d'Alembert",
+    "Jean Baptiste le Rond d'Alembert"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario Molina",
+   "aliases": [
+    "Mario J. Molina",
+    "Mario José Molina",
+    "Mario Jose Molina Henríquez",
+    "Mario Molina-Pasquel Henríquez",
+    "Mario José Molina-Pasquel Henríquez",
+    "Molina"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jacobus Henricus van 't Hoff",
+   "aliases": [
+    "Van’t Hoff",
+    "Jacobus Hoff",
+    "J. H. van't Hoff",
+    "Jacobus H. Van'T",
+    "Jacobus vant Hoff",
+    "Jacobus H. van't Hoff",
+    "Jacobus Hendrik Van't Hoff",
+    "Jacobus Hendricus van't Hoff",
+    "Van't Hoff, Jacobus Hendricus",
+    "Van 't Hoff, Jacobus Henricus",
+    "Jacobus Henricus van 't Hoff, Jr.",
+    "Hoff"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Léon Foucault",
+   "aliases": [
+    "Jean Foucault",
+    "Jean-Bernard Foucault",
+    "John Bernard Foucault",
+    "Jean Bernard Leon Foucault",
+    "Jaen Bernard Leon Foucault",
+    "Foucault, Jean Bernard Léon",
+    "Jean Bertrand Leon Foucault",
+    "Foucault, Jean-Bertrand-Léon",
+    "Foucault"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Alexis Carrel",
+   "aliases": [
+    "Alexis Carrell",
+    "Carrel, Alexis",
+    "Carrel"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dennis Gabor",
+   "aliases": [
+    "Gábor Dénes",
+    "Dénes Gabor",
+    "Gabor, Dennis",
+    "Dennis Gabor award",
+    "Gabor"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ilya Prigogine",
+   "aliases": [
+    "Ilya Prigozhin",
+    "Ilya R. Prigogine",
+    "Ilya, Vicomte Prigogine",
+    "Prigogine, Ilya, Vicomte",
+    "Ilya Romanovich Prigogine",
+    "Viscount Ilya Romanovich Prigogine",
+    "Prigogine"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Georges-Louis Leclerc, Comte de Buffon",
+   "aliases": [
+    "G.L. Buffon",
+    "Count Buffon",
+    "George Buffon",
+    "Georges Buffon",
+    "Comte de Buffon",
+    "G. L. L. Buffon",
+    "Georges de Buffon",
+    "Discourse on Style",
+    "G.-L. Leclerc Buffon",
+    "George Louis Leclerc",
+    "Georges Louis Leclerc",
+    "Discours sur le style",
+    "Georges Comte de Buffon",
+    "George Louis Leclerc Buffon",
+    "Georges Louis Leclerc Buffon",
+    "Buffon"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Otto Heinrich Warburg",
+   "aliases": [
+    "Otto H. Warburg",
+    "Warburg"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "John B. Goodenough",
+   "aliases": [
+    "John Goodenough",
+    "John Bannister Goodenough",
+    "Goodenough"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pavel Cherenkov",
+   "aliases": [
+    "Tcherenkov",
+    "P. Cherenkov",
+    "Pavel Cerenkov",
+    "Pavel A. Cherenkov",
+    "Pavel Alekseevič Čerenkov",
+    "Pavel Alekseevich Cherenkov",
+    "Pavel Alexeyevich Cherenkov",
+    "Pavel Alekseyevich Čerenkov",
+    "Pavel Alekseyevich Čherenkov",
+    "Cherenkov"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Konstantin Novoselov",
+   "aliases": [
+    "Kostya Novoselov",
+    "Constantin Novoselov",
+    "Konstantin Novosyolov",
+    "Konstantin Sergeevich Novoselov",
+    "Novoselov"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Svante Pääbo",
+   "aliases": [
+    "Pääbo"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Stanisław Ulam",
+   "aliases": [
+    "Stanis",
+    "S. Ulam",
+    "Stan Ulam",
+    "S. M. Ulam",
+    "Stanslaw Ulam",
+    "Stanislas Ulam",
+    "Stainslaw Ulam",
+    "Stanislov Ulam",
+    "Stanislav Ulam",
+    "Stanislaw Ulam",
+    "Stanislaw Ullam",
+    "Stanisław M. Ulam",
+    "Stanislaw M. Ulam",
+    "Stanislaw Marcin Ulam",
+    "Stanisław Marcin Ulam",
+    "Ulam"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shin'ichirō Tomonaga",
+   "aliases": [
+    "Tomonaga Sin-Itiro",
+    "Tomonaga Sinitirou",
+    "Sin-Itiro Tomonaga",
+    "Tomonaga Shinichiro",
+    "Sin'ichirō Tomonaga",
+    "Shinichirou Tomonaga",
+    "Tomonaga Shinichirou",
+    "Tomonaga"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Karl Barry Sharpless",
+   "aliases": [
+    "Karl Sharpless",
+    "Barry Sharpless",
+    "Sharpless, K.B.",
+    "K. B. Sharpless",
+    "K. Barry Sharpless",
+    "Sharpless"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Richard Owen",
+   "aliases": [
+    "Owen, Richard",
+    "Sir Richard Owen",
+    "Owen, Sir Richard",
+    "Sir Richard Owen KCB",
+    "Owen"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Carolyn Bertozzi",
+   "aliases": [
+    "Redwood Bioscience",
+    "Enable Biosciences",
+    "Carolyn R. Bertozzi",
+    "Carolyn Ruth Bertozzi",
+    "InterVenn Biosciences",
+    "Bertozzi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Irving Langmuir",
+   "aliases": [
+    "Irvine Langmuir",
+    "Langmuir"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Arthur B. McDonald",
+   "aliases": [
+    "Arthur Bruce McDonald",
+    "McDonald"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Camillo Golgi",
+   "aliases": [
+    "Golgi, Camillo",
+    "Golgi’s landmarks in Pavia",
+    "Golgi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Henrietta Swan Leavitt",
+   "aliases": [
+    "Henrietta Leavitt",
+    "Leavitt, Henrietta",
+    "Henrietta S. Leavitt",
+    "Leavitt"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wilhelm Ostwald",
+   "aliases": [
+    "Wilhelm Ostward",
+    "William Ostwald",
+    "Vilhelms Ostvalds",
+    "Wilhelm Friedrich Ostwald",
+    "Friedrich Wilhelm Ostwald",
+    "Ostwald"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "John Muir",
+   "aliases": [
+    "J.Muir",
+    "Muir, John",
+    "The Yosemite",
+    "Literary Attitudes Toward Mountains",
+    "Muir"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Peter Debye",
+   "aliases": [
+    "P. Debye",
+    "Debye, Peter",
+    "Peter J. Debye",
+    "Peter J.W. Debye",
+    "Peter Joseph William Debye",
+    "Peter Joseph Wilhelm Debye",
+    "Peter Josephus Wilhelmus Debye",
+    "Petrus Josephus Wilhelmus Debye",
+    "Petrus Josephus Wilhelmus Debije",
+    "Debye"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Augustin-Jean Fresnel",
+   "aliases": [
+    "Fresnel",
+    "Augustin Fresnel",
+    "Conical Refraction",
+    "Jean-Augustin Fresnel",
+    "Augustine Jean Fresnel"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Giovanni Domenico Cassini",
+   "aliases": [
+    "Gian Cassini",
+    "Giovanni Cassini",
+    "Cassini Giovanni",
+    "Discoverer of Rhea",
+    "Discoverer of Dione",
+    "Giandomenico Cassini",
+    "Discoverer of Tethys",
+    "Discoverer of Iapetus",
+    "Cassini"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bill Nye",
+   "aliases": [
+    "Will Ny",
+    "Bill Ny",
+    "Nye Labs",
+    "Bill Nuy",
+    "Nye, Bill",
+    "Billy Nye",
+    "Nigh, Bill",
+    "William S. Nye",
+    "The Science Guy",
+    "William Sanford Nye",
+    "Bill bill bill bill",
+    "Everything All at Once",
+    "William Sanford \"Bill\" Nye"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "François Arago",
+   "aliases": [
+    "F. Arago",
+    "D.F.J. Arago",
+    "Francesc Aragó",
+    "Dominique Arago",
+    "Dominique F. Arago",
+    "François Jean Arago",
+    "Dominique François Arago",
+    "Francesc Joan Dominic Aragó",
+    "Francesc Joan Domènec Aragó",
+    "François Jean Dominique Arago",
+    "Dominique Francois Jean Arago",
+    "Arago and Biot's arc measurement",
+    "Arago"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "August Kekulé",
+   "aliases": [
+    "Kekulé's dream",
+    "Fredrich Kekule",
+    "Friedrich Kekulé",
+    "Kekulé's formula",
+    "Kekule von Stradonitz",
+    "Friedrich August Kekule",
+    "August Kekule von Stradonitz",
+    "Friedrich Kekulé von Stradonitz",
+    "Friedrich August Kekule von Stradonitz",
+    "Kekulé"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Zhang Heng",
+   "aliases": [
+    "Chang heng",
+    "Heng, Zhang",
+    "Zhang Pingzi",
+    "Heng"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ada Yonath",
+   "aliases": [
+    "Yonath",
+    "Ada Yonat",
+    "Ada Lifshitz",
+    "Ada E. Yonath",
+    "Esther Lifshitz",
+    "Ada Esther Yonath",
+    "Ada Esther Lifshitz"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Robert Woodrow Wilson",
+   "aliases": [
+    "Robert W. Wilson",
+    "Wilson, Robert Woodrow"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Adolf von Baeyer",
+   "aliases": [
+    "Baeyer",
+    "Von Baeyer",
+    "Johann von Baeyer",
+    "Adolph von Baeyer",
+    "Von Baeyer, Adolf",
+    "Johann Friedrich Wilhelm Baeyer",
+    "Baeyer, Johann Friedrich Wilhelm",
+    "Adolf Johann Friedrich von Baeyer",
+    "Johann Friedrich Wilhelm Adolf von Baeyer",
+    "Adolf Johann Friedrich Wilhelm von Baeyer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Walter Brattain",
+   "aliases": [
+    "W. H. Brattain",
+    "Brattain, Walter",
+    "Walter H. Brattain",
+    "Brattain, Walter H.",
+    "Walter Houser Brattain",
+    "Brattain"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sheldon Glashow",
+   "aliases": [
+    "Glashow",
+    "Sheldon Lee",
+    "Shelly Glashow",
+    "Sheldon L. Glashow",
+    "Sheldon Lee Glashow"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "E. O. Wilson",
+   "aliases": [
+    "Wilson, E. O.",
+    "Edward O Wilson",
+    "Edmund O. Wilson",
+    "Wilson, Edward O.",
+    "Edward Osborne Wilson",
+    "Wilson, Edward Osborne",
+    "Edward Osbourne Wilson",
+    "E.O. Wilson Biodiversity Foundation"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Siméon Denis Poisson",
+   "aliases": [
+    "S. D. Poisson",
+    "Siméon Poisson",
+    "Simeon D. Poisson",
+    "Poisson"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Homi J. Bhabha",
+   "aliases": [
+    "H. J. Bhabha",
+    "Homi Jehangir Bhabha",
+    "Bhabha"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Francis Halzen",
+   "aliases": [
+    "Halzen",
+    "Francis L. Halzen",
+    "Francis Louis Halzen"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Walther Nernst",
+   "aliases": [
+    "Nernst",
+    "Walter Nernst",
+    "Hermann Nernst",
+    "Walter Hermann Nernst",
+    "Walther Hermann Nernst",
+    "Hermann Walther Nernst"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hans Krebs",
+   "aliases": [
+    "Hans A. Krebs",
+    "Sir Hans Krebs",
+    "Hans Adolf Krebs",
+    "Sir Hans Adolf Krebs",
+    "The Creator of the Krebs Cycle",
+    "Krebs"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bhāskara II",
+   "aliases": [
+    "Bhaskar II",
+    "Bashkara II",
+    "Bhaskaracharya",
+    "Bhaskara the Learned",
+    "Bhaskara's First Proof",
+    "Bhaskara's Second Proof"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gilbert N. Lewis",
+   "aliases": [
+    "GN Lewis",
+    "Odd molecule",
+    "Gilbert Newton Lewis",
+    "Gilbert Norton Lewis",
+    "Lewis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Brian Cox",
+   "aliases": [
+    "Prof. Brian Cox",
+    "Brian Edward Cox",
+    "Professor Brian Cox"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Valery Legasov",
+   "aliases": [
+    "Legasov",
+    "Valeri legasov"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ernest Walton",
+   "aliases": [
+    "ETS Walton",
+    "Ernest T.S. Walton",
+    "Ernest Sinton Walton",
+    "Ernest Thomas Walton",
+    "Ernest Thomas Sinton Walton",
+    "Ernest Thompson Sinton Walton",
+    "Walton"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Emil von Behring",
+   "aliases": [
+    "Von Behring",
+    "Emil Behring",
+    "Von Behring, Emil",
+    "Emil Adolf Behring",
+    "Emil Adoph von Behring",
+    "Emil adolf von behring",
+    "Emil Adolph von Behring",
+    "Behring"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Trofim Lysenko",
+   "aliases": [
+    "T.D. Lysenko",
+    "Tromif Lysenko",
+    "Trofym lysenko",
+    "Trokhym Lysenko",
+    "Trofim D. Lysenko",
+    "Trofim Denisovich Lysenko",
+    "Lysenko, Trofim Denisovich",
+    "Trofim Denisovitch Lysenko",
+    "Lysenko"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shen Kuo",
+   "aliases": [
+    "Shen Kua",
+    "Shen Gua"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Urbain Le Verrier",
+   "aliases": [
+    "Leverrier",
+    "U. J. J. Le Verrier",
+    "Urbain J. Le Verrier",
+    "Urbain J. J. Le Verrier",
+    "Urban Jean Joseph Leverrier",
+    "Urbain Jean Joseph Leverrier",
+    "Urbain Jean Joseph Le Verier",
+    "Leverrier, Urbain Jean Joseph",
+    "Verrier"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Karl Deisseroth",
+   "aliases": [
+    "Deisseroth",
+    "Karl Alexander Deisseroth"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "George Paget Thomson",
+   "aliases": [
+    "GP Thomson",
+    "George P. Thomson",
+    "Thomson diffraction",
+    "Thomson's diffraction",
+    "Sir George Paget Thomson",
+    "Thomson, Sir George Paget"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lynn Margulis",
+   "aliases": [
+    "Lynn Sagan",
+    "Sagan, Lynn",
+    "Margulis, L.",
+    "Lyn margulis",
+    "Margulis, Lynn",
+    "Lynn Petra Alexander",
+    "Lynn Alexander Margulis",
+    "Margulis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Emilio Segrè",
+   "aliases": [
+    "Segrè",
+    "Segrè, Emilio",
+    "Emilio G. Segre",
+    "Emilio Gino Segre"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Eric Allin Cornell",
+   "aliases": [
+    "Eric Cornell",
+    "Eric A Cornell",
+    "Cornell"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Emil Fischer",
+   "aliases": [
+    "Emil Fisher",
+    "Emile Fisher",
+    "Fischer, Emil",
+    "Emile Fischer",
+    "Emil Fischer Medal",
+    "Emil Hermann Fischer",
+    "Hermann Emil Fischer",
+    "Fischer, Emil Hermann",
+    "Hermann Emil Louis Fischer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Louis Agassiz",
+   "aliases": [
+    "Agassiz",
+    "L AGASSIZ",
+    "Jean Agassiz",
+    "Agassiz, Louis",
+    "Jean L. Agassiz",
+    "New Holland race",
+    "J. L. R. Agassiz",
+    "Jean Louis Agassiz",
+    "Louis J. R. Agassiz",
+    "Louis Agassiz medal",
+    "Tropical Asiatic race",
+    "American Tropical race",
+    "Cape of Good Hope race",
+    "Louis Rodolphe Agassiz",
+    "Jean Louis Rodolphe Agassiz"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Karl Schwarzschild",
+   "aliases": [
+    "Karl Schwarzchild",
+    "Schwarzschild"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Omar M. Yaghi",
+   "aliases": [
+    "O. Yaghi",
+    "Omar Yaghi",
+    "O. M. Yaghi",
+    "Omar Mwannes Yaghi",
+    "Yaghi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "John Hopfield",
+   "aliases": [
+    "J. J. Hopfield",
+    "Hopfield, John",
+    "John J. Hopfield",
+    "John Joseph Hopfield",
+    "Hopfield"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Arno Allan Penzias",
+   "aliases": [
+    "Penzias",
+    "Arno Penzias",
+    "Arno A. Penzias",
+    "Dr. Arno A. Penzias",
+    "Penzias, Arno Allan"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "John Archibald Wheeler",
+   "aliases": [
+    "It from bit",
+    "J.A. Wheeler",
+    "John Wheeler",
+    "John A Wheeler",
+    "Participatory universe",
+    "Wheeler"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Henri B. Kagan",
+   "aliases": [
+    "Henri Kagan",
+    "Henry B. Kagan",
+    "Henri Boris Kagan",
+    "Kagan"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Cecilia Payne-Gaposchkin",
+   "aliases": [
+    "Cecilia Payne",
+    "Cecilia H. Payne",
+    "Sergei Gaposchkin",
+    "Cecilia Gaposchkin",
+    "Cecilia Helena Payne",
+    "Cecilia Payne-Gasposkin",
+    "Payne-Gaposchkin, Cecilia",
+    "Cecilia Helena Payne-Gaposchkin",
+    "Payne-Gaposchkin"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "George Gamow",
+   "aliases": [
+    "G. Gamow",
+    "Georg Gamow",
+    "George Gamov",
+    "Georgi gamov",
+    "Diamond code",
+    "Georgy Gamov",
+    "Georgiy gamov",
+    "Gamow, George",
+    "Gamow's diamonds",
+    "George Antonovich Gamow",
+    "Georgiy antonovich gamov",
+    "Georgiy Antonovich Gamow",
+    "Gamow"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Otto Stern",
+   "aliases": [
+    "Stern"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Peter Simon Pallas",
+   "aliases": [
+    "Pall.",
+    "Pallas",
+    "P. S. Pallas",
+    "Peter Pallas",
+    "Peter S. Pallas",
+    "Pyotr Simon Pallas",
+    "Pallas, Peter Simon",
+    "Pierre Simon Pallas",
+    "Peter Simon von Pallas"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Eudoxus of Cnidus",
+   "aliases": [
+    "Eudoxes",
+    "Eudoxus of Cnidos",
+    "Eudoxos of Knidos",
+    "Cnidus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gabriel Lippmann",
+   "aliases": [
+    "G. J. Lippmann",
+    "Gabriel Lippman",
+    "Lippmann, Gabriel",
+    "Gabriel Jonas Lippman",
+    "Gabriel Jonas Lippmann",
+    "Jonas Ferdinand Gabriel Lippmann",
+    "Lippmann"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Prostaglandin",
+   "aliases": [
+    "Prostoglandin",
+    "Prostaglandins",
+    "Prostoglandins",
+    "Prostaglandin f",
+    "Prostaglandin A",
+    "Prostaglandin-3",
+    "Prostaglandins i",
+    "Prostaglandins f",
+    "Prostaglandins e",
+    "Prostaglandins d",
+    "Prostaglandins b",
+    "Prostaglandins a",
+    "Prostaglandins h",
+    "Prostaglandins g",
+    "2-series prostaglandin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gerard Kuiper",
+   "aliases": [
+    "G P Kuiper",
+    "Gerald Kuiper",
+    "Gerard P. Kuiper",
+    "Gerard Peter Kuiper",
+    "Kuiper, Gerard Peter",
+    "Gerrit Pieter Kuiper",
+    "Discoverer of Nereid",
+    "Discoverer of Miranda",
+    "Kuiper"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Brian Greene",
+   "aliases": [
+    "Greene, Brian",
+    "Brian R. Greene",
+    "Brian Randolph Greene",
+    "Greene"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Johannes Stark",
+   "aliases": [
+    "Stark"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Abdul Qadeer Khan",
+   "aliases": [
+    "AQK",
+    "AQ Khan",
+    "Abdul Khan",
+    "Abdul Kahn",
+    "Dr. A.Q. Khan",
+    "Abdul Qadir Kan",
+    "Mohsin-e-Pakistan",
+    "Abdul Qadheer Khan",
+    "Dr. Abdul Qadeer Khan",
+    "Father of pakistani bomb",
+    "Father of the Pakistani bomb",
+    "Father of Pakistan's atomic weapons program",
+    "Khan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Andrea M. Ghez",
+   "aliases": [
+    "Andrea Ghez",
+    "Andria Ghez",
+    "Andrea Mia Ghez",
+    "Ghez"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Vitaly Ginzburg",
+   "aliases": [
+    "VL Ginzburg",
+    "Vitaliy Ginzburg",
+    "Vitaly L. Ginzburg",
+    "Vitaly Lazarevich Ginzburg",
+    "Vitalij Lazarevics Ginzburg",
+    "Ginzburg"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Charles H. Townes",
+   "aliases": [
+    "C. h. townes",
+    "Charles Townes",
+    "Townes, Charles H.",
+    "Charles Hard Townes",
+    "Townes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Peter Medawar",
+   "aliases": [
+    "P. Medawar",
+    "P.B. Medawar",
+    "Peter medowar",
+    "Peter Medewar",
+    "Medawar, Peter",
+    "Peter B. Medawar",
+    "Pluto's Republic",
+    "Aristotle to Zoos",
+    "Peter Brian Medawar",
+    "The Limits of Science",
+    "Sir Peter Brian Medawar",
+    "Memoir of a Thinking Radish",
+    "Medawar"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sir George Stokes, 1st Baronet",
+   "aliases": [
+    "G. G. Stokes",
+    "George G. Stokes",
+    "Sir George Stokes",
+    "George Gabriel Stokes",
+    "Sir George Gabriel Stokes",
+    "Stokes, Sir George Gabriel",
+    "George Stokes, 1st Baronet",
+    "George Gabriel, 1st Baronet Stokes",
+    "Stokes, Sir George Gabriel, first baronet",
+    "Baronet"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Igor Tamm",
+   "aliases": [
+    "I. Y. Tamm",
+    "I. E. Tamm",
+    "Igor Y. Tamm",
+    "Igor E. Tamm",
+    "Igor Yevgenevich Tamm",
+    "Igor Evgenyevich Tamm",
+    "Igor Evgenievich Tamm",
+    "Igor Yevgenyevich Tamm",
+    "Tamm"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Annie Jump Cannon",
+   "aliases": [
+    "A.J. Cannon",
+    "Annie Cannon",
+    "Cannon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Frederick Soddy",
+   "aliases": [
+    "Frederick Sody",
+    "Soddy, Frederick",
+    "Winifred Moller Soddy",
+    "Soddy"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "François Englert",
+   "aliases": [
+    "Englert"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Igor Kurchatov",
+   "aliases": [
+    "I. Kurchatov",
+    "I.V. Kurchatov",
+    "Igor Vasilevich Kurchatov",
+    "Igor Vasilyevich Kurchatov",
+    "Igor Vasilievich Kurchatov",
+    "Kurchatov"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gerald Durrell",
+   "aliases": [
+    "Gerry Durrell",
+    "Gerald M. Durrell",
+    "Gerald Malcolm Durrell",
+    "Durrell"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dan Shechtman",
+   "aliases": [
+    "Shechtman",
+    "Dan Shekhtman",
+    "Dan Schectman",
+    "Danny Shechtman",
+    "Daniel Shechtman",
+    "Daniel Schechtman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Andrew Huxley",
+   "aliases": [
+    "A.F. Huxley",
+    "Huxley, Andrew",
+    "Andrew F. Huxley",
+    "Sir Andrew Huxley",
+    "Andrew Fielding Huxley",
+    "Sir Andrew Fielding Huxley",
+    "Andrew Fielding, Sir Huxley"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Eric Betzig",
+   "aliases": [
+    "Betzig, Eric",
+    "Betzig"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Henry Moseley",
+   "aliases": [
+    "HGJ Moseley",
+    "H.G Moseley",
+    "Henry Mosely",
+    "Harry Moseley",
+    "Moseley, Henry",
+    "Henry G. Moseley",
+    "Henry G. J. Mosely",
+    "Gwyn Jeffrey Moseley",
+    "Amabel Nevill Moseley",
+    "Henry Gwyn-Jeffreys Moseley",
+    "Henry Gwyn Jeffries Moseley",
+    "Moseley"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Percival Lowell",
+   "aliases": [
+    "P. Lowell",
+    "Lowellian",
+    "Constance Lowell",
+    "Percival Lawrence Lowell",
+    "Lowell"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Yoichiro Nambu",
+   "aliases": [
+    "Nambu Yoichiro",
+    "Nanbu Yoichiro",
+    "Nambu"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Joseph Banks",
+   "aliases": [
+    "Banks, Joseph",
+    "Sir Joseph Banks",
+    "Banks, Sir Joseph",
+    "Dorothea Hugesson",
+    "Joseph, Baronet Banks",
+    "Sir Joseph Banks, 1st Baronet",
+    "Banks"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nancy Grace Roman",
+   "aliases": [
+    "Nancy Roman",
+    "Nancy G. Roman",
+    "Roman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ronald McNair",
+   "aliases": [
+    "Ron McNair",
+    "Dr. Ron McNair",
+    "McNair, Ronald",
+    "Ronald E. McNair",
+    "Ronald Erwin McNair",
+    "Ronald Ervin McNair, Ph.D.",
+    "McNair SROP Michigan State University",
+    "McNair"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nikolai Vavilov",
+   "aliases": [
+    "N. Vavilov",
+    "N. I. Vavilov",
+    "Nikolay Vavilov",
+    "Nikolai I. Vavilov",
+    "Nikolai Ivanovich Vavilov",
+    "Nikolay Ivanovich Vavilov",
+    "Nikolaj Ivanovich Vavilov",
+    "Vavilov, Nikolai Ivanovich",
+    "Nicholas Ivanovich Vavilov",
+    "Vavilov"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Stephen Wolfram",
+   "aliases": [
+    "Steven Wolfram",
+    "Stephan Wolfram",
+    "Wolfram, Stephen",
+    "Stephenwolfram.com",
+    "Stephen Wolfram, LLC",
+    "Wolfram Physics Project",
+    "Wolfram"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Claude Bernard",
+   "aliases": [
+    "Claude Bernard Award",
+    "Bernard"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "John M. Jumper",
+   "aliases": [
+    "John Jumper",
+    "John Michael Jumper",
+    "Jumper"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Joseph Henry",
+   "aliases": [
+    "Henry, Joseph",
+    "Professor Joseph Henry",
+    "Henry"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Leo Baekeland",
+   "aliases": [
+    "Baekeland",
+    "Leo Baekelund",
+    "Leo Baekelandt",
+    "Leo H. Baekeland",
+    "Leo Hendrik Baekeland",
+    "Leo Hendrick Baekeland"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "August Ferdinand Möbius",
+   "aliases": [
+    "A. F. Möbius",
+    "August Möbius",
+    "August Moebius",
+    "August Ferdinand Moebius",
+    "Möbius"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sabrina Pasterski",
+   "aliases": [
+    "Pasterski",
+    "Sabrina Gonzalez Pasterska",
+    "Sabrina Gonzalez Pasterski"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tasuku Honjo",
+   "aliases": [
+    "Honjo Tasuku",
+    "Tasuku Honjou",
+    "Tasuku Honjoh",
+    "Honjoh Tasuku",
+    "Honjou Tasuku",
+    "Honjo"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "William Daniel Phillips",
+   "aliases": [
+    "William D. Phillips",
+    "Phillips"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Julian Huxley",
+   "aliases": [
+    "J. S. Huxley",
+    "Julian S. Huxley",
+    "Sir Julian Huxley",
+    "Huxley, Julian S.",
+    "Julian Sorell Huxley",
+    "Julian Sorrell Huxley",
+    "Sir Julian Sorell Huxley",
+    "New Bottles for New Wine",
+    "Julian Sorell, Sir Huxley",
+    "Sir Julian Sorell Huxley FRS"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Louis Leakey",
+   "aliases": [
+    "LSB Leakey",
+    "Lewis Leakey",
+    "Louis S Leakey",
+    "L. B. S. Leakey",
+    "Leakey Foundation",
+    "Louis S. B. Leakey",
+    "Louis Seymour Bazett Leakey",
+    "Louis Seymour Bazaft Leakey"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "George de Hevesy",
+   "aliases": [
+    "De Hevesy",
+    "György Hevesy",
+    "Georg von Hevesy",
+    "Hevesy, Georg von",
+    "Georg Karl Hevesy",
+    "György József Hevesy",
+    "Gyoergy Jozsef Hevesy",
+    "Georg Charles de Hevesy",
+    "George Charles De Hevesy",
+    "Georg Charles von Hevesy",
+    "George Charles von Hevesy",
+    "Hevesy"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mary Somerville",
+   "aliases": [
+    "Mary Greig",
+    "Somerville, Mary",
+    "Mrs Mary Somerville",
+    "Mary Grieg Sommerville",
+    "Mary Fairfax Somerville",
+    "Mary Fairfax Sommerville",
+    "Mary Fairfax Greig Somerville",
+    "Mrs. Mary (Fairfax) Somerville",
+    "Somerville"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "David Baker",
+   "aliases": [
+    "Baker Lab",
+    "Baker"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Saul Perlmutter",
+   "aliases": [
+    "Perlmutter"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Willard Libby",
+   "aliases": [
+    "W. F. Libby",
+    "Willard F. Libby",
+    "Willard Frank Libby",
+    "Libby"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Friedrich Wöhler",
+   "aliases": [
+    "Fredrick Wohler",
+    "Friedrich Wöler",
+    "Friedrich Woehler",
+    "Dr. Friedrich Wöhler",
+    "Wöhler"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Paul Nurse",
+   "aliases": [
+    "Nurse, Paul",
+    "Paul M. Nurse",
+    "Sir Paul Nurse",
+    "Paul Maxime Nurse",
+    "Sir Paul M. Nurse",
+    "Sir Paul Maxime Nurse",
+    "Nurse"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "J. B. S. Haldane",
+   "aliases": [
+    "Jack Haldane",
+    "H.B.S Haldane",
+    "J. B. Haldane",
+    "John B. Haldane",
+    "John B. S. Haldane",
+    "Haldane's principle",
+    "John Burdon Haldane",
+    "A Reply to Professor Haldane",
+    "John Burdon Sanderson Haldane",
+    "Haldane, John Burdon Sanderson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Carol W. Greider",
+   "aliases": [
+    "Carol Greider",
+    "Carol Grieder",
+    "Carolyn Widney Greider",
+    "Greider"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Robert Brown",
+   "aliases": [
+    "R.Br.",
+    "Brownian"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nikolaas Tinbergen",
+   "aliases": [
+    "Nico Tinbergen",
+    "Niko Tinbergen",
+    "Nikko Tinbergen",
+    "Nicolaas Tinbergen",
+    "Tinbergen Building",
+    "The Study of Instinct",
+    "Tinbergen"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kenneth G. Wilson",
+   "aliases": [
+    "K.G. Wilson",
+    "Kenneth Geddes Wilson",
+    "Wilson, Kenneth Geddes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "John Macleod",
+   "aliases": [
+    "JJR Macleod",
+    "John J R Macleod",
+    "John James Richard Macleod",
+    "John James Rickard Macleod",
+    "Macleod"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kensō Soai",
+   "aliases": [
+    "Soai"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Theodore von Kármán",
+   "aliases": [
+    "Von Karman",
+    "Tódor Kármán",
+    "Th. von Kármán",
+    "Theodore Kármán",
+    "Theodor von Karman",
+    "Theodor von karmen",
+    "Theodore von Karmen",
+    "Szőllőskislaki Kármán Tódor",
+    "Kármán"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Roger Y. Tsien",
+   "aliases": [
+    "R Y Tsien",
+    "Roger Tsien",
+    "Qian Yongjian",
+    "Roger Yonchien Tsien",
+    "Tsien"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "David Bohm",
+   "aliases": [
+    "Bohm, D.",
+    "Bohm, David",
+    "David J. Bohm",
+    "David Joseph Bohm",
+    "Bohm"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Adam Riess",
+   "aliases": [
+    "Riess, Adam",
+    "Adam G Riess",
+    "Adam Guy Riess",
+    "Riess"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mihajlo Pupin",
+   "aliases": [
+    "M. I. Pupin",
+    "Michael Pupin",
+    "Mihailo Pupin",
+    "Michael I. Pupin",
+    "Mihajlo I. Pupin",
+    "Michael Idvorsky Pupin",
+    "Mihajlo Idvorski Pupin",
+    "Tehnicki Fakultet Mihajlo Pupin",
+    "Pupin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alain Aspect",
+   "aliases": [
+    "Aspect"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Leo Esaki",
+   "aliases": [
+    "Esaki Leona",
+    "Reona Esaki",
+    "Esaki Reona",
+    "Esaki"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Brian Schmidt",
+   "aliases": [
+    "Schmidt, Brian",
+    "Brian P. Schmidt",
+    "Schmidt"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pieter Zeeman",
+   "aliases": [
+    "Zeeman, Pieter",
+    "Zeeman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Louis Slotin",
+   "aliases": [
+    "Slotin",
+    "Slotin, Louis",
+    "Louis P. Slotin",
+    "Pajarito accident",
+    "Louis Alexander Slotin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Leon M. Lederman",
+   "aliases": [
+    "Leon Lederman",
+    "Leon Max Lederman",
+    "Lederman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Robert Hofstadter",
+   "aliases": [
+    "Hofstadter, Robert",
+    "Hofstadter"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Willem Einthoven",
+   "aliases": [
+    "W. Einthoven",
+    "Einthoven"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "James Lovelock",
+   "aliases": [
+    "J lovelock",
+    "Jim Lovelock",
+    "John Lovelock",
+    "Lovelock, J. E.",
+    "Lovelock, James",
+    "James E. Lovelock",
+    "Sir James Lovelock",
+    "Sustainable retreat",
+    "The Greening of Mars",
+    "James Ephraim Lovelock",
+    "Lovelock, James Ephraim",
+    "James Lovelock, CH, CBE, FRS",
+    "Lovelock"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Melvin Calvin",
+   "aliases": [
+    "Malvin Calvin",
+    "Calvin, Melvin",
+    "Melvin Ellis Calvin",
+    "Calvin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Vikram Sarabhai",
+   "aliases": [
+    "Dr. Vikram Sarabhai",
+    "Vikram Ambalal Sarabhai",
+    "Sarabhai"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Qian Xuesen",
+   "aliases": [
+    "Xuesen",
+    "Hsue-Shen",
+    "H.S. Tsien",
+    "Xuesen Qian",
+    "Tsien Hsue-sen",
+    "Hsueshen Tsien",
+    "Tsien Hsueshen",
+    "Ch'ien Hsueh-sen"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Robert Burns Woodward",
+   "aliases": [
+    "R.B. Woodward",
+    "Robert B Woodward",
+    "Woodward, Robert Burns",
+    "Woodward"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Leonard Susskind",
+   "aliases": [
+    "Lenny Susskind",
+    "Leonardo Susskind",
+    "Susskind, Leonard",
+    "Smolin-Susskind debate",
+    "Susskind"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wilhelm Wien",
+   "aliases": [
+    "Willi Wien",
+    "Wilhelm Carl Werner Otto Fritz Franz Wien",
+    "Wien"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "William Gilbert",
+   "aliases": [
+    "William Gilberd",
+    "William Gilbard",
+    "William Gylberde",
+    "Gilbert of Colchester"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Philip W. Anderson",
+   "aliases": [
+    "P.W. Anderson",
+    "Phil W. Anderson",
+    "More Is Different",
+    "Anderson, Philip W.",
+    "Philip Warren Anderson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Erasmus Darwin",
+   "aliases": [
+    "Erasmos Darwin",
+    "Darwin, Erasmus",
+    "The Temple of Nature",
+    "Erasmus Darwin the Elder",
+    "Lichfield Botanical Society",
+    "Botanical Society of Lichfield"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Patrick Moore",
+   "aliases": [
+    "Moore, Patrick",
+    "Mission to Mars",
+    "Sir Patrick Moore",
+    "The Domes of Mars",
+    "The Voices of Mars",
+    "Patrick Alfred Caldwell-Moore",
+    "Sir Patrick Alfred Caldwell-Moore",
+    "Sir Alfred Patrick Caldwell-Moore",
+    "Moore"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Françoise Barré-Sinoussi",
+   "aliases": [
+    "Barre-sinoussi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sylvia Earle",
+   "aliases": [
+    "Hope spot",
+    "Earle, Sylvia",
+    "Sylvia A. Earle",
+    "Sylvia Earle Mead",
+    "Sylvia Alice Earle",
+    "Earle"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hans Geiger",
+   "aliases": [
+    "Hans Wilhelm Geiger",
+    "Johannes Hans Geiger",
+    "Johannes Wilhelm Geiger",
+    "Johannes Wilhelm (Hans) Geiger",
+    "Geiger"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Selman Waksman",
+   "aliases": [
+    "Waksman",
+    "Selman A Waksman",
+    "Selman Abraham Waksman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Eugene Merle Shoemaker",
+   "aliases": [
+    "E. Shoemaker",
+    "Shoemaker, E.",
+    "Gene Shoemaker",
+    "E. M. Shoemaker",
+    "Shoemaker, Gene",
+    "Eugene Shoemaker",
+    "Eugene M. Shoemaker"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rosalyn Sussman Yalow",
+   "aliases": [
+    "Rosalyn Yalow",
+    "Yalow, Rosalyn",
+    "Rosalyn Sussman",
+    "Rosalyn S. Yalow",
+    "Yalow"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Carl David Anderson",
+   "aliases": [
+    "Carl D. Anderson",
+    "Anderson, Carl David"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hannes Alfvén",
+   "aliases": [
+    "Alfvén, Hannes",
+    "Hannes Olof Gösta Alfvén",
+    "Hannes Olof Goesta Alfven",
+    "Alfvén"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Henri Moissan",
+   "aliases": [
+    "Moissan",
+    "Moissan, Henri",
+    "Joseph Henri Moissan",
+    "Ferdinand Frédéric Henri Moissan",
+    "Ferdinand Frederick Henri Moissan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hermann Joseph Muller",
+   "aliases": [
+    "HJ Muller",
+    "Balanced lethal",
+    "Hermann J. Muller",
+    "Hermann J. Mueller",
+    "Muller"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ernst Mayr",
+   "aliases": [
+    "E. Mayr",
+    "Mayr, Ernst",
+    "Ernst W. Mayr",
+    "Ernst Walter Mayr",
+    "Mayr"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fritz Zwicky",
+   "aliases": [
+    "Zwicky catalog",
+    "Nuclear goblin",
+    "Zwicky"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Yuri Oganessian",
+   "aliases": [
+    "Yuri Oganesson",
+    "Oganessian, Yuri",
+    "Yuri Tsolakovich Oganessian",
+    "Oganessian"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Elias James Corey",
+   "aliases": [
+    "EJ Corey",
+    "Elias Corey",
+    "Corey, E. J.",
+    "Corey lactone",
+    "Elias J. Corey",
+    "Elias J. Corey Jr.",
+    "Elias James Corey Jr.",
+    "Corey"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Anton Zeilinger",
+   "aliases": [
+    "A. Zeilinger",
+    "Zeilinger"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Walther Bothe",
+   "aliases": [
+    "Walter Bothe",
+    "Herbert Becker",
+    "Walther Wilhelm Bothe",
+    "Walther Wilhelm Georg Bothe",
+    "Walter Wilhelm Georg Franz Bothe",
+    "Walther Wilhelm Georg Franz Bothe",
+    "Bothe"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lars Onsager",
+   "aliases": [
+    "Onsager archives",
+    "The Lars Onsager archive",
+    "Onsager"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "William Crookes",
+   "aliases": [
+    "W Crookes",
+    "Crookesian",
+    "Crookes lenses",
+    "Crookes, William",
+    "Sir William Crookes",
+    "Crookes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Biologist",
+   "aliases": [
+    "Biologists",
+    "Biology scientist",
+    "Biological scientist"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Charles Lucien Bonaparte",
+   "aliases": [
+    "Bonaparte",
+    "Charles L. Bonaparte",
+    "Charles Lucian Bonaparte",
+    "Lucien Jules Laurent Bonaparte",
+    "Charles Lucien Jules Laurent Bonaparte",
+    "Bonaparte, Charles-Lucien-Jules-Laurent"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Zhores Alferov",
+   "aliases": [
+    "Zhores Alfyorov",
+    "Zhorez Alfyorov",
+    "Zhores I. Alferov",
+    "Zhores Ivanovich Alferov",
+    "Alferov"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gerhard Domagk",
+   "aliases": [
+    "Domagk",
+    "Gerhard Johannes Paul Domagk"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "John Edward Gray",
+   "aliases": [
+    "J.E.Gray",
+    "John Gray"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Antony Hewish",
+   "aliases": [
+    "Tony Hewish",
+    "Anthony Hewish",
+    "Hewish, Antony",
+    "Professor Antony Hewish",
+    "Hewish"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Paul Langevin",
+   "aliases": [
+    "Langevin, Paul",
+    "Langevin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "John Clauser",
+   "aliases": [
+    "Clauser, John",
+    "John F. Clauser",
+    "John Francis Clauser",
+    "Clauser"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Paul Ehrenfest",
+   "aliases": [
+    "Paul Aronfest",
+    "Ehrenfest, Paul",
+    "Ehrenfest"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "George Emil Palade",
+   "aliases": [
+    "Emil Palade",
+    "George Palade",
+    "George E. Palade",
+    "Palade, George Emil",
+    "Palade"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Joseph von Fraunhofer",
+   "aliases": [
+    "Joseph Fraunhofer",
+    "Josef von Fraunhofer",
+    "Joseph von Frauenhofer",
+    "Joseph Ritter von Fraunhofer",
+    "Fraunhofer"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alice Ball",
+   "aliases": [
+    "Ball, Alice",
+    "Alice Augusta Ball",
+    "Ball"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Max Tegmark",
+   "aliases": [
+    "Tegmark",
+    "Max Shapiro",
+    "Max E. Tegmark",
+    "Max Erik Tegmark"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gustav Ludwig Hertz",
+   "aliases": [
+    "G. Hertz",
+    "Gustav Hertz",
+    "Hertz, Gustav"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Theodor Schwann",
+   "aliases": [
+    "Theodor Schwan",
+    "Theodore Schwann",
+    "Schwann, Theodor",
+    "Theodor Ambrose Hubert Schwann",
+    "Schwann"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Edward Drinker Cope",
+   "aliases": [
+    "Cope",
+    "Ed Cope",
+    "Edward Cope",
+    "Edward D. Cope",
+    "Law of acceleration"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Drew Weissman",
+   "aliases": [
+    "Weissman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jack W. Szostak",
+   "aliases": [
+    "Jack Szostak",
+    "Jack William Szostak",
+    "Szostak"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gustaf Dalén",
+   "aliases": [
+    "Nils Dalen",
+    "Gustav Dalén",
+    "Gustav Dahlén",
+    "Nils Gustaf Dalén",
+    "Nils Gustav Dalen",
+    "Dalén"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Edward Mills Purcell",
+   "aliases": [
+    "Ed Purcell",
+    "E. M. Purcell",
+    "Edward M. Purcell",
+    "Purcell"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Johann Friedrich Blumenbach",
+   "aliases": [
+    "Blumenbach",
+    "J. F. Blumenbach",
+    "Johann Blumenbach"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Arpad Elo",
+   "aliases": [
+    "Élő Árpád",
+    "Élő Árpád Imre",
+    "Arpad Emmerich Elo"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "John Gurdon",
+   "aliases": [
+    "Gurdon, John",
+    "John B. Gurdon",
+    "Sir John Gurdon",
+    "Sir John B. Gurdon",
+    "John Bertrand Gurdon",
+    "Gurdon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jan Oort",
+   "aliases": [
+    "Oort",
+    "Jan H. Oort",
+    "Jan Hendrik Ort",
+    "Jan Hendrik Oort",
+    "Oort, Jan Hendrik",
+    "Jan Hendrick Oort"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Georg Nagel",
+   "aliases": [
+    "Nagel"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lawrence Krauss",
+   "aliases": [
+    "Lawrence M. Krauss",
+    "Krauss, Lawrence M.",
+    "Lawrence Maxwell Krauss",
+    "Krauss"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Johannes Hevelius",
+   "aliases": [
+    "Hevelius",
+    "Havelius",
+    "John Hevel",
+    "Jan Heweliusz",
+    "John Hevelius",
+    "Heweliusz, Jan",
+    "Johann Hewelke",
+    "Johannes Hewel",
+    "Johannes Hevel",
+    "Johan Hevelius",
+    "Johann Hevelius",
+    "Joannes Hevelius",
+    "Johannes Havelius",
+    "Hevelius, Johannes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ernst Chain",
+   "aliases": [
+    "E. Chain",
+    "Ernest Chain",
+    "Ernst B. Chain",
+    "Sir Ernst Chain",
+    "Ernst Boris Chain",
+    "Ernest Boris Chain",
+    "Sir Ernst Boris Chain",
+    "Chain"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ernst Abbe",
+   "aliases": [
+    "Abbe, Ernst",
+    "Ernst Karl Abbe",
+    "Abbe"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jim Peebles",
+   "aliases": [
+    "P. J. Peebles",
+    "P.J.E. Peebles",
+    "P. James E. Peebles",
+    "Phillip James Peebles",
+    "Philip James E. Peebles",
+    "Philip James Edwin Peebles",
+    "Phillip James Edwin Peebles",
+    "Peebles"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Giovanni Schiaparelli",
+   "aliases": [
+    "G. Schiaparelli",
+    "G. V. Schiaparelli",
+    "Giovanni V. Schiaparelli",
+    "Giovanni Virginio Schiaparelli",
+    "Schiaparelli, Giovanni Virginio",
+    "Schiaparelli"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jacques Monod",
+   "aliases": [
+    "Monod, Jacques",
+    "Jacques Lucien Monod",
+    "Monod"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Georg Forster",
+   "aliases": [
+    "Forster",
+    "G.Forst.",
+    "Georg Adam Forster",
+    "Johann Georg Forster",
+    "Johann George Forster",
+    "Johann Georg Adam Forster",
+    "Johann George Adam Forster"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Serge Haroche",
+   "aliases": [
+    "Haroche"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "John Couch Adams",
+   "aliases": [
+    "John Coach Adams",
+    "Adams, John Couch",
+    "Adams"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "K. Ferdinand Braun",
+   "aliases": [
+    "KF Braun",
+    "Karl F. Braun",
+    "Ferdinand Braun",
+    "Carl Ferdinand Braun",
+    "Karl Ferdinand Braun",
+    "SID Karl Ferdinand Braun Prize"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Peter Hegemann",
+   "aliases": [
+    "Hegemann, Peter",
+    "Hegemann"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wolfgang Ketterle",
+   "aliases": [
+    "Ketterle"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Roald Hoffmann",
+   "aliases": [
+    "Roald Safran",
+    "Roald Hoffman",
+    "Roald Hofmann",
+    "Dr. Roald Hoffmann",
+    "Hoffmann"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Richard Axel",
+   "aliases": [
+    "Ann Axel",
+    "Axel, Richard",
+    "Axel"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Severo Ochoa",
+   "aliases": [
+    "Ochoa, Severo",
+    "Severo Ochoa de Albornoz",
+    "Ochoa"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rainer Weiss",
+   "aliases": [
+    "Rai Weiss",
+    "Weiss"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alexander Friedmann",
+   "aliases": [
+    "A. Fridman",
+    "Friedmannian",
+    "A. A. Friedman",
+    "Alexander Fridman",
+    "Alexander Friedman",
+    "Friedmann, Alexander",
+    "Aleksandr Alexandrovich Fridman",
+    "Alexander Aleksandrov Friedmann",
+    "Alexander Alexandrovich Friedman",
+    "Alexander Alexandrovich Friedmann",
+    "Aleksandr Aleksandrovich Friedman",
+    "Aleksandr Aleksandrovich Friedmann",
+    "Alexander Aleksandrovich Friedmann",
+    "Friedmann"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Joseph Black",
+   "aliases": [
+    "Black, Joseph"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "James P. Allison",
+   "aliases": [
+    "Jim Allison",
+    "James Patrick Allison",
+    "Allison"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Arthur Ashkin",
+   "aliases": [
+    "Ashkin, Arthur",
+    "Ashkin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "James Dewar",
+   "aliases": [
+    "Dewar, James",
+    "Sir James Dewar",
+    "Dewar"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "C. N. R. Rao",
+   "aliases": [
+    "Chintamani Rao",
+    "C. N. Ramachandra Rao",
+    "Chintamani Nagesa Ramachandra Rao"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Roy J. Glauber",
+   "aliases": [
+    "Roy Glauber",
+    "Roy Jay Glauber",
+    "Glauber"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Max Delbrück",
+   "aliases": [
+    "Max Delbrueck",
+    "Max Ludwig Henning Delbrück",
+    "Delbrück, Max Ludwig Henning",
+    "Max Ludwig Henning Delbrueck",
+    "Delbrueck, Max Ludwig Henning",
+    "Delbrück"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Leon Cooper",
+   "aliases": [
+    "Leon N Cooper",
+    "Leon Neil Cooper",
+    "Cooper"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "John M. Martinis",
+   "aliases": [
+    "Qolab",
+    "John Matthew Martinis",
+    "Martinis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Didier Queloz",
+   "aliases": [
+    "Queloz",
+    "Didier P. Queloz",
+    "Didier Patrick Queloz"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Linda B. Buck",
+   "aliases": [
+    "Linda Buck",
+    "Linda Brown Buck",
+    "Buck"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Meghnad Saha",
+   "aliases": [
+    "Megh Saha",
+    "M. N. Saha",
+    "Meghanad Saha",
+    "Meghnad N Saha",
+    "Dr. Meghnad Saha",
+    "Saha"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Aaron Klug",
+   "aliases": [
+    "Klug, Aaron",
+    "Sir Aaron Klug",
+    "Klug"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Charles Richet",
+   "aliases": [
+    "Richet, Charles",
+    "Charles R. Richet",
+    "Charles Robert Richet",
+    "Richet, Charles Robert",
+    "Richet"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Percy Williams Bridgman",
+   "aliases": [
+    "Percy Bridgman",
+    "P. W. Bridgman",
+    "Percy W. Bridgman",
+    "Bridgman"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Niels Ryberg Finsen",
+   "aliases": [
+    "Niels Finsen",
+    "Neils Finsen",
+    "Niels R. Finsen",
+    "Neils Ryberg Finsen",
+    "Finsen, Niels Ryberg",
+    "Finsen"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Laura Bassi",
+   "aliases": [
+    "Laura Maria Caterina Bassi",
+    "Laura Maria Catarina Bassi",
+    "Bassi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Anne L'Huillier",
+   "aliases": [
+    "L'Huillier, Anne",
+    "Anne Geneviève L'Huillier",
+    "L'Huillier"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Walter Rothschild, 2nd Baron Rothschild",
+   "aliases": [
+    "LW Rothschild",
+    "Walter Rothschild",
+    "Walther Rothschild",
+    "Lord walter rothschild",
+    "Lionel Walter Rothschild",
+    "Rothschild"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "John C. Mather",
+   "aliases": [
+    "John Cromwell Mather",
+    "Mather"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "John Polanyi",
+   "aliases": [
+    "J.C. Polanyi",
+    "János Polányi",
+    "Polanyi, John",
+    "John C. Polanyi",
+    "John von Polanyi",
+    "John Charles Polanyi",
+    "Polanyi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mary Leakey",
+   "aliases": [
+    "Mary Nicol",
+    "Leakey, Mary",
+    "Mary D Leakey",
+    "Mary Nicol Leakey",
+    "Mary Nichol Leakey",
+    "Mary Douglas Leakey",
+    "Leakey, Mary Nichol",
+    "Mary Douglas Nicol Leakey"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ettore Majorana",
+   "aliases": [
+    "Ettore Majorano",
+    "Ettore Maiorana",
+    "Majorana"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Desmond Morris",
+   "aliases": [
+    "Manwatching",
+    "Catwatching",
+    "Dogwatching",
+    "Babywatching",
+    "Morris, Desmond",
+    "Desmond Morrris",
+    "Desmond John Morris",
+    "Morris"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "John Stewart Bell",
+   "aliases": [
+    "J S Bell",
+    "John Bell",
+    "John s bell",
+    "John Stuart Bell",
+    "Stuart John Bell"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Wilhelm Eduard Weber",
+   "aliases": [
+    "W. E. Weber",
+    "Wilhelm Weeber",
+    "William Eduard Weber",
+    "Weber"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Barry Barish",
+   "aliases": [
+    "Barry C. Barish",
+    "Barry Clark Barish",
+    "Barish"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Giorgio Parisi",
+   "aliases": [
+    "Parisi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ivar Giaever",
+   "aliases": [
+    "Ivar Giæver",
+    "Giaever"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Isamu Akasaki",
+   "aliases": [
+    "Akasaki Isamu",
+    "Akasaki"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Giuseppe Piazzi",
+   "aliases": [
+    "G. Piazzi",
+    "Piazzi, Giuseppe",
+    "Discoverer of Ceres",
+    "Discoverer of 1 Ceres",
+    "Giuseppe Piazzi biography",
+    "Piazzi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "May-Britt Moser",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "John Clarke",
+   "aliases": [
+    "Clarke"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "J. Craig Venter",
+   "aliases": [
+    "Caig Ventnor",
+    "Craig Venter",
+    "Craig Ventner",
+    "John Craig Venter",
+    "Craig Venter's Genome",
+    "J. Craig Venter Ph.D.",
+    "Venter"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Victor Grignard",
+   "aliases": [
+    "Grignard, Victor",
+    "Francois Grignard",
+    "François Auguste Victor Grignard",
+    "Grignard"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Michael Levitt",
+   "aliases": [
+    "Mike Levitt",
+    "Mikey Levitt",
+    "Levitt, Michael",
+    "Levitt"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "David Deutsch",
+   "aliases": [
+    "D. Deutsch",
+    "David Deutch",
+    "Deutsch, David",
+    "David Deutsche",
+    "Deutsch Proposition",
+    "David Elieser Deutsch",
+    "Deutsch"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "John Tyndall",
+   "aliases": [
+    "J Tyndall",
+    "Tyndallian",
+    "John Tyndal",
+    "Tyndall, John",
+    "John Tyndall Fellowship",
+    "Tyndall"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mario Capecchi",
+   "aliases": [
+    "Mario R. Capecchi",
+    "Mario Renato Capecchi",
+    "Mario Ramberg Capecchi",
+    "Capecchi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lisa Randall",
+   "aliases": [
+    "Randall, Lisa",
+    "Randall"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Michael E. Brown",
+   "aliases": [
+    "Mike Brown",
+    "M. E. Brown",
+    "@plutokiller",
+    "Michael Brown",
+    "Mike Brown's Planets",
+    "Michael Edwards Brown"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Carlo Rovelli",
+   "aliases": [
+    "Rovelli"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "David Brewster",
+   "aliases": [
+    "Sir Brewster",
+    "David Brewtser",
+    "Brewster, David",
+    "Sir David Brewster",
+    "Brewster"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Frank Drake",
+   "aliases": [
+    "F. D. Drake",
+    "Drake, Frank",
+    "Frank D. Drake",
+    "Frank Donald Drake",
+    "Drake"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ardem Patapoutian",
+   "aliases": [
+    "Ardem",
+    "Patapoutian",
+    "Patapoutian, Ardem"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Casimir Funk",
+   "aliases": [
+    "Kazimierz Funk",
+    "Funk"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Maria Mitchell",
+   "aliases": [
+    "Mitchell, Maria"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Benjamin Banneker",
+   "aliases": [
+    "Banneker",
+    "Ben Banneker",
+    "Benjamin Baneker",
+    "Banneker, Benjamin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Roger Joseph Boscovich",
+   "aliases": [
+    "Boscovich",
+    "Woscovich",
+    "Boscovicius",
+    "Ruder Boskovic",
+    "Rudic Boskovic",
+    "Ruđer Bošković",
+    "Rudjer Boskovic",
+    "Roger Boscovich",
+    "Roger Boscovitch",
+    "Rudjer Boscovich",
+    "Ruggero Boscovich",
+    "Rudjer J. Bošković",
+    "Ruđer Josip Bošković",
+    "Ruder Josip Boskovic",
+    "Ruggero G. Boscovich"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "David MacMillan",
+   "aliases": [
+    "MacMillan, David",
+    "David W.C. MacMillan",
+    "MacMillan"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yakov Zeldovich",
+   "aliases": [
+    "Zeldwich",
+    "Zeldovich",
+    "Ya. B. Zeldovich",
+    "Yakov B. Zeldovich",
+    "Yakov Borisovic Zeldovich",
+    "Iakov Borisovich Zeldovich",
+    "Yakov Borisovich Zeldovich"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Stanley B. Prusiner",
+   "aliases": [
+    "Prusiner",
+    "Stanley Prusiner",
+    "Stanely Prusiner",
+    "Stanley Pruisner",
+    "Stanley Ben Prusiner",
+    "Stanley Benjamin Prusiner"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Carl Wieman",
+   "aliases": [
+    "Carl E. Wieman",
+    "Carl Edwin Wieman",
+    "Wieman"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Godfrey Hounsfield",
+   "aliases": [
+    "Geoffrey Hounsfield",
+    "Godfrey Houndsfield",
+    "Godfrey N. Hounsfield",
+    "Sir Godfrey N. Hounsfield",
+    "Godfrey Newbold Hounsfield",
+    "Sir Godfrey Newbold Hounsfield",
+    "Hounsfield, Sir Godfrey Newbold",
+    "Hounsfield"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Camille Flammarion",
+   "aliases": [
+    "Flammarion, Camille",
+    "Berthe Martin-Flammarion",
+    "Nicolas Camille Flammarion",
+    "Flammarion"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Joseph Dalton Hooker",
+   "aliases": [
+    "Hook.f",
+    "JD Hooker",
+    "Joseph Hooker",
+    "Sir Joseph Dalton Hooker",
+    "Hooker, Sir Joseph Dalton",
+    "Joseph Dalton Hooker OM, GCSI, CB, MD, FRS",
+    "Hooker"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Susumu Tonegawa",
+   "aliases": [
+    "Tonegawa Susumu",
+    "Tonegawa"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Joseph Needham",
+   "aliases": [
+    "Li Yuese",
+    "Needhamian",
+    "Needham, Joseph",
+    "Needham paradox",
+    "Needham Question",
+    "Needham's Question",
+    "Dr. Joseph Needham",
+    "Needham's Grand Question",
+    "Joseph Terence Montgomery Needham",
+    "Needham, Joseph Terence Montgomery",
+    "Noel Joseph Terence Montgomery Needham",
+    "Needham"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mary E. Brunkow",
+   "aliases": [
+    "Mary Brunkow",
+    "Mary Elizabeth Brunkow",
+    "Brunkow"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Julius Wagner-Jauregg",
+   "aliases": [
+    "Wagner-Jauregg",
+    "Julius Wagner von Jauregg",
+    "Julius Wagner Ritter von Jauregg"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Al-Battani",
+   "aliases": [
+    "Bethem",
+    "Battani",
+    "Al-Batani",
+    "Albategni",
+    "Albatenius",
+    "Albategnius",
+    "Kitāb az-Zīj",
+    "Abu al-Battani",
+    "Muhammad al-Battani",
+    "Abu Allah al-Battani",
+    "Muhammad ibn Jabir al-Battani",
+    "Muhammad ibn Jabir al-Harrani al-Battani",
+    "Abu-Abdullah Muhammad ibn Jabir Al-Battani",
+    "Abu Abdallah Mohammad ibn Jabir Al-Battani",
+    "Al-Battani, Abu-Abdullah Muhammad ibn Jabir"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Max Perutz",
+   "aliases": [
+    "Max Peruse",
+    "Max Perouse",
+    "M. F. Perutz",
+    "Max F. Perutz",
+    "Max Ferdinand Perutz",
+    "Perutz"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jean Perrin",
+   "aliases": [
+    "Jean-Baptiste Perrin",
+    "Perrin, Jean-Baptiste",
+    "Perrin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gaspard Monge",
+   "aliases": [
+    "Monge",
+    "Gaspard, Comte de Peluse Monge",
+    "Monge, Gaspard, Comte de Péluse"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Luther Burbank",
+   "aliases": [
+    "Burbank, Luther",
+    "The Training of the Human Plant",
+    "Burbank"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Othniel Charles Marsh",
+   "aliases": [
+    "O.C. Marsh",
+    "Othniel Marsh",
+    "Othniel C. Marsh",
+    "Professor Othniel Charles Marsh",
+    "Marsh"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alexander Prokhorov",
+   "aliases": [
+    "A. Prokhorov",
+    "A.M. Prokhorov",
+    "Alexandr Prokhorov",
+    "Alexander Prochorow",
+    "Alexander Prochoroff",
+    "Prokhorov, Alexander",
+    "Alexander M. Prokhorov",
+    "Aleksandr M. Prokhorov",
+    "Alexander Mikhailovich Prokhorov",
+    "Aleksandr Mikhaylovich Prokhorov",
+    "Aleksandr Mikhailovich Prokhorov",
+    "Alexander Mikhaylovich Prokhorov",
+    "Prokhorov"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ernst Chladni",
+   "aliases": [
+    "Euphon",
+    "Chladni",
+    "Glasspiel",
+    "Verrillon",
+    "Chladni plate",
+    "Clavicylinder",
+    "Chladni Plates",
+    "Chladni figure",
+    "Chladni Figures",
+    "Chladni pattern",
+    "Chladni patterns",
+    "Chladni's figures",
+    "Frederick Chlandi",
+    "Friedrich Chladni",
+    "Father of Acoustics"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Otto Robert Frisch",
+   "aliases": [
+    "Otto Frisch",
+    "O. R. Frisch",
+    "Frisch"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Milan Rastislav Štefánik",
+   "aliases": [
+    "Štefánik",
+    "Milan Stefanik",
+    "M. R. Štefánik",
+    "Milan ratislav stefanik"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jayant Narlikar",
+   "aliases": [
+    "Narlikar",
+    "J. V. Narlikar",
+    "Jayant Narliker",
+    "Jayant V. Narlikar",
+    "Jayant Vishnu Narlikar"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Johann Heinrich Lambert",
+   "aliases": [
+    "Johann Lambert",
+    "Heinrich Lambert",
+    "Johann H. Lambert",
+    "Jean-Henri Lambert",
+    "LAMBERT Johann Heinrich",
+    "Lambert"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alexander Shulgin",
+   "aliases": [
+    "Shuglin",
+    "Sasha Shulgin",
+    "Shulgin Group",
+    "Shulgin, Alexander",
+    "Alexander T. Shulgin",
+    "Dr. Alexander Shulgin",
+    "Shulgin research group",
+    "Alexander Theodore Shulgin",
+    "Dr. Alexander & Ann Shulgin",
+    "Alexander (\"Shasha\") Shulgin",
+    "Dr. Alexander (\"Sasha\") Shulgin",
+    "Shulgin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Paul Berg",
+   "aliases": [
+    "Berg, Paul",
+    "Berg"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Aleksandr Lyapunov",
+   "aliases": [
+    "A. Lyapunov",
+    "Lyapunov A.M.",
+    "Alexandr Liapunov",
+    "Alexandr Lyapunov",
+    "Alexander Lyapunov",
+    "Aleksandr Ljapunov",
+    "Aleksandr Liapunov",
+    "Aleksandr Ljapunow",
+    "Alexander Liapounov",
+    "Alexander M. Lyapunov",
+    "Aleksandr Mikhailovich Lyapunov",
+    "Alexander Mikhailovich Lyapunov",
+    "Aleksandr Mikhailovich Ljapunov",
+    "Aleksandr Mikhailovich Liapunov",
+    "Aleksandr Mikhailovich Ljapunow",
+    "Lyapunov"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Friedrich Wilhelm Bessel",
+   "aliases": [
+    "F. W. Bessel",
+    "Wilhelm Bessel",
+    "Frederic Bessel",
+    "Friedrich bessel",
+    "Tabulae Regiomontanae",
+    "Fundamenta Astronomiae",
+    "Friedrich Wilhelm Bessel Research Prize",
+    "Bessel"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Adolf Butenandt",
+   "aliases": [
+    "Adolph Butenandt",
+    "Adolf Friedrich Johann Butenandt",
+    "Adolf Frederick Johann Butenandt",
+    "Adolph Friedrich Johann Butenandt",
+    "Butenandt"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Johann Gottfried Galle",
+   "aliases": [
+    "Johann Galle",
+    "Johann G. Galle",
+    "Galle"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "John Robert Schrieffer",
+   "aliases": [
+    "Schrieffer",
+    "John Schrieffer",
+    "J. R. Schrieffer",
+    "Robert Schrieffer",
+    "John R. Schrieffer",
+    "J. Robert Schrieffer"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Edward Victor Appleton",
+   "aliases": [
+    "E. V. Appleton",
+    "Edward Appleton",
+    "Appleton, Edward",
+    "Edward V. Appleton",
+    "Sir Edward Appleton",
+    "Sir Edward Victor Appleton",
+    "Appleton"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Martin Rees",
+   "aliases": [
+    "Rees, Martin",
+    "Martin J. Rees",
+    "Sir Martin Rees",
+    "Martin John Rees",
+    "Lord martin rees",
+    "Lord Rees of Ludlow",
+    "Baron Rees of Ludlow",
+    "Martin Rees, Baron Rees of Ludlow",
+    "Rees"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Randy Schekman",
+   "aliases": [
+    "Schekman",
+    "Randy W. Schekman",
+    "Randy Wayne Schekman"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Richard Kuhn",
+   "aliases": [
+    "Kuhn, Richard",
+    "Kuhn"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Matthias Jakob Schleiden",
+   "aliases": [
+    "Schleid.",
+    "M.J. Schleiden",
+    "Jakob Schleiden",
+    "Mattias Schleiden",
+    "Matthias Schleiden",
+    "Jacob Mathias Schleiden",
+    "Matthias Jacob Schleiden",
+    "Schleiden, Matthias Jakob",
+    "Schleiden"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ernst Ruska",
+   "aliases": [
+    "Ruska"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Joseph Swan",
+   "aliases": [
+    "J. W. Swan",
+    "Joseph Swann",
+    "Swan, Joseph",
+    "Joseph W. Swan",
+    "Sir Joseph Swan",
+    "Joseph Wilson Swan",
+    "Sir Joseph Wilson Swan",
+    "Swan"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Simon Stevin",
+   "aliases": [
+    "Stevin",
+    "Stevinus",
+    "Stevin, Simon",
+    "Simon Stavens",
+    "Simon Stevinus",
+    "Epitaph of Stevinus",
+    "Van de Spiegheling der singconst"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "John O'Keefe",
+   "aliases": [
+    "Prof John O'Keefe",
+    "O'Keefe"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Stefan Hell",
+   "aliases": [
+    "Hell, Stefan",
+    "Stefan W. Hell",
+    "Hell"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "William C. Campbell",
+   "aliases": [
+    "William Cecil Campbell",
+    "Campbell"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Walter Gilbert",
+   "aliases": [
+    "Gilbert, Walter"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Peter Mansfield",
+   "aliases": [
+    "Mansfield, Peter",
+    "Sir Peter Mansfield",
+    "Mansfield, Sir Peter",
+    "Mansfield"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Samuel Langley",
+   "aliases": [
+    "Langley, Samuel",
+    "Samuel P Langley",
+    "Samuel Pierpont Langley",
+    "Samuel Pierpoint Langley",
+    "Langley"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Georges Charpak",
+   "aliases": [
+    "Charpak",
+    "Jerzy Charpak"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "J. Allen Hynek",
+   "aliases": [
+    "Allen Hynek",
+    "High strange",
+    "Josef Allen Hynek",
+    "Dr. J. Allen Hynek",
+    "Joseph Allen Hynek",
+    "Dr. Josef Allen Hynek",
+    "Hynek"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Craig Mello",
+   "aliases": [
+    "Craig C. Mello",
+    "Craig Cameron Mello",
+    "Mello"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Victor Ambros",
+   "aliases": [
+    "Ambros, Victor",
+    "Ambros"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hiroshi Amano",
+   "aliases": [
+    "Amano Hirosi",
+    "Hirosi Amano",
+    "Amano Hiroshi",
+    "Amano"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Michel Devoret",
+   "aliases": [
+    "Devoret",
+    "M. H. Devoret",
+    "Michel H. Devoret",
+    "Michel Henri Devoret"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Abd al-Rahman al-Sufi",
+   "aliases": [
+    "Azophi",
+    "Alsufi",
+    "As-Sufi",
+    "Ibn al-Sufi",
+    "Azophi Arabus",
+    "Abdurrahman Sufi",
+    "Abdul Rahman Sufi",
+    "ʿAbd ar-Raḥmān aṣ-Ṣūfī",
+    "Abd al-Rahman Abu al-Husain",
+    "Abd al-Rahman Abu al-Husayn",
+    "ʿAbd al-Raḥmān ibn ʿUmar al-Ṣūfī",
+    "ʿAbd al-Raḥmān ibn ʿUmar aṣ-Ṣūfī",
+    "ʿAbd ar-Raḥmān ibn ʿUmar aṣ-Ṣūfī"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Carl Friedrich von Weizsäcker",
+   "aliases": [
+    "Carl von Weizsäcker",
+    "C. F. von Weizsacker",
+    "Carl von Weizsaecker",
+    "C. F. von Weizsaecker",
+    "Carl F. von Weizsäcker",
+    "Carl F. von Weizsaecker",
+    "Theory of ur-alternatives",
+    "Carl Friedrich of Weizsäcker",
+    "Karl Friedrich von Weizsäcker",
+    "Carl Friedrich of Weizsaecker",
+    "Carl Friedrich von Weizsaecker",
+    "Karl Friedrich von Weizsaecker",
+    "Alfven's theory of planetary motion",
+    "Weizsäcker"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alan Guth",
+   "aliases": [
+    "Al Guth",
+    "Alan h. guth",
+    "Alan Harvey Guth",
+    "Guth"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Roger D. Kornberg",
+   "aliases": [
+    "Roger Kornberg",
+    "Roger Kronberg",
+    "Roger David Kornberg"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Conrad Gessner",
+   "aliases": [
+    "Von Gesner",
+    "Von Gessner",
+    "Konrad Gesner",
+    "Conrad Gesner",
+    "Conrad Geßner",
+    "Konrad Geßner",
+    "Konrad Gessner",
+    "Gessner, Conrad",
+    "Konrad von Gesner",
+    "Conradus Gesnerus",
+    "Conrad von Gesner",
+    "Konradus Gesnerus",
+    "Konrad von Gessner",
+    "Conrad von Gessner",
+    "Konrad von Gesnerusi",
+    "Gessner"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Osamu Shimomura",
+   "aliases": [
+    "Shimomura Osamu",
+    "Shimomura"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Archibald Hill",
+   "aliases": [
+    "Av hill",
+    "Archibald V. Hill",
+    "Archibald Vivian Hill",
+    "Hill"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alexei Abrikosov",
+   "aliases": [
+    "A. A. Abrikosov",
+    "Alexei A. Abrikosov",
+    "Alexei Alexeevich Abrikosov",
+    "Alexei Alexeyevich Abrikosov",
+    "Alexei Alekseyevich Abrikosov",
+    "Abrikosov"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Frederick Reines",
+   "aliases": [
+    "F. Reines",
+    "Fred Reines",
+    "Reines, Frederick",
+    "Dr. Frederick Reines",
+    "Reines"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "John Flamsteed",
+   "aliases": [
+    "Flamsteed",
+    "Flamsteedian",
+    "Flamsteed, John",
+    "Historia Coelestis Britannica"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ferenc Krausz",
+   "aliases": [
+    "Krausz"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Wolfgang Paul",
+   "aliases": [
+    "Paul"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "John Newlands",
+   "aliases": [
+    "JAR Newlands",
+    "John AR Newlands",
+    "John Alexander Reina Newlands",
+    "Newlands"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Anthony Leggett",
+   "aliases": [
+    "Tony Leggett",
+    "Anthony J. Leggett",
+    "Leggett, Anthony J.",
+    "Anthony James Leggett",
+    "Sir Anthony James Leggett",
+    "Leggett"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jan Baptist van Helmont",
+   "aliases": [
+    "Helmontian",
+    "Helmontism",
+    "Helmontists",
+    "Helmontianism",
+    "Johann Helmont",
+    "Johannes Helmont",
+    "J. B. Van Helmont",
+    "Jan Baptista Helmont",
+    "Willow-tree experiment",
+    "Jan Baptista van Helmont",
+    "Jean Baptist van Helmont",
+    "Joan Baptista van Helmont",
+    "Jean Baptiste van Helmont",
+    "Johann Baptist van Helmont",
+    "Johann Baptist von Helmont",
+    "Helmont"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Henry Louis Le Chatelier",
+   "aliases": [
+    "Henri Le Châtelier",
+    "Henry Le Chatelier",
+    "H. L. Le Chatelier",
+    "Henri-Louis Le Chatelier",
+    "Chatelier"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Paul Lauterbur",
+   "aliases": [
+    "Lauterbur, Paul",
+    "Paul C. Lauterbur",
+    "Paul Christian Lauterbur",
+    "Lauterbur"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Anders Jonas Ångström",
+   "aliases": [
+    "A.J. Ångström",
+    "Anders Ångström",
+    "Anders Angstroem",
+    "Anders Jöns Ångström",
+    "Anders Joens Angstroem",
+    "Angström, Anders Jonas",
+    "Ångström"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jack Steinberger",
+   "aliases": [
+    "Steinberger"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "James Van Allen",
+   "aliases": [
+    "James Van Allan",
+    "James A. Van Allen",
+    "James Alfred Van Allen",
+    "Allen"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Leopold Ružička",
+   "aliases": [
+    "L. Ruzicka",
+    "Lavoslav Ruzicka",
+    "Leopold Ruszicka",
+    "Leopold S. Ruzicka",
+    "Leopold Stephen Ruzicka",
+    "Ružička"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gregg L. Semenza",
+   "aliases": [
+    "Gregg Semenza",
+    "Gregg Leonard Semenza",
+    "Semenza"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Thomas C. Südhof",
+   "aliases": [
+    "Südhof",
+    "Suedhof",
+    "Südhof TC",
+    "Thomas Südhof",
+    "Thomas Suedhof"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Oskar Klein",
+   "aliases": [
+    "Oskar Benjamin Klein",
+    "Klein"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pierre-Gilles de Gennes",
+   "aliases": [
+    "P.G. deGennes",
+    "Pierre de Gennes",
+    "Gennes"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Shimon Sakaguchi",
+   "aliases": [
+    "Sakaguchi Shimon",
+    "Sakaguchi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ferid Murad",
+   "aliases": [
+    "Ferid Muradi",
+    "Murad"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Paul Greengard",
+   "aliases": [
+    "Greengard, Paul",
+    "Greengard"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Georg Wilhelm Steller",
+   "aliases": [
+    "Steller",
+    "Georg Steller",
+    "George Steller",
+    "Georg Wilhelm Stöller",
+    "George Wilhelm Steller",
+    "George William Steller"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Frits Zernike",
+   "aliases": [
+    "Zernike",
+    "Fritz Zernike",
+    "Frits (Frederik) Zernike"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mark Oliphant",
+   "aliases": [
+    "Oliphant, Mark",
+    "Marcus Oliphant",
+    "Sir mark oliphant",
+    "Marcus L. Oliphant",
+    "Sir Marcus Oliphant",
+    "Sir Mark Laurence Oliphant",
+    "Oliphant, Sir Mark Laurence",
+    "Marcus Laurence Elwin Oliphant",
+    "Sir Marcus Laurence Elwin Oliphant",
+    "Oliphant"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alec Jeffreys",
+   "aliases": [
+    "Alec Jeffrey",
+    "Alec Jeffries",
+    "A.J. Jeffreys",
+    "Alec J. Jeffreys",
+    "Sir Alec Jeffreys",
+    "Alec John Jeffreys",
+    "Sir Alec John Jeffreys",
+    "Jeffreys"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Asaph Hall",
+   "aliases": [
+    "Asaph Hall III",
+    "Discoverer of Phobos",
+    "Discoverer of Deimos",
+    "Discoverer of Mars’s moons",
+    "Discoverer of the moons of Mars",
+    "Discoverer of Phobos and Deimos",
+    "Discoverer of the Martian moons"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Joshua Lederberg",
+   "aliases": [
+    "Euphenics",
+    "Lederberg, J.",
+    "Josh Lederberg",
+    "Joshua Lederbeg",
+    "Lederberg"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fritjof Capra",
+   "aliases": [
+    "Frijof Capra",
+    "Fritof Capra",
+    "Fritjov Capra",
+    "Capra Fritjof",
+    "Frithjof Capra",
+    "Hidden connections",
+    "Capra"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Moungi Bawendi",
+   "aliases": [
+    "Bawendi",
+    "Moungi G. Bawendi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Martin Chalfie",
+   "aliases": [
+    "Marty Chalfie",
+    "Chalfie, Martin",
+    "Chalfie"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jean Sylvain Bailly",
+   "aliases": [
+    "Jean Bailly",
+    "Jean Sylvain Baily",
+    "Bailly"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Robert B. Laughlin",
+   "aliases": [
+    "Bob Laughlin",
+    "Robert Laughlin",
+    "Laughlin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Francesco Redi",
+   "aliases": [
+    "Franceso Redi",
+    "Bacco in Toscana",
+    "Osservazioni intorno alle vipere",
+    "Redi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Martin Ryle",
+   "aliases": [
+    "Ryle, Martin",
+    "Sir Martin Ryle",
+    "Ryle"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ashoke Sen",
+   "aliases": [
+    "Ashok Sen"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "William Lassell",
+   "aliases": [
+    "Lassell, William",
+    "Discoverer of Ariel",
+    "Discoverer of Triton",
+    "Discoverer of Umbriel",
+    "Lassell"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "George Darwin",
+   "aliases": [
+    "G. H. Darwin",
+    "Darwin, George",
+    "George H. Darwin",
+    "Sir George Darwin",
+    "George Howard Darwin",
+    "Sir George Howard Darwin",
+    "Sir George Howard Darwin, FRS"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Walter Lewin",
+   "aliases": [
+    "Lewin, Walter",
+    "Walter H. G. Lewin",
+    "Lewin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "M. Stanley Whittingham",
+   "aliases": [
+    "Stanley Whittingham",
+    "Michael Stanley Whittingham",
+    "Whittingham"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Takaaki Kajita",
+   "aliases": [
+    "Kajita Takaaki",
+    "Kajita"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Harlow Shapley",
+   "aliases": [
+    "Harlow Shapely",
+    "Shapley, Harlow",
+    "Shapley"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Frederick Gowland Hopkins",
+   "aliases": [
+    "F. G. Hopkins",
+    "Gowland Hopkins",
+    "Frederick Hopkins",
+    "Frederick G. Hopkins",
+    "Sir Frederick Hopkins",
+    "Sir Fredrick Gowland Hopkins",
+    "Sir Frederick Gowland Hopkins",
+    "Hopkins, Sir Frederick Gowland",
+    "Hopkins"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Robert Lefkowitz",
+   "aliases": [
+    "Bob Lefkowitz",
+    "Lefkowitz, Robert",
+    "Robert J. Lefkowitz",
+    "Robert Joseph Lefkowitz",
+    "Lefkowitz"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alfred Kastler",
+   "aliases": [
+    "Kastler"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Eduard Buchner",
+   "aliases": [
+    "E. Buchner",
+    "Edward Buchner",
+    "Eduard Buechner",
+    "Buchner, Eduard",
+    "Buchner"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Torsten Wiesel",
+   "aliases": [
+    "T. N. Wiesel",
+    "Torsten N Wiesel",
+    "Torsten Nils Wiesel",
+    "Wiesel"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Rudolf Peierls",
+   "aliases": [
+    "Peierls",
+    "R. Peierls",
+    "Rudolph Peierls",
+    "Rudolf E. Peierls",
+    "Rudolph E. Peierls",
+    "Sir Rudolf Peierls",
+    "Rudolf Ernst Peierls",
+    "Rudolf Ernest Peierls",
+    "Sir Rudolf Ernst Peierls"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Willis Lamb",
+   "aliases": [
+    "Willis E. Lamb",
+    "Willis Lamb Jr.",
+    "Willis Eugene Lamb",
+    "Willis E. Lamb Jr.",
+    "Willis Eugene Lamb, Jr.",
+    "Lamb"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Anton Pannekoek",
+   "aliases": [
+    "J.Harper",
+    "Pannekoek",
+    "Antonie Pannekoek"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Walter Kohn",
+   "aliases": [
+    "Kohn, Walter",
+    "Kohn"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "John Hasbrouck Van Vleck",
+   "aliases": [
+    "John van Vleck",
+    "J. H. Van Vleck",
+    "John H. van Vleck",
+    "Vleck"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Reinhard Genzel",
+   "aliases": [
+    "Genzel"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Michel Mayor",
+   "aliases": [
+    "Michael Mayor",
+    "Michel G. Mayor",
+    "Michel G. E. Mayor",
+    "Michel Gustave Mayor",
+    "Michel Gustave Édouard Mayor",
+    "Mayor"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jean-Baptiste Biot",
+   "aliases": [
+    "Jean Biot",
+    "J.B. Biot",
+    "Jean-Baptist Biot",
+    "Biot"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Vladimir Prelog",
+   "aliases": [
+    "Prelog"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "George Biddell Airy",
+   "aliases": [
+    "GB Airy",
+    "George Airy",
+    "George B. Airy",
+    "Sir George Airy",
+    "Sir George Biddell Airy",
+    "George Biddell Airy FRS",
+    "George Biddell, Sir Airy",
+    "Airy, George Biddell, Sir",
+    "Sir George Biddell Airy FRS",
+    "Airy"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Baruj Benacerraf",
+   "aliases": [
+    "Dr. Baruj Benacerraf",
+    "Benacerraf"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Michel Eugène Chevreul",
+   "aliases": [
+    "Chevreul",
+    "ME Chevreul",
+    "Michel Chevreul",
+    "Eugene Chevreul",
+    "Michel Chevreuil",
+    "Michel E. Chevreul",
+    "Chevreul, Michel-Eugène"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Thomas Harriot",
+   "aliases": [
+    "Thomas Hariot",
+    "Thomas Heriot",
+    "Thomas Harriott",
+    "Harriot, Thomas",
+    "Sir Thomas Herriott",
+    "Harriot"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Theodosius Dobzhansky",
+   "aliases": [
+    "Dobzhansky",
+    "T. Dobzhansky",
+    "Theodore Dobzhansky",
+    "Theodosius Dobzhanski",
+    "Dobzhansky, Theodosius",
+    "Theodosius Grigorevich Dobzhansky",
+    "Theodosius Grigorievich Dobzhansky"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Max Theiler",
+   "aliases": [
+    "Theiler"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alfred Werner",
+   "aliases": [
+    "Werner"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Robert H. Grubbs",
+   "aliases": [
+    "Bob Grubbs",
+    "R. H. Grubbs",
+    "Robert Grubbs",
+    "Robert Howard Grubbs",
+    "Grubbs"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Theodore Maiman",
+   "aliases": [
+    "Ted Maiman",
+    "Maiman, Theodore",
+    "Theodore H. Maiman",
+    "Theodore Harold Maiman",
+    "Maiman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Francis William Aston",
+   "aliases": [
+    "F.W. Aston",
+    "Francis Aston",
+    "Francis W. Aston",
+    "Aston, Francis William",
+    "Aston"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Thomas Cech",
+   "aliases": [
+    "Tom Cech",
+    "Cech, Thomas",
+    "Thomas R Cech",
+    "Thomas Robert Cech",
+    "Cech"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ei-ichi Negishi",
+   "aliases": [
+    "Eiiti Negisi",
+    "Negisi Eiiti",
+    "Sumire Suzuki",
+    "Negishi Eiichi",
+    "Negishi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Christian de Duve",
+   "aliases": [
+    "De Duve",
+    "De Duve, Christian",
+    "Christian Rene de Duve",
+    "Christian Rene Marie Joseph",
+    "Christian Rene Marie Joseph de Duve",
+    "Christian René Marie Joseph, Viscount de Duve",
+    "Duve"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Duncan Haldane",
+   "aliases": [
+    "F. Duncan Haldane",
+    "F. Duncan M. Haldane",
+    "Frederick Duncan Michael Haldane"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Satoshi Ōmura",
+   "aliases": [
+    "Ōmura"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Syukuro Manabe",
+   "aliases": [
+    "Suki Manabe",
+    "Syukoro Manabe",
+    "Manabe"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aaron Ciechanover",
+   "aliases": [
+    "Ciechanover, Aaron",
+    "Aaron J. Ciechanover",
+    "Aaron Judah Ciechanover",
+    "Ciechanover"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Edwin McMillan",
+   "aliases": [
+    "McMillan, Edwin",
+    "Edwin M. McMillan",
+    "Edward M. McMillan",
+    "Edwin Mattison McMillan",
+    "Edward Mattison McMillan",
+    "McMillan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Adolphe Quetelet",
+   "aliases": [
+    "Quetelet",
+    "L'homme moyen",
+    "Adolph Quetelet",
+    "Lambert Quetelet",
+    "Lambert Adolphe Quételet",
+    "Adolphe Labert Jacques Quetelet",
+    "Lambert Adolphe Jacques Quetelet",
+    "Laubert Adolphe Jacques Quetelet"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Arthur Kornberg",
+   "aliases": [
+    "Kornberg, Arthur"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Catherine Coleman",
+   "aliases": [
+    "Cady Coleman",
+    "Catherine G. Coleman",
+    "Catherine Grace Coleman",
+    "Coleman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Carl Woese",
+   "aliases": [
+    "Woese",
+    "Woese, C.",
+    "Carl Woesse",
+    "C. R. Woese",
+    "Charles Woes",
+    "Carl R. Woese",
+    "Carl Richard Woese"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nettie Stevens",
+   "aliases": [
+    "Nettie Stephens",
+    "Nettie M. Stevens",
+    "Nettie Maria Stevens",
+    "Nettie Marie Stevens",
+    "Nettie Maria Stephens",
+    "Stevens"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Luis Federico Leloir",
+   "aliases": [
+    "Leloir",
+    "Luis Leloir",
+    "Luis F. Leloir",
+    "Federico Leloir",
+    "Luis Leloir Aguirre",
+    "Luis Frederico Leloir"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ignacy Łukasiewicz",
+   "aliases": [
+    "Lukasiewicz Ignacy",
+    "Ignacy Lukasiewicz",
+    "Jan Jozef Ignacy Lukasiewicz",
+    "Jan Józef Ignacy Łukasiewicz",
+    "Łukasiewicz"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "John Eccles",
+   "aliases": [
+    "John C. Eccles",
+    "Sir John Eccles",
+    "John Carew Eccles",
+    "Sir John Carew Eccles",
+    "Eccles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Klaus von Klitzing",
+   "aliases": [
+    "Klitzing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Simon Marius",
+   "aliases": [
+    "Marius, S.",
+    "Mundus Iovialis",
+    "Mundus Jovialis",
+    "Marius"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Benjamin List",
+   "aliases": [
+    "Ben List",
+    "List"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "James Black",
+   "aliases": [
+    "James W. Black",
+    "Sir James Black",
+    "Black, Sir James",
+    "James Whyte Black",
+    "Sir James W. Black",
+    "Sir James Whyte Black"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Juan Maldacena",
+   "aliases": [
+    "Maldacena",
+    "Maldecena",
+    "J. Maldacena",
+    "Juan Maldecana",
+    "Juan M. Maldacena",
+    "Juan Martin Maldacena"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "William Henry Perkin",
+   "aliases": [
+    "W. H. Perkin",
+    "William Perkin",
+    "Sir William Perkin",
+    "Sir William Henry Perkin",
+    "William Henry Perkin, Sr.",
+    "Perkin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "William Hyde Wollaston",
+   "aliases": [
+    "Hyde Wollaston",
+    "W. H. Wollaston",
+    "William H. Wollaston",
+    "William Hyde Wollaston PRS",
+    "Wollaston"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yuan T. Lee",
+   "aliases": [
+    "Yuan Lee",
+    "Y.T. Lee",
+    "Li Yuanzhe",
+    "Li Yuanjhe",
+    "Lee Yuanzhe",
+    "Lee Yuantze",
+    "Li Yüan-che",
+    "Lí Oán-tiat",
+    "Yuan Tse Lee",
+    "Yuan Tze Lee",
+    "Li Yuean-che",
+    "Yuan Tseh Lee",
+    "Lee Yuan Tseh",
+    "Li³ Yüan³-che²"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gary Ruvkun",
+   "aliases": [
+    "Ruvkun",
+    "Ruvkun, Gary",
+    "Gary B. Ruvkun"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joseph Hooton Taylor Jr.",
+   "aliases": [
+    "Joseph H. Taylor",
+    "Joseph H. Taylor Jr",
+    "Joseph Hooton Taylor",
+    "Taylor"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Paul Davies",
+   "aliases": [
+    "Davies, Paul",
+    "P.C.W. Davies",
+    "Paul C. Davies",
+    "Paul CW Davies",
+    "Paul Charles William Davies",
+    "Paul Charles William Davies AM",
+    "Davies"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ludwig Prandtl",
+   "aliases": [
+    "Prandtl"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pierre Louis Maupertuis",
+   "aliases": [
+    "Maupertius",
+    "Maupertuis",
+    "Pierre Maupertuis",
+    "Pierre Louis Moreau",
+    "Pierre de Maupertuis",
+    "Moreau de Maupertuis",
+    "P. L. M. de Maupertois",
+    "Pierre Louis de Maupertuis",
+    "Pierre-Louis Moreau de Maupertuis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Susumu Kitagawa",
+   "aliases": [
+    "Kitagawa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Theodor W. Hänsch",
+   "aliases": [
+    "Theodor Hänsch",
+    "Theodor Haensch",
+    "Theodor W. Haensch",
+    "Theodor Wolfgang Hansch",
+    "Hänsch"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Clinton Davisson",
+   "aliases": [
+    "C. Davisson",
+    "C. J. Davisson",
+    "Clinton Joseph Davisson",
+    "Davisson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "David J. Wineland",
+   "aliases": [
+    "Dave Wineland",
+    "David Wineland",
+    "David Jeffrey Wineland",
+    "David Jeffery Wineland",
+    "Wineland"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lene Hau",
+   "aliases": [
+    "Lene V. Hau",
+    "Lene Vestergaard Hau"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tim Hunt",
+   "aliases": [
+    "Sir Tim Hunt",
+    "R. Timothy Hunt",
+    "Richard Timothy Hunt",
+    "Sir Richard Timothy Hunt",
+    "Hunt"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Richard Smalley",
+   "aliases": [
+    "Smalley, Richard",
+    "Richard E. Smalley",
+    "Richard Errett Smalley",
+    "Smalley"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jan Evangelista Purkyně",
+   "aliases": [
+    "Jan Purkyně",
+    "Jan Purkinje",
+    "J. E. Purkyne",
+    "Jan E. Purkinje",
+    "Johannes Purkyne",
+    "Johannes Purkinje",
+    "Johannes E. Purkinje",
+    "Jan Evangelista Purkinje",
+    "Johannes Evangelista Purkyne",
+    "Johannes Evangelista Purkinje",
+    "Purkyně"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Williamina Fleming",
+   "aliases": [
+    "Project PHAEDRA",
+    "Willomena Fleming",
+    "Williamina P. Fleming",
+    "Williamina Paton Fleming",
+    "Williamina Paton Stevens Fleming"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Harald zur Hausen",
+   "aliases": [
+    "Zur Hausen",
+    "Harold zur Hausen",
+    "Hausen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pierre Agostini",
+   "aliases": [
+    "Agostini, Pierre",
+    "Agostini"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Willebrord Snellius",
+   "aliases": [
+    "W. Snellius",
+    "Willebrod Snel",
+    "Willebrord Snel",
+    "Willibrord Snel",
+    "Willibrord Snell",
+    "Willebrord snell",
+    "Snellius' survey",
+    "Willebrord Snelli",
+    "Willebrod Snellius",
+    "Willebrordo Snellio",
+    "Willebrordi Snellii",
+    "Willebrordus Snellius",
+    "Snellius' triangulation",
+    "Willebrord Snel van Royen",
+    "Willebrord Snell van Royen",
+    "Snellius"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Marcello Malpighi",
+   "aliases": [
+    "Malphigi",
+    "Malpighi",
+    "Marcello Malphigi",
+    "Malpighi, Marcello",
+    "Malpighi's tomb in Bologna"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jerome Isaac Friedman",
+   "aliases": [
+    "Jerome I. Friedman",
+    "Jerome Issac Friedman",
+    "Friedman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Asa Gray",
+   "aliases": [
+    "A.Gray",
+    "Grayan",
+    "Gray, Asa",
+    "Gray's Manual",
+    "Asa Gray Award"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "César Milstein",
+   "aliases": [
+    "Milstein"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "David Julius",
+   "aliases": [
+    "Julius, David",
+    "David Jay Julius",
+    "Julius"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "August Krogh",
+   "aliases": [
+    "August Steenberg Krogh",
+    "Schack August Steenberg Krogh",
+    "Krogh"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cornelis Drebbel",
+   "aliases": [
+    "Cornelius Drible",
+    "Cornelius Drebbel",
+    "Drebbel submarine",
+    "Cornelius Drebbell",
+    "Cornelius Van Drebbel",
+    "Cornelis Jacobsz Drebbel",
+    "Cornelis Jacobszoon Drebbel",
+    "Cornelius Jacobszoon Drebbel",
+    "Drebbel"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Akira Yoshino",
+   "aliases": [
+    "Akira Yosino",
+    "Yosino Akira",
+    "Yoshino Akira",
+    "Yoshino"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "C. T. R. Wilson",
+   "aliases": [
+    "Charles Wilson",
+    "Charles T. R. Wilson",
+    "Charles Thomson Wilson",
+    "Charles Thomas Rees Wilson",
+    "Wilson, Charles Thomas Rees",
+    "Charles Thomson Rees Wilson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gaspard-Gustave de Coriolis",
+   "aliases": [
+    "Gustave Coriolis",
+    "Gaspard de Coriolis",
+    "Gustave de Coriolis",
+    "Gaspard G. de Coriolis",
+    "Gustave-Gaspard Coriolis",
+    "Gaspard-gustave coriolis",
+    "Gustave-Gaspard De Coriolos",
+    "Gustave-Gaspard de Coriolis",
+    "Coriolis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rudolph A. Marcus",
+   "aliases": [
+    "Rudy Marcus",
+    "Rudoph Marcus",
+    "Rudolph Marcus",
+    "Rudolph Arthur Marcus",
+    "Marcus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Koichi Tanaka",
+   "aliases": [
+    "Tanaka"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pascual Jordan",
+   "aliases": [
+    "Ernst Pascual Jordan",
+    "Jordan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ralph M. Steinman",
+   "aliases": [
+    "Ralph Steinman",
+    "Ralph Marvin Steinman",
+    "Steinman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Regiomontanus",
+   "aliases": [
+    "Regiomontan",
+    "Regiomantus",
+    "Regiomontanus Johann",
+    "Johannes Regiomontanus",
+    "Johann Müller of Königsberg",
+    "Johann Müller Regiomontanus",
+    "Johan Muller von Konigsberg",
+    "Johann Mueller of Koenigsberg",
+    "Johannes Müller von Königsberg",
+    "Johannes Mueller von Koenigsberg"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Arthur Leonard Schawlow",
+   "aliases": [
+    "Schawlow",
+    "Arthur Schawlow",
+    "Arthur L. Schalow",
+    "Arthur L. Schawlow",
+    "Schawlow, Arthur Leonard"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "E. C. George Sudarshan",
+   "aliases": [
+    "ECG Sudharshan",
+    "George Sudarsan",
+    "E.C.G. Sudarshan",
+    "George Sudarshan",
+    "George Sudarsanan",
+    "E.C. George Sudharsan",
+    "Sudarshan, E. C. George",
+    "Ennakkal Chandy George Sudarshan",
+    "Sudarshan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Brian Kobilka",
+   "aliases": [
+    "Kobilka, Brian",
+    "Brian K. Kobilka",
+    "Brian Kent Kobilka",
+    "Kobilka"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Josef Stefan",
+   "aliases": [
+    "Jozef Stefan",
+    "Stefan Jozef",
+    "Joseph Stefan",
+    "Stefan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hippolyte Fizeau",
+   "aliases": [
+    "Fizeau",
+    "Louis Fizeau",
+    "Armand Fizeau",
+    "A. H. L. Fizeau",
+    "Armand-Hippolyte Fizeau",
+    "Armand-Hippolyte-Louis Fizeau",
+    "Armande-Hippolyte-Louis Fizeau"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wallace Carothers",
+   "aliases": [
+    "Wallace Carrothers",
+    "Wallace H. Carothers",
+    "Wallace Hume Carothers",
+    "Wallace Hume Carrothers",
+    "Carothers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ben Feringa",
+   "aliases": [
+    "Feringa",
+    "Bernard Feringa",
+    "Bernard L. Feringa",
+    "Bernard Lucas Feringa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Philipp Franz von Siebold",
+   "aliases": [
+    "Sieb.",
+    "Siebold incident",
+    "P. F. von Siebold",
+    "Siebold, P. F. von",
+    "Philipp von Siebold",
+    "Bibliotheca Japonica",
+    "Philipp Franz van Siebold",
+    "Philipp Franz Jonkheer von Siebold",
+    "Philipp Franz Balthasar von Siebold",
+    "Siebold"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fred Ramsdell",
+   "aliases": [
+    "Frederick Ramsdell",
+    "Frederick Jay Ramsdell",
+    "Ramsdell"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Manfred Eigen",
+   "aliases": [
+    "Eigen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "John Maynard Smith",
+   "aliases": [
+    "Maynard Smith",
+    "Smith, Maynard",
+    "J. Maynard Smith",
+    "Maynard-Smith, J.",
+    "Smith"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fraser Stoddart",
+   "aliases": [
+    "James Stoddart",
+    "James F. Stoddart",
+    "J. Fraser Stoddart",
+    "J. Fraser Stoddard",
+    "James Fraser Stoddart",
+    "Sir J Fraser Stoddart",
+    "Sir James Fraser Stoddart",
+    "Stoddart"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Allan MacLeod Cormack",
+   "aliases": [
+    "A.M.Cormack",
+    "Allan Cormack",
+    "Allan M. Cormack",
+    "Allan McLeod Cormack",
+    "Cormack"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Martin Heinrich Klaproth",
+   "aliases": [
+    "MH Klaproth",
+    "Martin Klaproth",
+    "Martin H. Klaproth",
+    "Martin Heinrich Klapproth",
+    "Klaproth"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Avi Loeb",
+   "aliases": [
+    "Abraham Loeb",
+    "Interstellar",
+    "Abraham (Avi) Loeb",
+    "Loeb"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Salvador Luria",
+   "aliases": [
+    "S. E. Luria",
+    "Luria, S. E.",
+    "Salvatore Luria",
+    "Salvador E. Luria",
+    "Salvador Edward Luria",
+    "Salvatore Edward Luria",
+    "Luria"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jack Horner",
+   "aliases": [
+    "Chickenosaurus",
+    "John R. Horner",
+    "Jack R. Horner",
+    "John R. \"Jack\" Horner",
+    "Build a Dinosaur Project",
+    "Horner"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jim Al-Khalili",
+   "aliases": [
+    "Prof Jim Al-Khalili",
+    "Jameel Sadik Al-Khalili",
+    "Al-Khalili"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Morten P. Meldal",
+   "aliases": [
+    "Morten Meldal",
+    "Morten Peter Meldal",
+    "Meldal"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Emil Theodor Kocher",
+   "aliases": [
+    "Emil Kocher",
+    "Theodor Kocher",
+    "Kocher"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "John L. Hall",
+   "aliases": [
+    "Jan Hall",
+    "John Lewis Hall"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ryōji Noyori",
+   "aliases": [
+    "Noyori",
+    "R. Noyori",
+    "Noyori Ryoji"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nima Arkani-Hamed",
+   "aliases": [
+    "Nima Arkani",
+    "Arkani-Hamed"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Matthew Fontaine Maury",
+   "aliases": [
+    "M. F. Maury",
+    "Harry Bluff",
+    "Matthew Maury",
+    "Admiral Maury",
+    "Matthew F. Maury",
+    "Pathfinder of the Seas",
+    "Maury, Matthew Fontaine, 1806-1873",
+    "Maury"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ilya Frank",
+   "aliases": [
+    "Ilia Frank",
+    "Il´ja M. Frank",
+    "Ilya Mikhailovich Frank",
+    "Ilya Mikhaylovich Frank",
+    "Il'ja Mikhailovich Frank",
+    "Frank"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "George M. Whitesides",
+   "aliases": [
+    "G.M. Whitesides",
+    "George Whitesides",
+    "George McClelland Whitesides",
+    "Whitesides"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "William Alfred Fowler",
+   "aliases": [
+    "W.A. Fowler",
+    "Willie fowler",
+    "William A. Fowler",
+    "William Alfred \"Willie\" Fowler",
+    "Fowler"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "J. D. Bernal",
+   "aliases": [
+    "J. Bernal",
+    "John Bernal",
+    "John D. Bernal",
+    "Desmond Bernal",
+    "J. Desmond Bernal",
+    "John Desmond Bernal",
+    "The Social Function of Science",
+    "Bernal"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lee Smolin",
+   "aliases": [
+    "Baby universes",
+    "Fecund universes theory",
+    "Cosmic natural selection",
+    "Smolin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Erwin Chargaff",
+   "aliases": [
+    "Chargaff",
+    "Edwin Chargaff",
+    "Chargaff, Erwin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Constantine Samuel Rafinesque",
+   "aliases": [
+    "Raf.",
+    "Rafinesque",
+    "C.S. Rafinesque",
+    "Sylva Telluriana",
+    "Constantine Rafinesque",
+    "Constantine Raffinesque",
+    "Constantine Rafenessque",
+    "Constantine S. Rafinesque",
+    "Constantine S. Rafinesque-Schmaltz",
+    "Constantine Samuel Rafinesque-Schmaltz"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gerald Edelman",
+   "aliases": [
+    "Gerald M. Edelman",
+    "Gerald Maurice Edelman",
+    "Bright Air, Brilliant Fire",
+    "Edelman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hennig Brand",
+   "aliases": [
+    "Hening Brand",
+    "Hennig Brandt",
+    "Henning Brand",
+    "Hennes Brandt",
+    "Brand"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Robin Warren",
+   "aliases": [
+    "J. Robin Warren",
+    "John Robin Warren",
+    "Warren"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Richard Robson",
+   "aliases": [
+    "Professor Richard Robson",
+    "Robson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Phillip Allen Sharp",
+   "aliases": [
+    "Phillip Sharp",
+    "Philip A. Sharp",
+    "Phillip A. Sharp",
+    "Philip Allen Sharp",
+    "Sharp, Philip Allen",
+    "Sharp"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "J. Michael Kosterlitz",
+   "aliases": [
+    "Mike Kosterlitz",
+    "John M. Kosterlitz",
+    "Michael Kosterlitz",
+    "John Michael Kosterlitz",
+    "Kosterlitz"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Karl Ernst von Baer",
+   "aliases": [
+    "K. Baer",
+    "Baer laws",
+    "Karl Baer",
+    "Karl von Baer",
+    "K. E. von Baer",
+    "Karl Ernst Baer",
+    "Edler von Huthorn",
+    "Carl Ernst von Baer",
+    "Purposeful creation",
+    "Karl Maksimovich Baer",
+    "Karl Ernst Ritter von Baer",
+    "Karl Ernst Ritter von Baer, Edler von Huthorn",
+    "Baer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Masatoshi Koshiba",
+   "aliases": [
+    "Koshiba Masatoshi",
+    "Koshiba"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Su Song",
+   "aliases": [
+    "Su Sung",
+    "Sung Su",
+    "Su Zirong",
+    "Cosmic engine",
+    "Song"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Simon Newcomb",
+   "aliases": [
+    "Newcomb, Simon",
+    "Newcomb"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gérard Mourou",
+   "aliases": [
+    "Gérard Albert Mourou",
+    "Mourou"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lazzaro Spallanzani",
+   "aliases": [
+    "Spallanzani",
+    "Lazaro Spallanzani",
+    "Lazarro Spallanzani",
+    "Lazzano Spallanzani",
+    "Spallanzani, Lazzaro"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Peter Agre",
+   "aliases": [
+    "Agre, Peter",
+    "Peter C. Agre",
+    "Peter Courtland Agre",
+    "Agre"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yulii Khariton",
+   "aliases": [
+    "Yuli Khariton",
+    "Yuly Khariton",
+    "Julii Khariton",
+    "Yuliy B. Khariton",
+    "Julii Borisovich Khariton",
+    "Yuliy Borisovich Khariton",
+    "Yulii Borisovich Khariton",
+    "Khariton"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "John Ray",
+   "aliases": [
+    "Ray, John"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Étienne Geoffroy Saint-Hilaire",
+   "aliases": [
+    "E. Geoffrey",
+    "E. Geoffroy",
+    "Étienne Saint-Hilaire",
+    "É. Geoffroy Saint-Hilaire",
+    "Etienne Geoffroy St. Hilaire",
+    "Etienne Geoffrey Saint-Hilaire",
+    "Saint-Hilaire"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Louis Ignarro",
+   "aliases": [
+    "Louis J. Ignarro",
+    "Ignarro, Louis J.",
+    "Louis Joseph Ignarro",
+    "Ignarro"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Harry Kroto",
+   "aliases": [
+    "Kroto",
+    "Harold Kroto",
+    "Kroto, Harry",
+    "Krotoschiner",
+    "Harold W. Kroto",
+    "Sir Harry Kroto",
+    "Sir Harold Kroto",
+    "Harry Krotoschiner",
+    "Harold Walter Kroto",
+    "Sir Harold W. Kroto",
+    "Harold Krotoschiner",
+    "Kroto, Sir Harold W.",
+    "Sir Harold Walter Kroto",
+    "Harold Walter Krotoschiner",
+    "Sir Harold Walter Kroto, FRS"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Burton Richter",
+   "aliases": [
+    "Burt richter",
+    "Richter"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Julius Axelrod",
+   "aliases": [
+    "Axelrod"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rudolf Mössbauer",
+   "aliases": [
+    "Mößbauer",
+    "Mössbauer",
+    "Moessbauer",
+    "Rudolf Mößbauer",
+    "Rudolf Moessbauer",
+    "Rudolph Mossbauer",
+    "Rudolf L. Mößbauer",
+    "Rudolf L. Mossbauer",
+    "Rudolf L. Moessbauer",
+    "Rudolf Ludwig Mößbauer",
+    "Rudolf Ludwig Mössbauer",
+    "Rudolph Ludwig Mössbauer",
+    "Rudolph Ludwig Moessbauer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Johann Friedrich Gmelin",
+   "aliases": [
+    "Gmelin",
+    "J.F.Gmel.",
+    "J. F. Gmelin",
+    "Gmelin, J. F.",
+    "Johann Gmelin",
+    "Johann F. Gmelin",
+    "Johan Friedrich Gmelin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Victor Hess",
+   "aliases": [
+    "Victor F. Hess",
+    "Victor Franz Hess",
+    "Hess, Victor Franz",
+    "Victor Francis Hess"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "George Beadle",
+   "aliases": [
+    "Beadle, George",
+    "George W. Beadle",
+    "George Wells Beadle",
+    "Beadle, George Wells",
+    "Beadle"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "James Jeans",
+   "aliases": [
+    "J.H. Jeans",
+    "Jeans, James",
+    "James H. Jeans",
+    "Sir James Jeans",
+    "James hopwood jeans",
+    "Sir James Hopwood Jeans",
+    "Jeans"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hugh David Politzer",
+   "aliases": [
+    "David Politzer",
+    "H. David Politzer",
+    "Politzer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Marcellin Berthelot",
+   "aliases": [
+    "M. Berthelot",
+    "M. P. Berthelot",
+    "Marcelin Berthelot",
+    "Pierre Eugène Berthelot",
+    "Pierre Marcellin Berthelot",
+    "Pierre Eugène Marcelin Berthelot",
+    "Marcelin Pierre Eugene Berthelot",
+    "Marcellin Pierre Eugène Berthelot",
+    "Pierre Eugène Marcellin Berthelot",
+    "Berthelot, Pierre Eugène Marcelin",
+    "Berthelot"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Roger Wolcott Sperry",
+   "aliases": [
+    "Roger Sperry",
+    "R. W. Sperry",
+    "Roger W Sperry",
+    "Roger Walcott Sperry",
+    "Sperry"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nikolay Basov",
+   "aliases": [
+    "N. Basov",
+    "N. G. Basov",
+    "Nikolai Basov",
+    "Nickolai Basov",
+    "Nikolai G. Basov",
+    "Nicolay G. Basov",
+    "Nicolai G. Basov",
+    "Nikolai Gennadievich Basov",
+    "Nicolai Gennadievich Basov",
+    "Nicolay Gennadiyevich Basov",
+    "Nikolay Gennadiyevich Basov",
+    "Nikolai Gennadiyevich Basov",
+    "Basov, Nikolai Gennadiyevich",
+    "Basov, Nikolay Gennadiyevich",
+    "Basov"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stanley Miller",
+   "aliases": [
+    "Stanley L. Miller",
+    "Dr. Stanley Miller",
+    "Stanley Lloyd Miller",
+    "Miller"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Christiaan Eijkman",
+   "aliases": [
+    "Eijkman",
+    "Christiaan Eigkman",
+    "Eijkman's syndrome"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Martin Karplus",
+   "aliases": [
+    "Karplus, Martin",
+    "Karplus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Edvard Moser",
+   "aliases": [
+    "Edvard I. Moser"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gerd Binnig",
+   "aliases": [
+    "Binnig",
+    "Gerd Binning",
+    "Gerd K. Binnig",
+    "Gerd Karl Binnig"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nikolay Semyonov",
+   "aliases": [
+    "Nikolay Semenov",
+    "Nikolai Semenov",
+    "Nikolai Semyonov",
+    "Nikolay Nikolaevich Semenov",
+    "Nikolai Nikolaevich Semenov",
+    "Nikolai Nikolayevich Semenov",
+    "Nikolai Nikolaevich Semyonov",
+    "Nikolay Nikolayevich Semyonov",
+    "Semyonov"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Paul Sabatier",
+   "aliases": [
+    "Sabatier"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nicolas-Louis de Lacaille",
+   "aliases": [
+    "Lacaille",
+    "N. Lacaille",
+    "Abbe Lacaille",
+    "Louis de la Caille",
+    "Nicolas de Lacaille",
+    "Nicholas de Lacaille",
+    "Nicholas Louis de Lacaille",
+    "Cœlum Australe Stelliferum",
+    "Coelum Australe Stelliferum",
+    "De Lacaille's arc measurement",
+    "Abbé Nicolas Louis de Lacaille",
+    "Abbe Nicholas Louis de Lacaille"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shirley Ann Jackson",
+   "aliases": [
+    "Shirley Jackson",
+    "Dr. Shirley Ann Jackson",
+    "Jackson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Walter Rudolf Hess",
+   "aliases": [
+    "Walter R. Hess",
+    "Hess, Walter Rudolf"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Carolyn S. Shoemaker",
+   "aliases": [
+    "C. Shoemaker",
+    "Shoemaker, C.",
+    "C. S. Shoemaker",
+    "Shoemaker, C. S.",
+    "Carolyn Shoemaker",
+    "Carolyn Spellmann",
+    "Caroline Shoemaker",
+    "Carolyn Jean Spellmann",
+    "Carolyn Spellman Shoemaker",
+    "Carolyn Jean Spellmann Shoemaker"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lothar Meyer",
+   "aliases": [
+    "Julius Lothar Meyer",
+    "Lothar meyer's classification",
+    "Meyer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Peter D. Mitchell",
+   "aliases": [
+    "Peter Mitchell",
+    "Peter Dennis Mitchell"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "C. F. Powell",
+   "aliases": [
+    "Cecil Powell",
+    "Cecil F Powell",
+    "Cecil Frank Powell",
+    "Cecil F Powell FRS",
+    "Cecil Frank Powell FRS",
+    "Powell"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ernest Solvay",
+   "aliases": [
+    "Ernst Solvay",
+    "Ernest Solvay à la Hulpe",
+    "Solvay"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nicholas Miklouho-Maclay",
+   "aliases": [
+    "Mikl.-Maclay",
+    "Miklouho-Maclay",
+    "Miklukho-Maklay",
+    "Miklukho-Maklai",
+    "Miklucho-Maclay",
+    "N.N. Miklukho-Maclay",
+    "Nikolay Mikluho-Maklay",
+    "Nikolay Miklukho-Maklay",
+    "Nikolai Miklouho-Maclay",
+    "Nikolai Miklukho-Maklai",
+    "Nicholai Miklukho-Maklai",
+    "Miklouho-Maclay, Nicholas",
+    "Nicholas Mikloucho-Maclay",
+    "Nikolas von Mikluho-Maclay",
+    "Nikolai Nikolaevich Miklukho-Maklai"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "John Pople",
+   "aliases": [
+    "Pople, John",
+    "John A. Pople",
+    "Sir John Pople",
+    "John Anthony Pople",
+    "Pople"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Peter Doherty",
+   "aliases": [
+    "Peter C Doherty",
+    "Peter Charles Doherty",
+    "Doherty"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Peter Grünberg",
+   "aliases": [
+    "Peter Gruenberg",
+    "Grünberg, Peter",
+    "Peter Andreas Grünberg",
+    "Grünberg"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hans Fischer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Owen Chamberlain",
+   "aliases": [
+    "Chamberlain"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Zu Chongzhi",
+   "aliases": [
+    "Zǔ",
+    "Zhui shu",
+    "Zhu Chongzhi",
+    "Tsu Chung-Chih",
+    "Tsu Ch'ung Chi",
+    "Chi Tsu Ch'ung",
+    "Ch'ung Chi Tsu",
+    "Chongzhi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Manne Siegbahn",
+   "aliases": [
+    "Karl Siegbahn",
+    "Karl Manne Siegbahn",
+    "Karl Manne Georg Siegbahn",
+    "Siegbahn"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stanley Cohen",
+   "aliases": [
+    "Cohen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alexander Oparin",
+   "aliases": [
+    "Oparin",
+    "Oparina",
+    "Aleksandr Oparin",
+    "Oparin, Alexander",
+    "The Origin of Life",
+    "Alexander I. Oparin",
+    "Oparin's life theory",
+    "Alexander Ivanovich Oparin",
+    "Aleksandr Ivanovich Oparin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Giulio Natta",
+   "aliases": [
+    "Natta"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ilya Ivanov",
+   "aliases": [
+    "I. I. Ivanov",
+    "Ilya Ivanovich Ivanov",
+    "Ivanov"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gerhard Ertl",
+   "aliases": [
+    "G. Ertl",
+    "Gerhard Ludwig Ertl",
+    "Ertl"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Henry Fairfield Osborn",
+   "aliases": [
+    "H.F. Osborn",
+    "Aristogenesis",
+    "Henry F. Osborn",
+    "Dawn Man theory",
+    "Fairfield Osborn",
+    "Henry Fairfield Osborne",
+    "Osborn"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Edward Emerson Barnard",
+   "aliases": [
+    "E.E Barnard",
+    "Edward E. Barnard",
+    "Discoverer of Amalthea",
+    "Barnard Astronomical Society",
+    "Barnard"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "James B. Conant",
+   "aliases": [
+    "JB Conant",
+    "Slums and Suburbs",
+    "James Bryan Conant",
+    "James Bryant Conant",
+    "Conant"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jean-Marie Lehn",
+   "aliases": [
+    "Jean-Marie Pierre Lehn",
+    "Lehn"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Otto Loewi",
+   "aliases": [
+    "Otto Löwi",
+    "Loewi, Otto",
+    "Loewi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "John Polkinghorne",
+   "aliases": [
+    "Polkinghorne, John",
+    "J. C. Polkinghorne",
+    "John C. Polkinghorne",
+    "John Charlton Polkinghorne",
+    "Polkinghorne"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Macfarlane Burnet",
+   "aliases": [
+    "Sir Burnet",
+    "F.M. Burnet",
+    "Frank Burnet",
+    "Burnet, F. M.",
+    "Macfarlane Burnett",
+    "F. MacFarlane Burnet",
+    "Sir Macfarlane Burnet",
+    "MacFarlane, Sir Burnet",
+    "Burnet, MacFarlane, Sir",
+    "Frank MacFarlane Burnet",
+    "Sir Frank Macfarlane Burnet",
+    "Sir Frank Macfarlane Burnet, OM, AK, KBE",
+    "Burnet"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jean-Henri Fabre",
+   "aliases": [
+    "JH Fabre",
+    "Jean H. Fabre",
+    "The Insects' Homer",
+    "Jean Henri Casimir Fabre",
+    "Fabre, Jean Henri Casimir",
+    "Fabre"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Robert S. Mulliken",
+   "aliases": [
+    "Robert Mulliken",
+    "Robert Sanderson Mulliken",
+    "Mulliken"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Genome editing",
+   "aliases": [
+    "ABE7",
+    "Edit DNA",
+    "DNA editing",
+    "Base editor",
+    "Base editing",
+    "Base Editors",
+    "Germline editing",
+    "Genome engineering",
+    "Adenine base editing",
+    "Cytosine base editing",
+    "Risks of genome editing",
+    "Human gene editing therapy",
+    "Adenine base-editor protein",
+    "Homology-directed recombination",
+    "Genome editing with engineered nucleases",
+    "editing"
+   ],
+   "rank": 7
+  }
+ ]
+}

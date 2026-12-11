@@ -1,0 +1,8767 @@
+{
+ "id": "bands",
+ "prompt": "Name a band",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-11",
+ "answers": [
+  {
+   "name": "The Beatles",
+   "aliases": [
+    "Fab4",
+    "Beatle",
+    "Outfake",
+    "Beatals",
+    "Beetles",
+    "Fab Four",
+    "Outfakes",
+    "TheBeatles",
+    "Nerk Twins",
+    "The Betals",
+    "The Bealtes",
+    "Die Beatles",
+    "The Beetals",
+    "Beatles, The",
+    "Silver Beats"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Pink Floyd",
+   "aliases": [
+    "Tea Set",
+    "Pink Flod",
+    "Pik floyd",
+    "The T-Set",
+    "Grey Floyd",
+    "Pink flowd",
+    "Pink floid",
+    "Meggadeaths",
+    "Keith Noble",
+    "Clive Metcalfe",
+    "Why Pink Floyd",
+    "Screaming abdabs",
+    "Pink Floyd Focus",
+    "Pink Floyd trivia"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "U2",
+   "aliases": [
+    "You2",
+    "U2.com",
+    "U2 band",
+    "U2 Tours",
+    "U2 Lyrics",
+    "U2-3 Tour",
+    "Dennis Sheehan",
+    "Ivan McCormick",
+    "List of U2 concert tours",
+    "11 O'Clock Tick Tock Tour",
+    "Flowering Rose of Glastonbury",
+    "Even Better than the Real Thing Vol. 3"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Metallica",
+   "aliases": [
+    "Mtlca",
+    "Tallica",
+    "Metllica",
+    "So What!",
+    "Mettalica",
+    "Metalicca",
+    "Mettallica",
+    "Lloyd Grant",
+    "M2K Mini Tour",
+    "Spastik Children",
+    "Spastic Children",
+    "Mission Metallica",
+    "Kill 'Em All Tour",
+    "Blackened records",
+    "Kill 'Em All for One"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Led Zeppelin",
+   "aliases": [
+    "Ledzep",
+    "Zephead",
+    "Led Zepp",
+    "Zeppelin",
+    "Led zeplin",
+    "Led Zepplin",
+    "Led Zepelin",
+    "Led zepellin",
+    "Lead zepplin",
+    "Led Zeppellin",
+    "Lead zeppelin",
+    "New Yardbirds",
+    "Zeppelin, Led",
+    "Led Zeppelin Radio",
+    "Led Zeppelin Biography"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Rolling Stones",
+   "aliases": [
+    "Stonesy",
+    "Stonesmania",
+    "Outlook club",
+    "Rolling stomes",
+    "Rollling Stones",
+    "Rolling Stones's",
+    "Rollingstones.com",
+    "The Rollin' Stones",
+    "The Rolling Stoned",
+    "Rolling Stones, The",
+    "Rolling Stones Lyrics",
+    "Silver Rolling Stones",
+    "Ancient Art of Weaving",
+    "Ancient Form of Weaving",
+    "History of The Rolling Stones"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Duran Duran",
+   "aliases": [
+    "Duran",
+    "Wes Wehmiller",
+    "Sphere Studios",
+    "Chris Vatalaro",
+    "Careless Memory",
+    "List of Duran Duran concert tours"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "ABBA",
+   "aliases": [
+    "AᗺBA",
+    "Infina",
+    "ABBAtar",
+    "ABBAtars",
+    "Infina AB",
+    "Festfolket",
+    "Per Lindvall",
+    "Björn & Benny",
+    "Åke Sundqvist",
+    "Benny and Bjorn",
+    "Invest Finans AB",
+    "Andersson-Ulvaeus",
+    "ABBA in the United States",
+    "List of ABBA tribute bands",
+    "Björn Benny & Agnetha Frida"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Linkin Park",
+   "aliases": [
+    "Xero",
+    "LPRK",
+    "Linkn",
+    "Linkin",
+    "Wake 2.0",
+    "Linkn Park",
+    "Link & Park",
+    "Linken Park",
+    "LIИKIИ PARK",
+    "Lincon Park",
+    "Linkon Park",
+    "Linking Park",
+    "Lincoln Park",
+    "Scott Koziol",
+    "Linkinparktv"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "BTS",
+   "aliases": [
+    "Sope",
+    "Bangtan",
+    "@BTS twt",
+    "BANGTANTV",
+    "Bangtan Men",
+    "Bangtan Boy",
+    "Bangtan Boys",
+    "Bangton Boys",
+    "BTS Universe",
+    "Carrer of BTS",
+    "Career of BTS",
+    "Bodan Shonendan",
+    "BTS discography",
+    "Bulletproof boy",
+    "Beyond the Scene"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Beach Boys",
+   "aliases": [
+    "The pendletones",
+    "Beach Boys, The",
+    "Good Vibrations",
+    "Kenny & the Cadets",
+    "The Beach Boys lineups",
+    "Cultural impact of the Beach Boys"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Queen",
+   "aliases": [
+    "Qeen",
+    "Queen band",
+    "Doug Bogie",
+    "Queen bootleg",
+    "Queen bootlegs",
+    "Barry Mitchell",
+    "Rock band Queen",
+    "Queen accolades",
+    "History of Queen",
+    "Queen Productions",
+    "Queen Extravaganza",
+    "Queen Productions Ltd",
+    "Queen Extravaganza Tour",
+    "Queen Extravaganza Band",
+    "Queen Productions Limited"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Red Hot Chili Peppers",
+   "aliases": [
+    "RHCP",
+    "TRHCP",
+    "1983 tour",
+    "1998 tour",
+    "The Chilis",
+    "Red hot chilli",
+    "Turd Town Tour",
+    "The Chili Peppers",
+    "The Chilli Peppers",
+    "Red hot chili pepers",
+    "Roll on the Red Tour",
+    "Red Hot Chile Peppers",
+    "Red Hot Chilli Pepers",
+    "Red Hot Chilli Peppers",
+    "Blood sugar sex magik tour"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "AC/DC",
+   "aliases": [
+    "ACzDC",
+    "Live '77",
+    "Acca Dacca",
+    "Ac/dc band",
+    "Neil Smith",
+    "Neal Smith",
+    "Noel Taylor",
+    "Ron Carpenter",
+    "Russell Coleman",
+    "Rockin' In The Parlour"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Eagles",
+   "aliases": [
+    "Eagles, The",
+    "Deacon Frey",
+    "Eagles \"Band\"",
+    "List of Eagles band members"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Iron Maiden",
+   "aliases": [
+    "Maiden",
+    "Iron Miaden",
+    "Iron Maidan",
+    "Tony Parsons",
+    "Up the irons",
+    "Ed Force One",
+    "Dennis Wilcock",
+    "Michael Kenney",
+    "The Ed Huntour",
+    "The Ed Hunter Tour",
+    "World Iron Maiden Day",
+    "Give Me Ed... 'til I'm Dead Tour"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Guns N' Roses",
+   "aliases": [
+    "GnR",
+    "Guns Roses",
+    "Uzi Suicide",
+    "Ronald Thal",
+    "Gun n roses",
+    "G N' F'N' R",
+    "Guns & Roses",
+    "The Hell Tour",
+    "Doug Goldstein",
+    "Guns N' Fuckin' Roses",
+    "Ron 'Bumblefoot' Thal",
+    "Guns N' Fucking Roses",
+    "The Early Days of Guns N' Roses"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nirvana",
+   "aliases": [
+    "Bliss",
+    "Nivana",
+    "Dave Foster",
+    "Ted Ed Fred",
+    "Nirvana band",
+    "Pen Cap Chew",
+    "Epithamy of You",
+    "Nobody Knows I'm New Wave"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Blackpink",
+   "aliases": [
+    "Beulping",
+    "Blacpink",
+    "Blakpink",
+    "BLΛƆKPIИK",
+    "Beullaekpingkeu",
+    "Pŭllaekp'ingk'ŭ",
+    "Blackpink Diaries",
+    "Awesome Phone Song",
+    "Blackpink 2018 Tour ‘In Your Area’ Seoul"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Black Sabbath",
+   "aliases": [
+    "Sabbath",
+    "Dave Spitz",
+    "Polka Tulk",
+    "David Spitz",
+    "Vol. 4 Tour",
+    "Black Sabath",
+    "Gordon Copley",
+    "Donato, David",
+    "Black Sabbath songs",
+    "Polka Tulk Blues Band",
+    "Polka Tulk Blues Company",
+    "List of Black Sabbath tours",
+    "Polka Tulk Blues/Earth Tour",
+    "List of Black Sabbath awards"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Oasis",
+   "aliases": [
+    "Aisis",
+    "The Rain",
+    "Oasisinet",
+    "Oasis 2.0",
+    "Oasis band",
+    "Oasis group",
+    "Strange Thing",
+    "The Gallaghers",
+    "Live Demonstration",
+    "Gallagher Brothers",
+    "Heathen chemistry tour",
+    "Don't Believe The Truth Tour",
+    "Don't Believe The Truth World Tour"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Radiohead",
+   "aliases": [
+    "Polyfauna",
+    "Bryce Edge",
+    "On A Friday",
+    "Ticker Tape",
+    "Live in Praha",
+    "Chris Hufford",
+    "Chieftan Mews",
+    "Radiohead.com",
+    "Chieftain Mews",
+    "Dead Air Space",
+    "Manic Hedgehog",
+    "Manic Hedgehog Demo",
+    "Courtyard Management",
+    "Manic Hedgehog demo tape",
+    "Radiohead Public Library"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "My Chemical Romance",
+   "aliases": [
+    "MCR",
+    "My Chem",
+    "Mike Way",
+    "Mickey Way",
+    "Matt Cortez",
+    "Raygun Jones",
+    "Matt Peissler",
+    "Matt Pelissier",
+    "Mikey James Way",
+    "Chemical Romance",
+    "Or Being Stabbed",
+    "Bob's Solo Project",
+    "My Chemicle Romance",
+    "Like Phantoms Forever...",
+    "Things That Make You Go MMM!"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Fleetwood Mac",
+   "aliases": [
+    "Fleetwood mack",
+    "On With The Show",
+    "New Fleetwood Mac",
+    "Heroes Are Hard To Find Tour",
+    "Best of Fleetwood Mac 1969-1974",
+    "2013 Fleetwood Mac World tour – 2013"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Rammstein",
+   "aliases": [
+    "Ramstain",
+    "Ramstien",
+    "Rammstien",
+    "Ahoi Tour",
+    "Rammstein.de",
+    "Rammstein Tour 2016",
+    "Live in Mexico City",
+    "Original Single Kollektion",
+    "Original Single Collection",
+    "Rammstein Single Collection",
+    "Rammstein Festival Tour 2017",
+    "Political views of Rammstein"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Spice Girls",
+   "aliases": [
+    "Touch",
+    "Spice Girl",
+    "Spice Girls solo discography",
+    "Solo spice girls discography"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kiss",
+   "aliases": [
+    "Gold",
+    "KIϟϟ",
+    "KISStory",
+    "Kiss band",
+    "Kiss gold",
+    "Kiss Kruise",
+    "Hit n Run Tour",
+    "Rising Sun Tour",
+    "Lick it Up Tour",
+    "Kiss Instant Live",
+    "Crazy Nights Tour",
+    "Bibliography of Kiss",
+    "Rock the Nation Tour",
+    "Hot in The Shade Tour"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "One Direction",
+   "aliases": [
+    "1D",
+    "1D Day",
+    "1D in 3D",
+    "1Direction",
+    "Directioner",
+    "Directioners",
+    "One Direction fans",
+    "One Chance to Dance",
+    "One Direction fandom",
+    "One Direction members",
+    "Just Can't Let Her Go",
+    "Onedirectionmusic.com",
+    "Impact of One Direction",
+    "One Direction merchandise",
+    "One Direction band members"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Bee Gees",
+   "aliases": [
+    "BGs",
+    "Begees",
+    "Bee Gee",
+    "Bee Jees",
+    "Brothers gibb",
+    "Geoff Bridgford",
+    "Geoff Bridgeford",
+    "Beegees discography",
+    "B.Gibb/R.Gibb/M.Gibb",
+    "Bee Gees World Tours",
+    "Barry, Robin & Maurice Gibb",
+    "List of Bee Gees world tours"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Backstreet Boys",
+   "aliases": [
+    "Backstreet Boy",
+    "The Space Show",
+    "Backstreet Boyz",
+    "Up Close & Personal Tour",
+    "We Wanna Be with You Tour",
+    "Backstreet Boys - Live In Concert Tour -"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Depeche Mode",
+   "aliases": [
+    "Depeche",
+    "1980 Tour",
+    "1981 Tour",
+    "Depech mode",
+    "French Look",
+    "Depeche Mod",
+    "Depeshe Mode",
+    "See You Tour",
+    "Christian Eigner",
+    "Christain Eigner",
+    "Depeche Mode Tours",
+    "No Romance in China",
+    "Composition of Sound",
+    "Depeche Mode Instruments",
+    "List of Depeche Mode tours"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "System of a Down",
+   "aliases": [
+    "SOAD",
+    "Soil",
+    "System of Down",
+    "System of a Dowm",
+    "System of The Down",
+    "System of a down awards and nominations",
+    "List of songs recorded by System of a Down"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Green Day",
+   "aliases": [
+    "Blair Hess",
+    "Mike Pelino",
+    "Uno Dos Tre",
+    "Jeff Matika",
+    "Raj Punjabi",
+    "Sean Hughes",
+    "Sweet Children",
+    "Insomniac Tour",
+    "Green Day, Inc.",
+    "Uno, Dos and Tre",
+    "Green Day/Genre disputes",
+    "The Green Day Collection",
+    "¡Uno! ¡Dos! ¡Tré! Trilogy"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Slipknot",
+   "aliases": [
+    "Crowz",
+    "SLKNOT",
+    "Maggots",
+    "Slipnot",
+    "Tonkpils",
+    "Pollution",
+    "Greg welts",
+    "Rusty Cage",
+    "Mike Pfaff",
+    "Audacious P",
+    "Andrew Rouw",
+    "Corn Wallace",
+    "Donnie steele",
+    "Josh Brainard",
+    "Slipknot band"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dire Straits",
+   "aliases": [
+    "Dire Strait",
+    "Dire Straights",
+    "Communiqué Tour",
+    "On Location Tour",
+    "Dire Straits tour",
+    "Love over Gold Tour",
+    "Dire Straits Legacy"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Sex Pistols",
+   "aliases": [
+    "Raw",
+    "SPOTS",
+    "Sex Pistol",
+    "Live & Filthy",
+    "Agents of Anarchy"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Deep Purple",
+   "aliases": [
+    "In Rock Tour",
+    "In Rock World Tour",
+    "Fireball World Tour",
+    "Perfect Strangers Tour",
+    "The Book of Taliesyn Tour",
+    "Shades of Deep Purple Tour",
+    "Deep Purple Secret USA Tour",
+    "Deep Purple Secret Mexican Tour"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Korn",
+   "aliases": [
+    "KoЯn",
+    "Corn",
+    "Korn band",
+    "Elementree",
+    "Religion is Dead",
+    "Elementree Records",
+    "Korn's backup band",
+    "List of Korn awards",
+    "Reunion Tour with Head",
+    "List of Korn band members",
+    "Escape from the Studio Tour",
+    "Korn's eleventh studio album",
+    "See You On the Other Side World Tour",
+    "List of awards and nominations for Korn"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Prodigy",
+   "aliases": [
+    "Crazy Man",
+    "Prodigy, The",
+    "Leo Crabtree",
+    "Liam H. Tape",
+    "The prodigy music"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Genesis",
+   "aliases": [
+    "Genisis",
+    "ReGenesis",
+    "John Silver",
+    "Mick Barnard",
+    "Genesis band",
+    "Three Sides Live Encore Tour",
+    "…And Then There Were Three… Tour"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Paramore",
+   "aliases": [
+    "ZAck Farro",
+    "Justin York",
+    "Idle Worship",
+    "Zachary Farro",
+    "What It Costs",
+    "Idle Worship Outro",
+    "Paramore unreleased songs",
+    "List of Paramore concert tours"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Cranberries",
+   "aliases": [
+    "Mike Hogan",
+    "Fergal Lawler",
+    "Cranberries, The",
+    "The Cranberry Saw Us",
+    "Free To Decide World Tour",
+    "The Cranberries 2003 recording sessions"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Who",
+   "aliases": [
+    "Who, The",
+    "The Who's",
+    "The detours",
+    "Maximum R&B",
+    "Colin Dawson",
+    "High Numbers",
+    "The Who Concerts",
+    "Face Dances Tour",
+    "The Who Tour 1985",
+    "The Who Tour 1988",
+    "Who's for Tennis?",
+    "The Who performances",
+    "I'm the face/Zuit Suit",
+    "I'm the face/Zoot Suit",
+    "The Who studio techniques"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Lynyrd Skynyrd",
+   "aliases": [
+    "Lynyrd",
+    "Skynyrd",
+    "Skynard",
+    "My Backyard",
+    "Lynrd skynrd",
+    "The Honkettes",
+    "Lynyrd Skynrd",
+    "Lynrd Skynyrd",
+    "Lynryd Skynyrd",
+    "Lynard Skynard",
+    "Lynyrd Skynard",
+    "Leslie Hawkins",
+    "Lynard Skynnard",
+    "Leonard Skynard",
+    "Leonard Skynyrd"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Daft Punk",
+   "aliases": [
+    "Darlin'",
+    "Dafpunk",
+    "Epilogue",
+    "Draft Punk",
+    "Daft Punks",
+    "Daftpunk.com"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Evanescence",
+   "aliases": [
+    "EvBoard",
+    "Mystery",
+    "Mystary",
+    "Will Boyd",
+    "EvThreads",
+    "Evanesence",
+    "Mystary EP",
+    "Evanescene",
+    "Mystery EP",
+    "Evanesense",
+    "Whisper EP",
+    "Evanescense",
+    "Evenescence",
+    "Evanessence",
+    "William Boyd"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bon Jovi",
+   "aliases": [
+    "TBA",
+    "Bongiovi",
+    "Ban Javi",
+    "Bon jovie",
+    "2020 Tour",
+    "Bon Jovi Tour",
+    "European Tour 2019",
+    "Keep the Faith Tour",
+    "2019 Bon Jovi album",
+    "Bon jovi bounce tour",
+    "I'll Sleep When I'm Dead Tour",
+    "John Bongiovi and the Wild Ones",
+    "Captain Kidd and the King of Swing",
+    "Bon Jovi Unnamed European Tour 2019"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Foo Fighters",
+   "aliases": [
+    "THE FOOS",
+    "The ChurnUps",
+    "The Holy Shits",
+    "Foo Fighters band members",
+    "List of Foo Fighters members",
+    "List of Foo Fighters band members"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Cure",
+   "aliases": [
+    "4Tour",
+    "Malice",
+    "Top Tour",
+    "Easy Cure",
+    "4 Play Tour",
+    "The Prayer Tour",
+    "Curiosa Festival",
+    "The Cure 1986 Tour",
+    "Live from the Moon",
+    "The Join Hands Tour",
+    "The Great Circle Tour",
+    "The Cure The Top Tour",
+    "The Future Pastimes Tour",
+    "The Cure The Prayer Tour",
+    "The Cure The Warm-Up Tour"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Aerosmith",
+   "aliases": [
+    "Spaced",
+    "Ærosmith",
+    "Ian Putz",
+    "Areosmith",
+    "Arrowsmith",
+    "Love Lives",
+    "A to Z Tour",
+    "Queen of Denial",
+    "Live Bootleg! Tour",
+    "Honkin' on Bobo Tour",
+    "Girls of Summer Tour",
+    "Bad boys from boston",
+    "Back On the Road Tour",
+    "Rockin' the Joint Tour",
+    "Route of All Evil Tour"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Beastie Boys",
+   "aliases": [
+    "B boys",
+    "Beasty Boys",
+    "Beatie boys",
+    "Beasty Boyz",
+    "Beastie boyz",
+    "Beatsie Boys",
+    "Beastie Boys Book",
+    "In A World Gone Mad",
+    "The Young Aborigines",
+    "Best of Grand Royal 12's",
+    "Don't Mosh in the Ramen Shop"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Smashing Pumpkins",
+   "aliases": [
+    "Day for Night",
+    "Martha's Music",
+    "Mashed Potatoes",
+    "Smashing Pumpkin",
+    "Bernadette O'Brien",
+    "Spirits in the Sky",
+    "Thesmashingpumpkins",
+    "The smashing pumkins",
+    "The Samshing Pumpkins",
+    "Live Smashing Pumpkins",
+    "Smashing Pumpkins, The",
+    "Backwards Clock Society",
+    "Let Me Give the World To You",
+    "The Smashing Pumpkins Grammys",
+    "Billy Corgan and the Spirits in the Sky"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Strokes",
+   "aliases": [
+    "Venison",
+    "Matt Romano",
+    "Strokes, The",
+    "The Observer",
+    "The Observer EP"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Muse",
+   "aliases": [
+    "Coma",
+    "Host",
+    "Muse.mu",
+    "2 Tracks",
+    "Helium 3",
+    "Muse band",
+    "Random 1–8",
+    "Ed Marceau",
+    "Psycho Tour",
+    "Muse the band",
+    "2 Tracks Demo",
+    "Edmond Marceau",
+    "Muse Tour 2017",
+    "Rocket Baby Dolls"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Boney M.",
+   "aliases": [
+    "Sunny",
+    "Bony m",
+    "Bonny M",
+    "Bonnie M",
+    "Tony Ashcroft",
+    "Hit Collection",
+    "Somebody Scream",
+    "Rivers Of Babylon"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Wu-Tang Clan",
+   "aliases": [
+    "Wu tang",
+    "Wu-Wear",
+    "Shaolin Land",
+    "All In Together Now Crew",
+    "Wu-Tang Meet the Indie Culture, Vol. 2"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Alice in Chains",
+   "aliases": [
+    "Diamond Lie",
+    "Alice in chain",
+    "Alice in Chains personnel",
+    "Finish What We Started Tour"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pearl Jam",
+   "aliases": [
+    "Olé",
+    "Kelly Curtis",
+    "Vitalogy Foundation",
+    "List of Pearl Jam members",
+    "List of Pearl Jam band members"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Joy Division",
+   "aliases": [
+    "Warsaw",
+    "The Stiff Kittens",
+    "Joy Division/New Order",
+    "Joy Division song list"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Blink-182",
+   "aliases": [
+    "B182",
+    "Blink1",
+    "Demo 2",
+    "Blink-172",
+    "Blink !82",
+    "Short Bus",
+    "Flyswatter",
+    "Not for Real",
+    "The blinkumentry",
+    "Blink One Eight Two",
+    "Blink One Eighty Two",
+    "Fighting the Gravity",
+    "Fags in the Wilderness"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Gorillaz",
+   "aliases": [
+    "2D",
+    "Szél",
+    "Noodle",
+    "Murdoc",
+    "Russel",
+    "Stu-pot",
+    "Gorilaz",
+    "Meadows",
+    "Niccals",
+    "Gorilla",
+    "Gorrilaz",
+    "Gorillas",
+    "Gorilliaz",
+    "Gorrillaz",
+    "Frequency"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rage Against the Machine",
+   "aliases": [
+    "RATM",
+    "Rage Against",
+    "Radio Free L.A.",
+    "Zapista's Blood",
+    "Rage against the mashine",
+    "Rage Against The Machine Tour",
+    "The Battle of Los Angeles Tour",
+    "Rage Against the Machine 1992-1993 Tour",
+    "List of Rage Against the Machine awards",
+    "Rage Against the Machine's 1994–1995 Tour"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Nightwish",
+   "aliases": [
+    "Nigthwish",
+    "Nachtwasser",
+    "Wind Embraced",
+    "Tero Kinnunen",
+    "Samppa Hirvonen",
+    "Marianna Pellinen",
+    "Marjaana Pellinen",
+    "Erno \"Emppu\" Vuorinen",
+    "Back in the day is now",
+    "Erno Matti Juhani Vuorinen",
+    "Erno “Emppu” Matti Juhani Vuorinen"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "R.E.M.",
+   "aliases": [
+    "Twisted Kites",
+    "Bingo Hand Job",
+    "Rapid Ear Movement",
+    "Break-up of R.E.M.",
+    "Rapid Eye Movement",
+    "Not bad for no tour",
+    "It Crawled from the South",
+    "Hornets Attack Victor Mature"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Doors",
+   "aliases": [
+    "Doors band",
+    "Doors, The",
+    "The Psychedelic Rangers",
+    "Love/Death/Travel Box Set",
+    "Jim Morrison and The Doors",
+    "The Aquarius Theatre Performances"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Creedence Clearwater Revival",
+   "aliases": [
+    "CCR",
+    "Creedence",
+    "Creedance",
+    "Stu A. Cook",
+    "The Golliwogs",
+    "Stuart A. Cook",
+    "Stu Alden Cook",
+    "The Blue Velvets",
+    "Creedence clearwater",
+    "Creedance clearwater",
+    "Credence Clearwater Revival",
+    "Reedence Clearwater Revival",
+    "Credance Clearwater Revival",
+    "Creedance Clearwater Revival",
+    "Creedence clearwater revivial"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Limp Bizkit",
+   "aliases": [
+    "Bizkit",
+    "Rob Waters",
+    "Limp Biskit",
+    "Limp Biscuit",
+    "Mental Aquaduct Records Demo"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Black Eyed Peas",
+   "aliases": [
+    "TBEP",
+    "Atban Klann",
+    "Instant def",
+    "Grass Roots",
+    "Black Eye Peas",
+    "Puddles of H2O",
+    "Roots to Fruits",
+    "Black eyed pees",
+    "Black Eyed Peace",
+    "Black Eyed Peas, The",
+    "Black Blue & You Tour",
+    "List of The Black Eyed Peas tours"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Scorpions",
+   "aliases": [
+    "Rudy Lenners",
+    "Blackout Tour",
+    "Scorpions band",
+    "Wolfgang Dziony",
+    "Lothar Heimberg",
+    "Eye to Eye Tour",
+    "Achim Kirschning",
+    "Ralph Rieckermann",
+    "Karl-Heinz Follmer",
+    "Humanity World Tour",
+    "Scorpions Tour 2003",
+    "Scorpions Tour 2002",
+    "Unbreakable World Tour",
+    "Love at First Sting Tour",
+    "Love at First Sting World Tour"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Megadeth",
+   "aliases": [
+    "Megadeath",
+    "Megacorpse",
+    "Dijon Carruthers",
+    "Megadeth history",
+    "Megadeth 2011 World Tour",
+    "Megadeth lyrical themes and controversy"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Coldplay",
+   "aliases": [
+    "Colplay",
+    "Coldpaly",
+    "Clodplay",
+    "Pectoralz",
+    "Coldplay.com",
+    "Los Unidades",
+    "Big Fat Noises",
+    "Fashion of Coldplay",
+    "Philanthropy of Coldplay"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Kinks",
+   "aliases": [
+    "Kinks, The",
+    "Kast off kinks",
+    "The Kinks 1965 Tours",
+    "The Ray Davies Quartet",
+    "Dave Clarke - The Kast Off Kinks"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Queens of the Stone Age",
+   "aliases": [
+    "QOTSA",
+    "Qosta",
+    "Qoftsa",
+    "Robot rock",
+    "Queen Of The Stone Age"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Carpenters",
+   "aliases": [
+    "Spectrum",
+    "The carpenders",
+    "Carpenters, The",
+    "Dick Carpenter Trio"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kings of Leon",
+   "aliases": [
+    "My party",
+    "Followill",
+    "Caleb Followill",
+    "Jared Followill",
+    "Nathan Followill",
+    "Matthew Followill"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ramones",
+   "aliases": [
+    "Ramones band members"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Yes",
+   "aliases": [
+    "Yi5",
+    "Yes band",
+    "Yes west",
+    "Robert Hagger",
+    "Greatest Hits Live",
+    "Quintessential Yes",
+    "The Lost Broadcasts"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "King Crimson",
+   "aliases": [
+    "Crimso",
+    "Level Five",
+    "Live in Warsaw",
+    "Walking on Air",
+    "Live in Orlando",
+    "Live in Brighton",
+    "Live in Guildford",
+    "Live in Heidelberg",
+    "Live in Orlando, FL",
+    "Live at Fillmore East",
+    "Live in Warsaw, Poland",
+    "Live in Philadelphia, PA",
+    "The Elements of King Crimson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tool",
+   "aliases": [
+    "Decem",
+    "Toolband",
+    "Evolution",
+    "Tool tours",
+    "Lacrymology",
+    "Lachrymology",
+    "Paul d'Amour",
+    "Toolband.com",
+    "Tool the band",
+    "Tool 2011 Tour",
+    "Tool 2013 Tour",
+    "Tool 2014 Tour",
+    "Tool Winter Tour"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rush",
+   "aliases": [
+    "Ty&7gn",
+    "RushBand",
+    "Archives",
+    "Rush R40",
+    "Fear rush",
+    "Fear Series",
+    "Lindy Young",
+    "Rush history",
+    "History of Rush",
+    "Vapor Trails Tour",
+    "Canadian Power Trio",
+    "Roll The Bones Tour",
+    "The Fifth Order of Angels",
+    "Rush - fifth order of angels",
+    "Rush awards list and RIAA certifications"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Van Halen",
+   "aliases": [
+    "VH",
+    "III Tour",
+    "Van-Hagar",
+    "Van-hager",
+    "Vna Halen",
+    "Mark Stone",
+    "Love Again",
+    "Van Cherone",
+    "Jan Van Halen",
+    "No brown m&m's",
+    "Van Halen albums",
+    "Van Halen Rising",
+    "Van Halen concert tours",
+    "The Early Days of Van Halen",
+    "Early Van Halen concert tours"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Nickelback",
+   "aliases": [
+    "The Videos",
+    "Nickleback",
+    "NICKELᗺACK",
+    "Mike Kroeger",
+    "Ryan Vikedal",
+    "Mitch Guindon",
+    "Brandon Kroeger",
+    "Here and Now Tour",
+    "Nickelback to Back",
+    "Ryan \"Nik\" Vikedal",
+    "Brandon Yario Kroeger",
+    "Nickelback - The Videos",
+    "Nickelback Greatest Hits",
+    "List of Nickelback band members"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Deftones",
+   "aliases": [
+    "Deftones.com"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Judas Priest",
+   "aliases": [
+    "Ernie Chataway",
+    "Rocka Rolla Tour",
+    "Judas Priest Tour",
+    "Heavy metal suicide",
+    "Sad Wings of Destiny Tour",
+    "Unleashed in the East Tour",
+    "The Return of the Priest Tour",
+    "Judas Priest subliminal message trial",
+    "List of Judas Priest awards and nominations"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Fall Out Boy",
+   "aliases": [
+    "FOB",
+    "Trohmania",
+    "Sell Out Boy",
+    "T.J. Kunasch",
+    "Fallout Boys",
+    "Mike Pareskuwicz",
+    "T.J. \"Raccine\" Kunasch",
+    "Black Clouds and Underdogs Tour",
+    "Believers Never Die Tour Part Deux"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Nine Inch Nails",
+   "aliases": [
+    "NIИ",
+    "Nin",
+    "ИIN",
+    "9IN",
+    "N″N",
+    "9″N",
+    "NIN 2009",
+    "Collected",
+    "9 inch nails",
+    "Strobe Light",
+    "Wave goodbye",
+    "Nine Inch Nail",
+    "Purest Feeling",
+    "Trent Reznor Band",
+    "Trent Reznor–TVT Records feud"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Talking Heads",
+   "aliases": [
+    "The Heads"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tokio Hotel",
+   "aliases": [
+    "Schrei",
+    "T. Kaulitz",
+    "Tokyo hotel",
+    "Tom Kaulitz",
+    "Tom Kaullitz",
+    "Georg Listing",
+    "Bill Kaullitz",
+    "Gustav Schäfer",
+    "Georg Listting",
+    "Bill and Tom Kaulitz",
+    "Bill kaulitz-trumper",
+    "Bill and Tom Kaulitz-Trümper",
+    "Bill and Tom Kaulitz-Truemper",
+    "Leb die Sekunde – Behind the Scenes"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Twenty One Pilots",
+   "aliases": [
+    "TØP",
+    "21p",
+    "21Pilots",
+    "21 Pilot",
+    "Chris Salih",
+    "Nick Thomas",
+    "Mark Eshleman",
+    "Blurryface Live",
+    "Twenty One Pilot",
+    "TWENTY ØNE PILØTS",
+    "Schizophrenic-pop"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Blondie",
+   "aliases": [
+    "Blondie band",
+    "Stacy Bellomo"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Destiny's Child",
+   "aliases": [
+    "Cliché",
+    "The Dolls",
+    "The Dollz",
+    "Girls Tyme",
+    "Something Fresh",
+    "Destiny's Child Awards",
+    "List of Destiny's Child awards",
+    "Destiny’s Child Grammy nominations",
+    "Destiny's Child awards and accolades",
+    "List of Destiny's Child awards and accolades"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Motörhead",
+   "aliases": [
+    "The Volcom Tour 2008",
+    "35th Anniversary Tour",
+    "10th Anniversary Tour",
+    "It Never Gets Dark Tour",
+    "The Very Best of Motörhead"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Simon & Garfunkel",
+   "aliases": [
+    "Kane & Garr",
+    "Tom & Jerry",
+    "Simon Garfunkel",
+    "Simon & Garfunkle",
+    "Tom Graph and Jerry Landis",
+    "Paul Simon and Art Garfunkel"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "New Order",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Jonas Brothers",
+   "aliases": [
+    "Jo Bro",
+    "Bounce",
+    "JONA S!",
+    "Move On",
+    "Yung-Ry",
+    "Jo Bros",
+    "Liestman",
+    "Young-Ry",
+    "Jonas Bros",
+    "Ryan Liestman",
+    "Jonas Records",
+    "Jonnas brothers",
+    "JonasBrothersMusic",
+    "Jonas brothers family",
+    "Jonas Brothers in Vegas"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Arctic Monkeys",
+   "aliases": [
+    "Artic monkeys",
+    "Arctic Monkey",
+    "Nick O'Malley",
+    "Arctic Monkees",
+    "Nicholas O'Malley",
+    "Jamie 'Cookie' Cook",
+    "Articulated Monkeys",
+    "Suck It and See Tour",
+    "Arctic monkeys members"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Smiths",
+   "aliases": [
+    "The smith",
+    "Smiths, The",
+    "Dale Hibbert",
+    "Morrissey/Marr"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "ZZ Top",
+   "aliases": [
+    "Z Top",
+    "ĆĆ Top",
+    "Zz tops",
+    "Antenna Tour",
+    "El Loco Tour",
+    "Lanier Greig",
+    "Dan Mitchell",
+    "Fandango Tour",
+    "Deguello Tour",
+    "La Futura Tour",
+    "Billy Ethridge",
+    "Billy Etheridge",
+    "Afterburner Tour",
+    "In Your Face Tour",
+    "Antenna World Tour"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Velvet Underground",
+   "aliases": [
+    "Velvet Underground, The"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Def Leppard",
+   "aliases": [
+    "Leppard",
+    "Def lepard",
+    "Sav Savage",
+    "Der Leppar",
+    "Yeah! Tour",
+    "Def Leopard",
+    "Tony Kenning",
+    "Deaf Leopard",
+    "Deaf Leppard",
+    "Deff Leppard",
+    "Death Leopard",
+    "Death Leppard",
+    "Rick Sav Savage",
+    "Mirrorball Tour",
+    "Atomic Mass band"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Slayer",
+   "aliases": [
+    "Slayar",
+    "Slayer band members",
+    "World Sacrifice Tour",
+    "National Day of Slayer",
+    "Decade of Aggression Tour",
+    "List of Slayer band members"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Clash",
+   "aliases": [
+    "The Clahs",
+    "Clash, The",
+    "Vince White",
+    "The Clash Reunion",
+    "The only band that matters"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Avenged Sevenfold",
+   "aliases": [
+    "A7X",
+    "A7f",
+    "Av7x",
+    "Av7f",
+    "7fold",
+    "Statica",
+    "Deathbat",
+    "Sevenfold",
+    "Avenged 7X",
+    "Dameon Ash",
+    "Arin Ilejay",
+    "Avenged 7fold",
+    "Avenged seinfeld",
+    "Avenged Sevefold",
+    "Avenge sevenfold"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Journey",
+   "aliases": [
+    "Nomota LLC",
+    "Journey band",
+    "Frontiers Tour",
+    "Jason Derlatka",
+    "Rawhide Event Center",
+    "2014 & 2015 Summer Tours",
+    "Golden Gate Rhythm Section"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Westlife",
+   "aliases": [
+    "Easy",
+    "IOYOU",
+    "Anywhere",
+    "With Love",
+    "Six as One",
+    "Golden Hits",
+    "Gillian filan",
+    "Wild Westlife",
+    "Westlife band",
+    "Westlife Tours",
+    "Grandes Exitos",
+    "Best of the Best",
+    "The Westlife Show",
+    "World of Our Own Tour",
+    "Together Girl Forever"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Offspring",
+   "aliases": [
+    "Bad Habit",
+    "Offspirng",
+    "Jonah Nimoy",
+    "Teh Offspirng",
+    "Teh Offspring",
+    "The Offsprung",
+    "Manic Subsidal",
+    "Offspring, The",
+    "List of The Offspring members",
+    "List of Offspring band members",
+    "List of The Offspring band members"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Police",
+   "aliases": [
+    "Sting & The Police",
+    "Zenyattà Mondatta Tour",
+    "List of The Police concert tours",
+    "The Police Around the World Tour"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pantera",
+   "aliases": [
+    "Glamtera",
+    "Metal Magic Records",
+    "Pantera band members",
+    "List of Pantera band members"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Killers",
+   "aliases": [
+    "Desperate",
+    "Killers the",
+    "Replaceable",
+    "Mark Stoermer",
+    "Blush Response",
+    "Genius Sex Poets",
+    "The Killers band",
+    "Thekillersmusic.com",
+    "Encore at the Garden",
+    "Brandon, Dave, Ronnie, and Mark",
+    "Brandon, Ronnie, Mark, and Dave"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Toto",
+   "aliases": [
+    "Shannon Forrest",
+    "Toto - Night of the proms"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Twice",
+   "aliases": [
+    "Melody Project",
+    "Twice.jype.com"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Maroon 5",
+   "aliases": [
+    "Maroon V",
+    "Marroon 5",
+    "Ryan Dusick",
+    "Maroon Five",
+    "Karas flowers",
+    "Earth to Move",
+    "We Like Digging?",
+    "Members of Maroon 5",
+    "Maroon 5 World Tour",
+    "Stagg Street Recordings",
+    "Maroon 5's Third Studio album"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sugababes",
+   "aliases": [
+    "MKS",
+    "Boys",
+    "Reborn",
+    "Sugababe",
+    "Sugerbabes",
+    "Sugarbabes",
+    "Sugabaabes",
+    "Sacred Three Tour",
+    "Mutya Keisha Siobhan",
+    "Tempt, Tease and Touch",
+    "Controversy of Sugababes",
+    "Mutya Keisha and Siobhan",
+    "List of Sugababes members",
+    "Lay Down in Swimming Pools"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Soundgarden",
+   "aliases": [
+    "The Shemps",
+    "Nudedragons",
+    "Scott Sundquist",
+    "Loud Love Music",
+    "List of Soundgarden awards",
+    "List of Soundgarden band members",
+    "List of Soundgarden awards and nominations"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Little Mix",
+   "aliases": [
+    "DNA Tour"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sum 41",
+   "aliases": [
+    "Twitch",
+    "Kaspir",
+    "The Sums",
+    "DeeVeeDee",
+    "Summer 41",
+    "Richard Roy",
+    "John Nicosia",
+    "Satan's sluts",
+    "Maximum Sum 41",
+    "Heaven and Hell",
+    "Pain for Pleasure"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Weezer",
+   "aliases": [
+    "Wheezer",
+    "Weezer band",
+    "Goat Punishment",
+    "Untitled Weezer film",
+    "All My Friends Are Insects"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mötley Crüe",
+   "aliases": [
+    "Crue",
+    "O'Dean",
+    "Motley Crew",
+    "Motely Crue",
+    "Canadian Tour",
+    "Glam-A-Geddon",
+    "The motley crewe",
+    "The Mottley Crewe",
+    "Maximum Rock 2000 Tour",
+    "Saints of Los Angeles Tour",
+    "Dr. Feelgood World Tour '89-'90",
+    "Red, White & Crüe ... Better Live Than Dead"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Take That",
+   "aliases": [
+    "Pops Tour",
+    "Party Tour",
+    "You And Me",
+    "Nobody Else Tour",
+    "Everything Changes Tour"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jamiroquai",
+   "aliases": [
+    "Jamiriqui",
+    "Jamiraqui",
+    "Jim Corry",
+    "Jamiroqui",
+    "Jamiroqai",
+    "Jamirokey",
+    "Jemiroquai",
+    "Jamiraquai",
+    "Jamiroquoi",
+    "Jamiriquai",
+    "Rob Harris",
+    "Jamiroquiai",
+    "Buffalo Man",
+    "JAZZiroquai",
+    "Radio Silence"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sepultura",
+   "aliases": [
+    "Sepultra",
+    "Sepularmy",
+    "Sepulquarta"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Mamas & the Papas",
+   "aliases": [
+    "Mamas papas",
+    "Mama & Papas",
+    "Mamas and pappas",
+    "The Mamas & Papas",
+    "Momas and the popas",
+    "Mamas and the pappas",
+    "The Mommas and Poppas",
+    "The Mommas & the Papas",
+    "The Mammas and the Papas",
+    "The mammas and the pappas",
+    "The Mommas and the Poppas",
+    "The New Mamas and The Papas"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Monkees",
+   "aliases": [
+    "Monkee",
+    "The Monkies",
+    "The Monkeys",
+    "Monkees, The"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tears for Fears",
+   "aliases": [
+    "Tears 4 Fears",
+    "Tears From Fears"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kaiser Chiefs",
+   "aliases": [
+    "Parva",
+    "Simon Rix",
+    "Kaisersaurus",
+    "Andrew White",
+    "Kaiser Cheif",
+    "Kaiser Chief",
+    "Kaiser Cheifs",
+    "Runston Parva",
+    "Kaiser chifes",
+    "Kaizer Chiefs",
+    "Nicholas M. Baines",
+    "Nick \"Peanut\" Baines",
+    "Andrew \"Whitey\" White",
+    "A Record of Employment"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Grateful Dead",
+   "aliases": [
+    "Dead.net",
+    "The Warlocks",
+    "Jon McIntire",
+    "Greatful dead",
+    "Gratefull Dead",
+    "Dead is better",
+    "Grateful Dead's",
+    "Dana Morgan Jr.",
+    "The Emergency Crew",
+    "Crusader Rabbit Stealth Band",
+    "Complete Live Rarities Collection",
+    "Mother McCree's Uptown Jug Champions"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Blur",
+   "aliases": [
+    "Seymour",
+    "Blur band",
+    "Focusing in with Blur"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "NewJeans",
+   "aliases": [
+    "NJZ",
+    "Pit Stop",
+    "NewJeans filmography"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Imagine Dragons",
+   "aliases": [
+    "Speak to Me",
+    "Imagine Dragon",
+    "Into the Night Tour",
+    "The Tyler Robinson Foundation"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pet Shop Boys",
+   "aliases": [
+    "Wotapalava",
+    "Watapalava",
+    "Pet Shop Boy",
+    "Rescue Shelter Boys",
+    "Pet Shop Boys biography"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "N.W.A",
+   "aliases": [
+    "Niggaz Wit Attitude",
+    "Niggaz With Attitude",
+    "Niggas With Attitude",
+    "Niggaz wit Attitudes",
+    "Niggas Wit Attitudes",
+    "Niggers With Attitude",
+    "Niggaz With Attitudez",
+    "Niggas with attitudes",
+    "World's Most Dangerous Group"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Roxette",
+   "aliases": [
+    "Roxete",
+    "Per Alsing",
+    "Pelle Alsing",
+    "The Summer Joyride '92! European Tour"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Pussycat Dolls",
+   "aliases": [
+    "The pcd",
+    "Mia Shittam",
+    "Pussycat Doll",
+    "Members of pcd",
+    "Jamie Lee Ruiz",
+    "Kasey Campbell",
+    "Nicole & The Dolls",
+    "Pussycat Dolls Burlesque Troupe",
+    "List of The Pussycat Dolls awards",
+    "Recognitions of The Pussycat Dolls"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jefferson Airplane",
+   "aliases": [
+    "Paul Krantner",
+    "Jefferson Aeroplane",
+    "Jefferson Airplane House"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Chicago",
+   "aliases": [
+    "Ray Yslas",
+    "Ramon Yslas",
+    "Eric Baines",
+    "Chicago band",
+    "Brett Simons",
+    "Tony Obrohta",
+    "The Big Thing",
+    "Chicago Transit Authority"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Faith No More",
+   "aliases": [
+    "Jon Hudson",
+    "Faith No Man",
+    "Faith no moar",
+    "Wade Worthington",
+    "Faith No More concert tours",
+    "List of Faith No More concert tours"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Anthrax",
+   "aliases": [
+    "XL",
+    "Summer 2003",
+    "Anthrax band",
+    "Anthrax rock band",
+    "Anthrax band members",
+    "Kings Among Scotland",
+    "Basket Full of Puppies"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Katseye",
+   "aliases": [
+    "Yoonchae",
+    "Kǎ sāi yé",
+    "Yoonchae Jeong",
+    "Yoonchae Jeung",
+    "Jeung Yoon-chae",
+    "Katseye discography"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jethro Tull",
+   "aliases": [
+    "Jethro Toe",
+    "John O'Hara",
+    "Stormwatch Tour",
+    "Giddings, Andrew",
+    "Heavy Horses Tour",
+    "James Duncan Anderson",
+    "Too Old to Rock 'N' Roll Tour"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Wham!",
+   "aliases": [
+    "Wham! UK"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "NSYNC",
+   "aliases": [
+    "In Sync",
+    "Jason Galasso",
+    "The LA Rockers",
+    "NSYNC Get to the Show"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Band",
+   "aliases": [
+    "The Hawks",
+    "Canadian Squires",
+    "Levon & the Hawks",
+    "Bob Dylan & The Band",
+    "List of The Band members"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Steely Dan",
+   "aliases": [
+    "Danfest",
+    "Mu chord",
+    "Mu major",
+    "Steeley Dan",
+    "Mu major chord",
+    "Steely Dan chord"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pixies",
+   "aliases": [
+    "Pixeis",
+    "Bagboy",
+    "Pxixies"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Placebo",
+   "aliases": [
+    "Placeband",
+    "Matt Lunn",
+    "Bill Lloyd",
+    "Placebo Day",
+    "Placebo band",
+    "Nick Gavrilovic",
+    "William Patrick Lloyd",
+    "This Search for Meaning"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Måneskin",
+   "aliases": [
+    "Maaneskin",
+    "Thomas Raggi",
+    "Ethan Torchio",
+    "Loud Kids Tour",
+    "Loud Kids Tour Gets Louder"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Girls' Generation",
+   "aliases": [
+    "SNSD",
+    "SoShi",
+    "Oppa Nappa",
+    "Shōjo Jidai",
+    "Sosi Tamtam",
+    "Sonyeoshidae",
+    "Sonyeo Sidae",
+    "Shoujo Jidai",
+    "Sonyuh Shidae",
+    "Soshi Tam Tam",
+    "MTV Girls' Generation",
+    "Heart 2 heart with SNSD",
+    "Sweet Memories With SNSD",
+    "Girls' Generation-JeTiSeo",
+    "Girls Generation Go to School"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "INXS",
+   "aliases": [
+    "In Excess",
+    "Bang The Drum",
+    "Farriss Brothers",
+    "Bang the Drum EP"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "T.A.T.u.",
+   "aliases": [
+    "T.a.t.y",
+    "Jimitatu",
+    "T.A Music",
+    "Sven Martin",
+    "Lyudi-invalidy",
+    "Anatomiya Tatu",
+    "T.A.T.u. Truth",
+    "Anatomy of Tatu",
+    "T.A.T.u. Paragate",
+    "Prostie Dvizhenia",
+    "T.A.T.u. Expedition",
+    "Dangerous And Moving Tour",
+    "List of remixes of t.A.T.u. songs"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The White Stripes",
+   "aliases": [
+    "White stripez",
+    "Triple Tremolo",
+    "White Stripes, The",
+    "Candy Coloured Blues",
+    "Walking With A Ghost"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Electric Light Orchestra",
+   "aliases": [
+    "ELO",
+    "Time Tour",
+    "Jeff Lynne's ELO",
+    "Son of The Beatles",
+    "The Very Best of ELO",
+    "Electric light ochestra",
+    "Electirc light orchestra",
+    "Jeff Lynne's Electric Light Orchestra"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Le Sserafim",
+   "aliases": [
+    "Kim Garam",
+    "Le Seraphim",
+    "Le Sserafim videography",
+    "Le Sserafim filmography",
+    "List of Le Sserafim concert tours",
+    "List of Le Sserafim live performances"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Siouxsie and the Banshees",
+   "aliases": [
+    "Peter Fenton",
+    "Siouxie & the Banshees",
+    "Janet and the Icebergs",
+    "Susie and the Banshees",
+    "Suzie and the Banshees",
+    "Siouxsie Sioux & the Banshees"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Foreigner",
+   "aliases": [
+    "Foreigner band"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Aespa",
+   "aliases": [
+    "Æspa",
+    "Next Level",
+    "Aespa filmography",
+    "Aespa Showcase Synk",
+    "Aespa Live Tour 2023",
+    "List of Aespa concerts",
+    "Aespa albums discography",
+    "Aespa Showcase Synk in LA",
+    "List of Aespa concert tours",
+    "Aespa Live Tour 2023 in Japan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "5 Seconds of Summer",
+   "aliases": [
+    "5SOS",
+    "Over and Over",
+    "Hi or Hey Records",
+    "Five Seconds of Summer",
+    "This Is Everything We Ever Said",
+    "5 Seconds of Summer filmography"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Uriah Heep",
+   "aliases": [
+    "Heepster",
+    "Phil Lanzon",
+    "Dave Rimmer",
+    "Live in Europe 1979",
+    "The Very Best of Uriah Heep"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sonic Youth",
+   "aliases": [
+    "Red Milk",
+    "Ciccone Youth",
+    "Sonic Youth Gossip",
+    "Sonic Youth's alternate tunings"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mumford & Sons",
+   "aliases": [
+    "Ted Dwayne",
+    "Gentlemen of the Road"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Yardbirds",
+   "aliases": [
+    "Godfrey Townsend"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "New Kids on the Block",
+   "aliases": [
+    "NKOTB",
+    "Nynuk",
+    "Nkotb.com",
+    "Jon Knight",
+    "Farmhouse Fixer",
+    "Jonnathan Knight",
+    "Knight, Jonathan",
+    "New Kids of the Block"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Animals",
+   "aliases": [
+    "Roberto Ruíz",
+    "Eric Burdon & the Animals",
+    "Burdon, Eric & The Animals",
+    "Eric Burdon & the New Animals"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kraftwerk",
+   "aliases": [
+    "Remixes",
+    "Craftwerk",
+    "Kraftwork",
+    "Craft work",
+    "Klaus Röder",
+    "Klaus Roeder",
+    "Plato Kostic",
+    "Charly Weiss",
+    "Stefan Pfaffe",
+    "Peter Schmidt",
+    "Kraftwerk.com",
+    "Thomas Lohmann",
+    "Henning Schmitz",
+    "Andreas Hohmann",
+    "Eberhard Kranemann"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "No Doubt",
+   "aliases": [
+    "John Spence",
+    "Stephen Bradley",
+    "Rock Steady Tour",
+    "Gabriel Gonzalez",
+    "Return of Saturn Tour",
+    "List of No Doubt awards",
+    "Tragic Kingdom World Tour"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Florence and the Machine",
+   "aliases": [
+    "FATM",
+    "F+TM",
+    "Tom Monger",
+    "Robert Ackroyd",
+    "Florence Robot",
+    "Florence Machine",
+    "Florence the machine",
+    "Christopher Lloyd Hayden"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Panic! at the Disco",
+   "aliases": [
+    "P@TD",
+    "Patd",
+    "Pawlovich",
+    "Panic Disco",
+    "Brent Wilson",
+    "At the Disco",
+    "Dan Pawlovich",
+    "P! @ the disco",
+    "Daniel Pawlovich",
+    "Panic a the disco",
+    "Panick at the Disco",
+    "Daniel J. Pawlovich",
+    "Vices & Virtues Tour",
+    "Shut Up And Go To Bed",
+    "The Paul Revere Jumpsuit Apparatus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Bangles",
+   "aliases": [
+    "The Bangs",
+    "The Bangels",
+    "Debbi Peterson",
+    "Debbie peterson",
+    "Annette Zilinskas",
+    "Something That You Said",
+    "Bangles feat. Susanna Hoffs"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Earth, Wind & Fire",
+   "aliases": [
+    "EW&F",
+    "Fred White",
+    "Salty Peppers",
+    "Johnny Graham",
+    "Earth Wind Fire",
+    "Formation of EWF",
+    "Vadim Zilberstein",
+    "Vadim Zilberstien",
+    "Wind & Fire Earth",
+    "B. David Whitworth",
+    "Big Hits and Remixes"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bring Me the Horizon",
+   "aliases": [
+    "BMTH",
+    "Curtis Ward",
+    "The Bedroom Sessions",
+    "First Love World Tour",
+    "The Bedroom Sessions demo"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "TLC",
+   "aliases": [
+    "Joy Ride",
+    "2nd Nature",
+    "Crystal Jones",
+    "Japan and Malaysia tour"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Three Days Grace",
+   "aliases": [
+    "3dg",
+    "Groundswell",
+    "3 Days Grace",
+    "Dani Rosenoer",
+    "Three days graec",
+    "Life Starts Now Tour",
+    "Wave of Popular Feeling"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Stone Temple Pilots",
+   "aliases": [
+    "STP",
+    "Eric Kretz",
+    "Erik Kretz",
+    "Kretz, Eric",
+    "Mighty Joe Young",
+    "Clone Temple Pilots",
+    "Stereo Temple Pirates",
+    "Shirley Temple's Pussy",
+    "Shangri-La Dee Da Tour",
+    "2008 Stone Temple Pilots Reunion Tour",
+    "Stone Temple Pilots with Chester Bennington"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Thirty Seconds to Mars",
+   "aliases": [
+    "TSTM",
+    "30stm",
+    "Echelon",
+    "30s to mars",
+    "The New Album",
+    "30 secs to mars",
+    "30 seconds 2 mars",
+    "30 Seconds To Mars",
+    "30 seconds from mars",
+    "A Beautiful Lie Tour",
+    "AOL Sessions Undercover",
+    "30 Seconds to Mars 3rd Album",
+    "Thirty Seconds to Mars fifth studio album"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Thin Lizzy",
+   "aliases": [
+    "Thin Lizy",
+    "Thin Lizzie",
+    "The Greedies",
+    "Black Eagles",
+    "The Sun Goes Down"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Type O Negative",
+   "aliases": [
+    "Drab four",
+    "Typo Negative",
+    "Phlogiston Verdigris",
+    "Type O Negative band"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Creed",
+   "aliases": [
+    "Creed band",
+    "Mattox Creed",
+    "Naked Toddler"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Heart",
+   "aliases": [
+    "Heart band",
+    "Lovemongers",
+    "Tony Lucido",
+    "Gary Ziegelman",
+    "Michael DeRosier",
+    "Ann & Nancy Wilson"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Milli Vanilli",
+   "aliases": [
+    "Megamix",
+    "Vanilli",
+    "Rob & Fab",
+    "Fab & Rob",
+    "Mili Vanili",
+    "Jodie Rocco",
+    "Linda Rocco",
+    "Milli vanili",
+    "Mili vanilli",
+    "Milly Vanilly",
+    "Empire Bizarre",
+    "Milli Vannilli",
+    "We Can Get It On",
+    "Milli Vanilli scandal",
+    "Milli Vanilli In Motion"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Whitesnake",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "A-ha",
+   "aliases": [
+    "Ah-Ha",
+    "True North",
+    "John Ratcliff",
+    "List of A-ha tours",
+    "Greatest Hits - Japanese Single Collection"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "UB40",
+   "aliases": [
+    "Holly Holy",
+    "Norman Hassan",
+    "UB40 Reunited",
+    "Mickey Virtue",
+    "Michael Virtue",
+    "Duncan Campbell",
+    "Sparkle of My Eyes",
+    "Kiss and Say Goodbye",
+    "Since I Met You Lady"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Moody Blues",
+   "aliases": [
+    "Moodies",
+    "22000 days",
+    "22 thousand days",
+    "The Present Tour",
+    "Twenty-two thousand days"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Interpol",
+   "aliases": [
+    "Geg Drudy",
+    "Brad Truax",
+    "Cuddleworthy",
+    "Interpol band"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Allman Brothers Band",
+   "aliases": [
+    "Allman bros",
+    "Frankie Toler",
+    "Alman Brothers",
+    "Allman Brothers",
+    "Almond brothers",
+    "David Goldflies",
+    "Win, Lose Or Draw Tour",
+    "Allman Brothers Blues Band"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Blue Öyster Cult",
+   "aliases": [
+    "BÖC",
+    "Oaxaca",
+    "Joe Bouchard",
+    "Stalk Forrest",
+    "Murray Krugman",
+    "Andrew Winters",
+    "Santos Sisters",
+    "Stalk-Forrest Group",
+    "Soft White Underbelly",
+    "Blue oyster cult logo"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Stone Roses",
+   "aliases": [
+    "Pete Garner",
+    "Stone Roses, The",
+    "List of The Stone Roses songs",
+    "Songs recorded by The Stone Roses",
+    "List of songs recorded by the Stone Roses"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Everly Brothers",
+   "aliases": [
+    "Ike Everly",
+    "Donald Everly",
+    "Long Time Gone",
+    "Adrian Kimberly",
+    "Everley Brothers",
+    "Greatest Hits Vol. III",
+    "All They Had to Do Was Dream"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Byrds",
+   "aliases": [
+    "Another Dimension"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Misfits",
+   "aliases": [
+    "Devilock",
+    "Fiend Club",
+    "Pete Marshal",
+    "Jimmy Battle",
+    "Manny Martínez",
+    "Resurrected Misfits"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "10cc",
+   "aliases": [
+    "The Mockingbirds"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Supremes",
+   "aliases": [
+    "Primettes",
+    "Supremes, The",
+    "Kaaren Ragland",
+    "Diana Ross & the Supremes",
+    "The Supremes In The Orient",
+    "The Supremes at the Copa '67"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The B-52s",
+   "aliases": [
+    "BC-52's",
+    "The b52"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Village People",
+   "aliases": [
+    "Sixuvus",
+    "Jeff Olson",
+    "Sixuvus Ltd.",
+    "G. Jeff Olsen",
+    "Vilage People",
+    "G. Jeff Olson",
+    "A.J. Perrelli",
+    "The Amazing Veepers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Manic Street Preachers",
+   "aliases": [
+    "Manics",
+    "Flicker",
+    "Manic Street",
+    "Jenny Watkins-Isnardi",
+    "Manicstreetpreachers.com"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "LMFAO",
+   "aliases": [
+    "LM*AO",
+    "LMMFAO",
+    "Lmfao band",
+    "Lmfao group",
+    "Shuffle Bot",
+    "Andrew Furr",
+    "Redfoo & SkyBlu",
+    "I AM NOT A WHORE",
+    "Party Rock Business",
+    "Laughing My Fucking Ass Off",
+    "Laughing My Freaking Ass Off"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Garbage",
+   "aliases": [
+    "Garbage band",
+    "Garbage group",
+    "Daniel Shulman",
+    "Special Collection"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Outkast",
+   "aliases": [
+    "Outcast",
+    "10 the Hard Way",
+    "Two Shades Deep",
+    "Aquemeni Records"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Goo Goo Dolls",
+   "aliases": [
+    "Sex maggots"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Suede",
+   "aliases": [
+    "Seude",
+    "Suede band",
+    "London Suede"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "S Club",
+   "aliases": [
+    "Sclub7",
+    "S Club 5",
+    "S Club Live",
+    "S Club Seven",
+    "Carnival Tour",
+    "S Club Party Tour",
+    "S Club United Tour",
+    "It's An S Club Thing",
+    "Ain't No Party Like an S Club Party Tour"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Death",
+   "aliases": [
+    "Mantas",
+    "Death DTA",
+    "Death To All"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Peter, Paul and Mary",
+   "aliases": [
+    "PP&M",
+    "Peter paul mary",
+    "Paul and Mary Peter"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Roxy Music",
+   "aliases": [
+    "Roxy"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bananarama",
+   "aliases": [
+    "If",
+    "Exotica",
+    "Banarama",
+    "World Tour",
+    "Banannarama",
+    "Bananarama & Culture Club UK Tour"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Santana",
+   "aliases": [
+    "Persuasion",
+    "Santana band",
+    "Milagro Tour",
+    "Rodney Holmes",
+    "Santana Blues Band",
+    "Best Instrumentals",
+    "Santana concert tours",
+    "Santana 2001 performances",
+    "Emissaries For Peace Tour",
+    "Jingo & More Famous Tracks",
+    "Santana Jingo And More Album"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ace of Base",
+   "aliases": [
+    "My Deja Vu",
+    "Ace of Bass",
+    "Julia Williamson",
+    "Achievements, Ace of Base",
+    "Ace of Base record sales & achievements"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Spandau Ballet",
+   "aliases": [
+    "Reformation",
+    "Spandou Ballet",
+    "Spanadu Ballet",
+    "Spandeau Ballet",
+    "Ross William Wild",
+    "Live from the N.E.C."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Simple Plan",
+   "aliases": [
+    "Jeff Stinco",
+    "Live in Anaheim",
+    "Live in Japan 2002",
+    "Role Model Clothing",
+    "Big Package for You",
+    "A Big Package for You",
+    "A Small Package for You",
+    "A Big Package For You 1999-2003",
+    "Taking One for the Team World Tour",
+    "Live in Anaheim, CA February 21, 2004"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hoobastank",
+   "aliases": [
+    "Hooba",
+    "Doug Robb",
+    "Dan Estrin",
+    "Hoobustank",
+    "Let It Out",
+    "Hoobistank",
+    "Chris Hesse",
+    "Douglas Robb",
+    "Markku Lappalainen"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Eurythmics",
+   "aliases": [
+    "Eurythmix",
+    "Eurithmics",
+    "The Eurhythmics"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Breaking Benjamin",
+   "aliases": [
+    "Aaron Fink",
+    "Aaron Bruch",
+    "Markus James",
+    "Breaking ben",
+    "Aaron Fincke",
+    "Jeremy Hummel",
+    "Mark Klepaski",
+    "Benjamin Broken",
+    "John \"Bug\" Price",
+    "Breaking benjamen",
+    "Breaking Benajmin",
+    "Breaking Benjamins",
+    "Mark James Klepaski"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Matchbox Twenty",
+   "aliases": [
+    "MB20",
+    "Matchbox 20",
+    "Mad Season Tour",
+    "Matchbook twenty",
+    "Exile in America",
+    "Matchbox Twenty 2020 Tour",
+    "Twentieth Anniversary Tour",
+    "More Than You Think You Are Tour",
+    "A Brief History of Everything Tour"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ghost",
+   "aliases": [
+    "Ghost BC",
+    "Papa Nihil",
+    "Per Eriksson",
+    "Papa Emeritus",
+    "Nameless Ghoul",
+    "Martin Persner",
+    "Nameless Ghouls",
+    "Drenched in Death",
+    "Ghost Swedish band",
+    "A Group of Nameless Ghouls"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Modern Talking",
+   "aliases": [
+    "Back For Good Tour",
+    "It's Christmas 2000"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rainbow",
+   "aliases": [
+    "Blackmore's Rainbow"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Incubus",
+   "aliases": [
+    "Dj1987",
+    "DJ Lyfe",
+    "Dj life",
+    "Volume 2",
+    "Kid lyfe",
+    "Dirk Lance",
+    "DJ Kilmore",
+    "G. koppell",
+    "Gavin Koppel",
+    "Music/incubus",
+    "Chris Kilmore",
+    "Alex Katunich",
+    "Jose Pasillas",
+    "Gavin Koppell",
+    "Kilmore, Chris"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Boston",
+   "aliases": [
+    "Jeff Neal",
+    "Boston band",
+    "Third Stage Tour"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Europe",
+   "aliases": [
+    "Force",
+    "Europe band",
+    "Peter Olsson",
+    "Le baron boys",
+    "Europe the band"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Temptations",
+   "aliases": [
+    "Ron Tyson",
+    "The Primes",
+    "Terry Weeks",
+    "Glenn Leonard",
+    "The Tempations",
+    "Elbridge Bryant",
+    "Street, Richard",
+    "The El Domingoes",
+    "Temptations, The",
+    "Elbridge \"Al\" Bryant",
+    "Otis Williams & The Distants",
+    "Otis Williams & The Siberians",
+    "Richard Street & the Distants",
+    "David Ruffin & The Temptations"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Boyzone",
+   "aliases": [
+    "Boyzone 25th anniversary tour"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Warning",
+   "aliases": [
+    "Mayday",
+    "Escape the Mind",
+    "XXI Century Blood",
+    "Alejandra Villarreal",
+    "Queen of the Murder Scene"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Franz Ferdinand",
+   "aliases": [
+    "White crunk",
+    "Lindsey Wells",
+    "Better in Hoboken",
+    "All for You, Sophia",
+    "Franz ferdinand band"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Pogues",
+   "aliases": [
+    "Poges"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Boyz II Men",
+   "aliases": [
+    "Boys2men",
+    "Boyz 2 Men",
+    "Boys II Men",
+    "Boyz to Men",
+    "Boys to men",
+    "Boyz ll Men",
+    "Boyz // Men",
+    "Khalil Roundtree"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Cars",
+   "aliases": [
+    "Cars, The"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Arcade Fire",
+   "aliases": [
+    "Live EP",
+    "We Tour",
+    "Josh Deu",
+    "Reflektors",
+    "Marika Shaw",
+    "Arkade Fire",
+    "I Give You Power"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Portishead",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Chicks",
+   "aliases": [
+    "Laura Lynch",
+    "Dixie chicks",
+    "Robin Lynn Macy",
+    "Open Wide Records",
+    "Dixie Chicks boycott",
+    "Home on the Radar Range",
+    "List of songs recorded by Dixie Chicks",
+    "List of songs recorded by the Dixie Chicks"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Status Quo",
+   "aliases": [
+    "Letley",
+    "The Quo",
+    "Roy Lynes",
+    "Leon Cave",
+    "Matt Letley",
+    "Traffic Jam",
+    "The Spectres",
+    "Tune to the Music",
+    "Make Me Stay a Bit Longer",
+    "Black veils of melancholy"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "OneRepublic",
+   "aliases": [
+    "1republic",
+    "Brian Willett",
+    "Pay that Toll"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Corrs",
+   "aliases": [
+    "The Cors",
+    "Corrs,The",
+    "The Cores",
+    "The Coors",
+    "The Corrs Live"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Black Flag",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Babymonster",
+   "aliases": [
+    "Asa",
+    "Ruka",
+    "Rora",
+    "Rami",
+    "Baemon",
+    "Ahyeon",
+    "Pharita",
+    "Babymon",
+    "Chiquita",
+    "Lee Da-in",
+    "Ruka Kawai",
+    "Shin Haram",
+    "Baby Monsters",
+    "Jung Ah-hyeon",
+    "BabyMonster videography"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Suicide Silence",
+   "aliases": [
+    "Green Monster",
+    "\"Eddie\" Hermida",
+    "Become the Hunter",
+    "Live at the Showcase",
+    "Hernan Eddie Hermida",
+    "List of Suicide Silence concert tours"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Slade",
+   "aliases": [
+    "Slade 2",
+    "Slade II",
+    "Ambrose Slade",
+    "The N'Betweens"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "3 Doors Down",
+   "aliases": [
+    "3DD",
+    "Doors Down",
+    "Todd Harold",
+    "Todd Harrell",
+    "Matt Roberts",
+    "Richard Liles",
+    "Greg Upchurch",
+    "Chris Henderson",
+    "3 Doors Down EP",
+    "Three Doors Down",
+    "The Better Life Foundation"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Run-DMC",
+   "aliases": [
+    "Hollis Crew",
+    "The Best of Run-DMC"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Pretty Reckless",
+   "aliases": [
+    "He Loves You",
+    "Ben Phillips"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Erasure",
+   "aliases": [
+    "Be with You",
+    "Erasure duo",
+    "World Beyond"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Simple Minds",
+   "aliases": [
+    "5X5 Live",
+    "Mark Taylor",
+    "Eddie Duffy",
+    "The Cuban Heels",
+    "Tribute to Jinky"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hall & Oates",
+   "aliases": [
+    "H&O",
+    "Hall Oats",
+    "Hall Oates",
+    "Hall & Oats",
+    "Jeff Catania",
+    "Holland Oats",
+    "Daryl Hall John Oates",
+    "Daryl Hall & John Oates",
+    "Hall, Daryl, & John Oates"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Papa Roach",
+   "aliases": [
+    "P Roach",
+    "Papa Raoch",
+    "Ben Luther",
+    "Let 'Em Know",
+    "Dave Buckner",
+    "David Buckner",
+    "5 Tracks Deep",
+    "Onion Hardcore",
+    "Tobin Esperance",
+    "El Tonal Records",
+    "Papa Roach 1999 demo",
+    "Potatoes for Christmas",
+    "Rolling Stone Original",
+    "Jerry Allan Horton Jr."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Good Charlotte",
+   "aliases": [
+    "GC EP",
+    "LeVeL 27",
+    "Bootlegs",
+    "Paul Thomas",
+    "Billy Martin",
+    "Level 27 Clothing",
+    "Billy Dean Martin",
+    "Good Charlotte fan",
+    "William Dean Martin",
+    "Fast Future Generation",
+    "Live at Brixton Academy",
+    "ITunes Live from Montreal",
+    "Good Charlotte band members",
+    "Good Charlotte Video Collection",
+    "Good Charlotte live at Brixton Academy"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Illit",
+   "aliases": [
+    "Moka",
+    "Yunah",
+    "Minju",
+    "Iroha",
+    "Park Minju",
+    "Illit filmography"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Procol Harum",
+   "aliases": [
+    "Procul Harum",
+    "Procol Harem",
+    "Purple Harum",
+    "Procul Harem",
+    "David Knights",
+    "Knights, David",
+    "Liquorice John Death"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Pretenders",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Girls Aloud",
+   "aliases": [
+    "Kleptomania",
+    "Girls Allowed"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Disturbed",
+   "aliases": [
+    "Fuzz",
+    "Brawl",
+    "The Guy",
+    "Steve Kmak",
+    "Disturbed1",
+    "Kmak, Steve",
+    "Erich Awalt",
+    "Steve \"Fuzz\" Kmak"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Cult",
+   "aliases": [
+    "Death Cult",
+    "Les Warner",
+    "Electric Love",
+    "Grant Fitzpatrick"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Migos",
+   "aliases": [
+    "MEE-gohss",
+    "Juug Season",
+    "No Label mixtape",
+    "Quavo Takeoff Offset",
+    "Takeoff Offset Quavo",
+    "Offset Takeoff Quavo",
+    "Offset Quavo Takeoff",
+    "Takeoff Quavo Offset",
+    "Quavo Offset Takeoff"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Alvin and the Chipmunks",
+   "aliases": [
+    "Simon",
+    "Alvin",
+    "Theodore",
+    "Chipmonks",
+    "Uncle Ian",
+    "Ian Hawke",
+    "Chimpmunking",
+    "The Chipmunks",
+    "Alvin Seville",
+    "Simon Seville",
+    "David Seville",
+    "Alvin Chipmunk",
+    "Simon Chipmunk",
+    "Theodore Seville"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Public Enemy",
+   "aliases": [
+    "S1W",
+    "Unity force",
+    "Spectrum City",
+    "Security of the 1st World",
+    "Security of the First World",
+    "Nothing is Quick in the Desert"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Doobie Brothers",
+   "aliases": [
+    "Doobies",
+    "Skylark",
+    "Doobie bros",
+    "Dooby brothers",
+    "Dobbie Brothers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Neighbourhood",
+   "aliases": [
+    "OMG",
+    "Private",
+    "The NBHD",
+    "Lovebomb",
+    "Icanteven",
+    "Scary Love",
+    "To Imagine",
+    "Zach Abels",
+    "Ever Changing",
+    "Brandon Fried",
+    "Mikey Margott",
+    "000000 & FFFFF",
+    "000000 & FFFFFF",
+    "The Neighborhood",
+    "Jeremiah Freedman"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fun",
+   "aliases": [
+    "Fun band",
+    "Sight of the Sun",
+    "Most Nights Tour"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Paul McCartney and Wings",
+   "aliases": [
+    "Wings",
+    "Wings Tours",
+    "Mccartney & Wings",
+    "Wings over britain",
+    "Paul McCartney's Wings",
+    "Suzy and the Red Stripes",
+    "Paul McCartney and the Wings"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kool & the Gang",
+   "aliases": [
+    "Jazziacs",
+    "The Gang",
+    "Kool gang",
+    "Rick Westfield",
+    "Clifford Adams",
+    "Michael Sumler",
+    "Cool & the Gang",
+    "Kool 'n' the Gang",
+    "K. & G. Productions",
+    "Kool for the Holidays"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Primus",
+   "aliases": [
+    "Perm Parker",
+    "Primus sucks",
+    "June 2010 Rehearsal",
+    "Seminiferous Tubloidial Buttnoids"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bullet for My Valentine",
+   "aliases": [
+    "BFMV",
+    "B4MV",
+    "Eye Spy",
+    "Jay James",
+    "Mike Paget",
+    "Jason James",
+    "Mathew tuck",
+    "You / Phony",
+    "Moose Thomas",
+    "Nick Crandle",
+    "Michael Paget",
+    "Michael Pagent",
+    "Michael Thomas",
+    "Paget, Michael",
+    "Jason Jay James"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fifth Harmony",
+   "aliases": [
+    "5H",
+    "LYLAS",
+    "5th Harmony",
+    "Fourth Harmony",
+    "Fifth Harmony Theatre Tour",
+    "List of Fifth Harmony Members"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lostprophets",
+   "aliases": [
+    "Lately",
+    "Lee Glaze",
+    "DJ Stepzak",
+    "Lostprophet",
+    "Mike Chiplin",
+    "LoztProphetz",
+    "James Oliver",
+    "Possessed to Hate",
+    "Public Disturbance",
+    "Lostprophets 4th studio album"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Staind",
+   "aliases": [
+    "Epiphany",
+    "Jon Wysocki",
+    "Johnny April",
+    "Mike Mushock",
+    "MTV Unplugged",
+    "Sal Giancarelli",
+    "Staind - MTV Unplugged",
+    "ITunes Originals - Staind"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Buffalo Springfield",
+   "aliases": [
+    "Buffalo spring feild",
+    "New Buffalo Springfield",
+    "Buffalo Springfield Revisited"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Marilyn Manson",
+   "aliases": [
+    "MM/SK",
+    "Thrift",
+    "Lunchbox",
+    "Spooky Kids",
+    "Grist-o-Line",
+    "Mrs Scabtree",
+    "Zsa Zsa Speck",
+    "Perry Pandrea",
+    "Refridgerator",
+    "Nation of Fear",
+    "Brian Tutunick",
+    "The Family Jams",
+    "Grotesk Burlesk",
+    "Olivia Newton Bundy",
+    "Marilyn manson band"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Hollies",
+   "aliases": [
+    "The Hollys",
+    "L. Ransford",
+    "Don Rathbone"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Napalm Death",
+   "aliases": [
+    "Danny Herrera",
+    "Miles Ratledge"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "HIM",
+   "aliases": [
+    "Love metal",
+    "Heartagram",
+    "Live in Hel",
+    "Zoltan Pluto",
+    "Kai Hiilesmaa",
+    "Juhana Rantala",
+    "Hiili Hiilesmaa",
+    "Live in Hel. EP",
+    "Antto Melasniemi",
+    "Jussi-Mikko Salminen",
+    "Juhana Tuomas Rantala",
+    "Jussi-Mikko \"Juska\" Salminen",
+    "Juhana Tuomas \"Pätkä\" Rantala"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Skid Row",
+   "aliases": [
+    "Dave Gara",
+    "Skid Row band members"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "America",
+   "aliases": [
+    "Bill Worrell",
+    "America band",
+    "Willie Leacox"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Skillet",
+   "aliases": [
+    "Ben Kasica",
+    "Lori Peters",
+    "Vital Signs",
+    "Skillet Band",
+    "Korey Cooper",
+    "Seth Morrison",
+    "List of Skillet band members"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "4 Non Blondes",
+   "aliases": [
+    "Wanda Day",
+    "4 Non Blonds",
+    "Louis Metoyer",
+    "Four Non Blonds",
+    "Four Non-Blondes",
+    "Christa hillhouse",
+    "Dear Mr. President"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dead Kennedys",
+   "aliases": [
+    "Dk kennedys",
+    "Dave Scheff",
+    "Greg Reeves",
+    "Dead Kennedies",
+    "Dead Kennedeys"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Chainsmokers",
+   "aliases": [
+    "Kanye",
+    "Alex Pall",
+    "Let You Go",
+    "In My Head",
+    "Drew Taggart",
+    "Andrew Taggart",
+    "Alexander Pall",
+    "Ain't Forget Me",
+    "Summertime Friends"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yeah Yeah Yeahs",
+   "aliases": [
+    "YYYs",
+    "Yeah3",
+    "Yea yea yeas",
+    "The Ya Ya Yas"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sade",
+   "aliases": [
+    "Sweetback",
+    "Sade band",
+    "Dave Early",
+    "Andrew Hale",
+    "Love Deluxe World Tour"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Ronettes",
+   "aliases": [
+    "The Ronets",
+    "The Ronnettes"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Simply Red",
+   "aliases": [
+    "Stay",
+    "Just Red",
+    "Your Eyes",
+    "Simple Red",
+    "Ghetto Girl",
+    "John Johnson",
+    "World Service",
+    "Steve Lewinson",
+    "So Not Over You",
+    "Frantic Elevators",
+    "Red And The Dancing Dead"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Human League",
+   "aliases": [
+    "The Future",
+    "Humsn League",
+    "The Dead Daughters",
+    "League unlimited orchestra"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Venom",
+   "aliases": [
+    "Dante",
+    "Abaddon",
+    "La Rage",
+    "Venom '96",
+    "Venom band",
+    "Japanese Assault",
+    "Venomslegions.com",
+    "Tear Your Soul Apart",
+    "Scandinavian Assault",
+    "The Singles 1980-1986"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "I-dle",
+   "aliases": [
+    "G Idle",
+    "I am Free-ty",
+    "I-dle filmography",
+    "(G)I-dle filmography",
+    "I am Free-ty World Tour"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bad Religion",
+   "aliases": [
+    "Suffer Tour",
+    "Tested Tour",
+    "Bad religin",
+    "Crossbuster",
+    "Pete Finestone",
+    "Generator Tour",
+    "Peter Finestone",
+    "No Control Tour",
+    "No Substance Tour",
+    "The Gray Race Tour",
+    "Kids Are Alt-right",
+    "Recipe for Hate Tour",
+    "The New America Tour",
+    "Stranger than Fiction Tour",
+    "The Process of Belief Tour"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Air Supply",
+   "aliases": [
+    "Graham Russel",
+    "Jonni Lightfoot"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mazzy Star",
+   "aliases": [
+    "Mazzy",
+    "Mazzy Starr",
+    "William Cooper"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Talk Talk",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Babymetal",
+   "aliases": [
+    "Fox God",
+    "Kami Band",
+    "Kitsune sign",
+    "Kitsune-sama",
+    "Mikio Fujioka",
+    "Kitsune of Metal God"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Death Cab for Cutie",
+   "aliases": [
+    "Dc4c",
+    "Deathcab",
+    "Nicholas Harmer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Television",
+   "aliases": [
+    "Television/Band",
+    "Little Johnny Jewel"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A Tribe Called Quest",
+   "aliases": [
+    "ATCQ",
+    "Actq",
+    "Tribe Vibes",
+    "A Tribe Called",
+    "Tribe Called Quest",
+    "Tribe Called Quest, A",
+    "The Best of A Tribe Called Quest"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Keane",
+   "aliases": [
+    "Keen",
+    "Live 06",
+    "Cherry Keane",
+    "Dominic Scott",
+    "Keane Live 06",
+    "Richard Hughes",
+    "Hopes and Fears",
+    "Wolf at the Door",
+    "Perfect Symmetry",
+    "Under the Iron Sea",
+    "Hopes and Fears Tour",
+    "Perfect Symmetry Tour",
+    "Cause and Effect Tour",
+    "Under the Iron Sea Tour",
+    "Perfect Symmetry World Tour"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Verve",
+   "aliases": [
+    "Verve, The",
+    "Urban Hymns Tour",
+    "Richard Ashcroft and The Verve"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The 1975",
+   "aliases": [
+    "Adam Hann",
+    "Carly Holt",
+    "George Daniel",
+    "Daniel, George",
+    "Ross MacDonald",
+    "Drive Like I Do",
+    "James John Waugh",
+    "Adam Brian Thomas Hann",
+    "Ross Stewart MacDonald",
+    "The Nineteen Seventy-Five"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "T. Rex",
+   "aliases": [
+    "T.Rex band",
+    "Steve Currie",
+    "Legend, Bill",
+    "Currie, Steve",
+    "Tyrannosaurus Rex"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Smash Mouth",
+   "aliases": [
+    "Mitch Marine",
+    "Kevin Coleman",
+    "Beautiful Bomb Records"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Black Keys",
+   "aliases": [
+    "Gus Seyffert"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bon Iver",
+   "aliases": [
+    "Icommai",
+    "Matt McCaughan",
+    "We Maddie Parry",
+    "Andrew Fitzpatrick"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ive",
+   "aliases": [
+    "Ive videography",
+    "Ive filmography",
+    "The Prom Queens Tour",
+    "Ive albums discography",
+    "Ive singles discography",
+    "List of Ive concert tours",
+    "List of Ive live performances"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fugazi",
+   "aliases": [
+    "Fugazzi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Snow Patrol",
+   "aliases": [
+    "Shrug",
+    "Michael Morrison"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "In Flames",
+   "aliases": [
+    "Flames",
+    "In Flames/Temp",
+    "List of In Flames band members"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sixpence None the Richer",
+   "aliases": [
+    "6ntr",
+    "SPNTR",
+    "Joel Bailey",
+    "Justin Cary",
+    "Sixpence ntr",
+    "J. D. McFadden",
+    "My Dear Machine EP",
+    "6 Pence None the Richer",
+    "Sixpense none the richer"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bloodhound Gang",
+   "aliases": [
+    "Foof",
+    "Spanky G",
+    "Lüpüs Thünder",
+    "Bubba K. Love",
+    "William Brehony",
+    "Richard Gavalis",
+    "Bloodhound gnag",
+    "Luepues Thuender",
+    "Gavalis, Richard",
+    "Willie The New Guy",
+    "List of Bloodhound Gang members",
+    "List of Bloodhound Gang band members"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Styx",
+   "aliases": [
+    "TW4",
+    "Lady",
+    "Styx band",
+    "Tradewinds",
+    "Terry Gowan",
+    "21st Century Live",
+    "List of Styx band members"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Chemical Brothers",
+   "aliases": [
+    "Ed Simons",
+    "Tom Rowlands",
+    "Chemical Bros",
+    "Chemicals Brothers",
+    "The 237 Turbo Nutters",
+    "Chemical Brothers, The"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fugees",
+   "aliases": [
+    "Fugee",
+    "Fujis",
+    "Tranzlator Crew",
+    "Translator Crew"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Script",
+   "aliases": [
+    "Ben Sargeant",
+    "Benjamin Sargent",
+    "Man in the Arena"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Greta Van Fleet",
+   "aliases": [
+    "Sam Kiszka",
+    "Kyle Hauck",
+    "Josh Kiszka",
+    "Jake Kiszka",
+    "Danny Wagner",
+    "Watching Over",
+    "Jacob Thomas Kiszka",
+    "Daniel Robert Wagner",
+    "Joshua Michael Kiszka",
+    "Samuel Francis Kiszka"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Twisted Sister",
+   "aliases": [
+    "Mr sister",
+    "Bent Brother",
+    "Richie Teeter"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "AKB48",
+   "aliases": [
+    "Maria Abe",
+    "Akihabara48",
+    "Tentoumu Chu!",
+    "Hanarete Ite mo",
+    "Senbatsu Sousenkyo",
+    "Team Dragon from AKB48",
+    "47 no Suteki na Machi e"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Righteous Brothers",
+   "aliases": [
+    "The Paramours",
+    "Give It to the People",
+    "Righteous Brothers, The"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bloc Party",
+   "aliases": [
+    "Russel Lissack",
+    "List of Bloc Party awards",
+    "List of awards received by Bloc Party"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Men at Work",
+   "aliases": [
+    "John Rees"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hole",
+   "aliases": [
+    "Jill Emery",
+    "Caroline Rue",
+    "Lisa Roberts",
+    "Mike Geisbrecht"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Savage Garden",
+   "aliases": [
+    "Savage Gardin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "W.A.S.P.",
+   "aliases": [
+    "Mike Duda",
+    "Randy Piper",
+    "Live...Animal",
+    "We Are Sexual Perverts"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Stooges",
+   "aliases": [
+    "Stooges, The",
+    "Escaped Maniacs",
+    "Iggy & the Stooges",
+    "The Psychedelic Stooges",
+    "Iggy (Pop) & The Stooges",
+    "Iggy and the Stooges song"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Sweet",
+   "aliases": [
+    "Tom Cory",
+    "Joe Retta",
+    "Lee Small",
+    "The Sweetshop",
+    "Bruce Bisland",
+    "Andy Scott's Sweet",
+    "Alexander Graham Bell"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cage the Elephant",
+   "aliases": [
+    "Nick Bockrath",
+    "Lincoln Parish",
+    "Daniel Tichenor",
+    "Matthan Minster"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Five Finger Death Punch",
+   "aliases": [
+    "FFDP",
+    "5FDP",
+    "Matt Snell",
+    "Chris Kael",
+    "Andy James",
+    "Caleb Bingham",
+    "My Last Dance",
+    "Charlie Engen",
+    "We Got Your Six",
+    "Trespass America",
+    "Pre-Emptive Strike",
+    "5 Finger Death Punch",
+    "Trespass America Festival",
+    "Metal Hammer Trespass America",
+    "Metal Hammer Trespass America Festival"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Madness",
+   "aliases": [
+    "Dangermen",
+    "Nutty Boys",
+    "Graham Bush",
+    "Garry Dovey",
+    "Madness band",
+    "Gavin Rodgers",
+    "Bullingdon Boys",
+    "The Fink Brothers",
+    "Morris and the Minors",
+    "North London Invaders",
+    "Do Not Adjust Your Nut",
+    "Charge of The Mad Brigade"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Devo",
+   "aliases": [
+    "Fred Weber",
+    "Rod Reisman",
+    "Sextet Devo",
+    "Clubdevo.com",
+    "The Wipeouters",
+    "Devo manifesto",
+    "Intelligent decline",
+    "Don't Roof Rack Me, Bro!"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alphaville",
+   "aliases": [
+    "Little America"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Foster the People",
+   "aliases": [
+    "Jacob Fink",
+    "Isom Innis",
+    "Cubbie Fink",
+    "The Fosters",
+    "Sean Cimino"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "2NE1",
+   "aliases": [
+    "List of songs recorded by 2NE1"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Culture Club",
+   "aliases": [
+    "Tribes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Godsmack",
+   "aliases": [
+    "Godsmash",
+    "Joe D'Arco"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Eagles of Death Metal",
+   "aliases": [
+    "EODM",
+    "EofDM"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Shinedown",
+   "aliases": [
+    "Jasin Todd",
+    "Barry Kerch",
+    "Shinedown EP"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Echo & the Bunnymen",
+   "aliases": [
+    "EATB",
+    "Echo",
+    "Eatbm",
+    "Bunnymen",
+    "World Tour EP",
+    "The Stars, The Oceans & The Moon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ministry",
+   "aliases": [
+    "Max Brody",
+    "Mark Baker",
+    "Ministry band",
+    "Euripides Pants"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "K/DA",
+   "aliases": [
+    "Ahri",
+    "Akali",
+    "Kai'Sa",
+    "Evelynn",
+    "Drum Go Dum"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sublime",
+   "aliases": [
+    "Kelly Vargas",
+    "Rewind Selector",
+    "Jah Won't Pay the Bills",
+    "Sublime (band) Discography"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jane's Addiction",
+   "aliases": [
+    "Jane Bainter",
+    "Matt Chaikin",
+    "Jane Addiction",
+    "Chris Brinkman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Damned",
+   "aliases": [
+    "Pinch",
+    "Will Taylor",
+    "Pinch drummer",
+    "The Radio One Sessions"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Porcupine Tree",
+   "aliases": [
+    "Futile",
+    "Porcupine tree band",
+    "Porcupine Tree Sampler 2008"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Suicidal Tendencies",
+   "aliases": [
+    "FNG",
+    "Tim Williams",
+    "Year of the Cycos",
+    "Suicidal Tendancies"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Quiet Riot",
+   "aliases": [
+    "Kelli Garni",
+    "Kelly Garni",
+    "Drew Forsyth",
+    "Wayne Carver",
+    "Garni, Kelly",
+    "Winners Take All",
+    "Quiet Riot discography",
+    "Condition Critical Tour",
+    "List of Quiet Riot band members"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Insane Clown Posse",
+   "aliases": [
+    "I.c.p",
+    "Greez-E",
+    "D–Lyrical",
+    "The JJ Boys",
+    "Ic fuckin p",
+    "Kid Villain",
+    "John Kickjazz",
+    "Wicked clowns",
+    "The Neden Game",
+    "Slim anus song",
+    "Inner City Posse",
+    "Insane clown posee",
+    "Insane Clown Possee",
+    "Insaine Clown Possie",
+    "ICP's Future Eleventh Album"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Texas",
+   "aliases": [
+    "Tony McGovern",
+    "Michael Bannister",
+    "Bannister, Michael",
+    "You've Got To Live A Little"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Neutral Milk Hotel",
+   "aliases": [
+    "Beauty",
+    "Fuzz folk",
+    "NMH Records",
+    "Little Birds",
+    "Nutral Milk Hotel",
+    "Nuetral Milk Hotel",
+    "Hype City Soundtrack",
+    "Neutral Milk Hotel Records",
+    "Invent Yourself a Shortcake"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ween",
+   "aliases": [
+    "I'm Fat",
+    "Boognish",
+    "Mean Ween",
+    "Sky Cruiser",
+    "Big Fat Fuck",
+    "The Stallion",
+    "The Pawns of War",
+    "Freedom Of 76' EP",
+    "Monique the Freak",
+    "Craters of the Sac",
+    "Sky Cruiser Single",
+    "How High Can You Fly?",
+    "Put the Coke on My Dick",
+    "Makin' Love in the Gravy",
+    "All That's Gold Will Turn to Black"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Train",
+   "aliases": [
+    "Train band",
+    "Matt Musty",
+    "Drew Shoals",
+    "Brandon Bush",
+    "Jerry Becker",
+    "Midnight Moon",
+    "Rob Hotchkiss",
+    "One and a Half",
+    "Jimmy Stafford",
+    "Hector Maldonado",
+    "Mad Dog in the Fog"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Steppenwolf",
+   "aliases": [
+    "The Sparrow",
+    "Stephanwolf",
+    "Michael Wilk",
+    "Wilk, Michael",
+    "New Steppenwolf",
+    "Bogus Steppenwolf",
+    "John Kay & Steppenwolf"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "REO Speedwagon",
+   "aliases": [
+    "Bruce Hall",
+    "Speedwagon",
+    "Alan Gratzer",
+    "Gregg Philbin",
+    "Michael Bryan Murphy"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pierce the Veil",
+   "aliases": [
+    "PtV",
+    "Before Today",
+    "Sight to Frame",
+    "Jaime Preciado",
+    "Shallow Pockets",
+    "Color Your World",
+    "Enlarge Your Hearts",
+    "Failure Is Relative",
+    "Roots Beneath Ideals",
+    "The Well of Tradition",
+    "Staring at Backgrounds",
+    "A Celebration of an Ending",
+    "Living The Dream Foundation",
+    "The Process of Losing and Gaining"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "P.O.D.",
+   "aliases": [
+    "Gabe Portillo",
+    "Luis Castillo"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dinosaur Jr.",
+   "aliases": [
+    "Dino Jr",
+    "Dinosaur jnr",
+    "Dinosaur Junior"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Fray",
+   "aliases": [
+    "The Frey",
+    "Dave Welsh",
+    "Ben Wysocki",
+    "Christmas EP",
+    "Zachary Johnson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hanson",
+   "aliases": [
+    "3CG",
+    "Zac Hanson",
+    "Hanson.net",
+    "3CG Records",
+    "Hanson band",
+    "Isaac Hanson",
+    "Issac Hanson",
+    "Clarke Hanson",
+    "Zachary Hanson",
+    "Hansen brothers",
+    "Clarke I. Hanson",
+    "Zachary W. Hanson",
+    "Clarke Isaac Hanson",
+    "Zachary Walker Hanson",
+    "Tulsa, Tokyo & the Middle of Nowhere"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Seether",
+   "aliases": [
+    "Fragile",
+    "Saron Gas",
+    "Dave Cohoe",
+    "Pat Callahan",
+    "Dale Stewart",
+    "John Humphrey",
+    "Patrick Callahan",
+    "Callahan, Patrick",
+    "Beneath the Surface",
+    "Surface Seems So Far",
+    "List of Seether band members"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nazareth",
+   "aliases": [
+    "Nazereth",
+    "Lee Agnew",
+    "Pete Agnew",
+    "Darrell Sweet",
+    "The Shadettes",
+    "Jimmy Murrison"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "McFly",
+   "aliases": [
+    "KC&PL",
+    "Hyperion",
+    "SuperCity",
+    "Fletcher-Jones",
+    "Busted vs McFly",
+    "Mcfly Cover songs",
+    "Busted vs McFly Tour",
+    "Motion in The Ocean Tour 2006",
+    "The Keep Calm & Play Louder Tour",
+    "Keep Calm & Play Louder Tour 2012"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Red Velvet",
+   "aliases": [
+    "Yossism",
+    "ReVeluv",
+    "Redeubelbet",
+    "Red Velvet filmography"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Death Grips",
+   "aliases": [
+    "Third Worlds"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Blue",
+   "aliases": [
+    "Blue boy band"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Machine Head",
+   "aliases": [
+    "Machine Head band",
+    "List of Machine Head Line-ups"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Iz*One",
+   "aliases": [
+    "Iz*One filmography"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kasabian",
+   "aliases": [
+    "Casabian",
+    "Kasabien",
+    "Kasabians",
+    "Chris Edwards",
+    "Christopher Karloff"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Four Seasons",
+   "aliases": [
+    "John Paiva",
+    "Al Ruzicka",
+    "Franki Valli & the Four Seasons",
+    "Frankie Valli and The 4 Seasons",
+    "Frankie Valli & the Four Seasons"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Melvins",
+   "aliases": [
+    "Tanx",
+    "Melvins.com",
+    "Melvins 1983"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Aqua",
+   "aliases": [
+    "Joyspeed",
+    "Aqua band",
+    "Beck Luween",
+    "Around the World",
+    "Itzy Bitzy Spider",
+    "Itsy Bitsy Spider",
+    "Fuck Me Like a Robot"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cheap Trick",
+   "aliases": [
+    "Owen Kurtz",
+    "Randy Hogan",
+    "Pete Comita",
+    "Daxx Nielsen",
+    "Cheap Trick Day",
+    "Randy \"Xeno\" Hogan",
+    "The Summer Looks Good on You"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pulp",
+   "aliases": [
+    "Patchwork",
+    "Emma Smith",
+    "Magnus Doyle",
+    "Peter Mansell",
+    "Arabacus Pulp",
+    "Steven Havenhand"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Queensrÿche",
+   "aliases": [
+    "Triryche",
+    "Queensryche breakup",
+    "Queensryche personnel",
+    "2012 Queensrÿche split"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "AFI",
+   "aliases": [
+    "Javey",
+    "Crush Pop",
+    "Dark Snow",
+    "Dumb Kids",
+    "Pink Eyes",
+    "Vic Chalker",
+    "A Fire Inside",
+    "Victor Kenyon",
+    "Victor Chalker",
+    "So Beneath You",
+    "Mark Stopholese",
+    "Despair Faction",
+    "Still a Stranger",
+    "Above the Bridge",
+    "Markus Stopholese"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bad Company",
+   "aliases": [
+    "Bad co"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "New York Dolls",
+   "aliases": [
+    "Actress",
+    "NY Dolls",
+    "The Brats",
+    "Dolled Up",
+    "Rick Rivets",
+    "Brian Koonin",
+    "Tony Machine",
+    "Paris Le Trash",
+    "Claton Pitcher",
+    "Manhattan Mayhem",
+    "From Paris with Love",
+    "Actress – \"Birth of the New York Dolls\""
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chumbawamba",
+   "aliases": [
+    "Scab Aid",
+    "Lou Watts",
+    "Let It Be",
+    "Jude Abbot",
+    "Phil Moody",
+    "Chumbawumba",
+    "Jude Abbott",
+    "Mave Dillon",
+    "Dunst Bruce",
+    "Chombawomba",
+    "Louise Watts",
+    "MUTT Records",
+    "Chumbawumbas",
+    "Nigel Hunter",
+    "Neil Ferguson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wilson Phillips",
+   "aliases": [
+    "Wilson Philips",
+    "Wilson phillipps",
+    "Wilson Phillips discography"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Stone Sour",
+   "aliases": [
+    "Joel Ekman",
+    "Sour stone",
+    "Shawn Economaki",
+    "'94 Stone Sour Demo",
+    "'96 Stone Sour Demo",
+    "No Sleep Til Burbank",
+    "House of Gold & Bones",
+    "No Sleep Till Burbank"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Go-Go's",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Cradle of Filth",
+   "aliases": [
+    "CoF",
+    "Stuart Anstis",
+    "Damien Gregori",
+    "Ryan, Benjamin",
+    "Cradel of filth",
+    "Craddle of filth",
+    "Lindsay Schoolcraft",
+    "Trouble and Their Double Lives",
+    "Victorian England Under Martian Rule"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Steps",
+   "aliases": [
+    "Mars & Venus",
+    "Steve Crosby",
+    "Future Holds",
+    "Open Air Tour",
+    "Next Step Tour",
+    "Steptacular Tour",
+    "Steps to the Stars",
+    "Steps into Christmas",
+    "Summer of Steps Tour"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dropkick Murphys",
+   "aliases": [
+    "DKM",
+    "Murphys' Pub",
+    "Kevin Rheault",
+    "Kevin Reheult",
+    "Mob Mentality",
+    "Spicy McHaggis",
+    "Live on a Five",
+    "Live at Fenway",
+    "The Early Years",
+    "Robbie Mederios",
+    "Robbie Medeiros",
+    "Dropkick murphey",
+    "Dummy Luck Music",
+    "Dropkick Murpheys",
+    "Dropkick Murphies"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alter Bridge",
+   "aliases": [
+    "Fan EP",
+    "AB VII",
+    "Risa today",
+    "Live from Amsterdam",
+    "Alter Bridge Recordings"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Modest Mouse",
+   "aliases": [
+    "Damon Cox",
+    "Keith Karman",
+    "Russell Higbee",
+    "Simon O'Connor",
+    "Poison the Well",
+    "The Golden Casket"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Pointer Sisters",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "All Saints",
+   "aliases": [
+    "Testament Tour",
+    "Simone Rainford",
+    "All Saints 1.9.7.5"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Buzzcocks",
+   "aliases": [
+    "Buzcocks",
+    "Time's Up",
+    "Phil Barker",
+    "The Complete Singles Anthology"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "They Might Be Giants",
+   "aliases": [
+    "TMBG",
+    "Kids Go!",
+    "Dan Hickey",
+    "Dial-A-Song",
+    "Bed Bed Bed",
+    "ParticleMen",
+    "Bill Krauss",
+    "Marty Beller",
+    "Frank O'Toole",
+    "The Band of Dans",
+    "Idlewild Records",
+    "They Must Be Giants",
+    "Idlewild Recordings",
+    "This Might Be A Wiki",
+    "They Bight Be Giants"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Scissor Sisters",
+   "aliases": [
+    "Randy Real",
+    "Contact High",
+    "Scissor Sister",
+    "Sissor Sisters",
+    "Randy Schrager",
+    "Scissors Sisters"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "NOFX",
+   "aliases": [
+    "Dave Allen",
+    "No Effects",
+    "Minnesota Nazis",
+    "7\" of the Month Club",
+    "7 Inch of the Month Club",
+    "Seven Inch of the Month Club"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Decemberists",
+   "aliases": [
+    "Decemebrists"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Temple of the Dog",
+   "aliases": [
+    "Totd"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Stranglers",
+   "aliases": [
+    "5 Live 01",
+    "The Masters",
+    "Stranglers, The",
+    "Guildford Stranglers",
+    "Live at the Apollo 2010",
+    "The best of the epic years"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jefferson Starship",
+   "aliases": [
+    "JSTNG",
+    "Jefferson Starship TNG",
+    "Jefferson Starship – The Next Generation"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dimmu Borgir",
+   "aliases": [
+    "Dimmu",
+    "Borgir",
+    "P3 Sessions",
+    "Demon Burger",
+    "Dimmu borigr",
+    "In Sorte Diaboli II",
+    "Inspiratio Profanus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bush",
+   "aliases": [
+    "Bushx",
+    "Nigel Pulsford",
+    "Zuma Rock Records",
+    "The Mind Plays Tricks on You"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Silverchair",
+   "aliases": [
+    "Short Elvis",
+    "Silverchair's 6th Studio Album"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cascada",
+   "aliases": [
+    "Studio 24",
+    "Acoustic Sessions",
+    "List of Cascada UK Tours",
+    "List of Cascada United Kingdom concert tours"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fear Factory",
+   "aliases": [
+    "Recoded",
+    "Monolith",
+    "Pete Webber",
+    "Reynor Diego",
+    "Andrew Shives",
+    "Obsolete Tour",
+    "Archetype Tour",
+    "Shives, Andrew",
+    "Milo Silvestro",
+    "Fabrica de Miedo",
+    "Fear Factory Songs",
+    "Transgression Tour",
+    "Digimortal World Tour",
+    "The World Industrialist Tour"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Flaming Lips",
+   "aliases": [
+    "VOID",
+    "Nonlips",
+    "VOID dvd",
+    "Mark Coyne",
+    "Derek Brown",
+    "Ronald Jones",
+    "Scott Booker",
+    "Jake Ingalls",
+    "Nicholas Ley",
+    "Yoshimi Wins!",
+    "Matt Duckworth",
+    "Flaming Lips, The",
+    "Video Overview in Deceleration",
+    "Playing Hide and Seek with the Ghosts of Dawn"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Jesus and Mary Chain",
+   "aliases": [
+    "J&MC",
+    "Tjamc",
+    "The JAMC",
+    "Murray Galglish"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Static-X",
+   "aliases": [
+    "Ken Jay",
+    "Evil Disco",
+    "Nick Oshiro",
+    "Statty Cakes",
+    "Static-X Guitar Anthology",
+    "Project Regeneration Volume 2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Slowdive",
+   "aliases": [
+    "The Pumpkin Fairies"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jimmy Eat World",
+   "aliases": [
+    "Zach Lind",
+    "Tom Linton",
+    "Rick Burch",
+    "Jim Adkins",
+    "Mitch Porter",
+    "Jimmy Eats World",
+    "Believe in what you want",
+    "Chase This Light Tour 2008",
+    "Believe in What You Want DVD"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Falling in Reverse",
+   "aliases": [
+    "Nich Rich",
+    "Nick Rich",
+    "Ron Ficarro",
+    "Derek Jones",
+    "Oscar García",
+    "Zakk Sandler",
+    "The Hollowed",
+    "Max Georgiev",
+    "Anthony Avila",
+    "Memyselfalive",
+    "Tyler Burgess",
+    "Jonathan Wolfe",
+    "Khaled Biersack",
+    "Gilbert Catalano",
+    "Nason Schoeffler"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Saxon",
+   "aliases": [
+    "Paul Quinn",
+    "Doug Scarret",
+    "Nigel Durham"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Manowar",
+   "aliases": [
+    "True metal",
+    "Kenny Earl",
+    "Donny Hamzik",
+    "Donnie Hamzik",
+    "Scott Columbus",
+    "Faceless Warrior",
+    "Battle Hymns Tour",
+    "Kenny Earl Edwards"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Three Dog Night",
+   "aliases": [
+    "3DN",
+    "Gary Moon",
+    "3 Dog Night",
+    "Dash Hutton",
+    "Joe Schermie",
+    "Paul Kingery"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Traffic",
+   "aliases": [
+    "Traffic band",
+    "Traffic albums",
+    "More Heavy Traffic"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Veronicas",
+   "aliases": [
+    "Origliasso",
+    "Life on Mars",
+    "Lost Tracks EP",
+    "Veronica sisters",
+    "Blood Is for Life",
+    "The Life of the Party",
+    "Lisa and Jessica Origliasso"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "At the Drive-In",
+   "aliases": [
+    "ATDI"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Grand Funk Railroad",
+   "aliases": [
+    "Grand Funk",
+    "Dennis Bellinger"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Counting Crows",
+   "aliases": [
+    "Ben Mize",
+    "Jim Bogios",
+    "Matt Malley",
+    "David Bryson",
+    "Counting crow",
+    "Bryson, David"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Runaways",
+   "aliases": [
+    "Peggy Foster",
+    "Laurie McAllister",
+    "Laurie mcallisters",
+    "Peggy Foster, Bassplayer"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Geese",
+   "aliases": [
+    "4D Country",
+    "Max Bassin",
+    "Dominic DiGesu",
+    "A Beautiful Memory"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "KMFDM",
+   "aliases": [
+    "KMFMD",
+    "KMDFM",
+    "Kfmdm",
+    "Blacksugar",
+    "Steve White",
+    "Jules Hodgson",
+    "KMFDM Records",
+    "Andee Blacksugar",
+    "Milestones Reloaded",
+    "Rocks – Milestones Reloaded",
+    "Kein Mehrheit Für Die Mitleid",
+    "Kein Mitleid Für Die Mehrheit",
+    "20th Anniversary World Tour 2004",
+    "Kill Mother-Fucking Depeche Mode"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Orchestral Manoeuvres in the Dark",
+   "aliases": [
+    "OMD",
+    "VCL XI",
+    "Orchestral Manoevers in the Dark",
+    "Orchestral Manoevres in the Dark",
+    "Orchestral Maneuvers In the Dark",
+    "Orchestral Manoeveres in the Dark",
+    "Orchestral manouevres in the dark",
+    "Orchestral Manoeuveres in the Dark"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rise Against",
+   "aliases": [
+    "Rise aginst",
+    "Todd Mohney",
+    "Rise agianst"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wilco",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dave Matthews Band",
+   "aliases": [
+    "Secrets",
+    "Bama Rags",
+    "Peter Griesar",
+    "Everyday Tour",
+    "Griesar, Peter",
+    "The Idea of You",
+    "Lessard, Stefan",
+    "Dave Mathews Band",
+    "David Matthews Band",
+    "Dave Matthews Band, The",
+    "Anyone Seen the Bridge?"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Frankie Goes to Hollywood",
+   "aliases": [
+    "FGTH",
+    "Ped Gill",
+    "Brian Nash",
+    "Peter Gill",
+    "Jed O'Toole",
+    "Ged O'Toole",
+    "Nasher Nash",
+    "Nash, Brian",
+    "Mark O'Toole",
+    "Frankie Say Relax"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Poison",
+   "aliases": [
+    "Pioson",
+    "Bobby Dall",
+    "Matt Smith",
+    "Poison band",
+    "Poison Video Hits",
+    "Robert Harry Kuykendall"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Zombies",
+   "aliases": [
+    "Steve Rodford"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Itzy",
+   "aliases": [
+    "Trust Me",
+    "Itzy filmography"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Wanted",
+   "aliases": [
+    "TWFanmily",
+    "Wanted, The",
+    "The Behind Bars Tour",
+    "List of the Wanted members"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Atomic Kitten",
+   "aliases": [
+    "Automatic Kitten"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Specials",
+   "aliases": [
+    "Special AKA",
+    "Sunday Best",
+    "Specials, The",
+    "Ghost Town Live"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bone Thugs-n-Harmony",
+   "aliases": [
+    "BTNH",
+    "Big Wish",
+    "Wish Bone",
+    "Bone thugs",
+    "Bone thugz",
+    "Enterpri$e",
+    "Charles Scruggs",
+    "Bone enterprise",
+    "Bone Enterpri$e",
+    "Thugs-n-Harmony",
+    "Thugs and Harmony",
+    "Bone thugz n harmony",
+    "Bone Thugs in Harmony",
+    "Bone Thugs and Harmony"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Behemoth",
+   "aliases": [
+    "Adam Muraszko",
+    "Behemoth band",
+    "Endless Damnation",
+    "From the Pagan Vastlands"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Faces",
+   "aliases": [
+    "Rod Stewart and Faces"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Stereophonics",
+   "aliases": [
+    "Elevators",
+    "Day At The Races",
+    "Looks Like Chaplin",
+    "A Day at the Races"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Andrews Sisters",
+   "aliases": [
+    "Patty Andrews",
+    "Patti Andrews",
+    "Maxene Andrews",
+    "Andrew sisters",
+    "Maxine Andrews",
+    "LaVerne Andrews",
+    "Patricia Andrews",
+    "Maxene Anglyn Andrews",
+    "LaVerne Sophia Andrews",
+    "Patricia Marie Andrews"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Danzig",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Free",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bay City Rollers",
+   "aliases": [
+    "Ricochet",
+    "The Saxons",
+    "The Rollers",
+    "Rollermania",
+    "Ian Mitchell",
+    "Breakout '85",
+    "Gordon \"Nobby\" Clark",
+    "Ian Mitchell's Bay City Rollers"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dexys Midnight Runners",
+   "aliases": [
+    "Geno",
+    "Dexys",
+    "Sean Read",
+    "Billy Adams",
+    "Lucy Morgan",
+    "Jim Paterson",
+    "Michael Timothy",
+    "The Emerald Express",
+    "Dexies Midnight Runners",
+    "The Very Best of Dexys Midnight Runners",
+    "Kevin Rowland and Dexys Midnight Runners"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Accept",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "I.O.I",
+   "aliases": [
+    "Suddenly",
+    "Ideal of Idol",
+    "I.O.I discography",
+    "I.O.I filmography"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Shadows",
+   "aliases": [
+    "Cliff Richard & The Shadows"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tom Petty and the Heartbreakers",
+   "aliases": [
+    "Tom petty's band"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Small Faces",
+   "aliases": [
+    "The Darlings of Wapping Wharf Launderette"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Wolf Alice",
+   "aliases": [
+    "James DC",
+    "Joel Amey",
+    "Theo Ellis",
+    "Joff Oddie",
+    "Sadie Cleary"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The National",
+   "aliases": [
+    "Juicy Sonic Magic",
+    "Aaron and Bryce Dessner"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Vengaboys",
+   "aliases": [
+    "Robin Pors",
+    "Yorick Bakker",
+    "Travis McQueen",
+    "Donny Latupeirissa",
+    "Roy Olivero-Den Burger",
+    "Denise Post-Van Rijswijk"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Drowning Pool",
+   "aliases": [
+    "ETDLAP",
+    "Rise up",
+    "Mike Luce",
+    "CJ Pierce",
+    "Mind Right",
+    "Suicide Hook",
+    "Jasen Moreno",
+    "Jason Moreno",
+    "Stevie Benton",
+    "Even the Dead Love a Parade"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Vampire Weekend",
+   "aliases": [
+    "L'homme Run",
+    "Live in Florida"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Steve Miller Band",
+   "aliases": [
+    "Ron Wikso",
+    "Steve Miller",
+    "Gerald Johnson",
+    "Jacob Peterson",
+    "Kenny Lee Lewis",
+    "Steve Miller's Band",
+    "Steve Miller Blues Band",
+    "Steve Miller - LIVE IN CHICAGO- DVD"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "KC and the Sunshine Band",
+   "aliases": [
+    "Sunshine Band",
+    "Eugene Timmons",
+    "Fermin Goytisolo",
+    "I'll Be There for You",
+    "Kacey and the sunshine band",
+    "Kasey and the sunshine band",
+    "Casey and the sunshine band"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Proclaimers",
+   "aliases": [
+    "Craig Reid",
+    "Proclaimer",
+    "Charlie Reid",
+    "Proclaimers, The",
+    "Charlie and Craig Reid",
+    "Craig and Charlie Reid"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Flyleaf",
+   "aliases": [
+    "Missing",
+    "Passerby",
+    "Pat Seals",
+    "Broken Wings",
+    "Jared Hartmann",
+    "James Culpepper",
+    "Broken Wings EP",
+    "Sameer Bhattacharya",
+    "Flyleaf With Lacey Sturm",
+    "Miscellaneous Flyleaf Songs"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Jam",
+   "aliases": [
+    "Steve Brookes",
+    "Live at the Music Machine"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sonny & Cher",
+   "aliases": [
+    "Cher & Sonny",
+    "Sunny and Cher",
+    "Caesar and Cleo",
+    "Sonny & Cher Tours"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "UFO",
+   "aliases": [
+    "UFO band",
+    "Mick Bolton",
+    "Lonely Heart",
+    "Flying, The Early Years"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cake",
+   "aliases": [
+    "Wheels",
+    "Cake band",
+    "Cake music",
+    "Xan McCurdy",
+    "Extra Value",
+    "Victor Damiani",
+    "Shon Meckfessel",
+    "Age of Aquarius",
+    "Unlimited Sunshine Tour"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gnarls Barkley",
+   "aliases": [
+    "Gnarls",
+    "Niles Barclay",
+    "Gnarls barkly",
+    "Narls Barkley",
+    "Narls Berkley",
+    "Narles Barclay",
+    "Gnarls Barclay",
+    "Gnarls Barklay",
+    "Gnarls Barkely",
+    "Gnarls Berkley",
+    "Knarls Barkley",
+    "Gnarles Barkley",
+    "Gnarles Barclay",
+    "Gnarles barklay",
+    "Gnarles barkely"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Survivor",
+   "aliases": [
+    "Marc Droubay",
+    "The Essential Survivor"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hollywood Undead",
+   "aliases": [
+    "J-Dog",
+    "Danny",
+    "Psalms",
+    "Funnyman",
+    "Biscuitz",
+    "Da Kurlzz",
+    "Shady Jeff",
+    "Jorel Decker",
+    "Jeff Philips",
+    "Charlie Scene",
+    "Funny Man Man",
+    "Dylan Alvarez",
+    "Jeff Phillips",
+    "Matthew Busek",
+    "Jordon terrell"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hootie & the Blowfish",
+   "aliases": [
+    "HATB",
+    "Dean Felber",
+    "Jim Sonefeld",
+    "James Sonefeld",
+    "Brantley Smith",
+    "Breaking Records",
+    "Hooty and the Blowfish"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Cramps",
+   "aliases": [
+    "Poison Ivy",
+    "Poison Ivy Cramps"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Extreme",
+   "aliases": [
+    "Laurent Duval",
+    "2006 Reunion Mini-Tour"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Guess Who",
+   "aliases": [
+    "Bill Wallace",
+    "Donnie McDougall",
+    "Al & the Silvertones",
+    "Chad Allan & the Expressions",
+    "Chad Allan & the Reflections",
+    "Chad Allan and the Silvertones"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gwar",
+   "aliases": [
+    "Rawg",
+    "Bohab",
+    "Müsel",
+    "Muesel",
+    "Rawgwar",
+    "Amazina",
+    "Vulvatron",
+    "Gwar Woman",
+    "Dave Musel",
+    "All the Sex",
+    "It's Sleazy",
+    "Chuck Varga",
+    "Joey Slutman",
+    "Tour de Scum",
+    "This is GWAR"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Salt-N-Pepa",
+   "aliases": [
+    "Salt",
+    "Salt & pepa",
+    "Super Nature",
+    "Latoya Hanson",
+    "DJ Pamela Green",
+    "First Ladies of Rap",
+    "Ain't Nuthin' But a She Thang",
+    "Salt-N-Pepa copyright dispute"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Trans-Siberian Orchestra",
+   "aliases": [
+    "James Lewis",
+    "Kayla Reeves",
+    "Gutter Ballet",
+    "Jennifer Cella",
+    "Georgia Napolitano",
+    "Transiberian Orchestra"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "En Vogue",
+   "aliases": [
+    "Amanda Cole",
+    "I'll Cry Later"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Travis",
+   "aliases": [
+    "Travis band",
+    "Travis' Sixth Studio Album"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Belle and Sebastian",
+   "aliases": [
+    "Mick Cooke",
+    "Bellastian",
+    "Bobby Kildea",
+    "Chris Geddes",
+    "Sister Buddha",
+    "David McGowan",
+    "Geddes, Chris",
+    "Richard Colburn",
+    "Bell & Sebastian",
+    "Colburn, Richard",
+    "Belle and Sebastion",
+    "Belle and sebastien",
+    "Belle and sabastian"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bad Brains",
+   "aliases": [
+    "Soul Brains",
+    "Darryl Jennifer"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hawkwind",
+   "aliases": [
+    "Somnia",
+    "Dik Mik",
+    "Terry Ollis",
+    "Hawkwind Zoo",
+    "Jason Stuart",
+    "Mick Slattery",
+    "Magnus Martin",
+    "Doug MacKinnon",
+    "Richard Chadwick",
+    "Psychedelic Warriors",
+    "Stories From Time And Space",
+    "Emergency Broadcast System Records"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "MC5",
+   "aliases": [
+    "DKT-MC5",
+    "Motor City 5",
+    "Motor City Five"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "EXID",
+   "aliases": [
+    "Holla",
+    "Dasoni",
+    "Awards and nominations received by EXID"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Motionless in White",
+   "aliases": [
+    "MIW",
+    "Josh Balz",
+    "Ricky Horror",
+    "Chris Cerulli",
+    "Chris Motionless"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The All-American Rejects",
+   "aliases": [
+    "Flatline EP",
+    "Nick Wheeler",
+    "Chris Gaylor",
+    "Bite Back EP",
+    "Close Your Eyes",
+    "Nick Don Wheeler",
+    "All American Reject",
+    "Live at the Wiltern",
+    "Same Girl, New Songs",
+    "Live At The Wiltern LG DVD",
+    "Live from Oklahoma...The Too Bad For Hell DVD",
+    "List of The All-American Rejects band members"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pavement",
+   "aliases": [
+    "Jason Fawkes",
+    "Jason Turner",
+    "Pavement band",
+    "Bob nastanovich",
+    "Trigger Cut Plus Two"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mudvayne",
+   "aliases": [
+    "Mudvein"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bestie",
+   "aliases": [
+    "Love Emotion"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kris Kross",
+   "aliases": [
+    "Kris Kros",
+    "Daddy Mac",
+    "Daddy Mack",
+    "Kris cross",
+    "Criss Cross",
+    "Chris Kelly",
+    "Chris Smith",
+    "Gonna Make U Jump",
+    "Kris Kross discography",
+    "Chris \"Mac Daddy\" Kelly",
+    "Chris \"Daddy Mac\" Smith",
+    "Chris \"Mack Daddy\" Kelly",
+    "Chris \"Daddy Mack\" Smith",
+    "Best of Kris Kross Remixed '92 '94 '96"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bachman–Turner Overdrive",
+   "aliases": [
+    "BTO",
+    "Bachman Turner",
+    "BTO Live - Japan Tour",
+    "Bachmann-turner overdrive",
+    "Trial By Fire - Greatest and Latest",
+    "The Very Best of Bachman–Turner Overdrive"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nick Cave and the Bad Seeds",
+   "aliases": [
+    "Ncatbs",
+    "The Bad Seeds"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cutting Crew",
+   "aliases": [
+    "Compus Mentus",
+    "Grinning Souls",
+    "The Last Thing",
+    "The Scattering",
+    "Add To Favourites",
+    "Everything But My Pride",
+    "Till The Money Runs Out",
+    "Till The Money Run$ Out",
+    "Cutting Crew discography",
+    "The Best of Cutting Crew",
+    "If That's the Way You Want It",
+    "Ransomed Healed Restored Forgiven"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "A Flock of Seagulls",
+   "aliases": [
+    "AFOS",
+    "I Ran",
+    "Ali Score",
+    "Frank Maudsley",
+    "Francis Maudsley",
+    "Flock of Seagulls"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Darkthrone",
+   "aliases": [
+    "NWOBHM",
+    "Dag Nilsen",
+    "Dag Nielsen",
+    "Black Death",
+    "Eternal Hails",
+    "Astral Fortress",
+    "Forebyggende Krig",
+    "It Beckons Us All",
+    "Pre-Historic Metal",
+    "Darkthrone discography",
+    "The Wind of 666 Black Hearts"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Black Veil Brides",
+   "aliases": [
+    "Biersack",
+    "Bvb army",
+    "Ash Purdy",
+    "Ashley purdy",
+    "Richard Villa",
+    "Christian Coma",
+    "Sandra Alvarenga",
+    "Black Bride Veils",
+    "Christian \"CC\" Coma",
+    "The Phantom Tomorrow"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bastille",
+   "aliases": [
+    "Bastile",
+    "BΔSTILLE",
+    "Bad Steel",
+    "Kyle Simmons",
+    "Will Farquarson",
+    "BastilleBastille"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Exodus",
+   "aliases": [
+    "1982 Demo",
+    "Tim Agnello",
+    "Rob McKillop",
+    "Geoff Andrews",
+    "Shovel Headed Tour Machine"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Minor Threat",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Nmixx",
+   "aliases": [
+    "Bae",
+    "JYPn",
+    "Jiwoo",
+    "Kyujin",
+    "Seol Yoon-a",
+    "Soñar (Breaker)",
+    "Nmixx videography",
+    "Nmixx filmography",
+    "List of songs recorded by Nmixx",
+    "List of Nmixx live performances"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Of Monsters and Men",
+   "aliases": [
+    "Tíu",
+    "OMAM",
+    "Alligator",
+    "Árni Guðjónsson",
+    "Raggi Þórhallsson",
+    "Of monster and men",
+    "Ragnar Thorhallsson",
+    "Kristján Páll Kristjánsson",
+    "Arnar Rósenkranz Hilmarsson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Isley Brothers",
+   "aliases": [
+    "Isley Bros",
+    "Vernon Isley",
+    "Voyage to Atlantis",
+    "Isley Brothers, The",
+    "The Isley Brothers featuring Ronald Isley"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Everything but the Girl",
+   "aliases": [
+    "EBTG",
+    "Nothing Left to Lose"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Underoath",
+   "aliases": [
+    "UNDERØATH",
+    "Rey Anasco",
+    "Tim McTague",
+    "Chris Dudley",
+    "Old Underoath",
+    "Grant Brandell",
+    "Timothy McTague",
+    "Christopher Dudley"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Public Image Ltd",
+   "aliases": [
+    "PiL",
+    "End of World",
+    "Public Image Limited",
+    "The Public Image Is Rotten"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "New Found Glory",
+   "aliases": [
+    "ANFG",
+    "ISHC",
+    "IHHC",
+    "ISOHC",
+    "Cyrus Bolooki",
+    "A Newfound Glory",
+    "New Found Glory Members",
+    "Superheroes of Hardcore",
+    "International Superheroes of HC",
+    "International Heroes of Hardcore",
+    "International Superheroes of Hardcore"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Violent Femmes",
+   "aliases": [
+    "John Sparrow",
+    "Violet Femmes"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Killing Joke",
+   "aliases": [
+    "Malicious Damage"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tally Hall",
+   "aliases": [
+    "HPII",
+    "JHJH",
+    "DSISM",
+    "DSICM",
+    "Fabloo",
+    "Cojum Dip",
+    "Boralogue",
+    "Joe Hawley",
+    "Bora Karaca",
+    "Sketches 3d",
+    "Zubin Sedghi",
+    "Ross Federman",
+    "Hawaii Part 2",
+    "Hawaii Part II",
+    "Andrew Horowitz"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Halestorm",
+   "aliases": [
+    "Everest",
+    "Josh Smith",
+    "Arejay Hale",
+    "Joe Hottinger",
+    "Darkness Always Wins"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Switchfoot",
+   "aliases": [
+    "Xfoot",
+    "Tim Foreman",
+    "Spot X Studio",
+    "ITunes Session",
+    "Up in Arms Tour",
+    "Switchfoot band",
+    "Fading West Tour",
+    "Jerome Fontamillas",
+    "Chad Matthew Butler",
+    "Hello Hurricane Tour",
+    "Nothing Is Sound Tour",
+    "Looking for America Tour",
+    "The Beautiful Letdown Tour"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fine Young Cannibals",
+   "aliases": [
+    "Two Men a Drum Machine and a Trumpet"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Shins",
+   "aliases": [
+    "Captain Go",
+    "Flake Music",
+    "Neal Langford",
+    "Marty Crandall",
+    "Yuuki Matthews",
+    "Martin Crandall",
+    "Crandall, Martin",
+    "All Eyes on The Shins",
+    "I Gleek on Your Grave",
+    "Martin Lesley Crandall"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Clean Bandit",
+   "aliases": [
+    "CB X",
+    "Luke Patterson",
+    "Ssegawa-Ssekintu Kiwanuka"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Primal Scream",
+   "aliases": [
+    "PRML SCRM",
+    "Accelerator",
+    "Simone Butler"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hearts2Hearts",
+   "aliases": [
+    "Ian",
+    "A-na",
+    "Yuha",
+    "Ye-on",
+    "Carmen",
+    "Choi Ji-woo",
+    "Iconic Heart",
+    "Hearts to Hearts",
+    "Nyoman Ayu Carmenita",
+    "Hearts2Hearts discography",
+    "List of Hearts2Hearts live performances"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bread",
+   "aliases": [
+    "Bread band",
+    "Bread discography"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Rancid",
+   "aliases": [
+    "Rancid Records",
+    "Rancid Gigography",
+    "List of Rancid concert tours"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sevendust",
+   "aliases": [
+    "7dust",
+    "Decay",
+    "Vinnie Hornsby",
+    "Tomorrow's Pain",
+    "Blood and Stone"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Barenaked Ladies",
+   "aliases": [
+    "Buck Nakd",
+    "Page Music",
+    "Tyler Stewart",
+    "Barenaked Ladie",
+    "Desperation Records"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chic",
+   "aliases": [
+    "Raymond Jones",
+    "Chic Organization",
+    "Executive Realness"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Manfred Mann",
+   "aliases": [
+    "Mannfred Mann",
+    "The Ascent Of Mann"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Starship",
+   "aliases": [
+    "Mark Abrahamian",
+    "Abrahamian, Mark",
+    "Starship featuring Mickey Thomas"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "XG",
+   "aliases": [
+    "XG discography",
+    "Xtraordinary Girls",
+    "Xtraordinary Genes"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chevelle",
+   "aliases": [
+    "Matt Scott",
+    "Sam Loeffler",
+    "Joe Loeffler",
+    "Chevelle band",
+    "Any Last Words",
+    "Kyle Kirchhoff",
+    "Live from the Norva"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Escape the Fate",
+   "aliases": [
+    "EtF",
+    "TJ Bell",
+    "Bad Blood",
+    "Situations",
+    "I Am Human",
+    "Michael Money",
+    "Bryan 'Monte' Money",
+    "There's No Sympathy for the Dead"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hüsker Dü",
+   "aliases": [
+    "Husker du band"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Third Eye Blind",
+   "aliases": [
+    "3EB",
+    "3iB",
+    "Kryz Reid",
+    "Abe Millet",
+    "3 eye blind",
+    "Box of Bones",
+    "Arion Salazar",
+    "3rd Eye Blind",
+    "Brad Hargraves",
+    "Ten Years Down",
+    "Brad Hargreaves",
+    "Tony Fredianelli",
+    "Mega Collider Records",
+    "Third Eye Blind's Fourth Album"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Squeeze",
+   "aliases": [
+    "UK Squeeze",
+    "Keith Wilkinson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Butthole Surfers",
+   "aliases": [
+    "Carny",
+    "BH Surfers",
+    "Kathleen Lynch",
+    "Ta-Da the Shit Lady"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The KLF",
+   "aliases": [
+    "JAMs",
+    "JAMMS",
+    "Timelord",
+    "The Timelords",
+    "Ancients of Mumu",
+    "Solid state logik",
+    "KLF Communications",
+    "Solid state logik 1",
+    "Kopyright Liberation Front",
+    "Justified Ancients of Mu Mu",
+    "Justified Ancients of Mummu"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yazoo",
+   "aliases": [
+    "Yaz"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The The",
+   "aliases": [
+    "Thethe",
+    "The The discography",
+    "The Comeback Special",
+    "Controversial Subject"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Portugal. The Man",
+   "aliases": [
+    "P.TM",
+    "Portugal",
+    "Kyle O'Quin",
+    "Zoe Manville",
+    "Jason sechrist",
+    "Ryan neighbors",
+    "Zach carothers",
+    "Zachary carothers",
+    "Wesley James Hubbard",
+    "Zachary Scott Carothers"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bowling for Soup",
+   "aliases": [
+    "B4s",
+    "Que-so",
+    "Chris Burney",
+    "Gary Wiseman",
+    "Lance Morril",
+    "Bowling Soup",
+    "Queso Records",
+    "Erik Chandler",
+    "Don't Mind if We Do",
+    "Live And Very Attractive",
+    "Merry Flippin' Christmas",
+    "Merry Flippin' Christmas Volume 1",
+    "Acoustic in a Freakin' English Church!"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "All Time Low",
+   "aliases": [
+    "TJ Ihle",
+    "Rian Dawson",
+    "Jack Barakat",
+    "Zack Merrick",
+    "Alex W Gaskarth",
+    "Jack B. Barakat",
+    "Chris Cortilello",
+    "Alxander Gaskarth",
+    "Jack Bassam Barakat",
+    "Alex William Gaskarth"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "East 17",
+   "aliases": [
+    "E17",
+    "Dark Light",
+    "Terry Coldwell",
+    "East Seventeen"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Major Lazer",
+   "aliases": [
+    "My Love",
+    "Major Laser",
+    "Majour Lazer",
+    "Skerrit Bwoy",
+    "Give Me Future"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Loona",
+   "aliases": [
+    "Rosy",
+    "ViVi",
+    "LOOΠΔ",
+    "Go Won",
+    "Egoist",
+    "JinSoul",
+    "ViVi Wong",
+    "Wong Kahei",
+    "One & Only",
+    "Loossemble",
+    "Stan LOONA",
+    "Love Letter",
+    "Idal-ui sonyeo",
+    "Singing in the Rain",
+    "List of Loona concert tours"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Air",
+   "aliases": [
+    "Air French Band"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mr. Big",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "L.A. Guns",
+   "aliases": [
+    "Wasted",
+    "Jagosz",
+    "Pyrrhus",
+    "Raz Cue",
+    "Van Dahl",
+    "Roxy Dahl",
+    "Renegades",
+    "Jeremy Guns",
+    "Mike Jagosz",
+    "Raz Records",
+    "Stefan Adika",
+    "Johnny Crypt",
+    "Mike Gersema",
+    "Leopard Skin",
+    "Adika, Stefan"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Herman's Hermits",
+   "aliases": [
+    "Karl Green",
+    "Barry Whitwam",
+    "Herman Hermits",
+    "Herman and The Hermits",
+    "Herman and his Hermits"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Osmonds",
+   "aliases": [
+    "Brainstorm",
+    "Virl Osmond",
+    "Osmond Family",
+    "Kathlyn White",
+    "Kolob Records",
+    "One Way Rider",
+    "Osmond Brothers",
+    "Our Best to You",
+    "Donny & Marie Osmond",
+    "Songs We Sang on the Andy Williams Show"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ultravox",
+   "aliases": [
+    "Tiger Lily"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Happy Mondays",
+   "aliases": [
+    "Loads",
+    "Paul Davis",
+    "Gaz Whelan",
+    "The mondays",
+    "Gary Whelan",
+    "Forty Five EP",
+    "Baby Big Head",
+    "Freaky Dancin'",
+    "The Peel Sessions",
+    "Loads & Loads More",
+    "Baby Big Head Bootleg",
+    "The Peel Sessions 1989",
+    "The Peel Sessions 1991"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Billy Talent",
+   "aliases": [
+    "Pezz",
+    "Jon Gallant",
+    "Billy Tallent",
+    "William talent",
+    "Jonathan Gallant",
+    "Dead Silence Tour",
+    "BT1 Turns 10 Tour",
+    "Billy Talent X Tour",
+    "Billy Talent III Tour",
+    "Live From the UK Sept./2006"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "OK Go",
+   "aliases": [
+    "Okay Go",
+    "Andy Duncan",
+    "Dan Konopka",
+    "Tim Nordwind",
+    "Timothy Nordwind",
+    "Calixto Chinchile",
+    "Paracadute Recordings"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Golden Earring",
+   "aliases": [
+    "John Fenton",
+    "Lowland Gods",
+    "Gold Earring",
+    "Golden Earing",
+    "Frans Krassenburg",
+    "The Golden Earrings",
+    "The Continuing Story of Radar Love"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lacuna Coil",
+   "aliases": [
+    "Laguna Coil",
+    "Claudio Leo",
+    "Marco Biazzi",
+    "Sleep of Right",
+    "Raffaele Zagaria",
+    "Daniele Salomone",
+    "Marco Coti Zelati",
+    "Cristiano Mozzati",
+    "Cristiano Migliore",
+    "Spellbound Tour 2009",
+    "The Hottest Chicks in Metal Tour 2007"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sly and the Family Stone",
+   "aliases": [
+    "Satfs",
+    "S&tfs",
+    "Vicki Blackwell",
+    "Sly and the Stone Family",
+    "The Original Family Stone"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hatebreed",
+   "aliases": [
+    "H8brd",
+    "Novinec",
+    "H8breed",
+    "Lozinak",
+    "Matt Byrne",
+    "Lou Richards",
+    "Wayne Lozinak",
+    "Frank Novinec",
+    "F. Sean Martin",
+    "Hatebreed / Neglect",
+    "Lou \"Boulder\" Richards"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Enter Shikari",
+   "aliases": [
+    "Hybryd",
+    "Hyrbryd",
+    "Shikari",
+    "Rob Rolfe",
+    "Supercharge",
+    "Chris Batten",
+    "Rou Reynolds",
+    "Rory Clewlow",
+    "Enter Shakira",
+    "Enter Shakari",
+    "Enter Shiraki",
+    "Ambush Reality",
+    "Roughton Reynolds",
+    "Liam \"Rory\" Clewlow",
+    "Shikari Sound System"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Angels & Airwaves",
+   "aliases": [
+    "AvA",
+    "Poet",
+    "Boxcarracer",
+    "Love. Pt. 2",
+    "Love, Part II",
+    "Hallucinations",
+    "Angels airwaves",
+    "Angels & airways",
+    "Angles & Airwaves",
+    "Λngels & Λirwaves",
+    "Lngels & Lirwaves",
+    "Angels in Airwaves"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Used",
+   "aliases": [
+    "GAS Union",
+    "Greg Bester",
+    "Jeph Howard",
+    "Jepha Howard",
+    "Dan Whitesides",
+    "The Naked Truth",
+    "Anger Music Group",
+    "The Naked Truth EP"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Oingo Boingo",
+   "aliases": [
+    "Marie-Pascale Elfman"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Midnight Oil",
+   "aliases": [
+    "The Oils",
+    "Power And The Passion"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mindless Self Indulgence",
+   "aliases": [
+    "MSI",
+    "LynZ",
+    "Kitty",
+    "LynZ Way",
+    "Thank God",
+    "Vanessa YT",
+    "Lindsey Way",
+    "Steve Righ?",
+    "Less-than 3",
+    "Heart Symbol",
+    "Jennifer Dunn",
+    "Steve Montano",
+    "Uppity Cracker",
+    "Steven Montano"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Soulfly",
+   "aliases": [
+    "Solfly",
+    "Joe Nuñez",
+    "Igor Cavalera",
+    "Maximum Cavalera Tour"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alexisonfire",
+   "aliases": [
+    "Chris Steele",
+    "Jason Hastings",
+    "Jesse Ingelevics",
+    "Pink Heart Skull Sampler",
+    "Brown Heart Skull Sampler",
+    "Alexisonfire Farewell Tour",
+    "Boiled Frogs 7\" BBC Radio 1 Sessions"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Fall",
+   "aliases": [
+    "The Fallen",
+    "Lucy Rimmer"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Booker T. & the M.G.'s",
+   "aliases": [
+    "The MGs",
+    "Boot-Leg",
+    "Steve Potts",
+    "Union Extended",
+    "Booker T. and the Memphis Group"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Iron Butterfly",
+   "aliases": [
+    "Eric Braun",
+    "Erik Braun",
+    "Rare Flight",
+    "Erik Keith Brann",
+    "In-A-Gadda-Da-Vida",
+    "Charlie Marinkovich",
+    "Iron Butterfly discography",
+    "List of Iron Butterfly band members",
+    "I Can't Help But Deceive You Little Girl"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Turnstile",
+   "aliases": [
+    "Meg Mills",
+    "Pat McCrory",
+    "Franz Lyons",
+    "Daniel Fang",
+    "Brady Ebert",
+    "Move Thru Me",
+    "Turnstile discography",
+    "TURNSTILE LOVE CONNECTION"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Plain White T's",
+   "aliases": [
+    "Stop",
+    "Tim Lopez",
+    "Dave Tirio",
+    "Steve Mast",
+    "Come On Over",
+    "Mike Retondo",
+    "Tom Higginson",
+    "Tom Higgenson",
+    "Plain White T",
+    "De'Mar Hamilton",
+    "Plain White Tees",
+    "Parallel Universe",
+    "Should've Gone to Bed",
+    "Girls Always Fuel Our Inspiration"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mercyful Fate",
+   "aliases": [
+    "Mercyful",
+    "Kim Ruzz",
+    "Merciful Fate",
+    "Becky Baldwin",
+    "Bjarne T. Holm",
+    "Michael Denner",
+    "Carsten Van Der Volsing"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mike and the Mechanics",
+   "aliases": [
+    "Mike The Mechanics",
+    "Mike + The Mechanics featuring Paul Carrack"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Wonder Girls",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Black Crowes",
+   "aliases": [
+    "Jeff Cease",
+    "Black crows",
+    "Mr. Crowe's Garden",
+    "Listen Massive Tour"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Shocking Blue",
+   "aliases": [
+    "Klaasje van der Wal",
+    "The Very Best of Shocking Blue"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Libertines",
+   "aliases": [
+    "Legs XI"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Phish",
+   "aliases": [
+    "Fish",
+    "Phans",
+    "Phishhead",
+    "Phishheads",
+    "Chris Kuroda",
+    "Bivouac Jaun",
+    "Mike's groove",
+    "Music of Phish",
+    "The Phish Book",
+    "Pharmers Almanac",
+    "Live Phish 7-15-03",
+    "The Phishing Manual",
+    "Phish and their music",
+    "Surrender to the Flow"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Living Colour",
+   "aliases": [
+    "Living Color"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Buggles",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Turtles",
+   "aliases": [
+    "Al Nichol",
+    "Jim Tucker",
+    "Chuck Portz",
+    "Turtles, The",
+    "Out of Control",
+    "The Crossfires"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Breeders",
+   "aliases": [
+    "Doe",
+    "Mando Lopez",
+    "Jim Macpherson",
+    "Cheryl Lindsey",
+    "Kim and Kelley Deal"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chris Squire",
+   "aliases": [
+    "Swiss choir",
+    "Squire, Chris"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Two Door Cinema Club",
+   "aliases": [
+    "2DCC",
+    "TDCC",
+    "Kevin Baird",
+    "Alex trimble",
+    "Sam Halliday",
+    "Keep on Smiling",
+    "2 door cinema club",
+    "Kevin Stephen Baird",
+    "Tourist History World Tour"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Royal Blood",
+   "aliases": [
+    "Mike Kerr",
+    "Ben Thatcher"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "James",
+   "aliases": [
+    "James band",
+    "Mark Hunter",
+    "Gavan Whelan",
+    "Paul Gilbertson",
+    "Wake Up Superman",
+    "Debbie Knox-Hewson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Platters",
+   "aliases": [
+    "Paul Robi",
+    "David Lynch",
+    "Larry Menchek",
+    "Larry Menshek",
+    "Remember When",
+    "With This Ring",
+    "You're Making a Mistake"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Live",
+   "aliases": [
+    "Adam Kowalczyk",
+    "Kowalczyk, Adam"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sleeping with Sirens",
+   "aliases": [
+    "SwS",
+    "Nick Martin",
+    "Gabe Barham",
+    "Justin Hills",
+    "First Class Favorite",
+    "Kellin Quinn Bostwick"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Commodores",
+   "aliases": [
+    "Skyler Jett",
+    "Walter Orange",
+    "Ronald LaPread",
+    "Andre Callahan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dead or Alive",
+   "aliases": [
+    "Nude",
+    "Tim Lever",
+    "Steve Coy",
+    "Mike Percy",
+    "Jason Alburey",
+    "Nightmares in Wax",
+    "Nude – Remade Remodelled"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alt-J",
+   "aliases": [
+    "Bane",
+    "U&Me",
+    "Delta",
+    "Powders",
+    "The Actor",
+    "JJerome87",
+    "Joe Newman",
+    "Get Better",
+    "Walk a Mile",
+    "Philadelphia",
+    "Gwil Sainsbury",
+    "Losing My Mind",
+    "Hard Drive Gold",
+    "Gus Unger-Hamilton"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Editors",
+   "aliases": [
+    "Ed Lay",
+    "Unedited",
+    "Edward Lay",
+    "Editors band",
+    "Chris Urbanowicz",
+    "Editors Unedited",
+    "Elliott Williams",
+    "Tom Smith from Editors"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Thompson Twins",
+   "aliases": [
+    "Thomson Twins",
+    "She's in Love with Mystery",
+    "Thompson Twins - Greatest Hits"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "L7",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Converge",
+   "aliases": [
+    "Y2K",
+    "Y2K EP",
+    "Converge band",
+    "Shattered Void",
+    "Damon Bellorado"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alien Ant Farm",
+   "aliases": [
+    "Alien Ant",
+    "Tye Zamora",
+    "Terry Corso",
+    "Dryden Mitchell"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Level 42",
+   "aliases": [
+    "Sean Freeman",
+    "Pete Ray Biggin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fifty Fifty",
+   "aliases": [
+    "The Fifty",
+    "The Beginning",
+    "Fifty Fifty discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kara",
+   "aliases": [
+    "Kim Sung-hee",
+    "KARA girl group"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cinderella",
+   "aliases": [
+    "Rick Criniti"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bucks Fizz",
+   "aliases": [
+    "Sally Jaxx",
+    "Sally Jacks"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Screaming Trees",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Daughtry",
+   "aliases": [
+    "Doughtry",
+    "Spaceship",
+    "List of Songs by Daughtry"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Replacements",
+   "aliases": [
+    "The Mats",
+    "Dogbreath",
+    "The Placemats"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Morphine",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yellowcard",
+   "aliases": [
+    "Big if",
+    "Deep Cuts",
+    "Alex Lewis",
+    "Ryan Mendez",
+    "Peter Mosley",
+    "Still Standing",
+    "Midget Tossing",
+    "Deep Cuts - EP",
+    "Three flights up",
+    "Still Standing EP",
+    "List of Yellowcard band members",
+    "Live From Las Vegas At The Palms",
+    "ITunes Live from Las Vegas at the Palms"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ratt",
+   "aliases": [
+    "Mickey Ratt",
+    "City To City Tour",
+    "Rattus Erectus 1976–1982",
+    "Dancing Undercover World Tour",
+    "Dancing Undercover World Party"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Busted",
+   "aliases": [
+    "Busted band",
+    "The Termites",
+    "20th Anniversary & Greatest Hits Tour"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "T-ara",
+   "aliases": [
+    "Tiara",
+    "Lee Areum",
+    "Lee Ahreum",
+    "T-ara Japan Live Tour"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Overkill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mamamoo",
+   "aliases": [
+    "Waw",
+    "LLL",
+    "Chico Malo",
+    "Act 1, Scene 1"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "XTC",
+   "aliases": [
+    "3D - EP",
+    "5 Senses",
+    "Terry and the Lovemen",
+    "BBC Radio 1 Live in Concert"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Meovv",
+   "aliases": [
+    "Burning Up",
+    "Anna Tanaka",
+    "Meovv discography",
+    "Meovv filmography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lukas Graham",
+   "aliases": [
+    "Mark Falgren",
+    "Lucas Graham",
+    "Kasper Daugaard"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Blind Melon",
+   "aliases": [
+    "Travis Warren"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Puddle of Mudd",
+   "aliases": [
+    "Ubiquitous",
+    "Jimmy Allen",
+    "Puddle of mud",
+    "PUDDLE OF MUᗡᗡ",
+    "Puddle of Mudd's",
+    "James Christopher Allen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "10,000 Maniacs",
+   "aliases": [
+    "Triangles",
+    "10k maniacs",
+    "Live Twenty-Five",
+    "SPIN Radio Concert",
+    "Harlem Beach Records",
+    "Ten Thousand Maniacs",
+    "Live at the Belly Up",
+    "10,000 Maniacs discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Maná",
+   "aliases": [
+    "Calleros",
+    "Mana Remix",
+    "Juan Calleros",
+    "Sergio Vallin",
+    "Sombrero Verde",
+    "Calleros, Juan",
+    "Rayando el Sol Tour",
+    "Amar es Combatir Tour",
+    "Revolución de Amor Tour",
+    "Maná - En Toda Libertad",
+    "Amar es Combatir World Tour"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Dave Clark Five",
+   "aliases": [
+    "Rick Huxley",
+    "Dave Clark 5",
+    "Denis Payton",
+    "Lenny Davidson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eiffel 65",
+   "aliases": [
+    "Zorotl",
+    "Eifel 65",
+    "Eiffle 65"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bros",
+   "aliases": [
+    "Brosettes",
+    "The Best Remixes",
+    "Bros discography",
+    "Bros - BrosMania Releases"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rae Sremmurd",
+   "aliases": [
+    "We",
+    "Impxct",
+    "Riff 3X",
+    "Sremmurd",
+    "BoBo Swae",
+    "Ear Drummers",
+    "Drummers Ear",
+    "Rae Sremmerd",
+    "SremmLife Crew"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Hives",
+   "aliases": [
+    "Nick Arson",
+    "Howlin' Pelle",
+    "Mattias Bernvall",
+    "Randy Fitzsimmons",
+    "Sounds Like Sushi",
+    "Howling Pelle Almqvist"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "+44",
+   "aliases": [
+    "Carol Heller",
+    "(+44) Discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Social Distortion",
+   "aliases": [
+    "SxDx",
+    "Skellie",
+    "Social D",
+    "John Maurer",
+    "David Kalish"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bikini Kill",
+   "aliases": [
+    "DemiRep",
+    "Bakini kill",
+    "Bakini kills",
+    "Bikini kills",
+    "Erica Dawn Lyle"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "N.E.R.D.",
+   "aliases": [
+    "N*3*R*D",
+    "N.E.R.D discography",
+    "No-one Ever Really Dies"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Big Country",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rhapsody of Fire",
+   "aliases": [
+    "Airin",
+    "Dargor",
+    "Rhapsody",
+    "Rhapsody band",
+    "Eternal Glory",
+    "Alex Holzwarth",
+    "The Dark Secret",
+    "Alessandro Lotta",
+    "Land of Immortals",
+    "I'll Be Your Hero",
+    "Emerald Sword Saga",
+    "The Dark Secret Saga",
+    "20th Anniversary Farewell Tour",
+    "Visions from the Enchanted Lands",
+    "Tales From the Emerald Sword Saga"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Rasmus",
+   "aliases": [
+    "Dynasty",
+    "Aki Hakala",
+    "Hay & Stone",
+    "Hannu Risku",
+    "Eero Heinonen",
+    "Illka Herkman",
+    "Janne Heiskanen",
+    "Teja Kotilainen",
+    "Teja G. Records",
+    "Pauli Rantasalmi",
+    "Dynasty Recordings"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dokken",
+   "aliases": [
+    "Jon Levin",
+    "Alex De Rosso"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Five",
+   "aliases": [
+    "5ive",
+    "5ive Greatest Hits Tour"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tegan and Sara",
+   "aliases": [
+    "PLUNK",
+    "Sara Quin",
+    "Tegan Quin",
+    "Tegan sara",
+    "Sara & Tegan",
+    "Teagan & Sara",
+    "Tegan & Sarah",
+    "Tegan and Sera",
+    "Tegan Rain Quin",
+    "Sara Keirsten Quin",
+    "Tegan and Sara Quin",
+    "Under Feet Like Ours"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fountains of Wayne",
+   "aliases": [
+    "Founjtains of wayne",
+    "I Want an Alien for Christmas"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "TV on the Radio",
+   "aliases": [
+    "TVOTR",
+    "Me - I",
+    "Y King",
+    "Yr God",
+    "On a Train",
+    "Los Mataban",
+    "Tv on radio",
+    "Netti Fritti",
+    "OK Calculator",
+    "Aim to Please",
+    "Doing My Duty",
+    "Pulse of Pete",
+    "Jaleel Bunton",
+    "New Health Rock",
+    "Ending of a Show"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sister Sledge",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Unis",
+   "aliases": [
+    "Elisia",
+    "Seowon",
+    "We Unis",
+    "Superwoman",
+    "Gehlee Dangca",
+    "Elisia Parmisano"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Ting Tings",
+   "aliases": [
+    "Massage Kunst",
+    "Katie Ting Ting",
+    "We're Not The Same",
+    "We Are Not The Same",
+    "We Started Nothing Tour",
+    "The Ting Ting's second studio album"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Huey Lewis and the News",
+   "aliases": [
+    "The News",
+    "Chris Hayes",
+    "Johnnie Bamont",
+    "Mario Cippolina",
+    "Marvin McFadden",
+    "Hewey lewis and the news",
+    "Huey Lewis and the American Express"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "E Street Band",
+   "aliases": [
+    "E Street Horns",
+    "Aaron Thomas Moeller",
+    "List of E Street Band members",
+    "Bruce Springsteen and the E Street Band"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Lovin' Spoonful",
+   "aliases": [
+    "Jan Carl",
+    "Loving Spoonful"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Drifters",
+   "aliases": [
+    "Ray Lewis",
+    "Rudy Ivan",
+    "Abdul Samad",
+    "The Original Drifters",
+    "There goes my first love",
+    "Ben E. King and The Drifters",
+    "Clyde McPhatter and The Original Drifters"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Crazy Town",
+   "aliases": [
+    "Kraig Tyler",
+    "Doug Miller",
+    "Crazy Town X",
+    "Anthony Valli",
+    "Kyle Hollinger",
+    "James Bradley Jr.",
+    "Brimstone Sluggers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Soft Cell",
+   "aliases": [
+    "The Night",
+    "Soft cells"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nothing but Thieves",
+   "aliases": [
+    "Dom Craik",
+    "Conor Mason",
+    "James Price",
+    "Philip Blake",
+    "Dominic Craik",
+    "Moral Panic II",
+    "Forever & Ever More",
+    "Joe Langridge-Brown",
+    "Joseph Langridge-Brown",
+    "Nothing but Thieves discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Corrosion of Conformity",
+   "aliases": [
+    "Eric Eycke",
+    "Phil Swisher",
+    "Bobby Landgraf",
+    "Woody Weatherman",
+    "Woodroe Weatherman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "A Day to Remember",
+   "aliases": [
+    "Adtr",
+    "ADTR, LLC",
+    "Kevin Skaff",
+    "Josh Woodard",
+    "ADTR Records",
+    "Neil Westfall",
+    "Alex Shelnutt",
+    "Bobby Scruggs",
+    "Joshua Woodard",
+    "Self Help Fest",
+    "A Day to Remember timeline",
+    "Right Where You Want Me to Be"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mountain",
+   "aliases": [
+    "David Perry"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Coheed and Cambria",
+   "aliases": [
+    "Coheed",
+    "Keywork",
+    "Shabutie",
+    "Shabuetie",
+    "Jon Carleo",
+    "Zach Cooper",
+    "Coheed cambria",
+    "Good Apollo I'm Burning Star IV"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Neurosis",
+   "aliases": [
+    "Aberration",
+    "Noah Landis",
+    "Neurosis band",
+    "Dave Edwardson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Presidents of the United States of America",
+   "aliases": [
+    "Pusa",
+    "Potusa",
+    "P.U.S.",
+    "Basitar",
+    "Tpotusa",
+    "Guitbass",
+    "PUSA Inc",
+    "Jason Finn",
+    "Finn, Jason",
+    "PUSA Records",
+    "Dave Dederer",
+    "Dave Dededer",
+    "This is a Blitz",
+    "Caspar and Mollusk",
+    "Christopher Ballew"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Humble Pie",
+   "aliases": [
+    "Humble Pie Featuring Jerry Shirley"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Taking Back Sunday",
+   "aliases": [
+    "Lullaby EP",
+    "Matt Rubano",
+    "Eddie Reyes",
+    "Shaun Cooper",
+    "Reid Bayliff",
+    "Mark O'Connell",
+    "Takin back sunday",
+    "Live from Orensanz",
+    "Takeing Back Sunday",
+    "Notes from the Past",
+    "Taking back sundaty",
+    "Taking Back Sunday EP",
+    "Taking Back Sunday Demo",
+    "Live from Bamboozle '09",
+    "Taking Back Sunday's EP"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Communards",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Kooks",
+   "aliases": [
+    "The Cooks",
+    "Pull Me In",
+    "Never/Know",
+    "Paul Garred",
+    "Hugh Harris",
+    "Max Rafferty",
+    "Peter Denton",
+    "Alexis Nuñez",
+    "Luke Pritchard",
+    "The Raisin Boys"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Skunk Anansie",
+   "aliases": [
+    "Ace",
+    "Cass Lewis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Calling",
+   "aliases": [
+    "Aaron Kamin",
+    "Dom Liberati",
+    "Daniel Damico",
+    "Sean Woolstenhulme"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wet Wet Wet",
+   "aliases": [
+    "Wet Wet",
+    "Neil Mitchell",
+    "Maggie Pie & The Impostors"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sleater-Kinney",
+   "aliases": [
+    "Live in Paris"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Four Tops",
+   "aliases": [
+    "4 Tops",
+    "Four Aims",
+    "Roquel Payton",
+    "Payton, Lawrence",
+    "Alexander Morris",
+    "I'll Turn to Stone",
+    "Lawrence Payton, Jr."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Berlin",
+   "aliases": [
+    "4Play"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Brand New",
+   "aliases": [
+    "Brndnw",
+    "Brndnzzl",
+    "You Stole",
+    "Brian Lane",
+    "Brand Nizzle",
+    "Brand New EP",
+    "Sealed to Me",
+    "Garrett Tierney",
+    "Vincent Accardi",
+    "Derrick Sherman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mother Love Bone",
+   "aliases": [
+    "Mother Love Bone discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Seekers",
+   "aliases": [
+    "Myra",
+    "Ideal",
+    "Reunion",
+    "Days of My Life",
+    "The Seekers Again",
+    "All Over the World",
+    "The Seekers at Home",
+    "The Carnival Is Over",
+    "The Ultimate Collection",
+    "The Hits of The Seekers",
+    "Seekers Golden Collection",
+    "An Evening with The Seekers",
+    "Something Old Something New",
+    "More of the Fabulous Seekers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alabama",
+   "aliases": [
+    "Teddy Gentry",
+    "Alabama band",
+    "Mark Herndon",
+    "Bennett Vartanian",
+    "Alabama American band"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Adam and the Ants",
+   "aliases": [
+    "The Ants",
+    "Adam and Ants",
+    "Terry Lee Miall",
+    "Adam and the Ant",
+    "Adam & the Ants discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mr. Mister",
+   "aliases": [
+    "John Lang",
+    "Steve Farris",
+    "Stand and Deliver"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Volbeat",
+   "aliases": [
+    "Flemming C. Lund",
+    "Kaspar Boye Larsen",
+    "List of Volbeat members",
+    "List of Volbeat band members",
+    "Guitar Gangsters & Cadillac Blood Tour"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Dandy Warhols",
+   "aliases": [
+    "Eric Hedford",
+    "Dandy Worhols",
+    "Brent De Boer",
+    "Peter Holmstroem",
+    "The Andy Warhols"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mudhoney",
+   "aliases": [
+    "Live Mud",
+    "Jo Smitty",
+    "Todd Morey",
+    "Mohawk Man",
+    "Mr. Epp & The Calculations"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The 5th Dimension",
+   "aliases": [
+    "The Fifth Dimension",
+    "The Original 5th Dimension"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The J. Geils Band",
+   "aliases": [
+    "J. Geil Band",
+    "Geils, J., Band",
+    "Juke Joint Jimmy",
+    "Geils, The J., Band",
+    "J. Geils Band discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Phoenix",
+   "aliases": [
+    "Laurent Mazzalai",
+    "Laurent Brancowitz"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "G.R.L.",
+   "aliases": [
+    "Paula Van Oppen",
+    "G.R.L. discography",
+    "Show Me What You Got"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "F(x)",
+   "aliases": [
+    "Gf(x)",
+    "Sul Li",
+    "Luna Fx",
+    "Hello f",
+    "Amazing f",
+    "Choi Sul Li",
+    "Choi Seolri",
+    "F(x)'s Koala",
+    "F(x) filmography",
+    "F(x) (band) discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gerry and the Pacemakers",
+   "aliases": [
+    "Les Chadwick",
+    "Freddie Marsden",
+    "Gerry's Pacemakers",
+    "Jerry & the Pacemakers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gogol Bordello",
+   "aliases": [
+    "Pedro Erazo",
+    "Pamela Racine",
+    "Elizabeth Sun",
+    "Go-Go Bordello",
+    "Sergey Ryabtsev",
+    "United Strike Back",
+    "Pamela Jintana Racine",
+    "Gogol Bordello discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Mighty Mighty Bosstones",
+   "aliases": [
+    "TMMB",
+    "Bosstones",
+    "Leon Silva",
+    "Big Rig Records",
+    "Mighty Bosstones"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Supergrass",
+   "aliases": [
+    "Sam Williams",
+    "The Jennifers",
+    "Release the Drones"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Baccara",
+   "aliases": [
+    "Star Gala",
+    "New Baccara",
+    "Golden Stars",
+    "Woman to Woman",
+    "30th Anniversary",
+    "The Best of Baccara",
+    "The Hits Of Baccara",
+    "Baccara discography",
+    "Yes Sir I Can Boogie",
+    "The Very Best of Baccara"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Body Count",
+   "aliases": [
+    "D-ROC",
+    "Dennis Miles",
+    "D-Roc the Executioner",
+    "Body Count discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Glass Animals",
+   "aliases": [
+    "Dave Bayley",
+    "Wavey Davey",
+    "Black Mambo",
+    "Tokyo Drifting",
+    "Glass Animals discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Postal Service",
+   "aliases": [
+    "Everything Will Change",
+    "The Postal Service discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "311",
+   "aliases": [
+    "P-Nut",
+    "Dammit!",
+    "311 band",
+    "Jim Watson",
+    "SA Martinez",
+    "Tim Mahoney",
+    "Aaron Wills",
+    "Chad Sexton",
+    "Three eleven",
+    "Aaron Charles Wills",
+    "Timothy Jerome Mahoney",
+    "Douglas Vincent Martinez",
+    "Douglas Vincent \"SA\" Martinez"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Psychedelic Furs",
+   "aliases": [
+    "Vince Ely",
+    "Paul Garisto",
+    "Psychadelic furs",
+    "Psychodelic furs",
+    "The Psychedlic Furs",
+    "Psychedelic Furs, The",
+    "Live from House of Blues",
+    "The Best of The Psychedelic Furs"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mungo Jerry",
+   "aliases": [
+    "Paul King",
+    "Colin Earl",
+    "Boot Power",
+    "Mungo erry",
+    "Adults Only",
+    "Sev Lewkowicz",
+    "Byron Contostavlos"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lord Huron",
+   "aliases": [
+    "Mark Barry",
+    "Not Dead Yet",
+    "Miguel Briseño",
+    "Lord Huron discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Metal Church",
+   "aliases": [
+    "Four Hymns",
+    "Hall Aflame",
+    "Kirk Arrington",
+    "Metal Church discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Savatage",
+   "aliases": [
+    "Curtain Call"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Idles",
+   "aliases": [
+    "Mark Bowen",
+    "Jon Beavis",
+    "Lee Kiernan",
+    "Adam Devonshire",
+    "Mercedes Marxist",
+    "I Dream Guillotine",
+    "Idles (band) discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "L'Arc-en-Ciel",
+   "aliases": [
+    "Link",
+    "Awake",
+    "Laruku",
+    "Punk~en~Ciel",
+    "Twenity 2000–2010"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Collective Soul",
+   "aliases": [
+    "Ryan Hoyle",
+    "El Music Group",
+    "Jesse Triplett",
+    "Dosage Tour 2012",
+    "Here to Eternity",
+    "Collective Soul 2014 Tour",
+    "North American Winter Tour",
+    "Collective Soul Canadian Tour 2014"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Saturdays",
+   "aliases": [
+    "The Sats",
+    "Work Tour",
+    "Second Studio Album",
+    "Fourth Studio Album",
+    "The Saturdays Fourth Studio Album",
+    "List of The Saturdays concert tours"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "New Edition",
+   "aliases": [
+    "Biv",
+    "AllSix Tour",
+    "Heads of State",
+    "Bivins, Michael",
+    "Michael Lamone Bivins"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Icona Pop",
+   "aliases": [
+    "Aino Jawo",
+    "Icono pop",
+    "Iconia Pop",
+    "Caroline Hjelt",
+    "Caroline and Aino",
+    "Caroline Hjelt and Aino Jawo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Candlemass",
+   "aliases": [
+    "Jan Lindh",
+    "Dynamo Doom",
+    "Door to Doom",
+    "Mats Björkman",
+    "Lars Johansson",
+    "Johann Lanquist",
+    "Johan Längqvist",
+    "Johann Langquist",
+    "Johan Laengqvist",
+    "Mats Mappe Björkman",
+    "Sjunger Sigge Fürst",
+    "No Sleep 'til Athens",
+    "Candlemass discography",
+    "Behind the Wall of Doom",
+    "Black Heart of Candlemass"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Biffy Clyro",
+   "aliases": [
+    "Screwfish",
+    "Bify Clyro",
+    "Biffy Cliro",
+    "Cliffy biro",
+    "Billy clyro",
+    "Opposites Tour",
+    "Only Revolutions Tour"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Momoland",
+   "aliases": [
+    "MMLD",
+    "Nayun",
+    "Hyebin",
+    "Show Me",
+    "Chiri Chiri",
+    "Lee Seung Ri",
+    "Finding Momoland"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yo La Tengo",
+   "aliases": [
+    "Condo Fucks",
+    "Bobby Night Ranger"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eels",
+   "aliases": [
+    "Eeles",
+    "Bobby Jr",
+    "The Chet",
+    "Eels band",
+    "Jeff Lyster",
+    "Cookie Happened",
+    "Live and in Person!",
+    "Electro-Shock Blues Show",
+    "Eels - Live and in Person!",
+    "Live in Person! London 2006",
+    "B-Sides & Rarities 1996–2003",
+    "Live and In Person! London 2006",
+    "Eels - Live and in Person! London 2006"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Helmet",
+   "aliases": [
+    "Mike Jost",
+    "Live and Rare",
+    "Kyle Stevenson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Spiritbox",
+   "aliases": [
+    "Mike Stringer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Anathema",
+   "aliases": [
+    "Pagan Angel",
+    "Lee Douglas",
+    "We Are the Bible"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "98 Degrees",
+   "aliases": [
+    "98o",
+    "Let It Snow",
+    "Justin Jeffre",
+    "98deg and Rising"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "New Radicals",
+   "aliases": [
+    "New Rads",
+    "Иew Radicals",
+    "New Radicals Discography",
+    "Discography of the New Radicals"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Manfred Mann's Earth Band",
+   "aliases": [
+    "MMEB",
+    "Earth Band",
+    "Steve Kinch",
+    "John Linwood",
+    "Kinch, Steve",
+    "John Lingwood",
+    "Lingwood, John",
+    "Richard Marcangelo",
+    "Mannfred Mann's Earth Band"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Metric",
+   "aliases": [
+    "Empty",
+    "Metrics",
+    "Sick Muse",
+    "The Shade",
+    "Combat Baby",
+    "Metric band",
+    "The Shade EP",
+    "Joules Scott-Key"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Distillers",
+   "aliases": [
+    "Tony Bevilacqua",
+    "Live in Lockdown",
+    "The Distillers 7\"",
+    "The Distillers discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wolfmother",
+   "aliases": [
+    "Wolfmoter",
+    "Aidan Nemeth",
+    "Myles Heskett",
+    "Wolfmother II",
+    "Rock'n'roll Baby",
+    "Will Rockwell-Scott",
+    "Wolfmother's 2008 Album",
+    "List of Wolfmother awards"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stereolab",
+   "aliases": [
+    "Simon Johns",
+    "Martin Kean",
+    "Andy Ramsay",
+    "Frenck Disko",
+    "Joe Dilworth"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Crass",
+   "aliases": [
+    "Phil Free",
+    "N.A.Palmer",
+    "Pete Wright",
+    "Joy De Vivre",
+    "Eve Libertine",
+    "Bronwyn Jones",
+    "How Does It Feel?",
+    "Nagasaki Nightmare",
+    "Donna and the Kebabs",
+    "Crassical Collection",
+    "Do They Owe Us a Living?",
+    "Creative Recording And Sound Services"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Far East Movement",
+   "aliases": [
+    "GRZZLY",
+    "J-Splif",
+    "Kev Nish",
+    "DJ Virman",
+    "Prohgress",
+    "James Roh",
+    "Jae Choung",
+    "Folk Music",
+    "Kevin Nishimura"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lifehouse",
+   "aliases": [
+    "Blyss",
+    "Sergio Andrade"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Anberlin",
+   "aliases": [
+    "SaGoh",
+    "Amberlin",
+    "Annberlin",
+    "McAlhaney",
+    "Joey Bruce",
+    "Sagoh 24/7",
+    "Deon Rexroat",
+    "Jimmy Aceino",
+    "Nathan Strayer",
+    "Joseph Milligan",
+    "Christian McAlhaney",
+    "Then I Corrupt Youth",
+    "Servants After God's Own Heart"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Beautiful South",
+   "aliases": [
+    "Beautiful South, The"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Apink",
+   "aliases": [
+    "ChoBom",
+    "Pink BnN",
+    "Apink BnN",
+    "Apink Chobom",
+    "Hong Yoo-kyung",
+    "List of A Pink members"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Soul Asylum",
+   "aliases": [
+    "Pat Morley",
+    "Loud Fast Rules",
+    "Slowly But Shirley"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Descendents",
+   "aliases": [
+    "Spazzhazard",
+    "List of Descendents band members"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Sugarcubes",
+   "aliases": [
+    "The Video",
+    "Sykurmolarnir",
+    "Murder and Killing in Hell",
+    "The Sugarcubes discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Captain & Tennille",
+   "aliases": [
+    "Captain & Tenille",
+    "Captain and tennile",
+    "The captain and tenniel",
+    "The Captain and Tennille Show",
+    "Captain & Tennille discography",
+    "Captain & Tennille singles discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Los Lobos",
+   "aliases": [
+    "Frank González",
+    "Francisco González",
+    "Los Lobos discography"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Puscifer",
+   "aliases": [
+    "Puscifier",
+    "What Is...",
+    "Gunnar Olsen",
+    "Normal Isn't",
+    "Puscifer discography",
+    "Don't Shoot the Messenger"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Crash Test Dummies",
+   "aliases": [
+    "Dan Roberts",
+    "I'll Be Peaceful Then"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kep1er",
+   "aliases": [
+    "Shine",
+    "O.O.O",
+    "Kepler",
+    "Dayeon",
+    "Hiyyih",
+    "Kim Da-yeon",
+    "Hikaru Ezaki",
+    "Ezaki Hikaru",
+    "Kim Chae-hyun",
+    "Seo Young-eun",
+    "Huening Bahiyyih",
+    "Kep1er filmography",
+    "Bahiyyih Jaleh Huening"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Filter",
+   "aliases": [
+    "Filter band",
+    "Geno Lenardo",
+    "Frank Cavanagh",
+    "Remixes for the Damned"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kajagoogoo",
+   "aliases": [
+    "Kaja",
+    "Jez Strode",
+    "Steve Askew",
+    "Art Nouveau",
+    "Askew, Steve"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Average White Band",
+   "aliases": [
+    "AWB",
+    "Average White Band discography"
+   ],
+   "rank": 7
+  }
+ ]
+}

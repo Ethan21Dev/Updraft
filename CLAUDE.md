@@ -10,8 +10,19 @@ Read PLAN.md before any work. It is the source of truth for scope, rules and mil
 - No backend, no accounts, no secrets, no player data. Public APIs only, with a descriptive User-Agent and no keys.
 - Phone first: test layouts at iPhone width.
 
-## Commands (fill in as they are added)
-- `npm install`, `npm run dev`, `npm test`, `npm run build`
+## Commands
+- `npm install`: install dev tools
+- `npm run dev`: local dev server (add `-- --host` to open it on a phone on the same Wi-Fi)
+- `npm test`: Vitest unit tests (`tests/`)
+- `npm run typecheck`: TypeScript check
+- `npm run build`: type check and build the static site to `dist/`
+
+## Code map
+- `src/matching.ts`: normalizing, typo-tolerant answer matching (aliases + edit distance)
+- `src/ranking.ts`: 1–7 rank per answer, best-of per prompt, 100 ft per rank, round altitude
+- `src/timer.ts`: clock-based 30 s countdown
+- `src/data/`: category files (M1: one hand-made category)
+- `src/main.ts`, `src/style.css`, `src/balloon.ts`: screens, styling, balloon art
 
 ## Workflow
 - Work on a branch, open a PR per milestone, and describe what was built and how it was tested.

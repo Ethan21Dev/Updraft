@@ -85,18 +85,18 @@ export interface MatchResult {
 /** Matches typed answers against one category's names and aliases. */
 export class AnswerMatcher {
   private readonly exact = new Map<string, Answer>();
-  private readonly keys: Array<{ key: string; answer: Answer }> = [];
+  private readonly keys: Array<{ key: string; answer: Answer; alias: boolean }> = [];
 
   constructor(answers: readonly Answer[]) {
     for (const answer of answers) {
-      for (const text of [answer.name, ...answer.aliases]) {
+      [answer.name, ...answer.aliases].forEach((text, i) => {
         const key = normalize(text);
-        if (!key) continue;
+        if (!key) return;
         const existing = this.exact.get(key);
         // If two answers share a key, keep the better known one (lower rank).
         if (!existing || answer.rank < existing.rank) this.exact.set(key, answer);
-        this.keys.push({ key, answer });
-      }
+        this.keys.push({ key, answer, alias: i > 0 });
+      });
     }
   }
 
@@ -119,8 +119,11 @@ export class AnswerMatcher {
       // People rarely mistype the first letter, and allowing it lets unrelated
       // names match ("Boston" is two letters from "Rostov").
       if (entry.key[0] !== key[0]) continue;
-      const max = typoBudget(key, entry.key);
-      if (max === 0) continue;
+      // Aliases (old names, spellings, nicknames) get one typo fewer than the
+      // main name, so a near miss of an obscure alias ("Bospor" for Kerch)
+      // can't pass for a different answer ("Boston").
+      const max = typoBudget(key, entry.key) - (entry.alias ? 1 : 0);
+      if (max <= 0) continue;
       const d = editDistance(key, entry.key, max);
       if (d > max) continue;
       // Closest wins; on a tie, prefer the better known answer so a typo never

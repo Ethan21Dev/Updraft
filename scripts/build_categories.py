@@ -90,6 +90,9 @@ class CategorySpec:
     # Keep only redirects close to the name: for works, whose redirects often
     # name things inside them (a game's units, a show's characters).
     strict_aliases: bool = False
+    # Drop sentence-case titles like "Loot box" or "Video game crash of 1983":
+    # topics about the thing, where real titles are written in title case.
+    skip_topics: bool = False
     # Extra aliases by answer name, for well-known short names redirects miss.
     extra_aliases: dict[str, list[str]] = field(default_factory=dict)
 
@@ -133,6 +136,7 @@ AFRICA = [
 CATEGORIES: list[CategorySpec] = [
     CategorySpec(
         id="tv_stars",
+        limit=1200,
         prompt="Name a TV star",
         sources=[
             "Primetime Emmy Award for Outstanding Lead Actor in a Drama Series",
@@ -183,7 +187,7 @@ CATEGORIES: list[CategorySpec] = [
         ],
         include=r"\bband\b|\bgroup\b|\bduo\b|\btrio\b|\bquartet\b|\bensemble\b",
         exclude=r"\bsinger\b|\brapper\b|record label|\balbum\b|\bsong\b|company|media group|\bcharacter\b|genre|\btype of\b|whose members|consisting of|ethnic|comedy|\bwith (rock )?band\b|association|organi[sz]ation|\bfestival\b|\baward\b|\bchart\b",
-        limit=700,
+        limit=1800,
     ),
     CategorySpec(
         id="nba_players",
@@ -191,7 +195,7 @@ CATEGORIES: list[CategorySpec] = [
         sources=[f"List of NBA players ({c})" for c in ["A", "B", "C", "D", "E–F", "G", "H", "I–J", "K", "L", "M", "N–O", "P–Q", "R", "S", "T–V", "W–Z"]],
         include=r"basketball",
         exclude=r"\bteam\b|\bseason\b|\barena\b|\bleague\b|referee|\bdraft\b|^basketball (coach|executive)",
-        limit=900,
+        limit=2500,
         people=True,
         extra_aliases={
             "LeBron James": ["LeBron", "King James"],
@@ -214,6 +218,7 @@ CATEGORIES: list[CategorySpec] = [
     ),
     CategorySpec(
         id="tv_shows",
+        limit=2000,
         strict_aliases=True,
         prompt="Name a TV show",
         sources=[
@@ -261,7 +266,20 @@ CATEGORIES: list[CategorySpec] = [
     CategorySpec(
         id="world_cities",
         prompt="Name a city outside the US",
-        sources=["List of cities with over 1 million inhabitants", "List of national capitals"],
+        sources=[
+            "List of cities with over 1 million inhabitants", "List of national capitals", "List of largest cities",
+            "List of cities by international visitors", "List of European cities by population within city limits",
+            "List of towns and cities with 100,000 or more inhabitants", "List of cities in Africa by population",
+            "List of cities in China by population", "List of cities in India by population", "List of cities in Japan",
+            "List of cities in Canada", "List of cities in Australia", "List of cities in the United Kingdom",
+            "List of cities in Germany by population", "List of cities in Italy",
+            "List of communes in France with over 20,000 inhabitants", "List of cities and towns in Russia by population",
+            "List of Indonesian cities by population", "List of cities in Pakistan by population",
+            "List of largest cities and towns in Turkey", "List of cities in South Korea", "List of cities in Vietnam",
+            "Cities of the Philippines", "List of cities in Argentina by population", "List of cities in Mexico",
+            "List of cities in Egypt", "List of cities in Ukraine", "List of cities in Sweden", "List of cities in Portugal",
+            "Cities in New Zealand",
+        ],
         comma_name=True,
         skip_titles=[
             "Capital of Japan", "Capital of Wales", "City proper", "Grid plan", "Primate city", "Metropolis",
@@ -281,12 +299,13 @@ CATEGORIES: list[CategorySpec] = [
             r"united states|\bUS\b|U\.S\.|\bisland country\b|^country\b|\bprovince\b|\bdistrict\b|\bcounty\b|"
             r"neighbo|\bstate of\b|territory|^sovereign state|technology|metropolitan municipality"
         ),
-        limit=700,
+        limit=1600,
     ),
     CategorySpec(
         id="dog_breeds",
+        limit=900,
         prompt="Name a dog breed",
-        sources=["List of dog breeds"],
+        sources=["List of dog breeds", "List of dog crossbreeds", "List of extinct dog breeds", "List of dog breeds from India"],
         include=DOGGY + r"|\bbreed of\b|landrace",
         exclude=(
             r"\bperson\b|disease|kennel club|organi[sz]ation|\bfilm\b|\bbook\b|\bcharacter\b|\bwolf\b|"
@@ -295,13 +314,13 @@ CATEGORIES: list[CategorySpec] = [
             r"grooming|\bpark\b|\bcare\b|domestication|intelligence|disposition|\bprocess\b"
         ),
         blank_title=DOGGY,
-        skip_titles=["Dog intelligence", "Dog breed", "Dog type", "Dog", "Mongrel", "Hairless dog", "Breed-specific legislation", "Dog licence",
+        skip_titles=["Royal corgis", "Coydog", "Drafting (dog)", "Kennel Club of India", "Dog intelligence", "Dog breed", "Dog type", "Dog", "Mongrel", "Hairless dog", "Breed-specific legislation", "Dog licence",
             # Jobs and topics, not breeds or types.
             "Hunting dog", "Herding dog", "Sled dog", "Guard dog", "Toy dog", "Companion dog", "Gun dog", "Water dog",
             "Carriage dog", "Lap dog", "Police dog", "Detection dog", "Service dog", "Therapy dog", "Livestock guardian dog",
             "Free-ranging dog", "Dogs in warfare", "Soviet space dogs", "Aging in dogs", "Dogs in religion",
             "Body language of dogs", "Worldwide usage of police dogs", "Rare breed", "Working terrier", "Bulldog type",
-            "African village dog",
+            "African village dog", "Pointing dog", "School dog", "Cell dog", "Mercy dog", "Rez dog",
         ],
         # Popular crossbreeds the breed list leaves out.
         titles=["Labradoodle", "Goldendoodle", "Cockapoo", "Puggle", "Maltipoo"],
@@ -328,11 +347,12 @@ CATEGORIES: list[CategorySpec] = [
         include=r"\b199\d\b.*\bfilm\b|\bfilm\b.*\b199\d\b",
         exclude=r"\bseries\b|soundtrack|\balbum\b|\bsong\b|\bnovel\b|\bdirector\b|\bact(or|ress)\b|\bfestival\b|company|studio|distributor",
         match_title=True,
-        limit=900,
+        limit=2000,
     ),
     CategorySpec(
         id="video_games",
         strict_aliases=True,
+        skip_topics=True,
         prompt="Name a video game",
         sources=[
             "List of best-selling video games",
@@ -349,6 +369,21 @@ CATEGORIES: list[CategorySpec] = [
             "List of Game of the Year awards",
             "List of best-selling video game franchises",
             "List of esports games",
+            "List of best-selling PlayStation video games",
+            "List of best-selling PlayStation 3 video games",
+            "List of best-selling PlayStation 5 video games",
+            "List of best-selling PlayStation Portable video games",
+            "List of best-selling Xbox One video games",
+            "List of best-selling Game Boy Advance video games",
+            "List of best-selling Nintendo 3DS video games",
+            "List of best-selling Nintendo 64 video games",
+            "List of best-selling Super Nintendo Entertainment System video games",
+            "List of best-selling Nintendo Entertainment System video games",
+            "List of best-selling GameCube video games",
+            "List of best-selling Wii U video games",
+            "List of best-selling Sega Genesis video games",
+            "List of best-selling mobile games",
+            "List of most-played mobile games by player count",
         ],
         # Hugely played games the sales and "best of" lists miss.
         titles=[
@@ -364,6 +399,7 @@ CATEGORIES: list[CategorySpec] = [
             "Expansion pack", "Sexual content in video games", "Sports video game", "Video game console",
             "Video game remake", "Strategy game", "Ed Boon", "Xbox", "Xbox (division)", "Xbox Live Arcade", "MobyGames", "Nintendo Classics", "Tencent Games",
             "Super Game Boy", "Golden age of arcade video games", "Sixth generation of video game consoles",
+            "BigHit Series", "Pachinko", "Speedrunning", "Multicart", "GameStop", "Tamagotchi",
         ],
         extra_aliases={
             "Pokémon Red, Blue, and Yellow": ["Pokémon Red and Blue", "Pokémon Red", "Pokémon Blue"],
@@ -371,12 +407,16 @@ CATEGORIES: list[CategorySpec] = [
         },
         match_title=True,
         exclude=(
-            r"company|developer|publisher|console|creator|producer|\bengine\b|designer|platform|studio|magazine|\bawards?\b|"
+            r"company|developer|publisher|console|creator|producer|\bengine\b|designer|\bplatform(?!(er|s)?\b ?(video )?games?\b)|studio|magazine|\bawards?\b|"
             r"\bcharacter\b|composer|\bfilm\b|\bpeople\b|(?<!-)\bperson\b|genre|journalist|critic|programmer|business model|aggregator|burial|"
             r"\bsequence\b|played over|\bindustry\b|website|\bterm\b|\bboard game\b|\bcard game\b|game show|\btelevision\b|"
-            r"\btournament\b|\bleague\b|\bteam\b|\bconvention\b|\bexpo\b|\bservice\b|\bstore\b|\bcontroller\b|\bdatabase\b|\baccessory\b|\bgeneration of\b|\bbrand\b"
+            r"\btournament\b|\bleague\b|\bteam\b|\bconvention\b|\bexpo\b|\bservice\b|\bstore\b|\bcontrollers?\b|\bdatabase\b|\baccessor(y|ies)\b|\bgeneration of\b|\bbrand\b|"
+            r"\bretailer\b|manufacturer|\bdivision\b|\bprogram\b|competition|championship|\bevent\b|exhibition|broadcaster|"
+            r"emulator|cartridge|adapter|\bbook\b|organi[sz]ation|collective|(?<!in-)\bdevelopment\b|\btype of\b|\bclass of\b|"
+            r"classification|\bprocess\b|^act of|recession|gambling|tabletop|playing cards|\bmode\b|packaging|subset|"
+            r"\bitem\b|additional content|notable for"
         ),
-        limit=900,
+        limit=2000,
     ),
     CategorySpec(
         id="singers",
@@ -398,7 +438,7 @@ CATEGORIES: list[CategorySpec] = [
             r"^(?!.*(singer|rapper|vocalist)).*\b(guitarist|drummer|bassist|pianist|keyboardist|violinist|"
             r"saxophonist|trumpeter|composer|conductor|DJ|producer|organist)\b"
         ),
-        limit=900,
+        limit=1800,
         people=True,
     ),
     CategorySpec(
@@ -410,7 +450,7 @@ CATEGORIES: list[CategorySpec] = [
             r"pterosaur|plesiosaur|ichthyosaur|mosasaur|crocodyl|synapsid|pelycosaur|pseudosuchian|therapsid|dinocephal|\blist\b|\bfilm\b|\bcharacter\b|\bfamily\b|"
             r"\bclade\b|\border\b|\bspecimen\b"
         ),
-        limit=900,
+        limit=1500,
         extra_aliases={
             "Tyrannosaurus": ["T. rex", "Tyrannosaurus rex", "T-Rex"],
             "Velociraptor": ["Raptor"],
@@ -431,6 +471,8 @@ CATEGORIES: list[CategorySpec] = [
     ),
     CategorySpec(
         id="scientists",
+        limit=2500,
+        skip_topics=True,
         prompt="Name a famous scientist",
         sources=[
             "List of Nobel laureates in Physics",
@@ -450,7 +492,9 @@ CATEGORIES: list[CategorySpec] = [
         exclude=(
             r"\bprize\b|\baward\b|\buniversity\b|\binstitute\b|\blaboratory\b|\bjournal\b|\bbook\b|\bfilm\b|"
             r"discipline|\bbranch\b|\bfield\b|\bstudy of\b|\bwho stud|\bprofession\b|\boccupation\b|\bscience of\b|"
-            r"\blaws?\b|\bprinciple\b|\beffect\b|\bequation\b|\btheorem\b|\bwork by\b|\btreatise\b"
+            r"\blaws?\b|\bprinciple\b|\beffect\b|\bequation\b|\btheorem\b|\bwork by\b|\btreatise\b|"
+            r"\breaction\b|\bmethod\b|\btechnique\b|^concept\b|\bhypothesis\b|rule of thumb|\bcompounds?\b|"
+            r"\bsoftware\b|spectroscopy|\bengineering\b|^chemistry\b|^(type|group|area|class) of"
         ),
         # Household names the Nobel and subject lists miss.
         titles=[
@@ -653,12 +697,26 @@ def shortdesc(page: dict) -> str:
     return (page.get("pageprops") or {}).get("wikibase-shortdesc", "")
 
 
+SMALL_WORDS = {"a", "an", "and", "as", "at", "by", "for", "in", "of", "on", "or", "the", "to", "vs.", "with"}
+
+
+def is_topic_title(title: str) -> bool:
+    """A sentence-case title ("Open world", "Hearthstone in esports"): a later
+    word is a lowercase ordinary word and none is capitalised."""
+    words = re.sub(r"\s*\(.*\)$", "", title).split()[1:]
+    lower = [w for w in words if w[:1].isalpha() and w == w.lower() and w not in SMALL_WORDS]
+    upper = [w for w in words if w != w.lower()]  # "Raman", "al-Haytham"
+    return bool(lower) and not upper
+
+
 def fits(page: dict, spec: CategorySpec) -> bool:
     """Does this candidate article answer the prompt?"""
     props = page.get("pageprops") or {}
     if "disambiguation" in props or page["title"].startswith(("List of", "Lists of")):
         return False
     if page["title"] in spec.skip_titles:
+        return False
+    if spec.skip_topics and is_topic_title(page["title"]):
         return False
     if not spec.include:
         return True
@@ -764,8 +822,9 @@ def make_rows(
         if comma_name:
             name = name.split(", ")[0]
         if name_drop:
-            short = re.sub(name_drop, "", name, flags=re.I).strip()
-            # "Samoyed dog" -> "Samoyed", but "Portuguese Water Dog" keeps its full name.
+            short = re.sub(name_drop, "", name).strip()
+            # "Samoyed dog" -> "Samoyed", but "Portuguese Water Dog" and "Taiwan Dog",
+            # where "Dog" is part of the breed's name, keep their full names.
             if short and " " not in short:
                 name = short
         k = key(name)

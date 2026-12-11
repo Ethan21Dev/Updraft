@@ -1,9 +1,11 @@
 import type { Hint } from '../ranking';
 
 /**
- * One clue per prompt, each pointing at one of that prompt's most niche
- * answers. Drafted by Claude for Ethan to review (M3). A test checks that each
- * clue's answer is on its list at rank 6 or 7 and that the clue doesn't name it.
+ * One clue per prompt, each pointing at a fairly niche answer that a clue can
+ * still bring to mind. Drafted by Claude for Ethan to review (M3). A test checks
+ * that each clue's answer is on its list at rank 4 or higher and that the clue
+ * doesn't name it. (Rank 4 since the lists grew: their new deep tail is too
+ * obscure for a clue to help.)
  */
 export const HINTS: Record<string, Hint> = {
   tv_stars: {
@@ -51,7 +53,7 @@ export const HINTS: Record<string, Hint> = {
     answer: 'Lesotho',
   },
   scientists: {
-    clue: 'The American physicist who built the first working laser in 1960, using a ruby crystal.',
-    answer: 'Theodore Maiman',
+    clue: 'The DuPont chemist who discovered Teflon by accident in 1938, in a gas cylinder that seemed empty.',
+    answer: 'Roy J. Plunkett',
   },
 };

@@ -12,6 +12,14 @@ import build_categories as bc  # noqa: E402
 SPEC = bc.CategorySpec(id="t", prompt="Name a thing", include=r"\bdog\b", exclude=r"\bfood\b", blank_title=r"hound")
 
 
+class TopicTitleTests(unittest.TestCase):
+    def test_sentence_case_titles_are_topics(self):
+        for t in ["Open world", "Loot box", "Video game crash of 1983", "Hearthstone in esports"]:
+            self.assertTrue(bc.is_topic_title(t), t)
+        for t in ["Tetris", "Rock Band 2", "A Game About Digging a Hole", "Doom (1993 video game)", "Plants vs. Zombies"]:
+            self.assertFalse(bc.is_topic_title(t), t)
+
+
 class AssignRanks(unittest.TestCase):
     def test_every_band_used_for_a_long_list(self):
         ranks = bc.assign_ranks(700)
@@ -54,8 +62,8 @@ class Shaping(unittest.TestCase):
         self.assertEqual(rows[1].title, "Kingston, Jamaica")
 
     def test_name_drop_shortens_the_shown_name(self):
-        rows = bc.make_rows([("Samoyed dog", 9), ("Dog", 5), ("Portuguese Water Dog", 4)], 5, name_drop=r"\s+dog$")
-        self.assertEqual([r.name for r in rows], ["Samoyed", "Dog", "Portuguese Water Dog"])
+        rows = bc.make_rows([("Samoyed dog", 9), ("Dog", 5), ("Portuguese Water Dog", 4), ("Taiwan Dog", 3)], 5, name_drop=r"\s+dog$")
+        self.assertEqual([r.name for r in rows], ["Samoyed", "Dog", "Portuguese Water Dog", "Taiwan Dog"])
         self.assertEqual(rows[0].title, "Samoyed dog")
 
     def test_make_rows_dedupes_and_limits(self):

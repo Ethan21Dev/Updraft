@@ -99,7 +99,7 @@ const WRONG: Record<CategoryId, string[]> = {
   world_cities: ['New York', 'Chicago', 'Boston', 'Miami', 'France', 'Europe'],
   dog_breeds: ['Cat', 'Wolf', 'Fox', 'Hyena'],
   movies_1990s: ['Avatar', 'Inception', 'Frozen', 'Barbie', 'Friends'],
-  video_games: ['Xbox', 'PlayStation', 'Chess', 'Monopoly'],
+  video_games: ['Xbox', 'PlayStation', 'Chess', 'Steam'],
   singers: ['Beethoven', 'Coldplay'],
   dinosaurs: ['Pterodactyl', 'Godzilla', 'Mammoth', 'Megalodon', 'Dodo'],
   africa_countries: ['Dubai', 'Brazil', 'India', 'Oman', 'Yemen'],

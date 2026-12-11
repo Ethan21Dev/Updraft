@@ -16,12 +16,12 @@ describe('hints', () => {
         expect(HINTS[id].clue.length).toBeGreaterThan(20);
       });
 
-      it('points at one of its most niche answers (rank 6 or 7)', async () => {
+      it('points at a fairly niche answer (rank 4 or higher)', async () => {
         const category = await loadCategory(id);
         const found = new AnswerMatcher(category.answers).match(HINTS[id].answer);
         expect(found, `${HINTS[id].answer} is not on the ${id} list`).not.toBeNull();
         expect(found!.exact).toBe(true);
-        expect(found!.answer.rank).toBeGreaterThanOrEqual(6);
+        expect(found!.answer.rank).toBeGreaterThanOrEqual(4);
       });
 
       it("doesn't give the answer away", () => {

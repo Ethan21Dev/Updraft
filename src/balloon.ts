@@ -1,22 +1,113 @@
-/** Inline SVG for the hot air balloon. Original art, drawn for Updraft. */
-export const balloonSvg = `
-<svg viewBox="0 0 120 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <defs>
-    <clipPath id="envelope">
-      <path d="M60 4 C24 4 6 30 6 58 C6 86 30 104 46 118 L74 118 C90 104 114 86 114 58 C114 30 96 4 60 4 Z" />
-    </clipPath>
-  </defs>
-  <g clip-path="url(#envelope)">
-    <rect x="0" y="0" width="120" height="120" fill="#ef6f6c" />
-    <rect x="22" y="0" width="16" height="120" fill="#f7b267" />
-    <rect x="52" y="0" width="16" height="120" fill="#fff3e0" />
-    <rect x="82" y="0" width="16" height="120" fill="#f7b267" />
-    <rect x="0" y="92" width="120" height="8" fill="#5b8e7d" opacity="0.85" />
-  </g>
-  <path d="M60 4 C24 4 6 30 6 58 C6 86 30 104 46 118 L74 118 C90 104 114 86 114 58 C114 30 96 4 60 4 Z"
-        fill="none" stroke="#3d2c2e" stroke-width="3" />
-  <line x1="47" y1="118" x2="50" y2="146" stroke="#3d2c2e" stroke-width="2" />
-  <line x1="73" y1="118" x2="70" y2="146" stroke="#3d2c2e" stroke-width="2" />
-  <rect x="46" y="144" width="28" height="20" rx="4" fill="#a0673c" stroke="#3d2c2e" stroke-width="3" />
-  <line x1="46" y1="152" x2="74" y2="152" stroke="#3d2c2e" stroke-width="1.5" />
-</svg>`;
+/**
+ * Pixel art for Updraft: the hot air balloon, clouds, sun and hills.
+ * Original art, drawn for Updraft as character grids (see pixel.ts).
+ */
+import { pixelSvg, type Palette } from './pixel';
+
+const PALETTE: Palette = {
+  K: '#151a36', // outline navy
+  R: '#ef5a5a', // coral
+  r: '#c43f4a',
+  A: '#ffb547', // apricot
+  a: '#e08f2c',
+  C: '#fff4dc', // cream
+  c: '#e9d6b4',
+  G: '#3fa56b', // band
+  g: '#2b7d4f',
+  W: '#ffffff',
+  Y: '#ffe066', // flame
+  O: '#ff8a3d',
+  B: '#b5743f', // basket
+  b: '#7c4a25',
+};
+
+/** Half-widths of the envelope, row by row, top to bottom. */
+const ENVELOPE = [2, 4, 6, 7, 8, 9, 9, 10, 10, 10, 10, 9, 9, 8, 7, 6, 5, 4, 3, 2];
+const WIDTH = 21;
+const MID = 10;
+const BAND_ROW = 14;
+
+/** Builds the balloon's character grid. Exported so tests can check its shape. */
+export function balloonRows(): string[] {
+  const filled = (x: number, y: number) =>
+    y >= 0 && y < ENVELOPE.length && Math.abs(x - MID) <= ENVELOPE[y];
+  const rows: string[] = [];
+  ENVELOPE.forEach((hw, y) => {
+    let row = '';
+    for (let x = 0; x < WIDTH; x++) {
+      const dx = x - MID;
+      if (!filled(x, y)) { row += '.'; continue; }
+      const edge = !filled(x - 1, y) || !filled(x + 1, y) || !filled(x, y - 1) || !filled(x, y + 1);
+      if (edge) { row += 'K'; continue; }
+      if (y >= 3 && y <= 6 && dx === -hw + 2) { row += 'W'; continue; }
+      const shade = dx >= hw - 2;
+      if (y === BAND_ROW || y === BAND_ROW + 1) { row += shade ? 'g' : 'G'; continue; }
+      // Stripes run top to bottom and pinch in with the envelope.
+      const band = Math.min(4, Math.floor(((dx / (hw + 0.5)) + 1) * 2.5));
+      const colour = ['R', 'A', 'C', 'A', 'R'][band];
+      row += shade ? colour.toLowerCase() : colour;
+    }
+    rows.push(row);
+  });
+  const pad = (s: string) => {
+    const left = Math.floor((WIDTH - s.length) / 2);
+    return '.'.repeat(left) + s + '.'.repeat(WIDTH - s.length - left);
+  };
+  rows.push(
+    pad('.K.....K.'),
+    pad('K...Y...K'),
+    pad('K..YOY..K'),
+    pad('KKKKKKKKK'),
+    pad('KBBbBbBBK'),
+    pad('KbbbbbbbK'),
+    pad('KBBbBbBBK'),
+    pad('KKKKKKKKK'),
+  );
+  return rows;
+}
+
+export const balloonSvg = pixelSvg(balloonRows(), PALETTE);
+
+const CLOUD = [
+  '.....WWWW.......',
+  '...WWWWWWWW.WW..',
+  '..WWWWWWWWWWWWW.',
+  'WWWWWWWWWWWWWWWW',
+  '.SSSSSSSSSSSSSS.',
+];
+export const cloudSvg = pixelSvg(CLOUD, { W: '#ffffff', S: '#cfe2f7' });
+
+const SUN = [
+  '...YYYY...',
+  '.YYYYYYYY.',
+  '.YYLLYYYY.',
+  'YYLLYYYYYY',
+  'YYLYYYYYYY',
+  'YYYYYYYYYY',
+  'YYYYYYYYOY',
+  '.YYYYYYOO.',
+  '.YYYYOOOY.',
+  '...YYYY...',
+];
+export const sunSvg = pixelSvg(SUN, { Y: '#ffd23f', L: '#fff3b0', O: '#f6a623' });
+
+/** Rolling pixel hills for the bottom of the sky. */
+function hillRows(): string[] {
+  const width = 64;
+  const height = 8;
+  const tops: number[] = [];
+  for (let x = 0; x < width; x++) {
+    tops.push(Math.round(3 + 1.6 * Math.sin(x / 5) + 1.2 * Math.sin(x / 2.3 + 1)));
+  }
+  const rows: string[] = [];
+  for (let y = 0; y < height; y++) {
+    let row = '';
+    for (let x = 0; x < width; x++) {
+      const t = Math.max(0, tops[x]);
+      row += y < t ? '.' : y === t ? 'L' : y < t + 2 && (x + y) % 3 === 0 ? 'L' : 'D';
+    }
+    rows.push(row);
+  }
+  return rows;
+}
+export const hillsSvg = pixelSvg(hillRows(), { L: '#5cc46f', D: '#2f8f55' }, 'preserveAspectRatio="xMidYMax slice"');

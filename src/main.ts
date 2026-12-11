@@ -1,5 +1,9 @@
+import '@fontsource/pixelify-sans/400.css';
+import '@fontsource/pixelify-sans/700.css';
+import '@fontsource/silkscreen/400.css';
+import '@fontsource/silkscreen/700.css';
 import './style.css';
-import { balloonSvg } from './balloon';
+import { balloonSvg, cloudSvg, hillsSvg, sunSvg } from './balloon';
 import { availableIds, loadCategory } from './data/catalog';
 import { HINTS } from './data/hints';
 import { FEET_PER_RANK, MAX_RANK, Round, pickPrompts, type GuessResult, type PromptResult } from './ranking';
@@ -23,6 +27,13 @@ function rankDots(rank: number): string {
   return `<span class="dots" aria-label="Rank ${rank} of ${MAX_RANK}">${dots}</span>`;
 }
 
+/** Pixel sun, drifting clouds and hills shared by every sky. */
+function scenery(clouds = 3): string {
+  let html = `<div class="sun">${sunSvg}</div>`;
+  for (let i = 1; i <= clouds; i++) html += `<div class="cloud c${i}">${cloudSvg}</div>`;
+  return html;
+}
+
 function clearPending(): void {
   if (pending !== null) clearTimeout(pending);
   pending = null;
@@ -33,14 +44,23 @@ function showStart(): void {
   clearPending();
   app.innerHTML = `
     <section class="screen start">
-      <div class="sky">
-        <div class="cloud c1"></div><div class="cloud c2"></div>
+      <div class="sky start-sky">
+        ${scenery()}
+        <div class="title-block">
+          <h1 class="title">Updraft</h1>
+          <p class="tagline">Go niche. Float higher.</p>
+        </div>
         <div class="balloon idle">${balloonSvg}</div>
+        <div class="hills">${hillsSvg}</div>
       </div>
       <div class="panel">
-        <h1>Updraft</h1>
-        <p class="lede">Seven prompts, 30 seconds each. Name the most niche answer you can: the more obscure it is, the higher your balloon floats.</p>
-        <button class="primary" id="play">Play</button>
+        <p class="lede">Name the most niche answer you can. The more obscure it is, the higher your balloon floats.</p>
+        <ul class="facts">
+          <li><strong>7</strong>prompts</li>
+          <li><strong>30s</strong>each</li>
+          <li><strong>1</strong>hint</li>
+        </ul>
+        <button class="primary big" id="play">Play</button>
       </div>
     </section>`;
   app.querySelector('#play')!.addEventListener('click', () => void startRound());
@@ -82,10 +102,10 @@ function showPrompt(): void {
       <div class="timebar"><div class="fill" id="timefill"></div></div>
       <h2 class="prompt">${escapeHtml(p.category.prompt)}</h2>
       <div class="sky play-sky">
-        <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+        ${scenery()}
         <div class="altitude" id="altitude">${feet(r.altitude)}</div>
         <div class="balloon" id="balloon">${balloonSvg}</div>
-        <div class="ground"></div>
+        <div class="hills">${hillsSvg}</div>
         <div class="between" id="between" hidden></div>
       </div>
       <p class="feedback" id="feedback" aria-live="polite">Unlimited answers. Your most niche one counts.</p>
@@ -224,7 +244,7 @@ function showRoundOver(): void {
   app.innerHTML = `
     <section class="screen over">
       <div class="sky end-sky">
-        <div class="cloud c1"></div><div class="cloud c2"></div>
+        ${scenery(2)}
         <div class="balloon idle">${balloonSvg}</div>
       </div>
       <div class="panel">

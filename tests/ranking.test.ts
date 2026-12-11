@@ -51,7 +51,7 @@ describe('PromptScore', () => {
 
   it('rejects unknown and empty answers without changing the score', () => {
     const p = new PromptScore(dinosaurs);
-    expect(p.guess('Pterodactyl')).toEqual({ kind: 'unknown', input: 'Pterodactyl' });
+    expect(p.guess('Pterodactyl')).toEqual({ kind: 'unknown', input: 'Pterodactyl', bonusMs: 5000 });
     expect(p.guess('   ')).toEqual({ kind: 'empty' });
     expect(p.bestRank).toBeNull();
     expect(p.climb).toBe(0);
@@ -92,6 +92,8 @@ describe('Round', () => {
     expect(r.altitude).toBe(1100);
     expect(r.results.map((x) => x.climb)).toEqual([400, 700, 0]);
     expect(r.results[2].best).toBeNull();
+    expect(r.results[2].skipped).toBe(false);
+    expect(r.results.map((x) => x.categoryId)).toEqual(['a', 'b', 'c']);
   });
 
   it('counts the current prompt in the live altitude but not in the banked one', () => {

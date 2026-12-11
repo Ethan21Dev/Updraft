@@ -5,6 +5,11 @@ import type { Answer, Category } from './types';
 /** The balloon climbs this far for each rank of a prompt's best answer. */
 export const FEET_PER_RANK = 100;
 export const MAX_RANK = 7;
+/** Prompts in a full round. */
+export const PROMPTS_PER_ROUND = 7;
+/** Time added for an answer that isn't on the list, and the most a prompt can gain. */
+export const WRONG_BONUS_MS = 5_000;
+export const MAX_BONUS_MS = 10_000;
 
 /** Feet climbed for a prompt whose best answer has this rank (null = none). */
 export function climbForRank(rank: Rank | null): number {
@@ -13,7 +18,7 @@ export function climbForRank(rank: Rank | null): number {
 
 export type GuessResult =
   | { kind: 'empty' }
-  | { kind: 'unknown'; input: string }
+  | { kind: 'unknown'; input: string; bonusMs: number }
   | { kind: 'duplicate'; answer: Answer }
   | { kind: 'accepted'; answer: Answer; rank: Rank; newBest: boolean };
 
@@ -25,6 +30,7 @@ export class PromptScore {
   private readonly matcher: AnswerMatcher;
   private readonly used = new Set<string>();
   private bestAnswer: Answer | null = null;
+  private bonusGiven = 0;
   readonly accepted: Answer[] = [];
 
   constructor(readonly category: Category) {
@@ -34,7 +40,11 @@ export class PromptScore {
   guess(input: string): GuessResult {
     if (!input.trim()) return { kind: 'empty' };
     const m = this.matcher.match(input);
-    if (!m) return { kind: 'unknown', input };
+    if (!m) {
+      const bonusMs = Math.min(WRONG_BONUS_MS, MAX_BONUS_MS - this.bonusGiven);
+      this.bonusGiven += bonusMs;
+      return { kind: 'unknown', input, bonusMs };
+    }
     if (this.used.has(m.answer.name)) return { kind: 'duplicate', answer: m.answer };
 
     this.used.add(m.answer.name);
@@ -42,6 +52,10 @@ export class PromptScore {
     const newBest = !this.bestAnswer || m.answer.rank > this.bestAnswer.rank;
     if (newBest) this.bestAnswer = m.answer;
     return { kind: 'accepted', answer: m.answer, rank: m.answer.rank, newBest };
+  }
+
+  get bonusMs(): number {
+    return this.bonusGiven;
   }
 
   get best(): Answer | null {
@@ -57,19 +71,32 @@ export class PromptScore {
   }
 }
 
+export interface Hint {
+  /** A clue pointing at one of the prompt's most niche answers. */
+  clue: string;
+  /** The answer the clue points to (must be on the list). */
+  answer: string;
+}
+
 export interface PromptResult {
+  categoryId: string;
   prompt: string;
   best: Answer | null;
   climb: number;
+  skipped: boolean;
 }
 
-/** A round: a list of prompts played in order, adding up to a final altitude. */
+/** A round: prompts played in order, adding up to a final altitude. */
 export class Round {
   private index = 0;
   private current: PromptScore | null;
+  private hintSpent = false;
   readonly results: PromptResult[] = [];
 
-  constructor(readonly categories: readonly Category[]) {
+  constructor(
+    readonly categories: readonly Category[],
+    private readonly hints: Readonly<Record<string, Hint>> = {},
+  ) {
     if (categories.length === 0) throw new Error('A round needs at least one prompt');
     this.current = new PromptScore(categories[0]);
   }
@@ -96,17 +123,55 @@ export class Round {
     return this.bankedAltitude + (this.current ? this.current.climb : 0);
   }
 
-  /** Close the current prompt (time ran out) and move to the next one. */
+  /** True while the one hint per round is unused and this prompt has a clue. */
+  get canHint(): boolean {
+    return !this.hintSpent && this.current !== null && this.current.category.id in this.hints;
+  }
+
+  get hintUsed(): boolean {
+    return this.hintSpent;
+  }
+
+  /** Spend the round's hint on the current prompt. */
+  useHint(): Hint | null {
+    if (!this.canHint) return null;
+    this.hintSpent = true;
+    return this.hints[this.current!.category.id];
+  }
+
+  /** Time ran out: bank the best answer and move on. */
   finishPrompt(): PromptResult {
+    return this.close(false);
+  }
+
+  /** The player skipped: move on with no climb for this prompt. */
+  skip(): PromptResult {
+    return this.close(true);
+  }
+
+  private close(skipped: boolean): PromptResult {
     if (!this.current) throw new Error('The round is already over');
+    const p = this.current;
     const result: PromptResult = {
-      prompt: this.current.category.prompt,
-      best: this.current.best,
-      climb: this.current.climb,
+      categoryId: p.category.id,
+      prompt: p.category.prompt,
+      best: skipped ? null : p.best,
+      climb: skipped ? 0 : p.climb,
+      skipped,
     };
     this.results.push(result);
     this.index += 1;
     this.current = this.index < this.categories.length ? new PromptScore(this.categories[this.index]) : null;
     return result;
   }
+}
+
+/** Pick up to `count` different ids in random order. */
+export function pickPrompts<T>(ids: readonly T[], count = PROMPTS_PER_ROUND, random = Math.random): T[] {
+  const pool = [...ids];
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  return pool.slice(0, Math.min(count, pool.length));
 }

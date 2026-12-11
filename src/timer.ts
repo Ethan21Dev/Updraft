@@ -43,6 +43,13 @@ export class Countdown {
     }
   }
 
+  /** Add time to a running countdown (wrong-answer bonus). */
+  addTime(ms: number): void {
+    if (this.endsAt === 0 || this.expired || ms <= 0) return;
+    this.endsAt += ms;
+    this.tick();
+  }
+
   get running(): boolean {
     return this.handle !== null;
   }

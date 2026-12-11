@@ -4,12 +4,12 @@ import { availableIds, loadCategory } from './data/catalog';
 import { HINTS } from './data/hints';
 import { FEET_PER_RANK, MAX_RANK, Round, pickPrompts, type GuessResult, type PromptResult } from './ranking';
 import { Countdown, PROMPT_SECONDS } from './timer';
+import { copyText, feet, shareText } from './share';
 
 /** How long the "Time!" card shows between prompts. */
 const BETWEEN_MS = 1800;
 
 const app = document.querySelector<HTMLElement>('#app')!;
-const feet = (n: number) => `${n.toLocaleString('en-US')} ft`;
 let round: Round | null = null;
 let countdown: Countdown | null = null;
 let pending: ReturnType<typeof setTimeout> | null = null;
@@ -220,6 +220,7 @@ function showRoundOver(): void {
       return `<li><span class="q">${escapeHtml(res.prompt)}</span><span class="a">${right}</span></li>`;
     })
     .join('');
+  const text = shareText(r.results, r.altitude);
   app.innerHTML = `
     <section class="screen over">
       <div class="sky end-sky">
@@ -229,12 +230,20 @@ function showRoundOver(): void {
       <div class="panel">
         <h1 class="final">You reached ${feet(r.altitude)}</h1>
         <ul class="results">${rows}</ul>
+        <pre class="share-preview" aria-label="Your result to share">${escapeHtml(text)}</pre>
         <div class="end-actions">
-          <button class="primary" id="again">Play again</button>
+          <button class="primary" id="share">Share</button>
+          <button class="ghost" id="again">Play again</button>
         </div>
+        <p class="feedback" id="copied" aria-live="polite"></p>
       </div>
     </section>`;
   app.querySelector('#again')!.addEventListener('click', () => void startRound());
+  app.querySelector('#share')!.addEventListener('click', async () => {
+    const ok = await copyText(text);
+    const el = app.querySelector<HTMLElement>('#copied');
+    if (el) el.textContent = ok ? 'Copied! Paste it anywhere.' : 'Copy didn\'t work here. Select the result above to copy it.';
+  });
 }
 
 showStart();

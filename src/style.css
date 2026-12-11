@@ -261,5 +261,17 @@ button.ghost:disabled, button.primary:disabled { opacity: 0.5; }
 .results .a { display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap; justify-content: flex-end; text-align: right; }
 .results .best { font-weight: 700; }
 .results .climb { font-variant-numeric: tabular-nums; color: var(--sage); font-weight: 700; }
+.share-preview {
+  margin: 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid rgba(61, 44, 46, 0.15);
+  font: inherit;
+  font-size: 1.05rem;
+  white-space: pre-wrap;
+  user-select: all;
+  -webkit-user-select: all;
+}
 .end-actions { display: flex; gap: 10px; }
 .end-actions button { flex: 1; }

@@ -132,8 +132,8 @@ const SPEAKER_OFF = [
   '...CC.C...C',
   '....C......',
 ];
-export const speakerOnSvg = pixelSvg(SPEAKER_ON, { C: '#fff4dc' });
-export const speakerOffSvg = pixelSvg(SPEAKER_OFF, { C: '#fff4dc' });
+export const speakerOnSvg = pixelSvg(SPEAKER_ON, { C: '#14305a' });
+export const speakerOffSvg = pixelSvg(SPEAKER_OFF, { C: '#14305a' });
 
 /** A fixed scatter of pixel stars (seeded, so it looks the same every time). */
 function starRows(): string[] {

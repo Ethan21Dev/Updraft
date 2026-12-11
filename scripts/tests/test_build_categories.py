@@ -54,8 +54,8 @@ class Shaping(unittest.TestCase):
         self.assertEqual(rows[1].title, "Kingston, Jamaica")
 
     def test_name_drop_shortens_the_shown_name(self):
-        rows = bc.make_rows([("Samoyed dog", 9), ("Dog", 5)], 5, name_drop=r"\s+dog$")
-        self.assertEqual([r.name for r in rows], ["Samoyed", "Dog"])
+        rows = bc.make_rows([("Samoyed dog", 9), ("Dog", 5), ("Portuguese Water Dog", 4)], 5, name_drop=r"\s+dog$")
+        self.assertEqual([r.name for r in rows], ["Samoyed", "Dog", "Portuguese Water Dog"])
         self.assertEqual(rows[0].title, "Samoyed dog")
 
     def test_make_rows_dedupes_and_limits(self):
@@ -67,6 +67,22 @@ class Shaping(unittest.TestCase):
         row = bc.Row("Beagle", [], "Beagle")
         bc.set_aliases(row, ["Beagel", "Beagles", "Beagle (dog)", "beagle", "Talk:Beagle", "12345"])
         self.assertEqual(sorted(row.aliases), ["Beagel", "Beagles"])
+
+    def test_strict_aliases_keep_other_ways_to_write_the_name(self):
+        row = bc.Row("Clash of Clans", [], "Clash of Clans")
+        bc.set_aliases(row, ["COC", "X-Bow", "Archer Queen", "Clash of Clan"], strict=True)
+        self.assertEqual(sorted(row.aliases), ["COC", "Clash of Clan"])
+        gta = bc.Row("Grand Theft Auto V", [], "Grand Theft Auto V")
+        bc.set_aliases(gta, ["GTA V", "GTA 5", "Michael De Santa"], ["GTA Five"], strict=True)
+        self.assertEqual(gta.aliases, ["GTA Five", "GTA V", "GTA 5"])
+
+    def test_redirects_to_parts_of_an_article_are_not_aliases(self):
+        row = bc.Row("Beyoncé", [], "Beyoncé")
+        bc.set_aliases(row, ["Queen Bey", "Beyoncé discography", "Formation World Tour", "List of songs by Beyoncé"])
+        self.assertEqual(row.aliases, ["Queen Bey"])
+        family = bc.Row("Family Guy", [], "Family Guy")
+        bc.set_aliases(family, ["Griffin family"])
+        self.assertEqual(family.aliases, ["Griffin family"])
 
 
 class Fits(unittest.TestCase):

@@ -116,6 +116,9 @@ export class AnswerMatcher {
 
     let best: MatchResult | null = null;
     for (const entry of this.keys) {
+      // People rarely mistype the first letter, and allowing it lets unrelated
+      // names match ("Boston" is two letters from "Rostov").
+      if (entry.key[0] !== key[0]) continue;
       const max = typoBudget(key, entry.key);
       if (max === 0) continue;
       const d = editDistance(key, entry.key, max);

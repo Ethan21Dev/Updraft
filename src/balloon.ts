@@ -111,3 +111,54 @@ function hillRows(): string[] {
   return rows;
 }
 export const hillsSvg = pixelSvg(hillRows(), { L: '#5cc46f', D: '#2f8f55' }, 'preserveAspectRatio="xMidYMax slice"');
+
+const SPEAKER_ON = [
+  '....C......',
+  '...CC...C..',
+  'CCCCC.C..C.',
+  'CCCCC..C.C.',
+  'CCCCC..C.C.',
+  'CCCCC.C..C.',
+  '...CC...C..',
+  '....C......',
+];
+const SPEAKER_OFF = [
+  '....C......',
+  '...CC......',
+  'CCCCC.C...C',
+  'CCCCC..C.C.',
+  'CCCCC...C..',
+  'CCCCC..C.C.',
+  '...CC.C...C',
+  '....C......',
+];
+export const speakerOnSvg = pixelSvg(SPEAKER_ON, { C: '#fff4dc' });
+export const speakerOffSvg = pixelSvg(SPEAKER_OFF, { C: '#fff4dc' });
+
+/** A fixed scatter of pixel stars (seeded, so it looks the same every time). */
+function starRows(): string[] {
+  const width = 90;
+  const height = 60;
+  let seed = 7;
+  const rand = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const grid = Array.from({ length: height }, () => Array<string>(width).fill('.'));
+  for (let i = 0; i < 70; i++) {
+    const x = Math.floor(rand() * width);
+    const y = Math.floor(rand() * height);
+    grid[y][x] = rand() < 0.25 ? 'Y' : 'W';
+  }
+  return grid.map((r) => r.join(''));
+}
+export const starsSvg = pixelSvg(starRows(), { W: '#ffffff', Y: '#ffe9a8' }, 'preserveAspectRatio="xMidYMid slice"');
+
+const MOON = [
+  '..CCCC..',
+  '.CCCCCC.',
+  'CCGCCCCC',
+  'CCCCCGCC',
+  'CCCCCCCC',
+  'CGCCCCCC',
+  '.CCCCGC.',
+  '..CCCC..',
+];
+export const moonSvg = pixelSvg(MOON, { C: '#f3efe0', G: '#c9c3ad' });

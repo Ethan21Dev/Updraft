@@ -3,10 +3,12 @@ import '@fontsource/pixelify-sans/700.css';
 import '@fontsource/silkscreen/400.css';
 import '@fontsource/silkscreen/700.css';
 import './style.css';
-import { balloonSvg, cloudSvg, hillsSvg, sunSvg } from './balloon';
+import { balloonSvg, cloudSvg, hillsSvg, moonSvg, speakerOffSvg, speakerOnSvg, starsSvg, sunSvg } from './balloon';
+import { applySky, bandAt, skyLayers, skyProgress } from './sky';
+import { isMuted, setMuted, sounds, unlockSound } from './sound';
 import { availableIds, loadCategory } from './data/catalog';
 import { HINTS } from './data/hints';
-import { FEET_PER_RANK, MAX_RANK, Round, pickPrompts, type GuessResult, type PromptResult } from './ranking';
+import { FEET_PER_RANK, MAX_RANK, PROMPTS_PER_ROUND, Round, pickPrompts, type GuessResult, type PromptResult } from './ranking';
 import { Countdown, PROMPT_SECONDS } from './timer';
 import { copyText, feet, shareText } from './share';
 
@@ -27,12 +29,31 @@ function rankDots(rank: number): string {
   return `<span class="dots" aria-label="Rank ${rank} of ${MAX_RANK}">${dots}</span>`;
 }
 
-/** Pixel sun, drifting clouds and hills shared by every sky. */
+/** Altitude layers, pixel sun and moon, stars and drifting clouds shared by every sky. */
 function scenery(clouds = 3): string {
-  let html = `<div class="sun">${sunSvg}</div>`;
+  let html = skyLayers();
+  html += `<div class="stars">${starsSvg}</div><div class="moon">${moonSvg}</div><div class="sun">${sunSvg}</div>`;
   for (let i = 1; i <= clouds; i++) html += `<div class="cloud c${i}">${cloudSvg}</div>`;
   return html;
 }
+
+/** The square sound button, top right on every screen. */
+function soundButton(): string {
+  const muted = isMuted();
+  return `<button class="icon-btn" id="sound" type="button" aria-pressed="${muted}" aria-label="${muted ? 'Sound off' : 'Sound on'}">${muted ? speakerOffSvg : speakerOnSvg}</button>`;
+}
+
+function wireSoundButton(): void {
+  const btn = app.querySelector<HTMLButtonElement>('#sound');
+  btn?.addEventListener('click', () => {
+    setMuted(!isMuted());
+    unlockSound();
+    btn.outerHTML = soundButton();
+    wireSoundButton();
+  });
+}
+
+const MAX_FEET = PROMPTS_PER_ROUND * MAX_RANK * FEET_PER_RANK;
 
 function clearPending(): void {
   if (pending !== null) clearTimeout(pending);
@@ -44,26 +65,46 @@ function showStart(): void {
   clearPending();
   app.innerHTML = `
     <section class="screen start">
-      <div class="sky start-sky">
-        ${scenery()}
+      <div class="scene">
+        <div class="sky start-sky">${scenery()}
+          <div class="balloon idle">${balloonSvg}</div>
+          <div class="hills">${hillsSvg}</div>
+        </div>
+        <div class="topbar">
+          <div class="stat-panel">
+            <span class="stat" title="Highest possible climb"><span class="stat-icon">${balloonSvg}</span><span class="stat-dim">Top</span><strong>${feet(MAX_FEET)}</strong></span>
+          </div>
+          ${soundButton()}
+        </div>
         <div class="title-block">
           <h1 class="title">Updraft</h1>
-          <p class="tagline">Go niche. Float higher.</p>
+          <p class="subtitle">Go niche</p>
+          <p class="tagline">Float higher</p>
         </div>
-        <div class="balloon idle">${balloonSvg}</div>
-        <div class="hills">${hillsSvg}</div>
       </div>
-      <div class="panel">
-        <p class="lede">Name the most niche answer you can. The more obscure it is, the higher your balloon floats.</p>
-        <ul class="facts">
-          <li><strong>7</strong>prompts</li>
-          <li><strong>30s</strong>each</li>
-          <li><strong>1</strong>hint</li>
-        </ul>
-        <button class="primary big" id="play">Play</button>
+      <div class="menu">
+        <button class="primary big" id="play"><span aria-hidden="true">▲</span> Lift off <span aria-hidden="true">▲</span></button>
+        <button class="menu-btn" id="how" type="button" aria-expanded="false">How to play</button>
+        <div class="howto" id="howto" hidden>
+          <p>Each prompt names a category. You have 30 seconds to name as many answers as you like.</p>
+          <p>Your most niche answer counts: rank 1 is the obvious pick, rank 7 the deep cut. Every rank is 100 ft of climb.</p>
+          <p>A wrong answer adds 5 seconds, up to 10. One hint per round. Skip if you're stuck.</p>
+        </div>
+        <p class="footnote">${PROMPTS_PER_ROUND} prompts <span class="sep">■</span> ${PROMPT_SECONDS} s each</p>
       </div>
     </section>`;
-  app.querySelector('#play')!.addEventListener('click', () => void startRound());
+  app.querySelector('#play')!.addEventListener('click', () => {
+    unlockSound();
+    void startRound();
+  });
+  const how = app.querySelector<HTMLButtonElement>('#how')!;
+  how.addEventListener('click', () => {
+    const box = app.querySelector<HTMLElement>('#howto')!;
+    box.hidden = !box.hidden;
+    how.setAttribute('aria-expanded', String(!box.hidden));
+  });
+  wireSoundButton();
+  applySky(app.querySelector<HTMLElement>('.start-sky')!, 0);
 }
 
 async function startRound(): Promise<void> {
@@ -95,15 +136,21 @@ function showPrompt(): void {
   const p = r.prompt!;
   app.innerHTML = `
     <section class="screen play">
-      <header class="bar">
-        <span class="count">${r.promptNumber} of ${r.categories.length}</span>
-        <span class="timer" id="timer" role="timer" aria-live="off">${PROMPT_SECONDS}</span>
-      </header>
+      <div class="topbar">
+        <div class="stat-panel">
+          <span class="stat"><span class="stat-icon">${balloonSvg}</span><strong id="altitude">${feet(r.altitude)}</strong></span>
+        </div>
+        <div class="top-right">
+          <span class="timer" id="timer" role="timer" aria-live="off">${PROMPT_SECONDS}</span>
+          ${soundButton()}
+        </div>
+      </div>
       <div class="timebar"><div class="fill" id="timefill"></div></div>
+      <p class="count">Prompt ${r.promptNumber} of ${r.categories.length}</p>
       <h2 class="prompt">${escapeHtml(p.category.prompt)}</h2>
       <div class="sky play-sky">
         ${scenery()}
-        <div class="altitude" id="altitude">${feet(r.altitude)}</div>
+        <span class="band-label" id="band">${bandAt(0).label}</span>
         <div class="balloon" id="balloon">${balloonSvg}</div>
         <div class="hills">${hillsSvg}</div>
         <div class="between" id="between" hidden></div>
@@ -116,8 +163,8 @@ function showPrompt(): void {
         <button class="primary" type="submit">Go</button>
       </form>
       <div class="actions">
-        ${r.canHint ? '<button class="ghost" id="hint" type="button">Hint (1 per round)</button>' : ''}
-        <button class="ghost" id="skip" type="button">Skip, no climb</button>
+        ${r.canHint ? '<button class="menu-btn" id="hint" type="button">Hint <span class="tag">1 left</span></button>' : ''}
+        <button class="menu-btn" id="skip" type="button">Skip <span class="tag">no climb</span></button>
       </div>
       <ul class="chips" id="chips"></ul>
     </section>`;
@@ -142,7 +189,8 @@ function showPrompt(): void {
   });
   app.querySelector('#skip')!.addEventListener('click', () => endPrompt(true));
   input.focus();
-  updateBalloon();
+  wireSoundButton();
+  updateBalloon(true);
 
   const timerEl = app.querySelector<HTMLElement>('#timer')!;
   const fillEl = app.querySelector<HTMLElement>('#timefill')!;
@@ -150,6 +198,7 @@ function showPrompt(): void {
   countdown = new Countdown(PROMPT_SECONDS * 1000, {
     tickMs: 100,
     onTick: (s, ms) => {
+      if (timerEl.textContent !== String(s) && s <= 5 && s > 0) sounds.tick();
       timerEl.textContent = String(s);
       timerEl.classList.toggle('low', s <= 5);
       fillEl.style.transform = `scaleX(${Math.min(1, ms / (PROMPT_SECONDS * 1000))})`;
@@ -169,6 +218,7 @@ function handleGuess(result: GuessResult): void {
       fb.classList.add('bad');
       fb.textContent = result.bonusMs > 0 ? `Not recognized, try again. +${result.bonusMs / 1000} s` : 'Not recognized, try again.';
       if (result.bonusMs > 0) countdown?.addTime(result.bonusMs);
+      sounds.wrong();
       break;
     case 'duplicate':
       fb.classList.add('meh');
@@ -176,6 +226,8 @@ function handleGuess(result: GuessResult): void {
       break;
     case 'accepted': {
       fb.classList.add(result.newBest ? 'good' : 'ok');
+      if (result.newBest) sounds.accepted(result.rank);
+      else sounds.notHigher();
       const tail = result.newBest ? `Climbing to ${feet(round!.altitude)}!` : 'Not higher than your best.';
       fb.innerHTML = `<strong>${escapeHtml(result.answer.name)}</strong> ${rankDots(result.rank)} rank ${result.rank}. ${tail}`;
       const chip = document.createElement('li');
@@ -191,12 +243,24 @@ function handleGuess(result: GuessResult): void {
   fb.classList.add('flash');
 }
 
-function updateBalloon(): void {
+function updateBalloon(instant = false): void {
   const alt = round!.altitude;
   const lift = Math.min(1, alt / maxAltitude());
   app.querySelector<HTMLElement>('#balloon')?.style.setProperty('--lift', String(lift));
   const altEl = app.querySelector<HTMLElement>('#altitude');
   if (altEl) altEl.textContent = feet(alt);
+  const sky = app.querySelector<HTMLElement>('.play-sky');
+  if (sky) {
+    const progress = skyProgress(alt, maxAltitude());
+    if (instant) sky.classList.add('instant');
+    applySky(sky, progress);
+    if (instant) {
+      void sky.offsetWidth;
+      sky.classList.remove('instant');
+    }
+    const band = app.querySelector<HTMLElement>('#band');
+    if (band) band.textContent = bandAt(progress).label;
+  }
 }
 
 function endPrompt(skipped: boolean): void {
@@ -206,6 +270,7 @@ function endPrompt(skipped: boolean): void {
   updateBalloon();
   app.querySelector<HTMLInputElement>('#guess')?.setAttribute('disabled', '');
   app.querySelectorAll<HTMLButtonElement>('.actions button, .answer button').forEach((b) => (b.disabled = true));
+  if (!skipped) sounds.timeUp();
   showBetween(result);
   pending = setTimeout(next, BETWEEN_MS);
 }
@@ -243,21 +308,32 @@ function showRoundOver(): void {
   const text = shareText(r.results, r.altitude);
   app.innerHTML = `
     <section class="screen over">
+      <div class="topbar">
+        <div class="stat-panel">
+          <span class="stat"><span class="stat-icon">${balloonSvg}</span><strong>${feet(r.altitude)}</strong></span>
+        </div>
+        ${soundButton()}
+      </div>
       <div class="sky end-sky">
         ${scenery(2)}
+        <span class="band-label">${bandAt(skyProgress(r.altitude, maxAltitude())).label}</span>
         <div class="balloon idle">${balloonSvg}</div>
+        <div class="hills">${hillsSvg}</div>
       </div>
       <div class="panel">
         <h1 class="final">You reached ${feet(r.altitude)}</h1>
         <ul class="results">${rows}</ul>
         <pre class="share-preview" aria-label="Your result to share">${escapeHtml(text)}</pre>
         <div class="end-actions">
-          <button class="primary" id="share">Share</button>
-          <button class="ghost" id="again">Play again</button>
+          <button class="primary big" id="share">Share</button>
+          <button class="menu-btn" id="again">Play again</button>
         </div>
         <p class="feedback" id="copied" aria-live="polite"></p>
       </div>
     </section>`;
+  wireSoundButton();
+  applySky(app.querySelector<HTMLElement>('.end-sky')!, skyProgress(r.altitude, maxAltitude()));
+  sounds.roundOver();
   app.querySelector('#again')!.addEventListener('click', () => void startRound());
   app.querySelector('#share')!.addEventListener('click', async () => {
     const ok = await copyText(text);

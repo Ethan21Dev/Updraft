@@ -104,6 +104,35 @@ describe('game screens', () => {
     expect(text(app, '#altitude')).toBe('700 ft');
   });
 
+  it('changes the sky as the balloon climbs', async () => {
+    const app = await boot();
+    await play(app);
+    expect(text(app, '#band')).toBe('Fields');
+    expect(app.querySelector<HTMLElement>('.play-sky')!.dataset.band).toBe('fields');
+    answer(app, 'Eoraptor');
+    // One prompt round: 700 ft of a 700 ft maximum is the top of the sky.
+    expect(text(app, '#band')).toBe('Space');
+    expect(app.querySelector<HTMLElement>('.layer-space')!.style.opacity).toBe('1');
+  });
+
+  it('toggles the sound button', async () => {
+    const app = await boot();
+    const btn = () => app.querySelector<HTMLButtonElement>('#sound')!;
+    expect(btn().getAttribute('aria-pressed')).toBe('false');
+    btn().click();
+    expect(btn().getAttribute('aria-pressed')).toBe('true');
+    btn().click();
+    expect(btn().getAttribute('aria-pressed')).toBe('false');
+  });
+
+  it('shows how to play', async () => {
+    const app = await boot();
+    const box = app.querySelector<HTMLElement>('#howto')!;
+    expect(box.hidden).toBe(true);
+    app.querySelector<HTMLButtonElement>('#how')!.click();
+    expect(app.querySelector<HTMLElement>('#howto')!.hidden).toBe(false);
+  });
+
   it('shows typed text as text, never as markup', async () => {
     const app = await boot();
     await play(app);

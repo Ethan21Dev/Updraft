@@ -68,6 +68,21 @@ describe('Countdown', () => {
     expect(onExpire).toHaveBeenCalledTimes(1);
   });
 
+  it('adds bonus time to a running countdown', () => {
+    const onExpire = vi.fn();
+    const c = new Countdown(30_000, { onExpire });
+    c.start();
+    vi.advanceTimersByTime(20_000);
+    c.addTime(5_000);
+    expect(c.secondsLeft()).toBe(15);
+    vi.advanceTimersByTime(14_000);
+    expect(onExpire).not.toHaveBeenCalled();
+    vi.advanceTimersByTime(1_000);
+    expect(onExpire).toHaveBeenCalledTimes(1);
+    c.addTime(5_000);
+    expect(c.secondsLeft()).toBe(0);
+  });
+
   it('reports full time before it starts', () => {
     expect(new Countdown(30_000).secondsLeft()).toBe(30);
   });

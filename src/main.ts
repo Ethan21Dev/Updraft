@@ -1,21 +1,21 @@
 import './style.css';
 import { balloonSvg } from './balloon';
-import { dinosaurs } from './data/dinosaurs';
-import { FEET_PER_RANK, MAX_RANK, Round, type GuessResult } from './ranking';
+import { availableIds, loadCategory } from './data/catalog';
+import { HINTS } from './data/hints';
+import { FEET_PER_RANK, MAX_RANK, Round, pickPrompts, type GuessResult, type PromptResult } from './ranking';
 import { Countdown, PROMPT_SECONDS } from './timer';
-import type { Category } from './types';
 
-/** M1 plays the one hand-made category. M3 grows this to 7 of 12 categories. */
-const ROUND_CATEGORIES: Category[] = [dinosaurs];
+/** How long the "Time!" card shows between prompts. */
+const BETWEEN_MS = 1800;
 
 const app = document.querySelector<HTMLElement>('#app')!;
+const feet = (n: number) => `${n.toLocaleString('en-US')} ft`;
 let round: Round | null = null;
 let countdown: Countdown | null = null;
+let pending: ReturnType<typeof setTimeout> | null = null;
 
 const escapeHtml = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
-
-const feet = (n: number) => `${n.toLocaleString('en-US')} ft`;
 
 function rankDots(rank: number): string {
   let dots = '';
@@ -23,8 +23,14 @@ function rankDots(rank: number): string {
   return `<span class="dots" aria-label="Rank ${rank} of ${MAX_RANK}">${dots}</span>`;
 }
 
+function clearPending(): void {
+  if (pending !== null) clearTimeout(pending);
+  pending = null;
+}
+
 function showStart(): void {
   countdown?.stop();
+  clearPending();
   app.innerHTML = `
     <section class="screen start">
       <div class="sky">
@@ -33,20 +39,35 @@ function showStart(): void {
       </div>
       <div class="panel">
         <h1>Updraft</h1>
-        <p class="lede">Name the most niche answer you can. The more obscure it is, the higher your balloon floats.</p>
+        <p class="lede">Seven prompts, 30 seconds each. Name the most niche answer you can: the more obscure it is, the higher your balloon floats.</p>
         <button class="primary" id="play">Play</button>
       </div>
     </section>`;
-  app.querySelector('#play')!.addEventListener('click', startRound);
+  app.querySelector('#play')!.addEventListener('click', () => void startRound());
 }
 
-function startRound(): void {
-  round = new Round(ROUND_CATEGORIES);
+async function startRound(): Promise<void> {
+  countdown?.stop();
+  clearPending();
+  app.innerHTML = `<section class="screen loading"><p class="lede">Filling the balloon…</p></section>`;
+  try {
+    const ids = pickPrompts(availableIds());
+    const categories = await Promise.all(ids.map((id) => loadCategory(id)));
+    round = new Round(categories, HINTS);
+  } catch {
+    app.innerHTML = `
+      <section class="screen loading">
+        <p class="lede">Couldn't load the prompts. Check your connection and try again.</p>
+        <button class="primary" id="retry">Try again</button>
+      </section>`;
+    app.querySelector('#retry')!.addEventListener('click', () => void startRound());
+    return;
+  }
   showPrompt();
 }
 
 function maxAltitude(): number {
-  return ROUND_CATEGORIES.length * MAX_RANK * FEET_PER_RANK;
+  return round!.categories.length * MAX_RANK * FEET_PER_RANK;
 }
 
 function showPrompt(): void {
@@ -55,7 +76,7 @@ function showPrompt(): void {
   app.innerHTML = `
     <section class="screen play">
       <header class="bar">
-        <span class="count">Prompt ${r.promptNumber} of ${r.categories.length}</span>
+        <span class="count">${r.promptNumber} of ${r.categories.length}</span>
         <span class="timer" id="timer" role="timer" aria-live="off">${PROMPT_SECONDS}</span>
       </header>
       <div class="timebar"><div class="fill" id="timefill"></div></div>
@@ -65,13 +86,19 @@ function showPrompt(): void {
         <div class="altitude" id="altitude">${feet(r.altitude)}</div>
         <div class="balloon" id="balloon">${balloonSvg}</div>
         <div class="ground"></div>
+        <div class="between" id="between" hidden></div>
       </div>
       <p class="feedback" id="feedback" aria-live="polite">Unlimited answers. Your most niche one counts.</p>
+      <p class="hint-text" id="hinttext" hidden></p>
       <form class="answer" id="form" autocomplete="off">
         <input id="guess" type="text" inputmode="text" enterkeyhint="send" autocapitalize="words"
                spellcheck="false" placeholder="Type an answer" aria-label="Your answer" maxlength="60" />
         <button class="primary" type="submit">Go</button>
       </form>
+      <div class="actions">
+        ${r.canHint ? '<button class="ghost" id="hint" type="button">Hint (1 per round)</button>' : ''}
+        <button class="ghost" id="skip" type="button">Skip, no climb</button>
+      </div>
       <ul class="chips" id="chips"></ul>
     </section>`;
 
@@ -79,10 +106,21 @@ function showPrompt(): void {
   const input = app.querySelector<HTMLInputElement>('#guess')!;
   form.addEventListener('submit', (e) => {
     e.preventDefault();
+    if (!round || round.prompt !== p) return;
     handleGuess(p.guess(input.value));
     input.value = '';
     input.focus();
   });
+  app.querySelector('#hint')?.addEventListener('click', () => {
+    const hint = round!.useHint();
+    if (!hint) return;
+    const el = app.querySelector<HTMLElement>('#hinttext')!;
+    el.textContent = `Hint: ${hint.clue}`;
+    el.hidden = false;
+    app.querySelector('#hint')?.remove();
+    input.focus();
+  });
+  app.querySelector('#skip')!.addEventListener('click', () => endPrompt(true));
   input.focus();
   updateBalloon();
 
@@ -94,9 +132,9 @@ function showPrompt(): void {
     onTick: (s, ms) => {
       timerEl.textContent = String(s);
       timerEl.classList.toggle('low', s <= 5);
-      fillEl.style.transform = `scaleX(${ms / (PROMPT_SECONDS * 1000)})`;
+      fillEl.style.transform = `scaleX(${Math.min(1, ms / (PROMPT_SECONDS * 1000))})`;
     },
-    onExpire: endPrompt,
+    onExpire: () => endPrompt(false),
   });
   countdown.start();
 }
@@ -109,7 +147,8 @@ function handleGuess(result: GuessResult): void {
       return;
     case 'unknown':
       fb.classList.add('bad');
-      fb.textContent = 'Not recognized, try again.';
+      fb.textContent = result.bonusMs > 0 ? `Not recognized, try again. +${result.bonusMs / 1000} s` : 'Not recognized, try again.';
+      if (result.bonusMs > 0) countdown?.addTime(result.bonusMs);
       break;
     case 'duplicate':
       fb.classList.add('meh');
@@ -127,7 +166,7 @@ function handleGuess(result: GuessResult): void {
       break;
     }
   }
-  // Restart the little shake/pop animation.
+  // Restart the little pop/shake animation.
   void fb.offsetWidth;
   fb.classList.add('flash');
 }
@@ -140,37 +179,62 @@ function updateBalloon(): void {
   if (altEl) altEl.textContent = feet(alt);
 }
 
-function endPrompt(): void {
-  round!.finishPrompt();
-  if (round!.isOver) showRoundOver();
+function endPrompt(skipped: boolean): void {
+  if (!round || round.isOver || pending !== null) return;
+  countdown?.stop();
+  const result = skipped ? round.skip() : round.finishPrompt();
+  updateBalloon();
+  app.querySelector<HTMLInputElement>('#guess')?.setAttribute('disabled', '');
+  app.querySelectorAll<HTMLButtonElement>('.actions button, .answer button').forEach((b) => (b.disabled = true));
+  showBetween(result);
+  pending = setTimeout(next, BETWEEN_MS);
+}
+
+function showBetween(result: PromptResult): void {
+  const el = app.querySelector<HTMLElement>('#between');
+  if (!el) return;
+  const title = result.skipped ? 'Skipped' : 'Time!';
+  const body = result.best
+    ? `<strong>${escapeHtml(result.best.name)}</strong> ${rankDots(result.best.rank)}<br>+${feet(result.climb)}`
+    : 'No climb this time';
+  el.innerHTML = `<p class="between-title">${title}</p><p>${body}</p>`;
+  el.hidden = false;
+  el.addEventListener('click', next, { once: true });
+}
+
+function next(): void {
+  clearPending();
+  if (!round) return;
+  if (round.isOver) showRoundOver();
   else showPrompt();
 }
 
-/** Bare-bones finish so a round can be replayed. M4 builds the full end screen and Share. */
 function showRoundOver(): void {
   countdown?.stop();
   const r = round!;
   const rows = r.results
-    .map((res) =>
-      res.best
-        ? `<li><span>${escapeHtml(res.prompt)}</span><span>${escapeHtml(res.best.name)} ${rankDots(res.best.rank)}</span></li>`
-        : `<li><span>${escapeHtml(res.prompt)}</span><span class="none">No answer</span></li>`,
-    )
+    .map((res) => {
+      const right = res.best
+        ? `<span class="best">${escapeHtml(res.best.name)}</span>${rankDots(res.best.rank)}<span class="climb">+${res.climb}</span>`
+        : `<span class="none">${res.skipped ? 'Skipped' : 'No answer'}</span>`;
+      return `<li><span class="q">${escapeHtml(res.prompt)}</span><span class="a">${right}</span></li>`;
+    })
     .join('');
   app.innerHTML = `
     <section class="screen over">
-      <div class="sky">
+      <div class="sky end-sky">
         <div class="cloud c1"></div><div class="cloud c2"></div>
         <div class="balloon idle">${balloonSvg}</div>
       </div>
       <div class="panel">
-        <p class="lede">Time! You reached</p>
-        <h1 class="final">${feet(r.altitude)}</h1>
+        <h1 class="final">You reached ${feet(r.altitude)}</h1>
         <ul class="results">${rows}</ul>
-        <button class="primary" id="again">Play again</button>
+        <div class="end-actions">
+          <button class="primary" id="again">Play again</button>
+        </div>
       </div>
     </section>`;
-  app.querySelector('#again')!.addEventListener('click', startRound);
+  app.querySelector('#again')!.addEventListener('click', () => void startRound());
 }
 
 showStart();

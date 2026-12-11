@@ -213,3 +213,53 @@ button.primary:active { transform: translateY(3px); box-shadow: 0 1px 0 #c4504d;
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- M3: hint, skip, between prompts ---------- */
+button.ghost {
+  appearance: none;
+  border: 2px solid rgba(61, 44, 46, 0.25);
+  border-radius: 12px;
+  padding: 10px 14px;
+  min-height: 44px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+button.ghost:disabled, button.primary:disabled { opacity: 0.5; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.hint-text {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #fff3e0;
+  border: 1px dashed var(--apricot);
+  line-height: 1.4;
+}
+.between {
+  position: absolute;
+  inset: auto 16px 50% 16px;
+  transform: translateY(50%);
+  z-index: 3;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.94);
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(61, 44, 46, 0.18);
+  animation: pop 0.3s ease-out;
+}
+.between p { margin: 4px 0; }
+.between-title { font-size: 1.4rem; font-weight: 800; color: var(--coral); }
+.loading { justify-content: center; align-items: center; text-align: center; gap: 16px; }
+
+/* ---------- M4: end screen and share ---------- */
+.end-sky { flex: 0 0 180px; min-height: 180px; }
+.over .final { font-size: clamp(2rem, 9vw, 2.8rem); line-height: 1.05; }
+.results .q { opacity: 0.75; }
+.results .a { display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap; justify-content: flex-end; text-align: right; }
+.results .best { font-weight: 700; }
+.results .climb { font-variant-numeric: tabular-nums; color: var(--sage); font-weight: 700; }
+.end-actions { display: flex; gap: 10px; }
+.end-actions button { flex: 1; }

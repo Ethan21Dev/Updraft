@@ -1,0 +1,171 @@
+"""Offline tests for the category build script (no network)."""
+
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+import build_categories as bc  # noqa: E402
+
+
+SPEC = bc.CategorySpec(id="t", prompt="Name a thing", include=r"\bdog\b", exclude=r"\bfood\b", blank_title=r"hound")
+
+
+class AssignRanks(unittest.TestCase):
+    def test_every_band_used_for_a_long_list(self):
+        ranks = bc.assign_ranks(700)
+        self.assertEqual(len(ranks), 700)
+        self.assertEqual(sorted(set(ranks)), [1, 2, 3, 4, 5, 6, 7])
+        self.assertEqual(ranks, sorted(ranks))
+
+    def test_band_sizes_follow_shares(self):
+        ranks = bc.assign_ranks(1000)
+        self.assertEqual(ranks.count(1), 60)
+        self.assertEqual(ranks.count(7), 200)
+
+    def test_small_and_empty_lists(self):
+        self.assertEqual(bc.assign_ranks(0), [])
+        ranks = bc.assign_ranks(54)
+        self.assertEqual(ranks[0], 1)
+        self.assertEqual(ranks[-1], 7)
+
+
+class Shaping(unittest.TestCase):
+    def test_key_matches_game_normalize(self):
+        self.assertEqual(bc.key("The Beatles"), "beatles")
+        self.assertEqual(bc.key("Beyoncé"), "beyonce")
+        self.assertEqual(bc.key("Guns N' Roses"), "gunsnroses")
+        self.assertEqual(bc.key("T-Rex"), "trex")
+
+    def test_clean_label_drops_trailing_parenthetical(self):
+        self.assertEqual(bc.clean_label("Nirvana (band)"), "Nirvana")
+        self.assertEqual(bc.clean_label("Up"), "Up")
+
+    def test_surname(self):
+        self.assertEqual(bc.surname("Stephen Curry"), "Curry")
+        self.assertEqual(bc.surname("Ken Griffey Jr."), "Griffey")
+        self.assertIsNone(bc.surname("Prince"))
+        self.assertIsNone(bc.surname("Lucy Liu"))  # surname too short to stand alone
+
+    def test_comma_names_keep_the_place_only(self):
+        rows = bc.make_rows([("Cartagena, Colombia", 9), ("Kingston, Jamaica", 8), ("Kingston, Norfolk Island", 1)], 5, comma_name=True)
+        self.assertEqual([r.name for r in rows], ["Cartagena", "Kingston"])
+        self.assertEqual(rows[1].title, "Kingston, Jamaica")
+
+    def test_name_drop_shortens_the_shown_name(self):
+        rows = bc.make_rows([("Samoyed dog", 9), ("Dog", 5)], 5, name_drop=r"\s+dog$")
+        self.assertEqual([r.name for r in rows], ["Samoyed", "Dog"])
+        self.assertEqual(rows[0].title, "Samoyed dog")
+
+    def test_make_rows_dedupes_and_limits(self):
+        rows = bc.make_rows([("Up (2009 film)", 5), ("Titanic (1997 film)", 90), ("Titanic", 3), ("Heat (1995 film)", 40)], 2)
+        self.assertEqual([r.name for r in rows], ["Titanic", "Heat"])
+        self.assertEqual(rows[0].title, "Titanic (1997 film)")
+
+    def test_set_aliases_from_redirects(self):
+        row = bc.Row("Beagle", [], "Beagle")
+        bc.set_aliases(row, ["Beagel", "Beagles", "Beagle (dog)", "beagle", "Talk:Beagle", "12345"])
+        self.assertEqual(sorted(row.aliases), ["Beagel", "Beagles"])
+
+
+class Fits(unittest.TestCase):
+    def page(self, title, desc=None, disambig=False):
+        props = {}
+        if desc is not None:
+            props["wikibase-shortdesc"] = desc
+        if disambig:
+            props["disambiguation"] = ""
+        return {"title": title, "pageprops": props}
+
+    def test_short_description_filter(self):
+        self.assertTrue(bc.fits(self.page("Beagle", "Breed of dog"), SPEC))
+        self.assertFalse(bc.fits(self.page("Dog food", "Food for a dog"), SPEC))
+        self.assertFalse(bc.fits(self.page("Germany", "Country in Europe"), SPEC))
+
+    def test_blank_description_falls_back_to_title(self):
+        self.assertTrue(bc.fits(self.page("Afghan Hound"), SPEC))
+        self.assertFalse(bc.fits(self.page("ISBN"), SPEC))
+
+    def test_lists_and_disambiguation_pages_never_fit(self):
+        self.assertFalse(bc.fits(self.page("List of dog breeds", "dog list"), SPEC))
+        self.assertFalse(bc.fits(self.page("Pointer", "dog", disambig=True), SPEC))
+
+
+class Aliases(unittest.TestCase):
+    def test_clashing_aliases_are_dropped(self):
+        rows = [
+            bc.Row("Alpha Band", ["AB", "Shared"], "Alpha", 10),
+            bc.Row("Beta Band", ["Shared", "Alpha Band"], "Beta", 5),
+        ]
+        bc.finish_aliases(rows, people=False)
+        self.assertEqual(rows[0].aliases, ["AB"])
+        self.assertEqual(rows[1].aliases, [])
+
+    def test_surnames_go_to_their_only_holder_or_a_clear_star(self):
+        names = [f"Filler Person{i:03d}" for i in range(100)]
+        names[0] = "Stephen Curry"  # rank 1
+        names[1] = "Mike Smithers"  # rank 1, but a namesake is close behind
+        names[5] = "Jane Smithers"  # rank 1 too
+        names[3] = "Giannis Antetokounmpo"
+        names[60] = "Seth Curry"  # rank 5 or so
+        rows = [bc.Row(n, [], n, 100 - i) for i, n in enumerate(names)]
+        bc.finish_aliases(rows, people=True)
+        self.assertIn("Curry", rows[0].aliases)
+        self.assertNotIn("Curry", rows[60].aliases)
+        self.assertNotIn("Smithers", rows[1].aliases + rows[5].aliases)
+        self.assertIn("Antetokounmpo", rows[3].aliases)
+
+    def test_hand_picked_aliases_come_first(self):
+        row = bc.Row("Kobe Bryant", [], "Kobe Bryant", 1)
+        bc.set_aliases(row, [f"Redirect {i}" for i in range(30)], ["Kobe"])
+        self.assertEqual(row.aliases[0], "Kobe")
+        self.assertEqual(len(row.aliases), bc.MAX_ALIASES)
+
+
+class Fame(unittest.TestCase):
+    def test_percentiles_share_ties(self):
+        self.assertEqual(bc.percentiles({"a": 1, "b": 2, "c": 2, "d": 5}), {"a": 0.0, "b": 0.5, "c": 0.5, "d": 1.0})
+
+    def test_a_news_spike_alone_does_not_win(self):
+        titles = ["Steady", "Spike", "Mid", "Low", "Quiet"]
+        views = {"Steady": 800, "Spike": 900, "Mid": 300, "Low": 200, "Quiet": 10}
+        languages = {"Steady": 120, "Spike": 4, "Mid": 60, "Low": 40, "Quiet": 2}
+        scores = bc.fame_scores(titles, views, languages)
+        self.assertGreater(scores["Steady"], scores["Spike"])
+        self.assertGreater(scores["Spike"], scores["Quiet"])
+
+
+class Pageviews(unittest.TestCase):
+    def test_sums_daily_views_and_skips_gaps(self):
+        pages = [
+            {"title": "Dog", "pageviews": {"2026-01-01": 10, "2026-01-02": None, "2026-01-03": 5}},
+            {"title": "Nothing", "missing": True},
+        ]
+        self.assertEqual(bc.views_from_pages(pages), {"Dog": 15, "Nothing": 0})
+
+
+class Output(unittest.TestCase):
+    def test_sorted_by_views_and_ranked(self):
+        rows = [bc.Row(f"Item {i}", [], f"I{i}", score=i) for i in range(100)]
+        data = bc.to_category_json(SPEC, rows)
+        self.assertEqual(data["answers"][0]["name"], "Item 99")
+        self.assertEqual(data["answers"][0]["rank"], 1)
+        self.assertEqual(data["answers"][-1]["name"], "Item 0")
+        self.assertEqual(data["answers"][-1]["rank"], 7)
+        self.assertEqual(data["prompt"], "Name a thing")
+
+    def test_twelve_categories_with_unique_ids(self):
+        ids = [c.id for c in bc.CATEGORIES]
+        self.assertEqual(len(ids), 12)
+        self.assertEqual(len(set(ids)), 12)
+        for c in bc.CATEGORIES:
+            self.assertTrue(c.sources or c.titles, c.id)
+
+    def test_africa_is_the_54_un_member_states(self):
+        self.assertEqual(len(bc.AFRICA), 54)
+        self.assertEqual(len(set(bc.AFRICA)), 54)
+
+
+if __name__ == "__main__":
+    unittest.main()

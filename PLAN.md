@@ -34,7 +34,7 @@ Two parts: (1) a build script that pulls public popularity data and writes one J
 
 ## 7. Tech stack
 - Game: Vite + TypeScript, no framework, CSS animation for the balloon, a small fuzzy-match library for misspellings.
-- Build script: Python 3.12 using the free Wikimedia page-view and Wikidata APIs.
+- Build script: Python 3.12 using the free Wikipedia and Wikimedia page-view APIs.
 - All cross-platform.
 
 ## 8. Data model
@@ -85,3 +85,4 @@ None need the laptop; everything builds in the cloud. Only the iPhone playtest i
 ## 17. Change log
 Dec 4: plan marked v1.0. Defaults accepted: 100 ft per rank, timeout counts as no climb, three screens, Fruit and Car brand swapped for TV show and Singer.
 Dec 7: M1 uses a small built-in typo matcher (edit distance with a typo budget that ignores shared endings like "saurus") instead of a fuzzy-match library, to keep the game dependency-free.
+Dec 11: M2 builds the lists from English Wikipedia only (Wikidata's query service was down): candidates are the links on chosen Wikipedia list pages, kept when their short description fits the prompt, ranked by a mix of English page views over the last 60 days (60%) and how many other-language Wikipedias have the article (40%), so a short news spike can't beat lasting fame; each article's redirects become aliases, plus a few hand-picked nicknames. "Country in Africa" is a closed set of 54, so it has fewer answers than the other categories.

@@ -4,7 +4,7 @@ import { normalize } from '../src/matching';
 import type { Category } from '../src/types';
 
 const files = import.meta.glob<Category>('../src/data/categories/*.json', { import: 'default', eager: true });
-const CLOSED_SETS: Record<string, number> = { africa_countries: 50 };
+const CLOSED_SETS: Record<string, number> = { africa_countries: 50, chemical_elements: 110, countries: 180 };
 
 describe('category files', () => {
   it('only holds files for prompts in the catalog', () => {

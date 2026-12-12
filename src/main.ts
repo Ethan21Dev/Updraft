@@ -6,9 +6,9 @@ import './style.css';
 import { balloonSvg, cloudSvg, hillsSvg, moonSvg, speakerOffSvg, speakerOnSvg, starsSvg, sunSvg } from './balloon';
 import { applySky, bandAt, skyLayers, skyProgress } from './sky';
 import { isMuted, setMuted, sounds, unlockSound } from './sound';
-import { availableIds, loadCategory } from './data/catalog';
+import { availableIds, loadCategory, type CategoryId } from './data/catalog';
 import { HINTS } from './data/hints';
-import { FEET_PER_RANK, MAX_RANK, PROMPTS_PER_ROUND, Round, pickPrompts, type GuessResult, type PromptResult } from './ranking';
+import { FEET_PER_RANK, MAX_RANK, PROMPTS_PER_ROUND, PromptDeck, Round, type GuessResult, type PromptResult } from './ranking';
 import { Countdown, PROMPT_SECONDS } from './timer';
 import { copyText, feet, shareText } from './share';
 
@@ -107,12 +107,16 @@ function showStart(): void {
   applySky(app.querySelector<HTMLElement>('.start-sky')!, 0);
 }
 
+// Prompts come round in a shuffled order, so a new round brings new ones.
+let deck: PromptDeck<CategoryId> | undefined;
+
 async function startRound(): Promise<void> {
   countdown?.stop();
   clearPending();
   app.innerHTML = `<section class="screen loading"><p class="lede">Filling the balloon…</p></section>`;
   try {
-    const ids = pickPrompts(availableIds());
+    deck ??= new PromptDeck(availableIds());
+    const ids = deck.deal();
     const categories = await Promise.all(ids.map((id) => loadCategory(id)));
     round = new Round(categories, HINTS);
   } catch {

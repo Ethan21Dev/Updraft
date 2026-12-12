@@ -1,0 +1,5051 @@
+{
+ "id": "restaurant_chains",
+ "prompt": "Name a restaurant chain",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-12",
+ "answers": [
+  {
+   "name": "McDonald's",
+   "aliases": [
+    "Mickey D's",
+    "McD",
+    "QSCV",
+    "QSC&V",
+    "McD's",
+    "McRig",
+    "Maccas",
+    "MacDoh",
+    "McBoat",
+    "Speedee",
+    "Macky d",
+    "MickeyD",
+    "McDrive",
+    "Maccies",
+    "McValue"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Burger King",
+   "aliases": [
+    "BK",
+    "Bk.com",
+    "BK Lounge",
+    "King Deals",
+    "Be Your Way",
+    "Berger King",
+    "Zesty sauce",
+    "King Jr Meal",
+    "Burger Kiing",
+    "Big Kids Meal",
+    "Taste is king",
+    "Burger King UK",
+    "Burger King Corp.",
+    "Insta-Burger King",
+    "Burger King company"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Starbucks",
+   "aliases": [
+    "SBUX",
+    "Trenta",
+    "Veristi",
+    "Verista",
+    "Verismi",
+    "Cupgate",
+    "Verisimo",
+    "Starby's",
+    "Starbies",
+    "Pasqua Coffee",
+    "Race Together",
+    "Starbucks Corp",
+    "Starbucks cafe",
+    "Donte Robinson",
+    "Starbucks Coffee"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "KFC",
+   "aliases": [
+    "KFC11",
+    "KFC Corp.",
+    "KFC Eleven",
+    "KFC Arabia",
+    "KFC company",
+    "KFC Chicken",
+    "Bucket meal",
+    "KFC in India",
+    "KFC products",
+    "Zinger Burger",
+    "KFC restaurant",
+    "Kentucky Fried",
+    "Colonel Sanders",
+    "KFC Corporation",
+    "KFC in Pakistan"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Pizza Hut",
+   "aliases": [
+    "Book It",
+    "PizzaNet",
+    "Pasta hut",
+    "Pizza Hot",
+    "Pizza Hutt",
+    "Pizza Head",
+    "Pizzahut.com",
+    "Italian Taco",
+    "Thin n Crispy",
+    "Pizza Hut Inc.",
+    "Pizza Hut, LLC",
+    "4-for-all pizza",
+    "Pizza Hut India",
+    "Pizza Hut Bistro"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Taco Bell",
+   "aliases": [
+    "Ta.co",
+    "El Taco",
+    "Meximelt",
+    "Taco Hut",
+    "Taco bel",
+    "Taco-Tia",
+    "Fourthmeal",
+    "Tacobell.com",
+    "Taco Bell menu",
+    "Panadero bread",
+    "Frutista Freeze",
+    "Taco Bell India",
+    "Burrito supreme",
+    "Taco Bell Corp.",
+    "Taco Bell Grande"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dunkin' Donuts",
+   "aliases": [
+    "DD",
+    "DNKN'",
+    "Dunkin",
+    "Dunkies",
+    "Dunkins",
+    "Coolatta",
+    "Dunkin D",
+    "Fritalian",
+    "Dunkaccino",
+    "Dunkin Donut",
+    "DD IP Holder",
+    "Duncan Donuts",
+    "Dunking Donuts",
+    "Dunkin' Coffee",
+    "Dunkin doughnuts"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Wendy's",
+   "aliases": [
+    "Tendys",
+    "Biggie Bag",
+    "Wendy Burger",
+    "Spicy Chicken",
+    "Dave's Single",
+    "Dave's double",
+    "Wendy's Single",
+    "Wendys Restaurant",
+    "Hot juicy burgers",
+    "Wendy's Kids' Meal",
+    "Wendy's Restaurants",
+    "Give a little nibble",
+    "Quality is our recipe",
+    "Jr. Bacon Cheeseburger",
+    "Garden Sensations Salads"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "A&W Restaurants",
+   "aliases": [
+    "Teen Burger",
+    "Baby Burger",
+    "Mama Burger",
+    "A&W Restaurant",
+    "@awrestaurants",
+    "Allen and Wright",
+    "A&W Restaurants Inc.",
+    "A&W All-American Food",
+    "A Great American Brand",
+    "Three-ninths pound burger",
+    "A&W All-American Food Restaurant"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Tim Hortons",
+   "aliases": [
+    "Timmys",
+    "Rutrtw",
+    "Timmies",
+    "TDL Group",
+    "Jeff-fold",
+    "Timmy Ho's",
+    "Roll up the rim",
+    "Tim Hortons Inc",
+    "Roll up the Rim to Win",
+    "Tim Hortons Cafe and Bake Shop"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Subway",
+   "aliases": [
+    "BMT",
+    "Eat Fresh",
+    "$5 footlong",
+    "Subway India",
+    "Pete's Subway",
+    "Veggie Delite",
+    "Subway Canada",
+    "Subway IP LLC",
+    "Subway IP Inc.",
+    "Subway sandwich",
+    "Sandwich artist",
+    "Subway in India",
+    "Subway Sandwiches",
+    "Subway restaurant",
+    "5 dollar footlong"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Domino's",
+   "aliases": [
+    "Fudgems",
+    "MeatZZa",
+    "Cinnastix",
+    "Oreo Pizza",
+    "Dominos.com",
+    "Domino Pizza",
+    "Dominos Pizza",
+    "Super Six Mix",
+    "Dominoes pizza",
+    "Michael Setzer",
+    "James Monaghan",
+    "Kristy Hammonds",
+    "Dominick DeVarti",
+    "Dominos Pizza Inc",
+    "Domino Pizza Korea"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "In-N-Out Burger",
+   "aliases": [
+    "Innout",
+    "INO Burger",
+    "In & Out Burger",
+    "In-N-Out Burgers",
+    "Quality You Can Taste",
+    "In-N-Out Burgers, Inc."
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Chick-fil-A",
+   "aliases": [
+    "Chickfla",
+    "Lifeshape",
+    "Chik-fila",
+    "Chick-fil",
+    "Chic-fil-a",
+    "Dwarf House",
+    "Chick Filet",
+    "Dwarf Grill",
+    "Chick-fill-a",
+    "Eat More Kale",
+    "Truett's Luau",
+    "EAT MOR CHIKIN",
+    "Truett's Grill",
+    "Chick-fil-A, Inc.",
+    "Full service unit"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jack in the Box",
+   "aliases": [
+    "JBX",
+    "JITB",
+    "JBX Grill",
+    "Foodmaker",
+    "Jumbo Jack",
+    "Sourdough Jack",
+    "Foodmaker, Inc.",
+    "Monterey Jack's",
+    "Jack in the crack",
+    "Hang In There Jack",
+    "Jack In The Box Inc",
+    "Cows the size of schnauzers",
+    "Cows the size of schnausers"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Chipotle Mexican Grill",
+   "aliases": [
+    "Sofrita",
+    "Farmesa",
+    "Chipotle",
+    "Sofritas",
+    "Pizza local",
+    "Pizza locale",
+    "Chipotle.com",
+    "Chipotle grill",
+    "Pizzeria Locale",
+    "@ChipotleTweets",
+    "Chipotle restaurant",
+    "Chipotle Mexican Grill Inc"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Carl's Jr.",
+   "aliases": [
+    "Carl Jr",
+    "Carls junior",
+    "Six Dollar Burger",
+    "Carl's Jr. Canada",
+    "Carl's Jr. Restaurants",
+    "Carl's Drive-In Barbecue",
+    "Carl's Drive-In Barbeque",
+    "Carl's Jr. Restaurants LLC",
+    "Western bacon cheeseburger"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Big Boy Restaurants",
+   "aliases": [
+    "Big Boy",
+    "TJ's Big Boy",
+    "Bob's Big Boy",
+    "Big Boy Japan",
+    "Elias Brothers",
+    "Big boy restaurant",
+    "Big Boy Restaurants, LLC",
+    "Big Boy Restaurant Group",
+    "The Adventures of Big Boy",
+    "Big Boy Restaurant Group, LLC",
+    "Big Boy Restaurants International",
+    "Big Boy Restaurants International LLC"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Papa John's",
+   "aliases": [
+    "PZZA",
+    "Cinnapie",
+    "Papajohns.com",
+    "Steve Ritchie",
+    "Papa johns pizza",
+    "Papa John's International",
+    "Papa Johns International Inc"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Arby's",
+   "aliases": [
+    "Arbies",
+    "Arby Melt",
+    "Arbys.com",
+    "Big Montana",
+    "Leroy Raffel",
+    "Arby's Oven Mitt",
+    "We have the meats",
+    "RTM Restaurant Group",
+    "Market Fresh Sandwiches",
+    "The Arby's Restaurant Group",
+    "The Arby's Restaurant Group, Inc."
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Hooters",
+   "aliases": [
+    "Ken Wimmer",
+    "Hooters.com",
+    "Hooters girl",
+    "Hooters, Inc",
+    "Billy Ranieri",
+    "Hooters Girls",
+    "Dennis Johnson",
+    "Hooters Restaurant",
+    "Hooters of America",
+    "Gil DiGiannantonio",
+    "Hooters of America LLC",
+    "Hooters of America, Inc"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Chuck E. Cheese",
+   "aliases": [
+    "King Kat",
+    "Pizzacam",
+    "Pasqually",
+    "Mr. Munch",
+    "Munch Jr.",
+    "Helen Henny",
+    "Madame Oink",
+    "Foxy Collen",
+    "Pasqually's",
+    "B.B. Bubbles",
+    "Sally Sashay",
+    "Jasper Jowls",
+    "Coyote Pizza",
+    "Chucky cheese",
+    "Artie Antlers"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Popeyes",
+   "aliases": [
+    "Popeye Chicken",
+    "Popeyes Chicken",
+    "AFC Enterprises",
+    "Popeyes biscuit",
+    "Chicken on the Run",
+    "AFC Enterprises, Inc.",
+    "Popeye's Fried Chicken",
+    "Popeyes Chicken Sandwich",
+    "Popeyes Louisiana Kitchen",
+    "Popeyes Chicken & Biscuits",
+    "Popeyes Famous Fried Chicken",
+    "Popeyes Louisiana Kitchen Inc.",
+    "Love that chicken from Popeyes",
+    "America's Favorite Chicken Company",
+    "Popeyes Famous Fried Chicken & Biscuits"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Krispy Kreme",
+   "aliases": [
+    "Crispy Cream",
+    "Krispy Creme",
+    "KK Doughnuts",
+    "Krispy cream",
+    "Krispy Kreme, Inc.",
+    "Krispy Kreme Donuts",
+    "Krispy Kreme Factory",
+    "Krispy Kreme Doughnuts",
+    "Krispy Kreme Doughnuts Inc.",
+    "Krispy Kreme Original Glazed Doughnut"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "White Castle",
+   "aliases": [
+    "White Castle System",
+    "White Castle Restaurant",
+    "White Castle Management Co."
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Whataburger",
+   "aliases": [
+    "Waterburger",
+    "Whattaburger",
+    "Whataburger Restaurants",
+    "Whataburger Restaurants LP"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nando's",
+   "aliases": [
+    "Nando",
+    "Nandos Ltd",
+    "Chickenland",
+    "Cheeky Nandos",
+    "Nandos Chicken",
+    "Nando's Peri-Peri",
+    "Nandos Chickenland"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dairy Queen",
+   "aliases": [
+    "DQ",
+    "Brazier",
+    "MooLatte",
+    "Blizzard",
+    "Dilly Bar",
+    "Dairy King",
+    "Sherb Noble",
+    "Dq blizzard",
+    "Brazier foods",
+    "Treatzza pizza",
+    "Am. D.Q. Corp.",
+    "Brownie earthquake",
+    "Dairy Queen Brazier",
+    "American Dairy Queen",
+    "Dairy Queen Blizzard"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "TGI Fridays",
+   "aliases": [
+    "Fridays",
+    "Tgi friday",
+    "Fridays and Go",
+    "Friday Restaurant",
+    "TGI Fridays Franchisor, LLC."
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Circle K",
+   "aliases": [
+    "Polar Pop",
+    "Circlek.com",
+    "Nice and Easy",
+    "Circle K Corp.",
+    "Circle K Stores",
+    "Spectrum Stores",
+    "Circle K Corporation",
+    "Circle K Stores Inc.",
+    "Discount Beverage Outlet",
+    "Quick Stop Convenience Store"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Smashburger",
+   "aliases": [
+    "Smashburger IP Holder LLC"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Vkusno i Tochka",
+   "aliases": [
+    "Mak.by",
+    "Tasty&.",
+    "Tasty period",
+    "Tasty Russia",
+    "Tasty and dot",
+    "Vkusno & tochka",
+    "Vkusna i tochka",
+    "Tasty and that's it",
+    "Delicious, full stop",
+    "Russian McDonald's copy"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jollibee",
+   "aliases": [
+    "Jolibe",
+    "Jolibee",
+    "Jolly Bee",
+    "Yumburger",
+    "Chickenjoy",
+    "Jollibee coronet"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Cracker Barrel",
+   "aliases": [
+    "CBRL Group",
+    "Crack a Barrel",
+    "Cracker Barrell",
+    "Lorusso Industries",
+    "Mama's Pancake Breakfast",
+    "Uncle Herschel's Favorite",
+    "Cracker Barrel Restaurants",
+    "Maple Street Biscuit Company",
+    "Cracker Barrel Old Country Store",
+    "Cracker Barrel Old Country Store, Inc."
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Wimpy",
+   "aliases": [
+    "WimpyUK",
+    "Wimpy Bar",
+    "Mr. Wimpy",
+    "Wimpy Grills",
+    "Wimpy burger",
+    "Wimpy burgers",
+    "Wimpy hamburger",
+    "Wimpy hamburgers",
+    "Wimpy restaurant"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Denny's",
+   "aliases": [
+    "DENN",
+    "DFO, LLC",
+    "Nanerpus",
+    "Slim Slam",
+    "@DennysDiner",
+    "The Meltdown",
+    "Denny's, Inc.",
+    "Denny's Diners",
+    "Danny's Donuts",
+    "Denny's Canada",
+    "Lumberjack slam",
+    "All-American Slam",
+    "Denny's Restaurant",
+    "Denny's Restaurants",
+    "Denny's Corporation"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "MrBeast Burger",
+   "aliases": [
+    "BeastBurger"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sonic Drive-In",
+   "aliases": [
+    "SONC",
+    "Sonic",
+    "Sonic Beach",
+    "Sonic Corp.",
+    "Sonic Drive-Ins",
+    "Sonic Corporation",
+    "This is How You Sonic",
+    "Sonic Drive In Restaurants"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Luckin Coffee",
+   "aliases": [
+    "Luckin",
+    "Ruixing Coffee",
+    "Luckin Coffee Inc."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Quiznos",
+   "aliases": [
+    "Quizno",
+    "Quiznos sub",
+    "Quizno Subs",
+    "Quiznos Subs",
+    "QIP Holder, LLC",
+    "Quiz Holdings, LLC",
+    "Quizno's Corporation"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Panda Express",
+   "aliases": [
+    "Panda ExpressRestaurant",
+    "Panda Express Chinese Kitchen"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Panera Bread",
+   "aliases": [
+    "Breadco",
+    "Sarah Katz",
+    "Panera Cares",
+    "Panera Brands",
+    "Ken Rosenthal",
+    "Panerabread.com",
+    "Panera Bread Co.",
+    "Charged Lemonade",
+    "St. Louis Bread Co",
+    "Panera Bread Company",
+    "St. Louis Bread Company",
+    "Panera Bread/Saint Louis Bread Company"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Red Lobster",
+   "aliases": [
+    "Cheddar Bay Biscuits",
+    "Seaport Lobster & Shrimp",
+    "Red Lobster Hospitality LLC"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pret a Manger",
+   "aliases": [
+    "Pret",
+    "Sinclair Beecham"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Yoshinoya",
+   "aliases": [
+    "Yoshinoya America",
+    "Yoshinoya Co., Ltd.",
+    "Yoshinoya America, Inc."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Costa Coffee",
+   "aliases": [
+    "Costa",
+    "Costa coffe",
+    "Costa.co.uk",
+    "Costa Limited",
+    "C. B. Costa Bros. Coffee Co. Limited"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Peet's Coffee",
+   "aliases": [
+    "Peet's",
+    "Pete's Coffee",
+    "Peet’s Coffee & Tea"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Steak 'n Shake",
+   "aliases": [
+    "Steak & Shake",
+    "The Steak n Shake Company",
+    "In Sight It Must Be Right",
+    "Steak 'n Shake Operations, Inc."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Five Guys",
+   "aliases": [
+    "5gbaf",
+    "Fgbaf",
+    "5 Guys",
+    "V Guys",
+    "Fiveguys.com",
+    "Five Guys, Inc.",
+    "Five Guys Burgers",
+    "Five Guys Holdings",
+    "Five Guys Enterprises",
+    "Five Guys Holdings, LLC",
+    "5 Guys Burgers and Fries",
+    "Five Guys Burgers & Fries",
+    "Five Guys Enterprises LLC"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Little Caesars",
+   "aliases": [
+    "Crazy bread",
+    "Little Cesars",
+    "Little Ceasars",
+    "Little ceasers",
+    "Little Caesers",
+    "Little Caesars Pizza",
+    "Little Caesers Pizza",
+    "Julius Caesar's Pizza",
+    "Little Caesar Enterprises",
+    "Little Caesars Enterprises",
+    "Little Caesars International",
+    "Little Caesar Enterprises Inc",
+    "Little Caesars Enterprises, Inc."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mister Donut",
+   "aliases": [
+    "Mr Donut",
+    "Mr. Donatsu",
+    "Misuta Donatsu",
+    "Misutaa Donatsu",
+    "Donut Connection"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Cheesecake Factory",
+   "aliases": [
+    "Grand Lux",
+    "@Cheesecake",
+    "Grand Lux Café",
+    "David M. Overton",
+    "The Cheescake Factory",
+    "Cheesecake Factory Inc",
+    "Cheesecake Factory Inc/The",
+    "The Cheesecake Factory Incorporated",
+    "The Cheesecake Factory Assets Co. LLC"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hard Rock Cafe",
+   "aliases": [
+    "Hard Rock America",
+    "Hard Rock Cafe Tahoe",
+    "Hard Rock Cafe Vegas",
+    "Seminole Hard Rock Cafe",
+    "Hard Rock Cafe Lake Tahoe"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Olive Garden",
+   "aliases": [
+    "Olive Garden Restaurant",
+    "Criticism of Olive Garden",
+    "Culinary Institute of Tuscany"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Haidilao",
+   "aliases": [
+    "Haidilao Ltd.",
+    "Haidilao Group",
+    "Haidilao hotpot",
+    "Haidilao International Holding Ltd"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "IHOP",
+   "aliases": [
+    "IHOB",
+    "IHOOP",
+    "Eye-hop",
+    "IHOP Corp.",
+    "IHOP Express",
+    "Darren Rebelez",
+    "IHOP Restaurant",
+    "IHOP Puerto Rico",
+    "House of Pancakes",
+    "IHOP Restaurants, LLC",
+    "International House of Pancakes"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Waffle House",
+   "aliases": [
+    "Waffle & Steak",
+    "Waffle Records",
+    "Waffle House Inc.",
+    "WH Capital, L.L.C.",
+    "The Waffle House has found a new host",
+    "The Waffle House has found its new host"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hesburger",
+   "aliases": [
+    "Hese",
+    "Hessburger"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Church's Texas Chicken",
+   "aliases": [
+    "Texas Chicken",
+    "Church Chicken",
+    "Churchs chicken",
+    "Texas Fried Chicken",
+    "Church's fried chicken",
+    "Cajun Operating Company"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Planet Hollywood",
+   "aliases": [
+    "Aladdin",
+    "Cool Planet Cafe",
+    "Planet Hollywood International Inc."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Vapiano",
+   "aliases": [
+    "Vapiano SE",
+    "Crazy Horse, Stockholm"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hungry Jack's",
+   "aliases": [
+    "HJ’s",
+    "Hungary Jacks",
+    "Burger King Australia",
+    "Hungry Jack's Pty Ltd"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Applebee's",
+   "aliases": [
+    "TJ Palmer",
+    "Applebe's",
+    "Abe Gustin",
+    "Bill Palmer",
+    "Applebee's IP LLC",
+    "Fiesta Lime Chicken",
+    "Applebee's International",
+    "Applebee's Restaurants LLC.",
+    "Applebee's International, Inc.",
+    "Applebee's Neighborhood Grill & Bar"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jimmy John's",
+   "aliases": [
+    "Jimmy John's Franchise",
+    "Jimmy John's Sandwiches",
+    "Jimmy John's Franchise, LLC",
+    "Jimmy John's Gourmet Sandwiches",
+    "Jimmy John's Gourmet Sandwich Shops"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Long John Silver's",
+   "aliases": [
+    "Long John's",
+    "LJS Partners",
+    "Warren Rosenthal",
+    "Long John Silver's LLC",
+    "Long John Silver's, Inc.",
+    "Long John Silver's Restaurants"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Del Taco",
+   "aliases": [
+    "Del Taco LLC",
+    "Del Taco Restaurants",
+    "Del Taco Restaurants Inc."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Coffee Bean & Tea Leaf",
+   "aliases": [
+    "CBTL",
+    "The coffee bean",
+    "International Coffee & Tea",
+    "International Coffee & Tea, LLC"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sbarro",
+   "aliases": [
+    "Sbarro's",
+    "Sbarro LLC",
+    "Sbarro, Inc.",
+    "Sbarro Pizza",
+    "Sbarro, Incorporated",
+    "Sbarro Italian Eatery",
+    "Sbarro The Italian Eatery"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Chili's",
+   "aliases": [
+    "P.J. Bland's",
+    "Triple Dipper",
+    "It's Just Wings",
+    "Chili's restaurant",
+    "Chili's Grill & Bar",
+    "I want my baby back ribs"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Nathan's Famous",
+   "aliases": [
+    "Nathan's",
+    "Nathan's Hot Dog",
+    "Nathan's Hot Dogs",
+    "Nathan's Famous, Inc.",
+    "Nathan's Famous Hot Dogs"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sizzler",
+   "aliases": [
+    "Sizzler USA",
+    "Sizzler Restaurants",
+    "Sizzler USA Restaurants",
+    "Sizzler USA Restaurants, Inc."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Culver's",
+   "aliases": [
+    "ButterBurger",
+    "CurderBurger",
+    "Culver's Restaurants",
+    "Culver Franchising System",
+    "Culver Franchising System, LLC",
+    "Culver Franchising System, Inc."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ruby Tuesday",
+   "aliases": [
+    "Ruby tuesdays",
+    "Ruby Tuesday Inc.",
+    "Ruby tuesday restaurant",
+    "Ruby Tuesday Operations LLC."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Fuddruckers",
+   "aliases": [
+    "Fudds",
+    "Fudruckers",
+    "Fuddrucker",
+    "Fuddruckers Inc",
+    "Fuddruckers Restaurants, LLC"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Caffè Nero",
+   "aliases": [
+    "Cafe nero",
+    "Caffe Nero Group",
+    "Caffe Nero Group Ltd"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "PizzaExpress",
+   "aliases": [
+    "Milano",
+    "Pizza Milano",
+    "Pizza Marzano"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bojangles",
+   "aliases": [
+    "Cheddar bo'",
+    "Bojangles Inc.",
+    "Bojangles OpCo, LLC",
+    "Bojangles' Restaurants Inc",
+    "Bojangles' Famous Chicken 'n Biscuits",
+    "Bojangles' Restaurants Inc Support Center"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rainforest Cafe",
+   "aliases": [
+    "Rainforst Cafe"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sweetgreen",
+   "aliases": [
+    "Nathaniel Ru",
+    "Jonathan neman",
+    "Sweetgreen, Inc."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Indian Coffee House",
+   "aliases": [
+    "India Coffee House",
+    "N. S. Parameswaran Pillai",
+    "Indian Coffee House, Kerala",
+    "Nadakkal Parameswaran Pillai",
+    "Indian Coffee House, Kolkata"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Max Hamburgers",
+   "aliases": [
+    "MAX",
+    "Max.se",
+    "Max Hamburgare",
+    "Max Hamburgerrestauranger"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Little Chef",
+   "aliases": [
+    "Coffee Tempo!",
+    "Big Chef Takes on Little Chef"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Lotteria",
+   "aliases": [
+    "Natuur",
+    "LOTTERIA Co., Ltd."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Din Tai Fung",
+   "aliases": [
+    "Dǐng Tài Fēng",
+    "Din Tai Fung Co., Ltd.",
+    "Din Tai Fung Dumpling House"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Chowking",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Wienerschnitzel",
+   "aliases": [
+    "John Galardi",
+    "Veinerschnitzel",
+    "The Delicious One",
+    "The Galardi Group",
+    "Der Wienerschnitzel"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Outback Steakhouse",
+   "aliases": [
+    "Outback"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Qdoba",
+   "aliases": [
+    "Zteca",
+    "Qdoba Grill",
+    "Qdoba Mexican Eats",
+    "Qdoba Mexican Grill",
+    "Z-TECA Mexican Grill",
+    "Qdoba Restaurant Corporation"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jamba Juice",
+   "aliases": [
+    "Jamba",
+    "Juice Club",
+    "Zuka Juice",
+    "Coldbuster",
+    "Jamba Inc.",
+    "Jamba Juice Company",
+    "Jamba Juice Innovation Bar"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Benihana",
+   "aliases": [
+    "RA Sushi",
+    "Benihanas",
+    "Bennihanna",
+    "Asian Hooters",
+    "Benihana Inc.",
+    "Samurai Resturant",
+    "Benihana restaurant",
+    "Benihanas Steakhouse"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Texas Roadhouse",
+   "aliases": [
+    "Andy Armadillo",
+    "Texas Roadhouse Inc"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "MOS Burger",
+   "aliases": [
+    "Mossburger",
+    "MOS BARGER",
+    "Mos Burgers",
+    "Mos Rice Burger",
+    "MOS Food Services",
+    "MOS Food Services, Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Roy Rogers Restaurants",
+   "aliases": [
+    "Fixin Bar",
+    "Roy Rogers",
+    "Fixin's Bar",
+    "Pappy Parker",
+    "Roy's Fixin's Bar",
+    "Double R Bar burger",
+    "Roy Rogers Restaurant",
+    "Roy Rogers Franchise Company LLC"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Checkers and Rally's",
+   "aliases": [
+    "Rapcat",
+    "Rally's",
+    "Checkers",
+    "Big Buford",
+    "Rally's Drive-In",
+    "Checkers Drive In",
+    "Rally's Hamburgers",
+    "Checkers fast food",
+    "Checkers And Rally's LLC",
+    "Checkers Drive-In Restaurants",
+    "Checkers Drive-In Restaurants, Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Noodles & Company",
+   "aliases": [
+    "Noodleco",
+    "Noodles & Co.",
+    "Noodles World Kitchen"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Raising Cane's Chicken Fingers",
+   "aliases": [
+    "Cane's",
+    "Raising Cane",
+    "Craig Silvey",
+    "Cane's Sauce",
+    "Raising Canes",
+    "Raising Cane’s USA",
+    "Raising Cane's Chicken",
+    "Raising Cane’s USA, LLC",
+    "Raising Restaurants, LLC",
+    "Raising Cane's Restaurants"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "A&W",
+   "aliases": [
+    "@AWCanada",
+    "A&W Canada",
+    "A&W Trade Marks Inc",
+    "A&W Food Services of Canada",
+    "A&W Food Services of Canada Inc.",
+    "A&W Revenue Royalties Income Fund",
+    "A&W Trade Marks Limited Partnership"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gong Cha",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Buffalo Wild Wings",
+   "aliases": [
+    "BW3",
+    "BWWW",
+    "BW3s",
+    "Bdubs",
+    "@BWWings",
+    "Buffalo Wild Wings Inc",
+    "Buffalo Wild Wings & Weck"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gloria Jean's Coffees",
+   "aliases": [
+    "Peter Irvine",
+    "Gloria Jean's",
+    "Gloria Jean Kvetko",
+    "Gloria Jeans Coffee",
+    "Jireh International Pty Ltd",
+    "Gloria Jeans Coffees Australia",
+    "Gloria Jean's Gourmet Coffee Pty. Ltd."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Red Robin",
+   "aliases": [
+    "Red Robin Gourmet Burgers",
+    "Red Robin Gourmet Burgers, Inc.",
+    "Red Robin Gourmet Burgers & Brews",
+    "Red Robin Gourmet Burgers & Spirits"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Red Rooster",
+   "aliases": [
+    "Peter Kailis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Halal Guys",
+   "aliases": [
+    "53rd and 6th",
+    "The Best Halal"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "California Pizza Kitchen",
+   "aliases": [
+    "CPK",
+    "Larry Flax",
+    "California Pizza Kitchen ASAP",
+    "California Pizza Kitchen, Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dodo Pizza",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Wingstop",
+   "aliases": [
+    "Wingstop Inc",
+    "Wingstop Restaurants",
+    "Wingstop Restaurants, Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Howard Johnson's",
+   "aliases": [
+    "HoJo",
+    "HoJo's",
+    "Howard Johnson",
+    "Red Coach Grill",
+    "Prime Motor Inns",
+    "Howard Johnson Hotel"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dutch Bros Coffee",
+   "aliases": [
+    "Dutch bro",
+    "Dutch Bros",
+    "Dutch brother",
+    "Dutch Brothers",
+    "Dutch Bros Inc.",
+    "Dutch Brothers Coffee"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Crumbl",
+   "aliases": [
+    "Crmbl",
+    "Crumbl Cookie",
+    "Crumbl Cookies"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Shoney's",
+   "aliases": [
+    "Shoney's Inn",
+    "Shoney’s North America, LLC"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "P. F. Chang's",
+   "aliases": [
+    "PFCCB",
+    "PFChang",
+    "Pfchangs.com",
+    "P.F. Chang's Inc.",
+    "PFCCB Administration",
+    "PF Chang's China Bistro",
+    "PFCCB Administration, Inc.",
+    "P.F. Chang's Chinese Bistro",
+    "P.F. Chang’s China Bistro Inc"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Grimaldi's Pizzeria",
+   "aliases": [
+    "Grimaldi's",
+    "Patsy Grimaldi",
+    "Grimaldis Pizza"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Johnny Rockets",
+   "aliases": [
+    "Johnny Rocket",
+    "The Johnny Rockets Group Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fatburger",
+   "aliases": [
+    "Fatburger Inc.",
+    "Fatburger Corporation",
+    "Fatburger North America Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Harvey's",
+   "aliases": [
+    "Harveys Restaurant",
+    "Harvey's fast food restaurant"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "German Doner Kebab",
+   "aliases": [
+    "GDK",
+    "German Doner"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Caribou Coffee",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Pizza Company",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Shakey's Pizza",
+   "aliases": [
+    "Shaky's",
+    "Shakey's",
+    "Shaky's Pizza",
+    "Shakey's USA, Inc.",
+    "Shakey's Pizza Parlor",
+    "Shakey's Super Delivery",
+    "Shakey's Pizza Restaurant"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fred Harvey Company",
+   "aliases": [
+    "Harvey girl",
+    "Fred Harvey",
+    "Harvey Hotel",
+    "Harvey House",
+    "Harvey Houses",
+    "Fred Harvey House",
+    "Harvey House Museum",
+    "Harvey House Railroad Depot"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dave & Buster's",
+   "aliases": [
+    "D&B",
+    "Dave & buster",
+    "Buster Corley",
+    "Dave Corriveau",
+    "Dave & Buster's Grand Sports Café"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Krystal",
+   "aliases": [
+    "Krystals",
+    "Krystal Company",
+    "Krystal Restaurants",
+    "Krystal Restaurants, LLC."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Twin Peaks",
+   "aliases": [
+    "Twinpeaksrestaurant.com",
+    "Front Burner Restaurants",
+    "Twin Peaks Restaurants, LP."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Cinnabon",
+   "aliases": [
+    "Cinnabun",
+    "Cinabbon",
+    "Cinnabon Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Little Sheep Group",
+   "aliases": [
+    "Xiaofeiyang",
+    "Little Sheep",
+    "Little Sheep Hot Pot",
+    "Little Sheep International",
+    "Little Sheep Group Limited",
+    "Little Sheep Mongolian Hot Pot",
+    "Little Sheep International, Inc",
+    "Little Sheep Catering Chain Company"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Captain D's",
+   "aliases": [
+    "Captain D's, LLC",
+    "Captain D's Seafood",
+    "Mr. D's Seafood and Hamburgers"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Taco John's",
+   "aliases": [
+    "Potato Olés",
+    "Taco John's International",
+    "Taco John's International, Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rostic's",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Medieval Times",
+   "aliases": [
+    "Mediaeval Times",
+    "Medieval Times Entertainment",
+    "Medieval Times Dinner & Tournament"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Vie de France",
+   "aliases": [
+    "Vdfy.com",
+    "Viedefrance.com",
+    "Viedefrance.co.jp",
+    "Vie de France Yamazaki",
+    "Vie de France Co., Ltd.",
+    "Vie de France Yamazaki, Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tchibo",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Saizeriya",
+   "aliases": [
+    "Saizeriya Co., Ltd."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ya Kun Kaya Toast",
+   "aliases": [
+    "Ya Kun",
+    "Adrin Loi",
+    "Loi Ah Koon"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Lee's Sandwiches",
+   "aliases": [
+    "Lee Sandwiches",
+    "Lee's Sandwich",
+    "Saigon Gourmet",
+    "Le's Sandwiches",
+    "Lee's Sandwiches International",
+    "Lee's Sandwiches International, Inc"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tully's Coffee",
+   "aliases": [
+    "Tullys",
+    "Tully's Coffee Corporation"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Orange Julius",
+   "aliases": [
+    "Julius Freed",
+    "Orange Creations",
+    "Orange Julius of America"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Cook Out",
+   "aliases": [
+    "Taco Roo's",
+    "Cook Out Restaurants"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Boston Pizza",
+   "aliases": [
+    "Boston's Pizza",
+    "Boston's Gourmet",
+    "Boston's The Gourmet Pizza",
+    "Boston Pizza International Inc.",
+    "Boston Pizza Royalties Income Fund"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Auntie Anne's",
+   "aliases": [
+    "Auntie Anne",
+    "Auntie Ann's",
+    "Aunties annes",
+    "Auntie Annie's",
+    "Auntie Anns Pretzels",
+    "Auntie Annes Pretzels"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Portillo's Restaurants",
+   "aliases": [
+    "Portillos",
+    "Luigi's House",
+    "Honey Jam Cafe",
+    "Portillo's Hot Dogs",
+    "The Portillo Restaurant Group",
+    "Portillo's Restaurant Group, Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Second Cup",
+   "aliases": [
+    "Second Cup Ltd.",
+    "Second Cup Royalty Income Fund",
+    "Brigade d'autodéfense du français"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Wagamama",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Telepizza",
+   "aliases": [
+    "Telepizza.com",
+    "Telepizza Group S.A.",
+    "FOOD DELIVERY BRANDS SA"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Back Yard Burgers",
+   "aliases": [
+    "Backyard Burger",
+    "Back Yard Burgers, Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Potbelly Sandwich Shop",
+   "aliases": [
+    "Potbelly's",
+    "Potbelly Corporation",
+    "Potbelly Sandwich Works",
+    "Potbelly Sandwich Works, LLC"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Domino's Pizza Enterprises",
+   "aliases": [
+    "Domino’s Australia",
+    "Domino's Pizza Enterprises Ltd",
+    "DOMINO'S PIZZA ENTERPRISES LIMITED",
+    "Domino’s Pizza Australia New Zealand",
+    "Domino’s Pizza Australia New Zealand Limited"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Randy's Donuts",
+   "aliases": [
+    "Randys Doughnuts"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jersey Mike's Subs",
+   "aliases": [
+    "Jersey Mike",
+    "Jersey Mikes",
+    "Peter Cancro",
+    "A Sub Above, LLC",
+    "Jersey Mike Subs",
+    "Jersey Mike's Franchise Systems Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pyongyang",
+   "aliases": [
+    "Pyongyang Restaurant"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sarku Japan",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "House of Blues",
+   "aliases": [
+    "House of Blues Boston",
+    "Chicago House of Blues",
+    "House of Blues Chicago",
+    "House of Blues Orlando",
+    "House of Blues San Diego",
+    "House of Blues Las Vegas",
+    "House of Blues Los Angeles",
+    "House of Blues New Orleans",
+    "The House of Blues Radio Hour"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "ShowBiz Pizza Place",
+   "aliases": [
+    "Beach Bear",
+    "Looney Bird",
+    "Uncle Klunk",
+    "ShowBiz Pizza",
+    "Showbizpizza.com"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Taco Cabana",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Zaxby's",
+   "aliases": [
+    "Zaxby",
+    "Zaxby’s SPE Franchisor LLC",
+    "Zaxby's Chicken Fingers & Buffalo Wings"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hakkasan",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Highlands Coffee",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Loving Hut",
+   "aliases": [
+    "The Loving Hut International Co. Ltd"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Guzman y Gomez",
+   "aliases": [
+    "GYG",
+    "Guzman & Gomez",
+    "Guzman y Gomez Mexican Kitchen"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Club 33",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Torikizoku",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Rax Roast Beef",
+   "aliases": [
+    "Rax",
+    "Mr. Delicious",
+    "Rax Restarants",
+    "I'd Rather Rax",
+    "Jax Roast Beef",
+    "Rix Roast Beef",
+    "Rax Restaurants",
+    "From Rax to Rich's",
+    "From Rax to Rich's Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pinkberry",
+   "aliases": [
+    "Young Lee",
+    "Shelly Hwang",
+    "Pinkberry, Inc",
+    "Hyekyung \"Shelly\" Hwang"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Baja Fresh",
+   "aliases": [
+    "Baha Fresh",
+    "Baja French",
+    "Fresh Enterprises",
+    "Fresh Enterprises, LLC",
+    "Baja Fresh Mexican Grill"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Blimpie",
+   "aliases": [
+    "Blimpy",
+    "BLIMPIE'S",
+    "Blimpie Subs",
+    "Blimpie Restaurants",
+    "Blimpie International",
+    "Blimpie Subs & Salads",
+    "Blimpie International, Inc."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wayback Burgers",
+   "aliases": [
+    "Jake's Wayback Burgers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ajisen Ramen",
+   "aliases": [
+    "Ajisen",
+    "Ajisen (China) Holdings Limited"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sukiya",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "% Arabica",
+   "aliases": [
+    "% ΔRΔBICΔ",
+    "Percentage Arabica"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tony Roma's",
+   "aliases": [
+    "Tony Roma",
+    "Toni Roma",
+    "Toni Romas",
+    "Romacorp Inc.",
+    "Tony Roma's restaurant"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Souplantation and Sweet Tomatoes",
+   "aliases": [
+    "Souplantation",
+    "Sweet Tomatos",
+    "Sweet Tomatoes",
+    "Soup Plantation",
+    "Souplantation Sweet Tomatoes",
+    "Soup Plantation & Sweet Tomatoes"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Quick",
+   "aliases": [
+    "Quick group",
+    "Quick burger",
+    "Quick Restaurants",
+    "Quick Restaurants NV",
+    "Quick Restaurants SA"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "YO! Sushi",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Skyline Chili",
+   "aliases": [
+    "Skyline Chili LLC"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ichiran",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Marco's Pizza",
+   "aliases": [
+    "Marco's",
+    "Pasquale Giammarco",
+    "Marco's Franchising LLC"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Cicis Pizza",
+   "aliases": [
+    "Cicis",
+    "CiCi Enterprises",
+    "CiCi Enterprises LP",
+    "Cicis - Beyond Pizza"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Zus Coffee",
+   "aliases": [
+    "ZUS",
+    "Zuspresso",
+    "Zeus Coffee",
+    "Zuscoffee.ph"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rubio's Coastal Grill",
+   "aliases": [
+    "Rubios",
+    "Rubio's, Inc.",
+    "Rubios baja grill",
+    "Rubio's Fresh Mex",
+    "Rubio's fish taco",
+    "Rubio's Fresh Mex Grill",
+    "Rubio's Restaurants, Inc.",
+    "Rubios fresh mexican grill"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kura Sushi",
+   "aliases": [
+    "Kura",
+    "Kura Zushi",
+    "Kura Sushi, Inc.",
+    "KURA Corporation",
+    "Kura Revolving Sushi Bar"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pizza Pizza",
+   "aliases": [
+    "Fries Fries",
+    "Chicken Chicken",
+    "Pizza Pizza Ltd",
+    "Pizza Pizza Limited",
+    "Pizza Pizza Royalty Corp.",
+    "Pizza Pizza Royalty Income Fund"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Freddy's Frozen Custard & Steakburgers",
+   "aliases": [
+    "Freddy's",
+    "Freddy's LLC",
+    "Freddy's Frozen Custard"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Karen's Diner",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Schlotzsky's",
+   "aliases": [
+    "Schlotzky's",
+    "Schlotzsky's Deli",
+    "Schlotzsky's Inc.",
+    "Schlotzsky's Franchise",
+    "Schlotzsky's Franchise LLC"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fazoli's",
+   "aliases": [
+    "Gratzi's",
+    "Fazoli's System Management, LLC."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Prezzo",
+   "aliases": [
+    "Prezzo's",
+    "Jonathan Kaye"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Uno Pizzeria & Grill",
+   "aliases": [
+    "Uno",
+    "Uno's",
+    "Due's",
+    "Uno's Pizza",
+    "Pizzeria Uno",
+    "Pizzeria Due",
+    "Uno's Pizzeria",
+    "Uno Chicago Grill",
+    "Uno's Chicago Grill",
+    "Pizzeria Uno Corporation",
+    "Pizzeria Uno Chicago Bar and Grill"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fogo de Chão",
+   "aliases": [
+    "Fogo de Chão, Inc.",
+    "FDC Participações Ltda"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Saravanaa Bhavan",
+   "aliases": [
+    "Saravana Bhavan",
+    "Hotel Saravana Bhavan"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Voodoo Doughnut",
+   "aliases": [
+    "Voodoo Donut",
+    "Voodoo Donuts",
+    "Voodoo Doughnuts",
+    "Voodoo Doughnut Recordings"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nordsee",
+   "aliases": [
+    "Nordsee GmbH"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tad's Steaks",
+   "aliases": [
+    "Tad's",
+    "tads steakhouse"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "East Side Mario's",
+   "aliases": [
+    "East side mario"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Romano's Macaroni Grill",
+   "aliases": [
+    "Macaroni Grill"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Grill'd",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Original Pancake House",
+   "aliases": [
+    "TOPH"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "El Pollo Loco",
+   "aliases": [
+    "El Pollo Loco, Inc.",
+    "El Pollo Loco Philippines"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Frankie & Benny's",
+   "aliases": [
+    "Frankie n Benny's"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Capriotti's Sandwich Shop",
+   "aliases": [
+    "Capriotti",
+    "Capriotti's"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bruegger's",
+   "aliases": [
+    "Mike Dressell",
+    "Bruegger's Bagels",
+    "Michel's Baguette",
+    "Michel's Bakery Café",
+    "Bruegger's Enterprises",
+    "Bruegger's Enterprises, Inc."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ichibanya",
+   "aliases": [
+    "Cocoichi",
+    "Kokoichi",
+    "Coco Ichiban",
+    "Koko ichiban",
+    "Pasta de coco",
+    "Coco Ichibanya",
+    "Koko ichibanya",
+    "Ichibanya Co., Ltd."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Salad and Go",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Burgeranch",
+   "aliases": [
+    "Burger Ranch"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Insomnia Cookies",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Round Table Pizza",
+   "aliases": [
+    "Round Table",
+    "William R. Larson"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Havanna",
+   "aliases": [
+    "Havanna S.A.",
+    "Havanna Holding",
+    "Havanna Argentina",
+    "Alfajores Havanna"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mary Brown's",
+   "aliases": [
+    "Fat bastard burrito",
+    "Mary Brown's Chicken",
+    "Mary Brown's Chicken & Taters"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Manchu Wok",
+   "aliases": [
+    "Manchu Wok Inc."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Zankou Chicken",
+   "aliases": [
+    "Zankou Chicken, Inc",
+    "Vartkes Iskenderian"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yellow Cab Pizza",
+   "aliases": [
+    "Yellow Cab Pizza Co."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ramen Jiro",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Harry Ramsden's",
+   "aliases": [
+    "Harry Ramsden"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tim Ho Wan",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Braum's",
+   "aliases": [
+    "Brahm's",
+    "Bill Braum",
+    "William Braum",
+    "William Henry Braum",
+    "Braum's Ice Cream and Dairy Store",
+    "Braum's Ice Cream and Dairy Stores"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Chicken Republic",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Jimmy Buffett's Margaritaville",
+   "aliases": [
+    "Margaritaville Cafe",
+    "LandShark Bar & Grill",
+    "Margaritaville Holdings",
+    "Jimmy Buffett's LandShark Bar & Grill"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "LongHorn Steakhouse",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Domino's Pizza Group",
+   "aliases": [
+    "Chris Moore",
+    "Domino's UK",
+    "Domino's Pizza UK & IRL",
+    "Domino’s Pizza Group plc",
+    "Domino's Pizza UK & Ireland",
+    "Domino's Pizza UK & IRL plc",
+    "Domino's Pizza United Kingdom"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "White Tower Hamburgers",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Swiss Chalet",
+   "aliases": [
+    "@SwissChaletCA",
+    "Swiss chalet sauce"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tijuana Flats",
+   "aliases": [
+    "Tijuana Flats Tex-Mex"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Burgerville",
+   "aliases": [
+    "Burgerville, USA",
+    "Burgerville, LLC"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mission BBQ",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Paseo",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Pollo Tropical",
+   "aliases": [
+    "Tropical Grill",
+    "Pollo Operations",
+    "Pollo Operations, Inc."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wahlburgers",
+   "aliases": [
+    "Wahlburger",
+    "Whalburger",
+    "Whalburgers",
+    "Wahlburgers Franchising",
+    "Wahlburgers Franchising LLC"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pizza-La",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Oporto",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Ruth's Chris Steak House",
+   "aliases": [
+    "Ruth Chris",
+    "Ruth's Chris",
+    "Ruth Cris Steak House",
+    "Ruth chris steakhouse",
+    "Ruth's Cris Steak House",
+    "Ruth's Hospitality Group, Inc."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ippudo",
+   "aliases": [
+    "Hakata Ippūdō"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "BurgerFuel",
+   "aliases": [
+    "Winner Winner",
+    "Burger Fuel Group",
+    "Burger Fuel Group Limited",
+    "Burger Fuel Worldwide Limited"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Foster's Hollywood",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Blake's Lotaburger",
+   "aliases": [
+    "Blake's",
+    "Lotaburger",
+    "Lottaburger",
+    "Blake's Burger",
+    "REALBlakesLota",
+    "Blakes Lotta Burger"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bo's Coffee",
+   "aliases": [
+    "Steve Benitez"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Keg",
+   "aliases": [
+    "Keg Restaurant",
+    "The Keg Steakhouse",
+    "Keg Royalties Income Fund",
+    "The Keg Steakhouse and Bar"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Swensen's",
+   "aliases": [
+    "Earl Swensen",
+    "Earle Swensen's",
+    "Swenson's ice cream",
+    "Swensen's ice cream",
+    "Good as Father Used to Make"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "McDonald's Ukraine",
+   "aliases": [
+    "McDonald's restaurants in Ukraine"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bennigan's",
+   "aliases": [
+    "Fergus Dargle",
+    "Bennigan's On the Fly",
+    "Bennigan's Grill & Tavern",
+    "Legendary Restaurant Brands",
+    "Bennigan's Franchising Company",
+    "Legendary Restaurant Brands, LLC",
+    "Bennigan's Franchising Company, LLC"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yogen Früz",
+   "aliases": [
+    "Yogen Fruez"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A Twosome Place",
+   "aliases": [
+    "Twosome Place"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gyoza no Ohsho",
+   "aliases": [
+    "Osho's Gyoza",
+    "Gyoza no Osho",
+    "Ohsho's Gyoza",
+    "Gyouza no Oushou"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Leon Restaurants",
+   "aliases": [
+    "Feed NHS"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shari's Cafe & Pies",
+   "aliases": [
+    "Shari's",
+    "Sherri's",
+    "Shari's Restaurants"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "McDonald's Israel",
+   "aliases": [
+    "Alonyal",
+    "Meqdonald's",
+    "Alonyal Limited",
+    "McDonalds in Israel",
+    "Meqdonald's Yisra'el"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mang Inasal",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Varsity",
+   "aliases": [
+    "The Yellow Jacket"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Einstein Bros. Bagels",
+   "aliases": [
+    "Einstein Bros",
+    "Noah's Bagels",
+    "Manhattan Bagel",
+    "Einstein bagels",
+    "Einstein Brothers",
+    "Einstein Brothers Bagels",
+    "Einstein Noah Restaurant Group, Inc."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Cousins Subs",
+   "aliases": [
+    "Cousins Submarines, Inc."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Spaghetti Warehouse",
+   "aliases": [
+    "The Spaghetti Warehouse Restaurant"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Spangles",
+   "aliases": [
+    "Spangles Inc."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Così",
+   "aliases": [
+    "Xando",
+    "Cosi, Inc."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Milk Bar",
+   "aliases": [
+    "Karlie's Kookies",
+    "Momofuku-Milk Bar"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hodad's",
+   "aliases": [
+    "Hodadies"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dinner in the Sky",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Kotipizza",
+   "aliases": [
+    "Kotipizza Oyj",
+    "Pizza Berlusconi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Eggslut",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Hui Lau Shan",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Fairwood",
+   "aliases": [
+    "Fairwood Holdings Limited"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hamburger Mary's",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Black Bear Diner",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Fosters Freeze",
+   "aliases": [
+    "Foster Freeze"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "BurgerFi",
+   "aliases": [
+    "BurgerFi International, LLC"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Komeda Coffee",
+   "aliases": [
+    "Komeda",
+    "Komeda Holdings",
+    "Komeda's Coffee Shop"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chicken Salad Chick",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Bob Evans Restaurants",
+   "aliases": [
+    "Bob Evans",
+    "Bob Evans Farms",
+    "Owens Restaurants",
+    "Bob Evans Restaurant",
+    "Bob Evans Farms, Inc.",
+    "Owens Country Sausage"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Freshii",
+   "aliases": [
+    "Freshii Inc."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "La Casa de Toño",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Billy Goat Tavern",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "White Spot",
+   "aliases": [
+    "Triple-Os",
+    "Whitespot Restaurant"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pizza Inn",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Famous Dave's",
+   "aliases": [
+    "Famous Dave",
+    "Devil's Spit",
+    "Wilbur Beans",
+    "Famous Dave's BBQ",
+    "Hell-Fire pickle chips",
+    "Legendary pit bar-b-que",
+    "Famous Dave's of America",
+    "Famous Dave's of America, Inc."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Aroma Espresso Bar",
+   "aliases": [
+    "Aroma",
+    "Aroma coffee",
+    "Aroma Israel",
+    "Marrone Rosso",
+    "Aroma Espresso",
+    "Aroma in Israel"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Paris Baguette",
+   "aliases": [
+    "Paris Croissant",
+    "Paris-Croissant Food Company"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Buca di Beppo",
+   "aliases": [
+    "Beppo's",
+    "BUCA, Inc.",
+    "Buca di Bepo",
+    "Buca de Bepo",
+    "Buca de Beppo",
+    "Bucca di Beppo",
+    "Buca di Beppo Italian Restaurant"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pizza Patrón",
+   "aliases": [
+    "Antonio Swad",
+    "Aceptamos Pesos",
+    "Pesos for pizza",
+    "Pizza por pesos",
+    "Pizza for Pesos",
+    "Pesos for pizzas",
+    "Pizza Patrón Inc."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kirby Café",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dixie Lee Fried Chicken",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tilted Kilt Pub & Eatery",
+   "aliases": [
+    "Tilted Kilt",
+    "Tiltedkilt.com"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Greenwich Pizza",
+   "aliases": [
+    "Greenwich",
+    "Greenwich Pizza Corporation"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Zizzi",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "St-Hubert",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mr. Sub",
+   "aliases": [
+    "Mr. Submarine"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dinosaur Bar-B-Que",
+   "aliases": [
+    "Dinosaur BBQ",
+    "Dinosaur Barbecue",
+    "Dinosaur Barbeque"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Peppes Pizza",
+   "aliases": [
+    "Peppes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mega MGC Coffee",
+   "aliases": [
+    "MGC",
+    "MGC Coffee",
+    "Mega Coffee"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Souper Salad",
+   "aliases": [
+    "Souper Salad LLC"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mr. Pizza",
+   "aliases": [
+    "Mr. Pizza Korea",
+    "Hankook Mr. Pizza",
+    "Mr. Pizza Co., Ltd."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Big Smoke Burger",
+   "aliases": [
+    "Mustafa Yusuf"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hunt Brothers Pizza",
+   "aliases": [
+    "Lonnie Hunt",
+    "Hunt brothers"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hungry Howie's Pizza",
+   "aliases": [
+    "Jim Hearn",
+    "Hungry howies",
+    "Hungry Howie’s Pizza, Inc.",
+    "Hungry Howie's Pizza & Subs",
+    "Hungry Howie’s Pizza & Subs, Inc.",
+    "Hungry Howie's Pizza & Subs Incorporated"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Karim's",
+   "aliases": [
+    "Karim Hotel",
+    "Karim’s Hotel",
+    "Karim Jama Masjid",
+    "Karim’s Restaurant",
+    "Karim's Hotel Pvt. Ltd"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wasabi",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Blackjack Pizza",
+   "aliases": [
+    "Blackjack Pizza & Salads"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Godfather's Pizza",
+   "aliases": [
+    "Godfather's",
+    "Godfather Pizza"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cabo Wabo",
+   "aliases": [
+    "Cabo Wabo Cantina"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Modern Toilet Restaurant",
+   "aliases": [
+    "Modern Toilet",
+    "Marton Restaurant"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jack's",
+   "aliases": [
+    "Jack's Hamburgers"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kona Grill",
+   "aliases": [
+    "Kona Grill Inc."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dickey's Barbecue Pit",
+   "aliases": [
+    "Wing Boss",
+    "Dickeys BBQ",
+    "Dickeys BBQ Pit",
+    "Dickeys Barbecue",
+    "Dickeys BBQ Pit Restaurants",
+    "Dickeys Barbecue Pit Restaurants",
+    "Dickey's Barbecue Restaurants, Inc."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Logan's Roadhouse",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Beefeater",
+   "aliases": [
+    "Beefeater Grill"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "TOGO'S",
+   "aliases": [
+    "Dunkin' Deli",
+    "Togo's Eatery",
+    "Togo's Eateries",
+    "Togo's Sandwiches",
+    "Togo's Eateries Inc.",
+    "Togo's Eateries, LLC",
+    "Togo's Great Sandwiches",
+    "Togo's Franchised Eateries",
+    "Togo's Franchised Eateries LLC"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Strawberry",
+   "aliases": [
+    "Nordic Choice Hotels"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wetzel's Pretzels",
+   "aliases": [
+    "Wetzel's",
+    "Wetzel's Pretzels Franchise",
+    "Wetzel’s Pretzels Franchise, LLC"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "TacoTime",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "&pizza",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Korchma Taras Bulba",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Which Wich?",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tam Jai Noodle",
+   "aliases": [
+    "TamJai",
+    "TamJai Yunnan Mixian",
+    "Tam Jai International"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "O'Tacos",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mel's Drive-In",
+   "aliases": [
+    "Original Mel's"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Teremok",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Joe's Crab Shack",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Buffalo Grill",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "PappaRich",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Donatos Pizza",
+   "aliases": [
+    "Donatos",
+    "Donatos Pizzeria",
+    "Donatos Pizzeria, LLC."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "La Place",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dixy Chicken",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Corner Bakery Cafe",
+   "aliases": [
+    "CBC Restaurant Corporation"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pepper Lunch",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Burgerim",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Hell Pizza",
+   "aliases": [
+    "Hell's Pizza"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Melting Pot",
+   "aliases": [
+    "Front Burner Brands",
+    "The Melting Pot Restaurant"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Café Rouge",
+   "aliases": [
+    "Cafe Rouge AA"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sunset Boulevard",
+   "aliases": [
+    "Sunset"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Perkins Restaurant & Bakery",
+   "aliases": [
+    "Perkins",
+    "Perkins LLC",
+    "Perkins Bakery",
+    "Perkins Restaurant",
+    "Perkins Restaurants"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Blaze Pizza",
+   "aliases": [
+    "Blaze Pizza, LLC.",
+    "Blaze Pizza - Fast Fire'd Pizzas"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pacific Coffee",
+   "aliases": [
+    "Pacific Coffee Company"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pancho's Mexican Buffet",
+   "aliases": [
+    "Pancho's"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Al Tazaj",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mandarin Restaurant",
+   "aliases": [
+    "Mandarin Buffet",
+    "Mandarin Restaurants",
+    "Mandarin Restaurant Franchise Corporation"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Papa Gino's",
+   "aliases": [
+    "Papa Gino's Pizza",
+    "Papa Gino's, Inc.",
+    "Papa Gino's, Dedham"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Esquires",
+   "aliases": [
+    "Esquires Coffee",
+    "Esquires The Organic Coffee Co",
+    "Esquires The Organic Coffee Company"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pizza Ranch",
+   "aliases": [
+    "Pizza Ranch, Inc."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dolly Parton's Stampede",
+   "aliases": [
+    "Dixie Stampede",
+    "Dolly Parton's Dixie Stampede"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tropical Smoothie Cafe",
+   "aliases": [
+    "Tropical cafe",
+    "Smoothie cafe",
+    "Tropical smoothie",
+    "Tropical smoothies",
+    "Tropical smothie cafe",
+    "Tropical smoothies cafe"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Winchell's Donuts",
+   "aliases": [
+    "Winchells",
+    "Winchell Donuts",
+    "Winchell's Donut House",
+    "Winchell's Donuts House",
+    "Winchell's Donut House, Inc."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Claim Jumper",
+   "aliases": [
+    "Claim Jumper Restaurant",
+    "Claim Jumper Restaurants",
+    "Claim Jumper Restaurant & Saloon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bakers Square",
+   "aliases": [
+    "Mrs. C's",
+    "Poppin' Fresh Pies",
+    "Bakers Square Restaurant",
+    "Bakers Square Restaurant & Pies"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Richeese Factory",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Saladworks",
+   "aliases": [
+    "Saladworks LLC"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bikinis Sports Bar & Grill",
+   "aliases": [
+    "Bikini sports bar",
+    "Bikinis Bar & Grill",
+    "Bikinissportsbarandgrill.com"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Morton's The Steakhouse",
+   "aliases": [
+    "Morton's",
+    "Morton's Steak",
+    "Mortons Steakhouse",
+    "Morton's of Chicago",
+    "Morton Restaurant Group",
+    "Morton's Restaurant Group",
+    "Morton's Restaurant Group, Inc."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Extreme Pita",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Happy Joe's",
+   "aliases": [
+    "Joe Witty",
+    "Joe Whitty",
+    "Lawrence Joseph Whitty",
+    "Happy Joe's Pizza & Ice Cream Parlor"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pancheros Mexican Grill",
+   "aliases": [
+    "Pancheros",
+    "Pancheros Mexican Grill, Inc."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Planet Smoothie",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Cava Group",
+   "aliases": [
+    "Cava",
+    "Cava Grill",
+    "Cava Mezze",
+    "CAVA Group, Inc."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Doutor Coffee",
+   "aliases": [
+    "Dotour",
+    "Doutor Coffee Co., Ltd."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kofe Khauz",
+   "aliases": [
+    "Coffee House"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pick Up Stix",
+   "aliases": [
+    "Pick Up Stix Inc."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tortilla",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "On the Border Mexican Grill & Cantina",
+   "aliases": [
+    "On the Border",
+    "On the Border Mexican Grill"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tsui Wah Restaurant",
+   "aliases": [
+    "Tsui Wah Holdings Limited"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Slim Chickens",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Itsu",
+   "aliases": [
+    "Itsu ltd"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chicken Treat",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Juan Valdez Café",
+   "aliases": [
+    "Juan Valdez"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hwy 55 Burgers Shakes & Fries",
+   "aliases": [
+    "Hwy55",
+    "Ray Ray's Chicken Shack",
+    "Highway 55 Burgers Shakes & Fries"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Donut King",
+   "aliases": [
+    "Doughnut King"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hawksmoor",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Bafang Dumpling",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Byron Hamburgers",
+   "aliases": [
+    "Byron",
+    "Byron Burger",
+    "Byron Burgers",
+    "Famously Proper Ltd.",
+    "Byron Hamburgers Limited"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cộng Cà Phê",
+   "aliases": [
+    "Cong",
+    "Linh Dung"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Papa Murphy's",
+   "aliases": [
+    "Papa Aldo's",
+    "Papa murpheys",
+    "Murphy's Pizza",
+    "Papa Aldo's Pizza",
+    "Papa Murphy's Pizza",
+    "Papa Murphy's International",
+    "Papa Murphy's Holdings, Inc.",
+    "Papa Murphy's International, Inc."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Aminia",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Food Republic",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cactus Club Cafe",
+   "aliases": [
+    "Cactus club",
+    "Cactus Restaurants Ltd."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bakmi GM",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jensen's Bøfhus",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tudor's Biscuit World",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Phở Hòa",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Habib's",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Peter Piper Pizza",
+   "aliases": [
+    "Peter Piper Pizza, LLC"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dick's Last Resort",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Maxim's MX",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Aida",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Nicholas Restaurant",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Moe's Southwest Grill",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Fleming's Prime Steakhouse & Wine Bar",
+   "aliases": [
+    "Fleming's",
+    "Fleming's Steakhouse and Wine Bar"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Atlanta Bread Company",
+   "aliases": [
+    "Atlanta Bread"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Joe & The Juice",
+   "aliases": [
+    "Kaspar Basse",
+    "Thomas Nørøxe"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Big Mamma",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "BJ's Restaurants",
+   "aliases": [
+    "BJ's",
+    "Pizzookie",
+    "BJ's Brewhouse",
+    "BJ's Restaurant",
+    "BJ’s Restaurants, Inc.",
+    "BJ's Restaurant & Brewery",
+    "BJ's Restaurant & Brewhouse"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gourmet Foods",
+   "aliases": [
+    "Gourmet",
+    "Gourmet Dairies",
+    "Gourmet Bakeries",
+    "Gourmet Bakers & Sweets"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Azzip Pizza",
+   "aliases": [
+    "Azzip Pizza, LLC"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "McAlister's Deli",
+   "aliases": [
+    "Mcailister's deli"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yogurtland",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lawry's The Prime Rib",
+   "aliases": [
+    "Lawry's",
+    "Lawry's Foods",
+    "Lawry's Prime Rib",
+    "Lawry's Foods, LLC",
+    "Lawry's Restaurants",
+    "Lawry's Restaurants Inc."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Wing Wah",
+   "aliases": [
+    "Wing Wah Cake Shop"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Coffee Island",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hero Certified Burgers",
+   "aliases": [
+    "Lettieri",
+    "Hero Burger",
+    "Hero Burgers",
+    "Hero Certified Burger"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nene Chicken",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Afuri",
+   "aliases": [
+    "Kara Kurenai",
+    "Afuri Izakaya",
+    "Afuri Kara Kurenai",
+    "Afuri Ramen + Dumpling"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mr. Gatti's Pizza",
+   "aliases": [
+    "Gatti's",
+    "Mr. Gattis",
+    "Gattis Pizza",
+    "Mr. Gatti's, LP"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Smokey Bones",
+   "aliases": [
+    "Barbeque Integrated Inc.",
+    "Smokey Bones Barbeque and Grill"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Shaxian delicacies",
+   "aliases": [
+    "Shaxian snacks",
+    "Shaxian Xiaochi",
+    "Sha County snacks"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tai Ping Koon Restaurant",
+   "aliases": [
+    "Taiping Guan",
+    "Tai Ping Koon",
+    "Taiping Guan Restaurant"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hot Dog on a Stick",
+   "aliases": [
+    "Hdos",
+    "HDOS Enterprises",
+    "Muscle Beach Lemonade",
+    "HDOS Enterprises, Inc.",
+    "Muscle Beach Lemonade & Dogs"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Excelsior Caffé",
+   "aliases": [
+    "Excelsior Cafe"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tubby's",
+   "aliases": [
+    "Tubby's Subs",
+    "Tubby's Sub Shops",
+    "Tubby's Grilled Subs"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Genki Sushi",
+   "aliases": [
+    "Uobei",
+    "Genki Sushi Co., Ltd.",
+    "Genki Global Dining Concepts"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "J. Alexander's",
+   "aliases": [
+    "J. Alexander's Holdings Inc."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Caffè Pascucci",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pizza Nova",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Country Style",
+   "aliases": [
+    "Country Style Donuts"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Michel's Patisserie",
+   "aliases": [
+    "Michels Coffee"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ashton",
+   "aliases": [
+    "Chez Ashton"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Millie's Cookies",
+   "aliases": [
+    "Millie's"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Franco Manca",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pretzelmaker",
+   "aliases": [
+    "Pretzel Time"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Coffee Fellows",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Honey Dew Donuts",
+   "aliases": [
+    "Honey Dew Associates, Inc."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mister York",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jonathan's",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ringer Hut",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Carrabba's Italian Grill",
+   "aliases": [
+    "Carrabbas",
+    "Chicken Bryan"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Top Pot Doughnuts",
+   "aliases": [
+    "Top Pot",
+    "Mark Klebeck",
+    "Michael Klebeck",
+    "Top Pot Doughnuts and Coffee"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Block House",
+   "aliases": [
+    "Block House Restaurantbetriebe AG"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bahama Breeze",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "New York Fries",
+   "aliases": [
+    "South St. Burger"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ediya Coffee",
+   "aliases": [
+    "Ediya"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Old Wild West",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Restoran Sederhana",
+   "aliases": [
+    "Sederhana restaurant"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Freshness Burger",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Freshslice Pizza",
+   "aliases": [
+    "Freshslice"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chuy's",
+   "aliases": [
+    "Mike Young"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Golden Chick",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Egon",
+   "aliases": [
+    "Egon Restaurant"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Trump Burger",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hotto Motto",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hamburguesas El Corral",
+   "aliases": [
+    "El Corral"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Salsarita's Fresh Mexican Grill",
+   "aliases": [
+    "Salsaritas",
+    "Salsarita's Fresh Mexican Grill, Inc."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Country Style Cooking",
+   "aliases": [
+    "CSC",
+    "Xiancunji",
+    "Country Style Cooking Restaurant Chain Co Ltd"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Miami Grill",
+   "aliases": [
+    "Miami Subs",
+    "Miami Subs Grill",
+    "Miami Subs Pizza and Grill"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "New York Pizza",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ruby's Diner",
+   "aliases": [
+    "Rubys",
+    "Ruby's Dinette"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yar",
+   "aliases": [
+    "Yar restaurant",
+    "Restaurant \"Yar\""
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kopi Janji Jiwa",
+   "aliases": [
+    "Janji Jiwa"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Harold's Chicken Shack",
+   "aliases": [
+    "Harold's",
+    "Harolds Chicken",
+    "The Fried Chicken King",
+    "Harold's The Fried Chicken King"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Booster Juice",
+   "aliases": [
+    "Booster Juice Inc."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Zaatar w Zeit",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Robert's Coffee",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Timothy's World Coffee",
+   "aliases": [
+    "Timothy's",
+    "Timothy Snelgrove"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mie Gacoan",
+   "aliases": [
+    "Gacoan"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "40/40 Club",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Penn Station",
+   "aliases": [
+    "Penn Station, Inc.",
+    "Penn Station Restaurant",
+    "Penn Station East Coast Subs"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sharetea",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rudy's Country Store and Bar-B-Q",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lord of the Fries",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Apache Pizza",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Harvester",
+   "aliases": [
+    "Harvester UK",
+    "Harvester pub",
+    "Harvester restaurant",
+    "Harvester Restaurants"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "We, the Pizza",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jason's Deli",
+   "aliases": [
+    "DMI, Inc",
+    "Joe Tortorice",
+    "Deli Management",
+    "Deli Management, Inc."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Léon de Bruxelles",
+   "aliases": [
+    "Leon De Bruxelles Restaurant"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dominó",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rossopomodoro",
+   "aliases": [
+    "Rossopomodoro Pizza"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Coffee 1",
+   "aliases": [
+    "Coffee one"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lucky Pierrot",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Huddle House",
+   "aliases": [
+    "Huddle House, Inc."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Happy's Pizza",
+   "aliases": [
+    "Happy Asker",
+    "Happies Pizza",
+    "Happy's Pizza Holdings, LLC."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gyu-Kaku",
+   "aliases": [
+    "Reins International",
+    "Gyu-kaku Restaurants",
+    "Gyu-Kaku Japanese BBQ"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "La Cage – Brasserie sportive",
+   "aliases": [
+    "La Cage"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nestlé Toll House Café",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sibylla",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Zesto Drive-In",
+   "aliases": [
+    "Zesto",
+    "Chubby Decker",
+    "Zesto Drive-In Evansville, IN"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kani Dōraku",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Aoki's Pizza",
+   "aliases": [
+    "AOKI'S",
+    "Aoki Pizza",
+    "AOKI'S Corporation"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dom Dom",
+   "aliases": [
+    "Dom Dom Hamburger"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Henry's Tavern",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "WingStreet",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "First Kitchen",
+   "aliases": [
+    "Fakkin",
+    "Wendy's First Kitchen",
+    "First Kitchen Co.,Ltd"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Betty's Burgers",
+   "aliases": [
+    "Betty's Burgers & Concrete Co",
+    "Betty’s Burgers & Concrete Company"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ledo Pizza",
+   "aliases": [
+    "Ledos",
+    "Ledopizza.com",
+    "Ledo Restaurant"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Señor Frog's",
+   "aliases": [
+    "Senor frog"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "No Brand Burger",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tenkaippin",
+   "aliases": [
+    "Tenkaipppin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chicken Express",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Quaker Steak & Lube",
+   "aliases": [
+    "the Lube",
+    "Quaker Steak"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Vocelli Pizza",
+   "aliases": [
+    "Pizza Outlet"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chooks-to-Go",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Roladin",
+   "aliases": [
+    "Roladin Bakery & Café"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Espresso Vivace",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Piccadilly Restaurants",
+   "aliases": [
+    "Piccadilly",
+    "Piccadilly Cafeteria",
+    "Piccadilly Cafeterias"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bambu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Italian Tomato",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "AMT Coffee",
+   "aliases": [
+    "AMT coffee bars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Islands",
+   "aliases": [
+    "Islands Restaurant",
+    "Islands Fine Burgers",
+    "Islands Fine Burgers & Drinks"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "King Taco",
+   "aliases": [
+    "King Taco Restaurants",
+    "King Taco Restaurants, Inc."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mellower Coffee",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "EXKi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moxies",
+   "aliases": [
+    "Moxie's Grill & Bar",
+    "Moxie's Classic Grill",
+    "Moxie's Restaurants LP"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pizza Haven",
+   "aliases": [
+    "Pizza Haven, Australia"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sushi Express",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Juice It Up!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mochinut",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ChicKing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crown Burgers",
+   "aliases": [
+    "Pastrami burger"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Robeks",
+   "aliases": [
+    "Robeks Fresh Juices & Smoothies"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Spudulike",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bâton Rouge",
+   "aliases": [
+    "Bâton Rouge Restaurant",
+    "Bâton Rouge Steakhouse & Bar",
+    "Bâton Rouge Grillhouse & Bar"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kruzhka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Buffalo Wings & Rings",
+   "aliases": [
+    "Philip schram",
+    "Wings & Rings"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Home Original Chicken",
+   "aliases": [
+    "Laoxiangji",
+    "Feixi Old Hen",
+    "Fei Xi Old Hen",
+    "Feixi Old Hens",
+    "Fei Xi Old Hens",
+    "Feixi The Old Hens",
+    "Home Original Chicken Co. Ltd"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mostaza",
+   "aliases": [
+    "Mostaza Argentina"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mr. Lee",
+   "aliases": [
+    "California Beef Noodle",
+    "California Beef Noodle King"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Origus",
+   "aliases": [
+    "Haolunge",
+    "Origus Pizza",
+    "Origus pizza buffet",
+    "Origus Food & Beverage Ltd.",
+    "Beijing Origus Food & Beverage Ltd.",
+    "Beijing Origus Restaurant Co., Ltd."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yum-Yum Donuts",
+   "aliases": [
+    "Yum Yum Donut Shops, Inc."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pizza Capers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guthrie's",
+   "aliases": [
+    "Hal Guthrie"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Carlos'n Charlie's",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gourmet Burger Kitchen",
+   "aliases": [
+    "GBK"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Carluccio's",
+   "aliases": [
+    "Carluccio's Ltd"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Friends & Brgrs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Juewei Duck Neck",
+   "aliases": [
+    "Juewei",
+    "Juewei Yabo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fuzzy's Taco Shop",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "VIPS",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wing Zone",
+   "aliases": [
+    "Wing Zone Franchise Corporation"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bageterie Boulevard",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Max & Erma's",
+   "aliases": [
+    "Max & Erma's restaurant"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Roadhouse Grill",
+   "aliases": [
+    "Roadhouse",
+    "Buffalo Roadhouse Grill"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sausalitos",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moby Dick",
+   "aliases": [
+    "Mike Daryoush",
+    "Moby Dick House of Kabob"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pancho Villa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pomme de pain",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dôme",
+   "aliases": [
+    "Dôme Café",
+    "Dôme Cafe Group",
+    "Dôme Coffees Australia Pty Ltd"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Výtopna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Daikiya",
+   "aliases": [
+    "Daikiya Japanese Restaurant"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bonefish Grill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Southern Fried Chicken",
+   "aliases": [
+    "SFC",
+    "SFC Plus",
+    "Southern Fried Chicken Ltd."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Meet Fresh",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mooyah",
+   "aliases": [
+    "Mooyah Franchising, LLC"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Blue Frog Bar and Grill",
+   "aliases": [
+    "Blue Frog"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sofra",
+   "aliases": [
+    "Sofra Restaurant"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Abrakebabra",
+   "aliases": [
+    "Abrakababra"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cheeburger Cheeburger",
+   "aliases": [
+    "Cheeburger"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Geprek Bensu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fafa's",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mazzio's",
+   "aliases": [
+    "Mazzio's Pizza",
+    "Mazzio's Italian Eatery"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cluck-U Chicken",
+   "aliases": [
+    "Cluck-U",
+    "Clucksters",
+    "Cluck University"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Burger Club",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Landwer Coffee",
+   "aliases": [
+    "Cafe Landwer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tastien",
+   "aliases": [
+    "Tasiting",
+    "Tastien Burger"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Thai Express",
+   "aliases": [
+    "Thai express canada"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "L'Osteria",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Frostop",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Quickly",
+   "aliases": [
+    "Kuaikeli"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Maggiano's Little Italy",
+   "aliases": [
+    "Maggianos"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Saltgrass Steak House",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chester's",
+   "aliases": [
+    "Chester's Chicken",
+    "Chester Fried Chicken",
+    "Chester's Fried Chicken",
+    "Chester's International"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mugg & Bean",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Primo Hoagies",
+   "aliases": [
+    "Primo Hoagies Franchising, Inc."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pizza Delight",
+   "aliases": [
+    "Imvescor Restaurant Group Inc."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rosso",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Brown's Chicken & Pasta",
+   "aliases": [
+    "Brown's Chicken"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cora",
+   "aliases": [
+    "Chez cora",
+    "Coramark Inc.",
+    "Cora's Breakfast and Lunch"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wild Wing Restaurants",
+   "aliases": [
+    "Wild Wing Roadhouse"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pizza Celentano",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "241 Pizza",
+   "aliases": [
+    "241 Pizza (2006) Ltd."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Čili",
+   "aliases": [
+    "Cilija",
+    "Cili Pizza"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Panago",
+   "aliases": [
+    "Panagopolis",
+    "Panago Pizza",
+    "Panagopoulos"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Louisa Coffee",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Uncle Maddio's Pizza Joint",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Amato's",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wagas",
+   "aliases": [
+    "Shanghai Wagas Co Ltd"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Weathervane Seafood Restaurants",
+   "aliases": [
+    "Weathervane",
+    "Weathervane Restaurant"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Twisters",
+   "aliases": [
+    "Twisters Burgers & Burritos"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Comebuytea",
+   "aliases": [
+    "Comebuy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pizzaiolo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Paul Bassett",
+   "aliases": [
+    "Bassett, Paul"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Harald",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dante Coffee",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spizzico",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flocafé",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Menchie's Frozen Yogurt",
+   "aliases": [
+    "Menchies"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dans le Noir?",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crepes & Waffles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Master Kong Chef's Table",
+   "aliases": [
+    "Master Kang Chef's Table"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jack Astor's Bar and Grill",
+   "aliases": [
+    "Jack Astors"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Es Teler 77",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Noodle Box",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lafleur Restaurants",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moo Moo Restaurant",
+   "aliases": [
+    "Moo Moo Restaurants Russia"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Golden Spoon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Caffè Ritazza",
+   "aliases": [
+    "Ritazza",
+    "Café Ritazza"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Spoleto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mikes",
+   "aliases": [
+    "Toujours Mikes"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Straw Hat Pizza",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Hereford Beefstouw",
+   "aliases": [
+    "A Hereford Beefstow"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kappa Sushi",
+   "aliases": [
+    "Kappa Create",
+    "Kappa Create Company",
+    "Kappa Create Co., Ltd."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kitcho",
+   "aliases": [
+    "Kiccho",
+    "Kitchou"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "China in Box",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Skippers Seafood & Chowder House",
+   "aliases": [
+    "Herb Rosen",
+    "Skipper's, Inc.",
+    "Skipper's Seafood 'N Chowder House"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Laya Burger",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Smithfield's Chicken 'N Bar-B-Q",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Larry's Giant Subs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Compose Coffee",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fizza",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hokka Hokka Tei",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pizza California",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Joyfull",
+   "aliases": [],
+   "rank": 7
+  }
+ ]
+}

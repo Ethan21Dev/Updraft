@@ -1,0 +1,7747 @@
+{
+ "id": "f1_drivers",
+ "prompt": "Name a Formula 1 driver",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-12",
+ "answers": [
+  {
+   "name": "Lewis Hamilton",
+   "aliases": [
+    "Hamilton",
+    "LH44",
+    "XNDA",
+    "XDNA",
+    "Sir Lewis",
+    "L.Hamilton",
+    "Luis Hamilton",
+    "Hamilton, Lewis",
+    "Roscoe Hamilton",
+    "Dawn Apollo Films",
+    "Sir Lewis Hamilton",
+    "Lewis carl hamilton",
+    "Hamilton and Alonso",
+    "Dawn Apollo Studios",
+    "Lewis Davidson Hamilton"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Michael Schumacher",
+   "aliases": [
+    "Schumi",
+    "Schuey",
+    "M Schumacher",
+    "Michael Schumaker",
+    "Michael Shumacher",
+    "Michel Schumacher",
+    "Micheal schumacher",
+    "Marcel Niederhausen",
+    "Schumacher, Michael"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Max Verstappen",
+   "aliases": [
+    "Verstappen",
+    "Max",
+    "Orange army",
+    "Crashtappen",
+    "Crashstappen",
+    "33 Max Verstappen",
+    "Verstappen Racing",
+    "Verstappen.com Racing",
+    "Maximilien Verstappen",
+    "Maxemilian Verstappen",
+    "Maximilian Verstappen",
+    "Maximillian Verstappen",
+    "Maximiliaan Verstappen"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Fernando Alonso",
+   "aliases": [
+    "Kimoa",
+    "FA Kart",
+    "El Nano",
+    "Alonsomania",
+    "Nando Alonso",
+    "Alonso, Fernando",
+    "Fernando Alonso Díaz",
+    "Motor racing career of Fernando Alonso",
+    "Alonso"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Charles Leclerc",
+   "aliases": [
+    "Shall Legleg",
+    "El predestinato",
+    "Leclerc, Charles",
+    "Alexandra Saint Mleux",
+    "El príncipe de Mónaco",
+    "Charles Marc Hervé Perceval Leclerc",
+    "Charles Marc Hervé Percival Leclerc",
+    "Leclerc"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kimi Räikkönen",
+   "aliases": [
+    "Kimi",
+    "Iceman",
+    "Kimster",
+    "Raikonen",
+    "Raikkers",
+    "Raikkonen",
+    "King of Spa",
+    "Kimi Raikonen",
+    "Kimi Raikonnen",
+    "Kimi Rakkionen",
+    "Kimi Raeikkonen",
+    "Matti Räikkönen",
+    "Kimi Raeikkoenen",
+    "Kimi-Matias Räikkönen",
+    "Kimi-Matias Raeikkoenen"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ayrton Senna",
+   "aliases": [
+    "Senna",
+    "Silvastone",
+    "Arton senna",
+    "Airton Senna",
+    "Aerton Senna",
+    "Aryton Senna",
+    "Ayrton da Silva",
+    "Ayrton Senna Avenue",
+    "Ayrton Senna da Silva",
+    "Ayrton Senna de Silva",
+    "Lilian de Vasconcelos Souza"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Sebastian Vettel",
+   "aliases": [
+    "Vettel",
+    "S. Vettel",
+    "Seb Vettel",
+    "Baby Schumi",
+    "Sebastian Vetel",
+    "Sebastien Vetel",
+    "Sebastien Vettel",
+    "Sebastian Vettal",
+    "Vettel, Sebastian"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mario Andretti",
+   "aliases": [
+    "Mario G. Andretti",
+    "Mario Gabriel Andretti",
+    "Mario Gabriele Andretti"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Daniel Ricciardo",
+   "aliases": [
+    "Dani Ric",
+    "Ricciardo",
+    "Danny Ric",
+    "Honey Badger",
+    "Dan Ricciardo",
+    "Danny Ricciardo",
+    "Daniel Riccardo",
+    "Ricciardo, Daniel",
+    "Daniel Joseph Ricciardo"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jenson Button",
+   "aliases": [
+    "J.Button",
+    "Jenson Buton",
+    "Jensen Button",
+    "Jenson Alexander Lyons Button",
+    "Button"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Juan Manuel Fangio",
+   "aliases": [
+    "Juan Fangio",
+    "Juan Manuel Fangio I",
+    "Fangio"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kimi Antonelli",
+   "aliases": [
+    "Andrea Antonelli",
+    "Andrea Kimi Antonelli",
+    "Antonelli"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Lando Norris",
+   "aliases": [
+    "LN Kart",
+    "Nando Lorris",
+    "Norris"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jacques Villeneuve",
+   "aliases": [
+    "Villeneuve",
+    "Jack Villeneuve",
+    "Private Paradise",
+    "Villeneuve Racing",
+    "Jacques Villenueve",
+    "Jacques Joseph Charles Villeneuve"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Valtteri Bottas",
+   "aliases": [
+    "VB77",
+    "Bottas",
+    "Valtteri",
+    "Valteri Bottas",
+    "Valtteri Viktor Bottas"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nico Rosberg",
+   "aliases": [
+    "Rosberg",
+    "Niko Rosberg",
+    "Rosberg X Racing",
+    "Nico Erik Rosberg"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Alain Prost",
+   "aliases": [
+    "Prost",
+    "Alain Marie Pascal Prost"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Sergio Pérez",
+   "aliases": [
+    "Checo Perez",
+    "Sergio Pérez Mendoza",
+    "Sergio \"Checo\" Pérez",
+    "Pérez"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Rubens Barrichello",
+   "aliases": [
+    "Rubens",
+    "Rubens Barichello",
+    "Reubens Barichello",
+    "Reubens Barrichello",
+    "Rubinho Barrichello",
+    "Rubens Gonçalves \"Rubinho\" Barrichello",
+    "Barrichello"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mark Webber",
+   "aliases": [
+    "Aussie Grit",
+    "Mark Alan Webber",
+    "Webber"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Felipe Massa",
+   "aliases": [
+    "Massa",
+    "Filipe Massa"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nico Hülkenberg",
+   "aliases": [
+    "Hulkenburg",
+    "Hülkenberg",
+    "Hulkhulkenberg",
+    "Nico hulkenburg",
+    "Nico Huelkenberg",
+    "Nicolas Hulkenberg",
+    "Nicolas Huelkenberg"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Oscar Piastri",
+   "aliases": [
+    "Piastri",
+    "Oscar Jack Piastri"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Juan Pablo Montoya",
+   "aliases": [
+    "Juan Montoya",
+    "J.P. Montoya",
+    "Juan P Montoya",
+    "Juan Pablo Montoya Roldán",
+    "Échele Cabeza al casco de Juan Pablo Montoya",
+    "Montoya"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "George Russell",
+   "aliases": [
+    "George Williams Russell",
+    "Russell"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mika Häkkinen",
+   "aliases": [
+    "Mika",
+    "Häkkinen",
+    "Mika Hakinnen",
+    "Mika Hakkinnen",
+    "Mika Haekkinen",
+    "Mika Pauli Häkkinen"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Robert Kubica",
+   "aliases": [
+    "Kubica, Robert",
+    "Robert Józef Kubica",
+    "Kubica, Robert Jozef",
+    "Kubica"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Yuki Tsunoda",
+   "aliases": [
+    "Tsunoda Yūki",
+    "Tsunoda"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Romain Grosjean",
+   "aliases": [
+    "Roman Grosjean",
+    "Romain David Jeremie Grosjean",
+    "Grosjean"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Esteban Ocon",
+   "aliases": [
+    "Ocon-Khelfane",
+    "Esteban José Jean-Pierre Ocon-Khelfane",
+    "Ocon"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Carlos Sainz Jr.",
+   "aliases": [
+    "Chili",
+    "Calos",
+    "El matador",
+    "CS55 Racing",
+    "Carlos Sainz",
+    "Smooth Operator",
+    "Carlos Sainz Jnr",
+    "Carlos Vásquez de Castro",
+    "Carlos Sainz Vázquez de Castro",
+    "Sainz"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Stirling Moss",
+   "aliases": [
+    "Sterling Moss",
+    "Moss, Stirling",
+    "Sir Stirling Moss",
+    "Stirling Craufurd Moss",
+    "Stirling Crawford Moss",
+    "Sir Stirling Craufurd Moss",
+    "Moss"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "David Coulthard",
+   "aliases": [
+    "DC",
+    "Coulthard, David",
+    "Coulthard"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nigel Mansell",
+   "aliases": [
+    "Nigel Mansel",
+    "Nigel Ernest James Mansell",
+    "Mansell, Nigel Ernest James",
+    "Mansell"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Giancarlo Fisichella",
+   "aliases": [
+    "Fisi",
+    "Fisico",
+    "Fisichella"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Alex Albon",
+   "aliases": [
+    "Albono",
+    "Alexander Albon",
+    "Albon, Alexander",
+    "Alexander Albon Ansusinha",
+    "Albon"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nelson Piquet",
+   "aliases": [
+    "Nelson Piquet Sr.",
+    "Nelson Piquet Souto Maior"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nelson Piquet Jr.",
+   "aliases": [
+    "Nelsinho Piquet",
+    "Nelsinha Piquet",
+    "Nelsonho Piquet",
+    "Nelson Piquet Jnr",
+    "Nelson piquet junior",
+    "Nelson Angelo Piquet"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kevin Magnussen",
+   "aliases": [
+    "K-Mag",
+    "Magnussen",
+    "Kevin Jan Magnussen"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Oliver Bearman",
+   "aliases": [
+    "Ollie Bearman",
+    "Oliver James Bearman",
+    "Bearman"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jack Brabham",
+   "aliases": [
+    "Brabham, Jack",
+    "Sir Jack Brabham",
+    "Sir John Arthur Brabham",
+    "Brabham"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jim Clark",
+   "aliases": [
+    "Clark, Jim",
+    "Jim \"Jimmy\" Clark",
+    "Clark"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Sébastien Bourdais",
+   "aliases": [
+    "Bourdais",
+    "Sebastian Bourdais"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jules Bianchi",
+   "aliases": [
+    "JB17",
+    "Jules Lucien Bianchi",
+    "Jules Lucien André Bianchi",
+    "Bianchi"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Liam Lawson",
+   "aliases": [
+    "Liam Jared Lawson",
+    "Lawson"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Niki Lauda",
+   "aliases": [
+    "Niki pls",
+    "Nikki Lauda",
+    "Nicky lauda",
+    "Lukas Lauda",
+    "Lauda, Niki",
+    "Marlene Knaus",
+    "Nikolaus Lauda",
+    "Birgit Wetzinger",
+    "Pedro eduardo pinto",
+    "Andreas Nikolaus Lauda",
+    "Eas pedro Eduardo pinto",
+    "Pedrito eduardito pintito",
+    "Lauda"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Lance Stroll",
+   "aliases": [
+    "Lance Strulović",
+    "Lance Strulovitch",
+    "Stroll"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jackie Stewart",
+   "aliases": [
+    "JYS",
+    "Stewart, Jackie",
+    "Sir John Stewart",
+    "Sir Jackie Stewart",
+    "John Young Stewart",
+    "Sir John Young Stewart",
+    "Stewart"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Alan Jones",
+   "aliases": [
+    "Alan Jones MBE",
+    "Alan Stanley Jones",
+    "Jones"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Damon Hill",
+   "aliases": [
+    "P1 International",
+    "Damon Graham Devereux Hill"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Isack Hadjar",
+   "aliases": [
+    "Isaac Hadjar",
+    "Isack Alexandre Hadjar",
+    "Hadjar"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Graham Hill",
+   "aliases": [
+    "Mr Monaco",
+    "Mister Monaco",
+    "Bette Shubrook",
+    "Monsieur Monaco",
+    "Elizabeth Shubrook",
+    "Graham hill's air crash"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Daniil Kvyat",
+   "aliases": [
+    "Kvyat",
+    "the Torpedo",
+    "Daniel Kvyat",
+    "Daniil Vyacheslavovich Kvyat"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Alberto Ascari",
+   "aliases": [
+    "Ascari"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Giuseppe Farina",
+   "aliases": [
+    "Nino Farina",
+    "Guiseppe Farina",
+    "Emilio Giuseppe Farina",
+    "Farina"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Pierre Gasly",
+   "aliases": [
+    "Gasly",
+    "Gasly, Pierre",
+    "Pedro Gaseoso"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Heikki Kovalainen",
+   "aliases": [
+    "Kovalainen",
+    "Heiki Kovalainen",
+    "Heikki kovaleinen",
+    "Heikki Johannes Kovalainen"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kamui Kobayashi",
+   "aliases": [
+    "K.Kobayashi",
+    "Kamui Kobayasi",
+    "Kobayasi Kamui",
+    "Kobayashi Kamui",
+    "Kobayashi"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nicholas Latifi",
+   "aliases": [
+    "Goatifi",
+    "Nicolas Latifi",
+    "Latifi, Nicholas",
+    "Nicholas Daniel Latifi",
+    "Latifi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Lucas di Grassi",
+   "aliases": [
+    "Lucas Tucci Di Grassi",
+    "Grassi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sébastien Buemi",
+   "aliases": [
+    "Buemi",
+    "Sébastian Buemi",
+    "Buemi, Sebastien",
+    "Sebastien Olivier Buemi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Denny Hulme",
+   "aliases": [
+    "Denis Hulme",
+    "Dennis Hulme",
+    "Denis Clive Hulme",
+    "Denis Clive Hulme OBE",
+    "Denis Clive \"Denny\" Hulme",
+    "Denis Clive \"Denny\" Hulme OBE",
+    "Hulme"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pastor Maldonado",
+   "aliases": [
+    "Crashtor",
+    "Maldonado",
+    "Pastor Rafael Maldonado Motta"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Franco Colapinto",
+   "aliases": [
+    "Fran Colapinto",
+    "Colapinto"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Marcus Ericsson",
+   "aliases": [
+    "Marcus Ericson",
+    "Markus Ericsson",
+    "Marcus Thorbjörn Ericsson",
+    "Ericsson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Brendon Hartley",
+   "aliases": [
+    "Brendan Hartley",
+    "Hartley"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jacky Ickx",
+   "aliases": [
+    "Jackie Ickx",
+    "Jacques Ickx",
+    "Ickx"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Emerson Fittipaldi",
+   "aliases": [
+    "Fittipaldi-Dingman Racing",
+    "Emerson Wojciechowska Fittipaldi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Nick Heidfeld",
+   "aliases": [
+    "Heidfeld"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jack Doohan",
+   "aliases": [
+    "Jack Michael Doohan",
+    "Doohan"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Stoffel Vandoorne",
+   "aliases": [
+    "Vandoorne"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mick Schumacher",
+   "aliases": [
+    "Mick Betsch",
+    "Mick Junior",
+    "Mick Betsch Schumacher"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jean Alesi",
+   "aliases": [
+    "Alesi, Jean",
+    "Giovanni Alesi",
+    "Alesi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Alex Zanardi",
+   "aliases": [
+    "Alessandro Zanardi",
+    "Alessandro Leone Zanardi",
+    "Zanardi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Takuma Sato",
+   "aliases": [
+    "Sato Takuma",
+    "Satoh Takuma",
+    "Satou Takuma",
+    "Takuma Satou",
+    "Takuma Satoh",
+    "No attack, no chance",
+    "Sato"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Logan Sargeant",
+   "aliases": [
+    "Sargeant, Logan",
+    "Sargeant"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Alexander Rossi",
+   "aliases": [
+    "Rossi, Alexander",
+    "Alexander Michael Rossi",
+    "Rossi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jarno Trulli",
+   "aliases": [
+    "Trulli"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jean-Éric Vergne",
+   "aliases": [
+    "JEV",
+    "Vergne"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Eddie Irvine",
+   "aliases": [
+    "Fast Eddie",
+    "Edmund Irvine",
+    "Irv the Swerve",
+    "Edmund Irvine Jr.",
+    "Edmund \"Eddie\" Irvine",
+    "Irvine"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Justin Wilson",
+   "aliases": [
+    "Justin Boyd Wilson",
+    "Wilson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jochen Rindt",
+   "aliases": [
+    "Rindt",
+    "Karl Jochen Rindt"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Arvid Lindblad",
+   "aliases": [
+    "Lindblad, Arvid",
+    "Arvid Anand Olof Lindblad",
+    "Lindblad"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Felipe Nasr",
+   "aliases": [
+    "Luiz Felipe Nasr",
+    "Luiz Felipe de Oliveira Nasr",
+    "Nasr"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Antonio Giovinazzi",
+   "aliases": [
+    "Giovinazzi",
+    "Antonio Maria Giovinazzi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mike Hawthorn",
+   "aliases": [
+    "Mike Hawthorne",
+    "Hawthorn, Mike",
+    "John Michael Hawthorn",
+    "Hawthorn"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bruno Senna",
+   "aliases": [
+    "B Senna",
+    "Bruno Senna Lalli"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bernie Ecclestone",
+   "aliases": [
+    "Ecclestone",
+    "Bambino Holdings",
+    "Bernie Eccelstone",
+    "Bernard Ecclestone",
+    "Bernard Charles Ecclestone",
+    "Bernard Charles \"Bernie\" Ecclestone"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "James Hunt",
+   "aliases": [
+    "Hunt, James",
+    "Hunt the Shunt",
+    "James Simon Wallis Hunt",
+    "Hunt"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Zhou Guanyu",
+   "aliases": [
+    "Guanyu Zhou",
+    "Guanyu"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Narain Karthikeyan",
+   "aliases": [
+    "Kumar Ram Narain Karthikeyan",
+    "Karthikeyan"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "John Surtees",
+   "aliases": [
+    "Surtees, John",
+    "Surtees"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Timo Glock",
+   "aliases": [
+    "T.Glock",
+    "Glock"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dan Gurney",
+   "aliases": [
+    "Daniel Sexton Gurney",
+    "Gurney"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Gabriel Bortoleto",
+   "aliases": [
+    "Bortoleto",
+    "Gabi Bortoleto",
+    "Bortoleto, Gabriel",
+    "Gabriel Lourenzo Bortoleto Oliveira"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Martin Brundle",
+   "aliases": [
+    "Brundle, Martin",
+    "Martin John Brundle",
+    "Brundle"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Scott Speed",
+   "aliases": [
+    "Speed"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Paul di Resta",
+   "aliases": [
+    "Resta"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "A. J. Foyt",
+   "aliases": [
+    "A. J. Foyt, Jr.",
+    "Anthony Joseph Foyt",
+    "Anthony Joseph Foyt Jr.",
+    "Foyt"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pascal Wehrlein",
+   "aliases": [
+    "Wehrlein"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Adrian Sutil",
+   "aliases": [
+    "Sutil"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Nikita Mazepin",
+   "aliases": [
+    "Nikita Dmitriyevich Mazepin",
+    "Mazepin"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Vitaly Petrov",
+   "aliases": [
+    "Vyborg Rocket",
+    "Vitaliy Petrov",
+    "Vitaly Aleksandrovich Petrov",
+    "Petrov"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Michele Alboreto",
+   "aliases": [
+    "Alboreto"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Keke Rosberg",
+   "aliases": [
+    "Keijo Rosberg",
+    "Keke Erik Rosberg",
+    "Keijo Erik Rosberg",
+    "Keijo Erik \"Keke\" Rosberg"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jack Aitken",
+   "aliases": [
+    "Han Se-yong",
+    "Aitken"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Gerhard Berger",
+   "aliases": [
+    "Berger"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Alexander Wurz",
+   "aliases": [
+    "Alex Wurz",
+    "Wurz, Alexander",
+    "Alexander Georg Wurz",
+    "Wurz"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "André Lotterer",
+   "aliases": [
+    "Lotterer"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Giedo van der Garde",
+   "aliases": [
+    "Van der Garde",
+    "Guido van der Garde",
+    "Garde"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tiago Monteiro",
+   "aliases": [
+    "Monteiro"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kazuki Nakajima",
+   "aliases": [
+    "Kazuki Nakazima",
+    "Nakazima Kazuki",
+    "Nakajima Kazuki"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jody Scheckter",
+   "aliases": [
+    "Jody Schekter",
+    "Jody Schecter",
+    "Jody David Scheckter",
+    "Scheckter"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Riccardo Patrese",
+   "aliases": [
+    "Patrese",
+    "Ricardo Patrese"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Vitantonio Liuzzi",
+   "aliases": [
+    "Vitantonio",
+    "Tonio Liuzzi",
+    "Liuzzi, Vitantonio",
+    "Vitantonio \"Tonio\" Liuzzi",
+    "Liuzzi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jos Verstappen",
+   "aliases": [
+    "Ferstappen",
+    "Jos The Boss",
+    "Jos Ferstappen",
+    "Johannes Verstappen",
+    "Johannes Franciscus Verstappen",
+    "Johannes Franciscus \"Jos\" Verstappen"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Chris Amon",
+   "aliases": [
+    "Amon, Chris",
+    "Christopher Amon",
+    "Christopher Arthur Amon",
+    "Amon"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ricardo Zonta",
+   "aliases": [
+    "Luiz Ricardo Zonta",
+    "Zonta"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mike Hailwood",
+   "aliases": [
+    "Mike the bike",
+    "Hailwood, Mike",
+    "Michael Hailwood",
+    "Stanley Michael Bailey Hailwood",
+    "Hailwood"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Michael Andretti",
+   "aliases": [
+    "Andretti, Michael",
+    "Michael Mario Andretti"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sergey Sirotkin",
+   "aliases": [
+    "Sergey Olegovich Sirotkin",
+    "Sirotkin"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Johnny Herbert",
+   "aliases": [
+    "John Paul Herbert",
+    "John Paul \"Johnny\" Herbert",
+    "Herbert"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mika Salo",
+   "aliases": [
+    "Noriko Salo",
+    "Noriko Endo",
+    "Salo"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Gilles Villeneuve",
+   "aliases": [
+    "Joseph Gilles Henri Villeneuve"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Esteban Gutiérrez",
+   "aliases": [
+    "Esteban Gutierrez Gutierrez",
+    "Esteban Manuel Gutiérrez Gutiérrez",
+    "Gutiérrez"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jérôme d'Ambrosio",
+   "aliases": [
+    "d'Ambrosio"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Roberto Merhi",
+   "aliases": [
+    "Roberto Merhi Muntán",
+    "Merhi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Heinz-Harald Frentzen",
+   "aliases": [
+    "Heinz-Harold Frentzen",
+    "Frentzen"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Roberto Moreno",
+   "aliases": [
+    "Pupo Moreno",
+    "Roberto Pupo Moreno",
+    "Moreno"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Anthony Davidson",
+   "aliases": [
+    "Davidson, Anthony",
+    "Davidson, Anthony Denis",
+    "Davidson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Alex Yoong",
+   "aliases": [
+    "Xiong Long",
+    "Alexander Yoong",
+    "Malaysian Formula One driver",
+    "Alexander Charles Yoong Loong",
+    "Alexander Charles Loong \"Alex\" Yoong",
+    "Yoong"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ronnie Peterson",
+   "aliases": [
+    "Robardie",
+    "Ronny Peterson",
+    "Bengt Ronnie Peterson",
+    "Peterson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rio Haryanto",
+   "aliases": [
+    "Haryanto"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pietro Fittipaldi",
+   "aliases": [
+    "Pietro Fittipaldi da Cruz"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Will Stevens",
+   "aliases": [
+    "William Stevens",
+    "William \"Will\" Stevens",
+    "William Jonathan Richard Stevens",
+    "Stevens"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pedro de la Rosa",
+   "aliases": [
+    "Pedro Martinez de la Rosa",
+    "Rosa"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Markus Winkelhock",
+   "aliases": [
+    "Marcus Winkelhock",
+    "Winkelhock"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hans-Joachim Stuck",
+   "aliases": [
+    "Stuck"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Robert Shwartzman",
+   "aliases": [
+    "Shwartzy",
+    "Robert Shvartzman",
+    "Shwartzman, Robert",
+    "Robert Mikhailovich Shwartzman",
+    "Shwartzman"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jolyon Palmer",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Bruce McLaren",
+   "aliases": [
+    "Bruce Leslie McLaren",
+    "McLaren, Bruce Leslie",
+    "McLaren"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Stefan Johansson",
+   "aliases": [
+    "Johansson, Stefan",
+    "Johansson Motorsport",
+    "Stefan Nils Edwin Johansson",
+    "American Spirit Team Johansson",
+    "Johansson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Gabriele Tarquini",
+   "aliases": [
+    "Tarquini"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Derek Bell",
+   "aliases": [
+    "Derek Reginald Bell",
+    "Derek Reginald Bell MBE",
+    "Bell"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Christian Fittipaldi",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Carroll Shelby",
+   "aliases": [
+    "Carol Shelby",
+    "Caroll Shelby",
+    "Carroll Hall Shelby",
+    "Shelby"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Christian Klien",
+   "aliases": [
+    "Klien, Christian",
+    "Klien"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Antônio Pizzonia",
+   "aliases": [
+    "Pizzonia"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nicola Larini",
+   "aliases": [
+    "Larini"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Felipe Drugovich",
+   "aliases": [
+    "Drugovich",
+    "Felipe Drugovich Roncato"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jaime Alguersuari",
+   "aliases": [
+    "Alguersuari",
+    "Jaume Alguersuari"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Carlos Reutemann",
+   "aliases": [
+    "Lole",
+    "Carlos Alberto Reutemann",
+    "Reutemann"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Clay Regazzoni",
+   "aliases": [
+    "Gianclaudio Regazzoni",
+    "Gianclaudio Giuseppe Regazzoni",
+    "Regazzoni"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gianni Morbidelli",
+   "aliases": [
+    "Morbidelli"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Thierry Boutsen",
+   "aliases": [
+    "Thierry Marc Boutsen",
+    "Boutsen"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Andrea de Cesaris",
+   "aliases": [
+    "De Crasheris",
+    "Andrea de Crasheris",
+    "Cesaris"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gianmaria Bruni",
+   "aliases": [
+    "Gimmi Bruni",
+    "Bruni, Gianmaria",
+    "Bruni"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Johnny Cecotto",
+   "aliases": [
+    "Alberto Cecotto",
+    "Johnny Alberto Cecotto",
+    "Alberto \"Johnny\" Cecotto",
+    "Johnny Alberto Cecotto Persello",
+    "Alberto \"Johnny\" Cecotto Persello",
+    "Cecotto"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jan Magnussen",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Karun Chandhok",
+   "aliases": [
+    "Karun Chandok",
+    "Chandhok"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sakon Yamamoto",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "David Brabham",
+   "aliases": [
+    "Lisa Brabham",
+    "Brabham, David",
+    "Lisa Thackwell",
+    "David Philip Brabham",
+    "Lisa Thackwell Brabham"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jacques Laffite",
+   "aliases": [
+    "Jacques Lafitte",
+    "Jacques-Henri Laffite",
+    "Laffite"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Max Chilton",
+   "aliases": [
+    "Max Alexander Chilton",
+    "Maximilian Alexander Chilton",
+    "Chilton"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bernd Schneider",
+   "aliases": [
+    "Schneider"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Derek Warwick",
+   "aliases": [
+    "Derek Stanley Arthur Warwick",
+    "Warwick"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jochen Mass",
+   "aliases": [
+    "Mass"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Olivier Panis",
+   "aliases": [
+    "Panis Racing",
+    "VDS Panis Racing",
+    "Olivier Denis Panis",
+    "Panis Barthez Compétition",
+    "Forestier Racing by Panis",
+    "Panis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rafael Câmara",
+   "aliases": [
+    "R.Câmara",
+    "Rafa Camara",
+    "Câmara, Rafael",
+    "Rafael Chaves Câmara",
+    "Câmara"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Enrique Bernoldi",
+   "aliases": [
+    "Bernoldi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "JJ Lehto",
+   "aliases": [
+    "J.J Letho",
+    "Järvilehto",
+    "Jyrki Jarvilehto",
+    "Jyrki Jaervilehto",
+    "Jyrki Jarvilehto Lehto",
+    "Jyrki Juhani Järvilehto",
+    "Lehto"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Robert Doornbos",
+   "aliases": [
+    "Doornbos, Robert",
+    "Robert Michael Doornbos",
+    "Doornbos"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Phil Hill",
+   "aliases": [
+    "Philip Toll Hill",
+    "Roaring Raindrop",
+    "Philip Toll Hill Jr"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Peter Collins",
+   "aliases": [
+    "Peter John Collins",
+    "Collins"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Théo Pourchaire",
+   "aliases": [
+    "Pourchaire",
+    "Théo Jérôme Julien Pourchaire"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Max Papis",
+   "aliases": [
+    "Massimiliano Papis",
+    "Papis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Eddie Cheever",
+   "aliases": [
+    "Eddie Cheever Jr.",
+    "Edward McKay Cheever, Jr.",
+    "Edward \"Eddie\" McKay Cheever, Jr.",
+    "Cheever"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mark Blundell",
+   "aliases": [
+    "Blundell, Mark",
+    "Blundell"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Roy Salvadori",
+   "aliases": [
+    "Roy Francesco Salvadori",
+    "Salvadori"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ryo Hirakawa",
+   "aliases": [
+    "Hirakawa Ryō",
+    "Ryou Hirakawa",
+    "Hirakawa"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "René Arnoux",
+   "aliases": [
+    "Arnoux"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pedro Lamy",
+   "aliases": [
+    "Lamy"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Giorgio Pantano",
+   "aliases": [
+    "Pantano"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Roland Ratzenberger",
+   "aliases": [
+    "Roland Ratzenburger",
+    "Roland Walter Ratzenberger",
+    "Ratzenberger"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Karl Wendlinger",
+   "aliases": [
+    "Wendlinger"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Allan McNish",
+   "aliases": [
+    "McNish"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Teo Fabi",
+   "aliases": [
+    "Teodorico Fabi",
+    "Teodorico \"Teo\" Fabi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Luca Badoer",
+   "aliases": [
+    "Badoer"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "John Watson",
+   "aliases": [
+    "John Marshall Watson"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bobby Unser",
+   "aliases": [
+    "Robert Unser",
+    "Unser, Bobby",
+    "Bobby Unser Jr.",
+    "Robert William Unser"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pedro Rodríguez",
+   "aliases": [
+    "Pedro Rodríguez de la Vega"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Charles Pic",
+   "aliases": [
+    "Pic, Charles"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tom Pryce",
+   "aliases": [
+    "Pryce, Tom",
+    "Thomas Maldwyn Pryce",
+    "Pryce"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Franck Montagny",
+   "aliases": [
+    "Montagny"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tomáš Enge",
+   "aliases": [
+    "Enge"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Patrick Tambay",
+   "aliases": [
+    "Patric Tambay",
+    "Tambay, Patrick",
+    "Patrick Daniel Tambay",
+    "Tambay"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Christijan Albers",
+   "aliases": [
+    "Christian Albers",
+    "Albers"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pedro Diniz",
+   "aliases": [
+    "Pedro Paulo Diniz",
+    "Pedro Paulo Falleiros dos Santos Diniz",
+    "Diniz"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jan Lammers",
+   "aliases": [
+    "Jan Lamers",
+    "Johannes \"Jan\" Lammers",
+    "Johannes Antonius Lammers",
+    "Lammers"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Cristiano da Matta",
+   "aliases": [
+    "Christiano da Matta",
+    "Cristiano Monteiro da Matta",
+    "Matta"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Helmut Marko",
+   "aliases": [
+    "Dr. Helmut Marko",
+    "Marko"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Birabongse Bhanudej",
+   "aliases": [
+    "B. Bira",
+    "Bhanudej",
+    "Prince Bira",
+    "Phīraphong Phānudēt",
+    "Prince Bira of Siam",
+    "Prince Biram of Siam",
+    "Birabongse Bhanubandh",
+    "Birabongse Bhanudej Bhanubandh",
+    "Prince Birabhongse Bhanutej of Siam",
+    "Prince Birabongse Bhanudej Bhanubandh"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Patrick Depailler",
+   "aliases": [
+    "Depailler, Patrick",
+    "Patrick André Eugène Joseph Depailler",
+    "Depailler"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Álex Palou",
+   "aliases": [
+    "Palou Motorsport",
+    "Álex Palou Montalbo",
+    "Palou"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bertrand Gachot",
+   "aliases": [
+    "Gachot"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Lella Lombardi",
+   "aliases": [
+    "Lela Lombardi",
+    "Maria Grazia \"Lella\" Lombardi",
+    "Lombardi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Yuji Ide",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Ivan Capelli",
+   "aliases": [
+    "Ivan Franco Capelli",
+    "Capelli"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jean-Pierre Jarier",
+   "aliases": [
+    "Jarier",
+    "Jean-Pierre Jacques Jarier",
+    "Jean-Pierre Jacques Paul Jarier"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Didier Pironi",
+   "aliases": [
+    "Pironi",
+    "Didier Joseph Louis PIroni"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Érik Comas",
+   "aliases": [
+    "Eric Comas",
+    "Comas"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Susie Wolff",
+   "aliases": [
+    "Susie Stoddart",
+    "Wolff"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Robin Frijns",
+   "aliases": [
+    "Robin Christiaan Maria Frijns",
+    "Frijns"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Christian Danner",
+   "aliases": [
+    "Christian Josef Danner",
+    "Danner"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Stefan Bellof",
+   "aliases": [
+    "Bellof",
+    "Bellof, Stefan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "François Cevert",
+   "aliases": [
+    "Cevert",
+    "François Goldenberg",
+    "Albert François Cevert",
+    "Albert François Cevert Goldenberg"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Marc Gené",
+   "aliases": [
+    "Mark Gene",
+    "Marc Gené i Guerrero",
+    "Gené"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Patrick Friesacher",
+   "aliases": [
+    "Friesacher",
+    "Friesacher, Patrick"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Maurice Trintignant",
+   "aliases": [
+    "Maurice Bienvenu Trintignant",
+    "Maurice Jean Paul Trintignant",
+    "Maurice Bienvenu Jean Trintignant",
+    "Maurice Bienvenu Jean Paul Trintignant",
+    "Trintignant"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Alessandro Nannini",
+   "aliases": [
+    "Sandro Nannini",
+    "Nannini"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jo Bonnier",
+   "aliases": [
+    "Joakim Bonnier",
+    "Joachim Bonnier",
+    "Bonnier"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Satoru Nakajima",
+   "aliases": [
+    "Nakajima Satoru"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Larry Perkins",
+   "aliases": [
+    "Larry Clifton Perkins",
+    "Perkins"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Stéphane Sarrazin",
+   "aliases": [
+    "Sarrazin, Stephane",
+    "Sarrazin"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ukyo Katayama",
+   "aliases": [
+    "Katayama Ukyo",
+    "Katayama"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ralph Firman",
+   "aliases": [
+    "Ralph Firman Jr.",
+    "Ralph David Firman Jr.",
+    "Firman"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kunimitsu Takahashi",
+   "aliases": [
+    "Takahashi Kunimitsu",
+    "Takahashi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jean-Pierre Beltoise",
+   "aliases": [
+    "Beltoise",
+    "Jean-Pierre Maurice Georges Beltoise"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gunnar Nilsson",
+   "aliases": [
+    "Gunner Nilsson",
+    "Nilsson, Gunnar",
+    "Gunnar Axel Arvid Nilsson",
+    "Nilsson"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Alex Caffi",
+   "aliases": [
+    "Caffi",
+    "Alessandro Caffi",
+    "Alessandro Giuseppe \"Alex\" Caffi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bruno Giacomelli",
+   "aliases": [
+    "Giacomelli"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pierluigi Martini",
+   "aliases": [
+    "Martini"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Reg Parnell",
+   "aliases": [
+    "Bowmaker-Yeoman",
+    "Reginald parnell",
+    "Bowmaker-Yeoman Racing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Aguri Suzuki",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Jean-Pierre Jabouille",
+   "aliases": [
+    "Jean-Pierre Alain Jabouille",
+    "Jabouille"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sam Bird",
+   "aliases": [
+    "Bird, Sam Jamie",
+    "Bird"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jonathan Palmer",
+   "aliases": [
+    "Jonathon Palmer",
+    "Johnathon Palmer",
+    "Palmer, Jonathan",
+    "Jonathan Charles Palmer"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bobby Rahal",
+   "aliases": [
+    "Robert Woodward Rahal",
+    "Robert \"Bobby\" Woodward Rahal",
+    "Rahal"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Elio de Angelis",
+   "aliases": [
+    "Angelis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Louis Chiron",
+   "aliases": [
+    "Louis Alexandre Chiron",
+    "Chiron"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Olivier Beretta",
+   "aliases": [
+    "Beretta"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Maurício Gugelmin",
+   "aliases": [
+    "Gugelmin"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Philippe Alliot",
+   "aliases": [
+    "Alliot"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Luciano Burti",
+   "aliases": [
+    "Luciano Pucci Burti",
+    "Burti"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Emanuele Pirro",
+   "aliases": [
+    "Pirro"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Callum Ilott",
+   "aliases": [
+    "Ilott",
+    "Callum Benjamin Ilott"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jo Siffert",
+   "aliases": [
+    "Siffert",
+    "Seppi Siffert",
+    "Josef Siffert",
+    "Joseph Siffert",
+    "Siffert Racing Team",
+    "Joseph \"Jo\" Siffert"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Emilio de Villota",
+   "aliases": [
+    "Emilio de Villota I",
+    "Emilio de Villota, Sr.",
+    "Villota"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pato O'Ward",
+   "aliases": [
+    "Patricio O'Ward",
+    "O'Ward"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "José Froilán González",
+   "aliases": [
+    "Froilán González"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Guy Edwards",
+   "aliases": [
+    "Edwards"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jackie Oliver",
+   "aliases": [
+    "Keith Jack Oliver",
+    "Oliver"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Richie Ginther",
+   "aliases": [
+    "Richard Ginther",
+    "Paul Richard Ginther",
+    "Paul Richard \"Richie\" Ginther",
+    "Ginther"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Colin Chapman",
+   "aliases": [
+    "Anthony Colin Bruce Chapman",
+    "Anthony Colin Bruce Chapman CBE",
+    "Chapman"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Derek Daly",
+   "aliases": [
+    "Derek Patrick Daly",
+    "Daly"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Roberto Guerrero",
+   "aliases": [
+    "Guerrero"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Wolfgang von Trips",
+   "aliases": [
+    "Wolfgang Graf Berghe von Trips",
+    "Wolfgang Graf Alexander Berghe von Trips",
+    "Trips"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mauro Baldi",
+   "aliases": [
+    "Mauro Giuseppe Baldi",
+    "Baldi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Henri Pescarolo",
+   "aliases": [
+    "Henri Jacques William Pescarolo",
+    "Pescarolo"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Yannick Dalmas",
+   "aliases": [
+    "Yannik Dalmas",
+    "Dalmas"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Peter Revson",
+   "aliases": [
+    "Revson, Peter",
+    "Peter Jeffrey Revson",
+    "Revson"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jean Behra",
+   "aliases": [
+    "Behra, Jean",
+    "Jean Marie Behra"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tarso Marques",
+   "aliases": [
+    "Marques"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tony Brooks",
+   "aliases": [
+    "Anthony Brooks",
+    "Charles Anthony Standish Brooks",
+    "Brooks"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jean-Denis Delétraz",
+   "aliases": [
+    "Delétraz"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Eliseo Salazar",
+   "aliases": [
+    "Eliseo Salazar Valenzuela",
+    "Formula One drivers from Chile",
+    "Salazar"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kenny Acheson",
+   "aliases": [
+    "Ken Acheson",
+    "Acheson, Kenny",
+    "Kenneth Acheson",
+    "Kenneth Henry Acheson",
+    "Acheson"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Éric Bernard",
+   "aliases": [
+    "Bernard"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lorenzo Bandini",
+   "aliases": [
+    "Bandini"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Peter Gethin",
+   "aliases": [
+    "Gethin, Peter",
+    "Peter Kenneth Gethin",
+    "Gethin"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Danny Sullivan",
+   "aliases": [
+    "Danny Sulivan",
+    "Daniel John Sullivan III",
+    "Daniel John \"Danny\" Sullivan III",
+    "Sullivan"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Frank Gardner",
+   "aliases": [
+    "Gardner"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Carlos Pace",
+   "aliases": [
+    "Jose Carlos Pace",
+    "Pace"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Stefano Modena",
+   "aliases": [
+    "Modena"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ryan Briscoe",
+   "aliases": [
+    "Ryan John Briscoe",
+    "Briscoe"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Harry Schell",
+   "aliases": [
+    "Schell, Harry",
+    "Schell"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Raffaele Marciello",
+   "aliases": [
+    "Marciello",
+    "Lello Marciello"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Toranosuke Takagi",
+   "aliases": [
+    "Tora Takagi",
+    "Takagi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mark Donohue",
+   "aliases": [
+    "Donohue, Mark",
+    "The Unfair Advantage",
+    "Donohue"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Alfonso de Portago",
+   "aliases": [
+    "Fon, Marquis de Portago",
+    "Marques Alfonso de Portago",
+    "Marquis Alfonso de Portago",
+    "Portago"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ken Miles",
+   "aliases": [
+    "Kenneth Henry Miles",
+    "Kenneth Henry Jarvis Miles"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Eric van de Poele",
+   "aliases": [
+    "Van de Poele",
+    "Eric van der Poele",
+    "Poele"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Marc Surer",
+   "aliases": [
+    "Surer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Luigi Villoresi",
+   "aliases": [
+    "Gigi Villoresi",
+    "Villoresi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Desiré Wilson",
+   "aliases": [
+    "Desire Randall Wilson"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "George Abecassis",
+   "aliases": [
+    "Abecassis, George",
+    "George Edgar Abecassis",
+    "Abecassis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Johnnie Parsons",
+   "aliases": [
+    "Johnnie Woodrow Parsons",
+    "Parsons"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Marco Apicella",
+   "aliases": [
+    "Apicella"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ludovico Scarfiotti",
+   "aliases": [
+    "Scarfiotti"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jean-Christophe Boullion",
+   "aliases": [
+    "Jules Boullion",
+    "Jean de Bouillon",
+    "Jean-Christophe Bouillon",
+    "Boullion"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Louis Rosier",
+   "aliases": [
+    "Rosier"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Joachim Winkelhock",
+   "aliases": [
+    "Jo Winkelhock"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shinji Nakano",
+   "aliases": [
+    "Nakano Shinji",
+    "Nakano"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Luiz Razia",
+   "aliases": [
+    "Razia"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Peter Whitehead",
+   "aliases": [
+    "Peter Nield Whitehead"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Andrea de Adamich",
+   "aliases": [
+    "Adamich",
+    "De Adamich",
+    "Andrea Adamich",
+    "Andrea Lodovico de Adamich"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Adrián Campos",
+   "aliases": [
+    "Campos"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jean-Louis Schlesser",
+   "aliases": [
+    "Jean-Louis Paul Schlesser"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Vittorio Brambilla",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Giovanna Amati",
+   "aliases": [
+    "Giovanni Amati",
+    "Jean Daniel Nieto",
+    "Amati"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hans Herrmann",
+   "aliases": [
+    "Herrmann"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Innes Ireland",
+   "aliases": [
+    "Robert McGregor Innes Ireland",
+    "Ireland"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jüri Vips",
+   "aliases": [
+    "Vips"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Neel Jani",
+   "aliases": [
+    "Jani, Neel",
+    "Jani"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ricardo Rosset",
+   "aliases": [
+    "Riccardo Rosset",
+    "Rosset"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Maria Teresa de Filippis",
+   "aliases": [
+    "Maria de Filippis",
+    "Filippis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fairuz Fauzy",
+   "aliases": [
+    "Mohamed Fairuz Fauzy",
+    "Mohammad Fairuz bin Mohd Fauzy",
+    "Muhammad Fairuz bin Mohd Fauzy",
+    "Fauzy"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Toshio Suzuki",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Guy Ligier",
+   "aliases": [
+    "Guy Camille Ligier",
+    "Ligier"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Luigi Fagioli",
+   "aliases": [
+    "Luigi Cristiano Fagioli",
+    "Fagioli"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bill Vukovich",
+   "aliases": [
+    "Vuky",
+    "Vukovich, Bill",
+    "Vukovich"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Piero Taruffi",
+   "aliases": [
+    "Taruffi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tony Rolt",
+   "aliases": [
+    "Rolt"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Andrea Montermini",
+   "aliases": [
+    "Montermini, Andrea",
+    "Montermini"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Raul Boesel",
+   "aliases": [
+    "Raul de Mesquita Boesel",
+    "Boesel"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Roger Penske",
+   "aliases": [
+    "Roger S. Penske",
+    "Roger Searle Penske",
+    "Penske"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Zsolt Baumgartner",
+   "aliases": [
+    "Baumgartner"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Olivier Gendebien",
+   "aliases": [
+    "Olivier Jean Marie Fernand Gendebien",
+    "Gendebien"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Felice Bonetto",
+   "aliases": [
+    "Bonetto"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Paul Belmondo",
+   "aliases": [
+    "Belmondo, Paul",
+    "Paul Belmondo Racing",
+    "Paul Alexandre Belmondo",
+    "Belmondo"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Piercarlo Ghinzani",
+   "aliases": [
+    "Ghinzani"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ma Qinghua",
+   "aliases": [
+    "Qinghua Ma",
+    "Qinghua"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Brian Redman",
+   "aliases": [
+    "Redman, Brian",
+    "Brian Herman Thomas Redman",
+    "Redman"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Davide Valsecchi",
+   "aliases": [
+    "Valsecchi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Leo Kinnunen",
+   "aliases": [
+    "Leksa Kinnunen",
+    "Leo Juhani Kinnunen",
+    "Kinnunen"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wilson Fittipaldi Júnior",
+   "aliases": [
+    "Wilson Fittipaldi",
+    "Júnior"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "George Follmer",
+   "aliases": [
+    "Follmer, George",
+    "Follmer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Michael Bartels",
+   "aliases": [
+    "Bartels, Michael",
+    "Bartels"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Willy Mairesse",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Mike Thackwell",
+   "aliases": [
+    "Thackwell, Mike",
+    "Michael Thackwell",
+    "Thackwell"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kazuyoshi Hoshino",
+   "aliases": [
+    "Hoshino"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Vern Schuppan",
+   "aliases": [
+    "Vernon Schuppan",
+    "Vernon John Schuppan",
+    "Schuppan"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nicolas Kiesa",
+   "aliases": [
+    "Kiesa"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Arturo Merzario",
+   "aliases": [
+    "Arturo Francesco Merzario",
+    "Merzario"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rolf Stommelen",
+   "aliases": [
+    "Stommelen",
+    "Rolf Johann Stommelen"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Giancarlo Baghetti",
+   "aliases": [
+    "Baghetti"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "François Migault",
+   "aliases": [
+    "Migault"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Olivier Grouillard",
+   "aliases": [
+    "Grouillard"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lucien Bianchi",
+   "aliases": [
+    "Luciano Bianchi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mike Parkes",
+   "aliases": [
+    "Parkes, Mike",
+    "Michael Johnson Parkes",
+    "Parkes"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Robert Wickens",
+   "aliases": [
+    "Wickens, Robert",
+    "Robert Tyler Wickens",
+    "Wickens"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Oliver Turvey",
+   "aliases": [
+    "Turvey, Oliver",
+    "Oliver Jonathan Turvey",
+    "Turvey"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Naoki Hattori",
+   "aliases": [
+    "Hattori Naoki",
+    "Hattori"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Daniel Juncadella",
+   "aliases": [
+    "Dani Juncadella",
+    "Juncadella, Daniel",
+    "Juncadella"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nino Vaccarella",
+   "aliases": [
+    "Vacarella",
+    "Nino Vacarella",
+    "Vaccarella"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Danny Ongais",
+   "aliases": [
+    "Ongais"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Peter Walker",
+   "aliases": [
+    "Peter Douglas Conyers Walker",
+    "Peter Walker, Formula One Driver"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Julian Bailey",
+   "aliases": [
+    "Julian Terence Bailey",
+    "Bailey"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Vincenzo Sospiri",
+   "aliases": [
+    "Sospiri"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gastón Mazzacane",
+   "aliases": [
+    "Mazzacane"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Richard Attwood",
+   "aliases": [
+    "Dickie Attwood",
+    "Attwood, Richard",
+    "Richard James David Attwood",
+    "Attwood"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tiff Needell",
+   "aliases": [
+    "Tiff Needle",
+    "Tiff Needel",
+    "Tiffany Dell",
+    "Timothy \"Tiff\" Needell",
+    "Timothy Richard Needell",
+    "Needell"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Carlo Facetti",
+   "aliases": [
+    "Facetti"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jim Hall",
+   "aliases": [
+    "James Ellis Hall"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Andrea Chiesa",
+   "aliases": [
+    "Chiesa, Andrea",
+    "Chiesa"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bob Anderson",
+   "aliases": [
+    "Robert Anderson",
+    "DW Racing Enterprises",
+    "Robert Hugh Fearon Anderson",
+    "Robert Hugh Fearon \"Bob\" Anderson",
+    "Anderson"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Geoff Lees",
+   "aliases": [
+    "Geoffrey Lees",
+    "Lees"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Taki Inoue",
+   "aliases": [
+    "Takachiho Inoue",
+    "Inoue"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Emanuele Naspetti",
+   "aliases": [
+    "Emmanuele Naspetti",
+    "Naspetti"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Luigi Musso",
+   "aliases": [
+    "Musso"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Masten Gregory",
+   "aliases": [
+    "Gregory"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Giovanni Lavaggi",
+   "aliases": [
+    "Johnny Carwash",
+    "Scuderia Lavaggi",
+    "Lavaggi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Norberto Fontana",
+   "aliases": [
+    "Norberto Edgardo Fontana",
+    "Fontana"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mike Spence",
+   "aliases": [
+    "Spence, Mike",
+    "Michael Henderson Spence",
+    "Spence"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fred Agabashian",
+   "aliases": [
+    "Agabashian",
+    "Agabashian, Fred",
+    "Fred Levon Agabashian"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Vic Elford",
+   "aliases": [
+    "Vic H Elford",
+    "Victor H Elford",
+    "Vic Henry Elford",
+    "Victor Henry Elford",
+    "Elford"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fabrizio Barbazza",
+   "aliases": [
+    "Barbazza"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Martin Donnelly",
+   "aliases": [
+    "Martin Donnelly Racing",
+    "Hugh Peter Martin Donnelly",
+    "Donnelly"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Philippe Streiff",
+   "aliases": [
+    "Ecurie Motul Nogaro",
+    "Streiff"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Harald Ertl",
+   "aliases": [
+    "Harold Ertl",
+    "Ertl"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bob Evans",
+   "aliases": [
+    "Robert \"Bob\" Evans",
+    "Robert Neville Anthony Evans",
+    "Evans"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Brett Lunger",
+   "aliases": [
+    "Robert Brett Lunger",
+    "Lunger"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Piers Courage",
+   "aliases": [
+    "Piers Raymond Courage",
+    "Courage"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hideki Noda",
+   "aliases": [
+    "Noda hideki",
+    "Noda"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Manfred Winkelhock",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Jo Schlesser",
+   "aliases": [
+    "Joseph Schlesser"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Domenico Schiattarella",
+   "aliases": [
+    "Mimmo Schiattarella",
+    "Domenico \"Mimmo\" Schiattarella",
+    "Schiattarella"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Eugenio Castellotti",
+   "aliases": [
+    "Castellotti"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dani Clos",
+   "aliases": [
+    "Daniel Clos",
+    "Clos"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sean Gelael",
+   "aliases": [
+    "Gelael",
+    "Muhammad Sean Ricardo Gelael"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Héctor Rebaque",
+   "aliases": [
+    "Rebaque"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "David Hobbs",
+   "aliases": [
+    "David Wishart Hobbs",
+    "Hobbs"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Trevor Taylor",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Divina Galica",
+   "aliases": [
+    "Divina Mary Galica",
+    "Galica"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "James Calado",
+   "aliases": [
+    "Calado, James",
+    "James John Calado",
+    "Calado"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Philippe Étancelin",
+   "aliases": [
+    "Étancelin"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Riccardo Paletti",
+   "aliases": [
+    "Ricardo Paletti",
+    "Paletti"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Roy Nissany",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Tim Schenken",
+   "aliases": [
+    "Timothy Schenken",
+    "Timothy Theodore Schenken",
+    "Schenken"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "John Crichton-Stuart, 7th Marquess of Bute",
+   "aliases": [
+    "John Bute",
+    "Johnny Bute",
+    "John Dumfries",
+    "Johnny Dumfries",
+    "John Crichton-Stuart",
+    "John Colum Crichton-Stuart",
+    "John Crichton-Stuart, 7th Marquis of Bute",
+    "Bute"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "John Love",
+   "aliases": [
+    "John Maxwell Lineham Love",
+    "Love"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Luis Pérez-Sala",
+   "aliases": [
+    "Luis Perez-Sala Valls-Taberner",
+    "Pérez-Sala"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Silvio Moser",
+   "aliases": [
+    "Moser"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Renzo Zorzi",
+   "aliases": [
+    "Zorzi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Patrick Nève",
+   "aliases": [
+    "Nève, Patrick",
+    "Nève"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Troy Ruttman",
+   "aliases": [
+    "Ruttman"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rodger Ward",
+   "aliases": [
+    "Ward"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Manny Ayulo",
+   "aliases": [
+    "Manuel Ayulo",
+    "Manuel Leaonedas Ayulo",
+    "Ayulo"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ricardo Rodríguez",
+   "aliases": [
+    "Ricardo Valentin Rodriguez",
+    "Ricardo Rodríguez de la Vega",
+    "Ricardo Valentin Rodriguez de la Vega"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Brian Henton",
+   "aliases": [
+    "Henton, Brian",
+    "Henton"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gary Brabham",
+   "aliases": [
+    "Brabham, Gary",
+    "Gary Thomas Brabham"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kevin Cogan",
+   "aliases": [
+    "Kevin Cogon",
+    "John Kevin Cogan",
+    "Cogan"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gianfranco Brancatelli",
+   "aliases": [
+    "Brancatelli",
+    "Gianfrance Brancatelli"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hermann Lang",
+   "aliases": [
+    "Lang"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fabio Leimer",
+   "aliases": [
+    "Leimer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Johnny Servoz-Gavin",
+   "aliases": [
+    "George-Francis Servoz-Gavin",
+    "Georges-Francis Servoz-Gavin",
+    "Georges Francis \"Johnny\" Servoz-Gavin",
+    "Servoz-Gavin"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "David Purley",
+   "aliases": [
+    "Purley, David",
+    "David Charles Purley",
+    "Purley"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jordan King",
+   "aliases": [
+    "King"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dieter Quester",
+   "aliases": [
+    "Quester"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Paolo Barilla",
+   "aliases": [
+    "Barilla"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "John Fitch",
+   "aliases": [
+    "John Cooper Fitch",
+    "Fitch"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cliff Allison",
+   "aliases": [
+    "Henry Clifford Allison",
+    "Allison"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alexandre Prémat",
+   "aliases": [
+    "Alex Premat",
+    "Alexander Prémat",
+    "Prémat"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Toulo de Graffenried",
+   "aliases": [
+    "Emmanuel de Graffenried",
+    "Graffenried"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Masahiro Hasemi",
+   "aliases": [
+    "Hasemi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Raymond Sommer",
+   "aliases": [
+    "Raymond Pierre Sommer",
+    "Pierre Raymond Sommer",
+    "Sommer"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ronnie Bucknum",
+   "aliases": [
+    "Bucknum"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rodolfo González",
+   "aliases": [
+    "González, Rodolfo"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pedro Chaves",
+   "aliases": [
+    "Pedro Matos Chaves",
+    "Pedro Antonio Matos Chaves",
+    "Chaves"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Paul Frère",
+   "aliases": [
+    "Frère, Paul",
+    "Frère"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lee Wallard",
+   "aliases": [
+    "Leland Wallard",
+    "Wallard"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Michael Ammermüller",
+   "aliases": [
+    "Michael Ammermueller",
+    "Ammermüller, Michael",
+    "Ammermüller"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jim Crawford",
+   "aliases": [
+    "James Alan Crawford"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Reine Wisell",
+   "aliases": [
+    "Reine Tore Leif Wisell",
+    "Wisell"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Karl Kling",
+   "aliases": [
+    "Kling"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Enrico Bertaggia",
+   "aliases": [
+    "Bertaggia"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pierre-Henri Raphanel",
+   "aliases": [
+    "Pierri-Henri Raphanel",
+    "Raphanel"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tony Trimmer",
+   "aliases": [
+    "Trimmer"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jan Charouz",
+   "aliases": [
+    "Charouz"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tony Bettenhausen",
+   "aliases": [
+    "Melvin Bettenhausen",
+    "Melvin E. Bettenhausen",
+    "Melvin Eugene \"Tony\" Bettenhausen",
+    "Bettenhausen"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chris Craft",
+   "aliases": [
+    "Christopher Craft",
+    "Craft"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hubert Hahne",
+   "aliases": [
+    "Hahne"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bernard de Dryver",
+   "aliases": [
+    "Dryver"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Michael Bleekemolen",
+   "aliases": [
+    "Bleekemolen, Michael",
+    "Bleekemolen"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Oscar Larrauri",
+   "aliases": [
+    "Poppy Larrauri",
+    "Oscar Rubén Larrauri",
+    "Larrauri"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alex Ribeiro",
+   "aliases": [
+    "Alex Dias Ribeiro",
+    "Alexandre Dias Ribeiro",
+    "Ribeiro"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Leslie Johnson",
+   "aliases": [
+    "Leslie George Johnson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Artem Markelov",
+   "aliases": [
+    "Artyom Markelov",
+    "Artem Valeryevich Markelov",
+    "Markelov"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Johnny Claes",
+   "aliases": [
+    "Johny Claes",
+    "Ecurie Belge",
+    "Octave John Claes",
+    "Claes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mike Wilds",
+   "aliases": [
+    "Wilds, Mike",
+    "William Michael Wilds",
+    "Wilds"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Geoff Duke",
+   "aliases": [
+    "Geoffrey Ernest Duke",
+    "Duke"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Esteban Tuero",
+   "aliases": [
+    "Estaban Tuero",
+    "Esteban Eduardo Tuero",
+    "Tuero"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pascal Fabre",
+   "aliases": [
+    "Fabre"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Björn Wirdheim",
+   "aliases": [
+    "Bjoern Wirdheim",
+    "Wirdheim"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mike Beuttler",
+   "aliases": [
+    "Beuttler, Mike",
+    "Michael Simon Brindley Bream Beuttler",
+    "Beuttler"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Satoshi Motoyama",
+   "aliases": [
+    "Motoyama"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chico Serra",
+   "aliases": [
+    "Francisco \"Chico\" Serra",
+    "Francisco Adolpho \"Chico\" Serra",
+    "Serra"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Philippe Adams",
+   "aliases": [
+    "Adams, Philippe",
+    "Adams"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Stuart Lewis-Evans",
+   "aliases": [
+    "Stuart Nigel Lewis-Evans",
+    "Lewis-Evans"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bill Holland",
+   "aliases": [
+    "Holland, Bill",
+    "Willard Holland",
+    "Willard Saulsbury Holland",
+    "Holland"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Beppe Gabbiani",
+   "aliases": [
+    "Giuseppe Gabbiani",
+    "Gabbiani"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ricardo Zunino",
+   "aliases": [
+    "Zunino"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hans Heyer",
+   "aliases": [
+    "Kenneth Heyer",
+    "Heyer"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rupert Keegan",
+   "aliases": [
+    "Keegan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Umberto Maglioli",
+   "aliases": [
+    "Maglioli"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dave Charlton",
+   "aliases": [
+    "Charlton, Dave",
+    "David William Charlton",
+    "Charlton"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ken Kavanagh",
+   "aliases": [
+    "Thomas Kenrick \"Ken\" Kavanagh",
+    "Kavanagh"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Corrado Fabi",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Duncan Hamilton",
+   "aliases": [
+    "J.D. Hamilton",
+    "James Duncan Hamilton"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rikky von Opel",
+   "aliases": [
+    "Rikki von Opel",
+    "Antonio Branco",
+    "Frederick von Opel",
+    "Frederick \"Rikky\" von Opel",
+    "Opel"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sam Hanks",
+   "aliases": [
+    "Samuel Dwight Hanks",
+    "Hanks"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jimmy Bryan",
+   "aliases": [
+    "James Ernest Bryan",
+    "Bryan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ivor Bueb",
+   "aliases": [
+    "Ivor Leon John Bueb",
+    "Bueb"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ingo Hoffmann",
+   "aliases": [
+    "Ingo Hoffman",
+    "Ingo Ott Hoffmann",
+    "Hoffmann"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Oliver Gavin",
+   "aliases": [
+    "Gavin, Oliver",
+    "Oliver Benjamin Gavin",
+    "Gavin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "John Miles",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Nanni Galli",
+   "aliases": [
+    "Galli"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Roger Williamson",
+   "aliases": [
+    "Williamson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Carel Godin de Beaufort",
+   "aliases": [
+    "Karel Godain de Beaufort",
+    "Beaufort"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lloyd Ruby",
+   "aliases": [
+    "Ruby"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gerhard Mitter",
+   "aliases": [
+    "Gerhard Karl Mitter",
+    "Mitter"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gijs van Lennep",
+   "aliases": [
+    "Gijsbert van Lennep",
+    "Jonkheer Gijsbert van Lennep",
+    "Lennep"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Volker Weidler",
+   "aliases": [
+    "Weidler"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alex Soler-Roig",
+   "aliases": [
+    "Soler-Roig"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bob Sweikert",
+   "aliases": [
+    "Sweikert, Bob",
+    "Robert Charles Sweikert",
+    "Sweikert"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tommy Byrne",
+   "aliases": [
+    "Thomas Byrne",
+    "Crash and Burn",
+    "Byrne"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hans Stuck",
+   "aliases": [
+    "Hans Von Stuck"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dick Rathmann",
+   "aliases": [
+    "Dick Rathman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tony Brise",
+   "aliases": [
+    "Anthony \"Tony\" William Brise",
+    "Brise"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ron Flockhart",
+   "aliases": [
+    "William Ronald Flockhart",
+    "Flockhart"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ian Ashley",
+   "aliases": [
+    "Ian Hugh Gordon Ashley",
+    "Ashley"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Huub Rothengatter",
+   "aliases": [
+    "Rothengatter",
+    "Hubertus Rothengatter"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Naoki Yamamoto",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "E. J. Viso",
+   "aliases": [
+    "Ernesto Viso",
+    "Ernesto José Viso",
+    "Ernesto Jose Viso Lossada",
+    "Viso"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Graham McRae",
+   "aliases": [
+    "Leda GM1",
+    "McRae GM2",
+    "McRae GM3",
+    "McRae GM1",
+    "Leda LT27",
+    "Talon MR1A",
+    "Graeme McRae",
+    "Graham Peter McRae",
+    "McRae"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Loris Kessel",
+   "aliases": [
+    "Kessel Racing",
+    "Loris Kessel Racing Team",
+    "Kessel"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Eddie Sachs",
+   "aliases": [
+    "Sachs"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lamberto Leoni",
+   "aliases": [
+    "Leoni"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Peter Arundell",
+   "aliases": [
+    "Arundell, Peter",
+    "Peter John Arundell",
+    "Arundell"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tony Gaze",
+   "aliases": [
+    "Frederick Anthony Owen Gaze",
+    "Gaze"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Slim Borgudd",
+   "aliases": [
+    "Karl Edward Tommy \"Slim\" Borgudd",
+    "Borgudd"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bob Bondurant",
+   "aliases": [
+    "Robert Lewis Bondurant",
+    "Bondurant"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Paul Goldsmith",
+   "aliases": [
+    "Goldsmith"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pierre Levegh",
+   "aliases": [
+    "Levegh"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Onofre Marimón",
+   "aliases": [
+    "Marimón"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Yves Giraud-Cabantous",
+   "aliases": [
+    "Marius Aristide Yves Giraud-Cabantous",
+    "Yves Aristide Marius Giraud-Cabantous",
+    "Giraud-Cabantous"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Teddy Pilette",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Jean-Marc Gounon",
+   "aliases": [
+    "Gounon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ian Scheckter",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Eric Thompson",
+   "aliases": [
+    "Eric David Thompson",
+    "Thompson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jim Rathmann",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "David Murray",
+   "aliases": [
+    "Murray"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Howden Ganley",
+   "aliases": [
+    "James Howden Ganley",
+    "Ganley"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jo Gartner",
+   "aliases": [
+    "Josef Gartner",
+    "Josef \"Jo\" Gartner",
+    "Josef Anton Gartner",
+    "Gartner"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Paul Hawkins",
+   "aliases": [
+    "Robert Paul Hawkins",
+    "Hawkins"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Henry Banks",
+   "aliases": [
+    "Henry Edwin Banks",
+    "Banks"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ricardo Londoño",
+   "aliases": [
+    "Ricardo Londoño-Bridge",
+    "Londoño"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alberto Colombo",
+   "aliases": [
+    "Colombo"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Helmut Koinigg",
+   "aliases": [
+    "Helmuth Koinigg",
+    "Koinigg"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Allen Berg",
+   "aliases": [
+    "Allen Bernard Berg",
+    "Berg"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lance Macklin",
+   "aliases": [
+    "Lance Noel Macklin",
+    "Macklin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chris Bristow",
+   "aliases": [
+    "Christopher William Bristow",
+    "Bristow"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Paul Russo",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Jim Hurtubise",
+   "aliases": [
+    "James Hurtubise",
+    "James Ernest Hurtubise",
+    "Hurtubise"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "David Walker",
+   "aliases": [
+    "Dave Walker"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nello Pagani",
+   "aliases": [
+    "Cirillo Pagani",
+    "Cirillo \"Nello\" Pagani",
+    "Pagani"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Doug Serrurier",
+   "aliases": [
+    "Louis Douglas Serrurier",
+    "Serrurier"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kenneth McAlpine",
+   "aliases": [
+    "McAlpine"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Paddy Driver",
+   "aliases": [
+    "Driver"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Clemente Biondetti",
+   "aliases": [
+    "Biondetti"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sam Posey",
+   "aliases": [
+    "Posey"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chuck Stevenson",
+   "aliases": [
+    "Charles Stevenson",
+    "Stevenson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Walt Faulkner",
+   "aliases": [
+    "Walter Faulkner",
+    "Faulkner"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pat Flaherty",
+   "aliases": [
+    "George Francis Flaherty, Jr.",
+    "Flaherty"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Toni Ulmen",
+   "aliases": [
+    "Ulmen"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alejandro de Tomaso",
+   "aliases": [
+    "Tomaso"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alfonso Celis Jr.",
+   "aliases": [
+    "Alfonso Celis",
+    "Alfonso Celis Enecoiz",
+    "Celis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Siegfried Stohr",
+   "aliases": [
+    "Stohr"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kurt Ahrens Jr.",
+   "aliases": [
+    "Kurt Ahrens",
+    "Kurt Karl-Heinrich Ahrens",
+    "Ahrens"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jack McGrath",
+   "aliases": [
+    "John James McGrath",
+    "McGrath"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Perry McCarthy",
+   "aliases": [
+    "McCarthy"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Michel Leclère",
+   "aliases": [
+    "Leclère"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bas Leinders",
+   "aliases": [
+    "Leinders"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mauri Rose",
+   "aliases": [
+    "Maurice Rose"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tom Belsø",
+   "aliases": [
+    "Belsø"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Adderly Fong",
+   "aliases": [
+    "Adderly Fong Cheun-Yue",
+    "Fong"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chris Irwin",
+   "aliases": [
+    "Irwin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Walt Hansgen",
+   "aliases": [
+    "Walter Edwin Hansgen",
+    "Hansgen"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alan Stacey",
+   "aliases": [
+    "Stacey"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Élie Bayol",
+   "aliases": [
+    "Élie Marcel Bayol",
+    "Bayol"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Peter de Klerk",
+   "aliases": [
+    "Klerk"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Franck Lagorce",
+   "aliases": [
+    "Lagorce"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gérard Larrousse",
+   "aliases": [
+    "Larrousse"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Giorgio Mondini",
+   "aliases": [
+    "Mondini"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Christophe Bouchut",
+   "aliases": [
+    "Bouchut"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wolfgang Seidel",
+   "aliases": [
+    "Seidel"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Johnny Thomson",
+   "aliases": [
+    "Thomson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jorge Bagration of Mukhrani",
+   "aliases": [
+    "Jorge de Bagration",
+    "Prince George Bagration-Moukhransky",
+    "Mukhrani"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gregor Foitek",
+   "aliases": [
+    "Foitek"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Carlos Menditeguy",
+   "aliases": [
+    "Menditeguy"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Boy Hayje",
+   "aliases": [
+    "Johan \"Boy\" Hayje",
+    "Hayje"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Claudio Langes",
+   "aliases": [
+    "Langes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Adolf Brudes",
+   "aliases": [
+    "Adolf Brudes von Breslau",
+    "Brudes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "André Simon",
+   "aliases": [
+    "Simon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Robert Manzon",
+   "aliases": [
+    "Robert Jean Joseph Manzon",
+    "Manzon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Walt Ader",
+   "aliases": [
+    "Ader"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Moisés Solana",
+   "aliases": [
+    "Moises Solana Arciniega",
+    "Solana"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ernesto Brambilla",
+   "aliases": [
+    "Ernesto 'Tino' Brambilla"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bob Gerard",
+   "aliases": [
+    "Frederick Roberts Gerard",
+    "Gerard"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Brian Hart",
+   "aliases": [
+    "Brian Roger Hart",
+    "Hart"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rudi Fischer",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "François Hesnault",
+   "aliases": [
+    "Hesnault"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chico Landi",
+   "aliases": [
+    "Francisco Sacco Landi",
+    "Landi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jimmy Davies",
+   "aliases": [
+    "James Richard Davies",
+    "Davies"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "José Dolhem",
+   "aliases": [
+    "Dolhem"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Basil van Rooyen",
+   "aliases": [
+    "Rooyen"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chanoch Nissany",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "George Amick",
+   "aliases": [
+    "George R. Amick"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hermano da Silva Ramos",
+   "aliases": [
+    "Ramos"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Don Branson",
+   "aliases": [
+    "Branson"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Edgar Barth",
+   "aliases": [
+    "Wilfried Edgar Barth",
+    "Barth"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "John Taylor",
+   "aliases": [
+    "John Malcolm Taylor"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Marshall Teague",
+   "aliases": [
+    "Marshall Pleasant Teague",
+    "Teague"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Franco Comotti",
+   "aliases": [
+    "Gianfranco Comotti",
+    "Comotti"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hiroshi Fushida",
+   "aliases": [
+    "Fushida"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pat O'Connor",
+   "aliases": [
+    "O'Connor"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ben Pon",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Roberto Mieres",
+   "aliases": [
+    "Roberto Casimiro Mieres",
+    "Mieres"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "John Rhodes",
+   "aliases": [
+    "Rhodes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hans Binder",
+   "aliases": [
+    "Binder"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Miguel Ángel Guerra",
+   "aliases": [
+    "Guerra"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lance Reventlow",
+   "aliases": [
+    "Lance Graf von Haugwitz-Hardenberg-Reventlow",
+    "Reventlow"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cesare Perdisa",
+   "aliases": [
+    "Perdisa"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Joe Kelly",
+   "aliases": [
+    "Joseph Michael Kelly",
+    "Kelly"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sam Tingle",
+   "aliases": [
+    "Samuel Tingle",
+    "Tingle"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Enrico Toccacelo",
+   "aliases": [
+    "Toccacelo"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Eugène Chaboud",
+   "aliases": [
+    "Marius Eugène Chaboud",
+    "Chaboud"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Conny Andersson",
+   "aliases": [
+    "Conrad Andersson",
+    "Andersson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alessandro Pesenti-Rossi",
+   "aliases": [
+    "Pesenti-Rossi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bernard Collomb",
+   "aliases": [
+    "Collomb"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Peter Ryan",
+   "aliases": [
+    "Peter Barry Ryan",
+    "Ryan"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Geki",
+   "aliases": [
+    "Giacomo Russo"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "André Pilette",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Leslie Marr",
+   "aliases": [
+    "Leslie Lynn Marr",
+    "Sir Leslie Lynn Marr, 2nd Bt.",
+    "Marr"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Warwick Brown",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ian Burgess",
+   "aliases": [
+    "Burgess"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dorino Serafini",
+   "aliases": [
+    "Serafini"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Charles de Tornaco",
+   "aliases": [
+    "Tornaco"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tony Maggs",
+   "aliases": [
+    "Anthony Francis O'Connell Maggs",
+    "Maggs"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Keith Andrews",
+   "aliases": [
+    "Andrews"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "David Piper",
+   "aliases": [
+    "Piper"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bud Tingelstad",
+   "aliases": [
+    "Tingelstad"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ken Wharton",
+   "aliases": [
+    "Frederick Charles Kenneth Wharton",
+    "Wharton"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "John Cannon",
+   "aliases": [
+    "Cannon"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "David Kennedy",
+   "aliases": [
+    "Dave Kennedy",
+    "David Paul Kennedy",
+    "Kennedy"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Akihiko Nakaya",
+   "aliases": [
+    "Nakaya"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Len Sutton",
+   "aliases": [
+    "Sutton"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Giorgio Francia",
+   "aliases": [
+    "Francia"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chuck Arnold",
+   "aliases": [
+    "Arnold"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jack Fairman",
+   "aliases": [
+    "Fairman"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Giorgio Scarlatti",
+   "aliases": [
+    "Scarlatti"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "George Connor",
+   "aliases": [
+    "Charles George Connor",
+    "Connor"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Michael May",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Fred Gamble",
+   "aliases": [
+    "Frederick Kesner Gamble",
+    "Gamble"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Paco Godia",
+   "aliases": [
+    "Francisco Godia Sales",
+    "Godia"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Les Leston",
+   "aliases": [
+    "Alfred Lazarus Fingleston",
+    "Leston"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Noritake Takahara",
+   "aliases": [
+    "Takahara"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Joie Chitwood",
+   "aliases": [
+    "George Rice Chitwood",
+    "Chitwood"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Horace Gould",
+   "aliases": [
+    "Gould"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jonathan Williams",
+   "aliases": [
+    "Williams"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Giulio Cabianca",
+   "aliases": [
+    "Cabianca"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ian Stewart",
+   "aliases": [
+    "Ian Macpherson McCallum Stewart"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Oscar Alfredo Gálvez",
+   "aliases": [
+    "Gálvez"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Duke Dinsmore",
+   "aliases": [
+    "Dinsmore"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Stephen South",
+   "aliases": [
+    "South"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Paul Pietsch",
+   "aliases": [
+    "Pietsch"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Consalvo Sanesi",
+   "aliases": [
+    "Sanesi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bobby Ball",
+   "aliases": [
+    "Robert Kay Ball",
+    "Ball"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "George Eaton",
+   "aliases": [
+    "George Ross Eaton",
+    "Eaton"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tony Lanfranchi",
+   "aliases": [
+    "Lanfranchi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Geoffrey Crossley",
+   "aliases": [
+    "Crossley"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Piero Drogo",
+   "aliases": [
+    "Drogo"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gimax",
+   "aliases": [
+    "Carlo Virginio Franchi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Keith Greene",
+   "aliases": [
+    "Greene"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alfonso Thiele",
+   "aliases": [
+    "Thiele"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Don Freeland",
+   "aliases": [
+    "Freeland"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bertil Roos",
+   "aliases": [
+    "Roos"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Duane Carter",
+   "aliases": [
+    "Carter"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bobby Grim",
+   "aliases": [
+    "Robert Grim",
+    "Grim"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ignazio Giunti",
+   "aliases": [
+    "Ignazio Francesco Giunti",
+    "Giunti"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Roelof Wunderink",
+   "aliases": [
+    "Wunderink"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "José Behra",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Henry Taylor",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jacques Swaters",
+   "aliases": [
+    "Swaters"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bob Said",
+   "aliases": [
+    "Boris Said",
+    "Said"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Elmer George",
+   "aliases": [
+    "Elmer Ray George",
+    "George"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Piero Dusio",
+   "aliases": [
+    "Pietro Ettore Dusio",
+    "Dusio"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Graham Whitehead",
+   "aliases": [
+    "Alfred Graham Whitehead"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Duke Nalon",
+   "aliases": [
+    "Nalon"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Emil Andres",
+   "aliases": [
+    "Emil William Andres",
+    "Andres"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Eppie Wietzes",
+   "aliases": [
+    "Egbert Wietzes",
+    "Wietzes"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alan Brown",
+   "aliases": [
+    "Alan Everest Brown"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jackie Lewis",
+   "aliases": [
+    "Lewis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alan Rees",
+   "aliases": [
+    "Rees"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jo Vonlanthen",
+   "aliases": [
+    "Joseph Vonlanthen",
+    "Vonlanthen"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Luiz Bueno",
+   "aliases": [
+    "Luis Pereira Bueno",
+    "Luiz-Pereira Bueno",
+    "Bueno"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pete Lovely",
+   "aliases": [
+    "Gerard Carlton \"Pete\" Lovely",
+    "Lovely"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gerry Ashmore",
+   "aliases": [
+    "Gerald Ashmore",
+    "Ashmore"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jerry Unser Jr.",
+   "aliases": [
+    "Jerry Unser"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ernie Pieterse",
+   "aliases": [
+    "Pieterse"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Frank Mundy",
+   "aliases": [
+    "Mundy"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Franco Bordoni",
+   "aliases": [
+    "Franco Bordoni-Bisleri",
+    "Bordoni"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Neville Lederle",
+   "aliases": [
+    "Lederle"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Timmy Mayer",
+   "aliases": [
+    "Timothy Andrew Mayer",
+    "Mayer"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Eitel Cantoni",
+   "aliases": [
+    "Eitel Danilo Cantoni",
+    "Cantoni"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Carlo Maria Abate",
+   "aliases": [
+    "Abate"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mike Nazaruk",
+   "aliases": [
+    "Nazaruk"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jan Flinterman",
+   "aliases": [
+    "Flinterman"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hap Sharp",
+   "aliases": [
+    "Sharp"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Skip Barber",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Max Jean",
+   "aliases": [
+    "Jean"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Trevor Blokdyk",
+   "aliases": [
+    "John Trevor Blokdyk",
+    "Blokdyk"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gianni Marzotto",
+   "aliases": [
+    "Giannino Marzotto",
+    "Count Giannino Marzotto"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Brian Shawe-Taylor",
+   "aliases": [
+    "Brian Newton Shawe-Taylor",
+    "Shawe-Taylor"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Matteo Bobbi",
+   "aliases": [
+    "Matteo Bobbi Matteo",
+    "Bobbi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Brian Naylor",
+   "aliases": [
+    "John Brian Naylor",
+    "Naylor"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ian Raby",
+   "aliases": [
+    "Ian Ewart Raby",
+    "Raby"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jud Larson",
+   "aliases": [
+    "Larson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ray Mallock",
+   "aliases": [
+    "Mallock"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Franco Rol",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Walt Brown",
+   "aliases": [
+    "Walter Brown",
+    "Walter „Walt“ Brown",
+    "Walter Charles Brown"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Travis Webb",
+   "aliases": [
+    "Webb"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kurt Adolff",
+   "aliases": [
+    "Adolff"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mário de Araújo Cabral",
+   "aliases": [
+    "Nicha Cabral",
+    "Cabral"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Brian McGuire",
+   "aliases": [
+    "McGuire"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jackie Pretorius",
+   "aliases": [
+    "Pretorius"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tony Settember",
+   "aliases": [
+    "Settember"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Patrick Gaillard",
+   "aliases": [
+    "Gaillard"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Heinz Schiller",
+   "aliases": [
+    "Schiller"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Johnny Mantz",
+   "aliases": [
+    "Mantz"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Frank Armi",
+   "aliases": [
+    "Frank Simon Armi Jr",
+    "Armi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Archie Scott Brown",
+   "aliases": [
+    "William Archibald Scott Brown"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Al Pease",
+   "aliases": [
+    "Victor Pease",
+    "Pease"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Johnny Boyd",
+   "aliases": [
+    "Boyd"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Carl Scarborough",
+   "aliases": [
+    "Scarborough"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chet Miller",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "David Hampshire",
+   "aliases": [
+    "David Alan Hampshire",
+    "Hampshire"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Red Amick",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bill Aston",
+   "aliases": [
+    "William Aston",
+    "Aston"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Guy Mairesse",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jerry Hoyt",
+   "aliases": [
+    "Hoyt"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Myron Fohr",
+   "aliases": [
+    "Myron William Fohr",
+    "Fohr"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Colin Davis",
+   "aliases": [
+    "Colin Charles Houghton Davis",
+    "Davis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cal Niday",
+   "aliases": [
+    "Niday"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dave Morgan",
+   "aliases": [
+    "Morgan"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bill Schindler",
+   "aliases": [
+    "Schindler"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Georges Berger",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Charles Pozzi",
+   "aliases": [
+    "Pozzi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Joe Fry",
+   "aliases": [
+    "Joseph Gibson Fry",
+    "Joseph \"Joe\" Gibson Fry"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Eugène Martin",
+   "aliases": [
+    "Martin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ray Crawford",
+   "aliases": [
+    "Raymond Crawford"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "John Nicholson",
+   "aliases": [
+    "Nicholson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dennis Poore",
+   "aliases": [
+    "Roger Dennistoun Poore",
+    "W/Cdr. Roger Dennistoun Poore",
+    "Poore"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tony Shelly",
+   "aliases": [
+    "Anthony Shelly",
+    "Shelly"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Peter Westbury",
+   "aliases": [
+    "Westbury"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sergio Mantovani",
+   "aliases": [
+    "Mantovani"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Franco Forini",
+   "aliases": [
+    "Forini"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ed Elisian",
+   "aliases": [
+    "Editor Elisian",
+    "Edward Gulbeng Elisian",
+    "Elisian"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Danny Kladis",
+   "aliases": [
+    "Dan Peter Kladis",
+    "Kladis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Emilio Zapico",
+   "aliases": [
+    "Emilio Rodriguez Zapico",
+    "Zapico"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Archie Butterworth",
+   "aliases": [
+    "Archibald James Butterworth",
+    "Butterworth"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Piero Carini",
+   "aliases": [
+    "Carini"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fritz d'Orey",
+   "aliases": [
+    "Frederico d'Orey",
+    "Frederico J C Themudo d'Orey",
+    "d'Orey"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "David Prophet",
+   "aliases": [
+    "Prophet"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ninian Sanderson",
+   "aliases": [
+    "Sanderson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Eddie Keizan",
+   "aliases": [
+    "Keizan"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Clemar Bucci",
+   "aliases": [
+    "Bucci"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fritz Riess",
+   "aliases": [
+    "Riess"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chris Lawrence",
+   "aliases": [
+    "Christopher John Lawrence",
+    "Lawrence"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Otto Stuppacher",
+   "aliases": [
+    "Stuppacher"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Peter Ashdown",
+   "aliases": [
+    "Peter Hawthorn Ashdown",
+    "Ashdown"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "François Picard",
+   "aliases": [
+    "Picard"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bruce Kessler",
+   "aliases": [
+    "Kessler"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ottorino Volonterio",
+   "aliases": [
+    "Volonterio"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Don Edmunds",
+   "aliases": [
+    "Edmunds"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mike Harris",
+   "aliases": [
+    "Harris"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Rudolf Krause",
+   "aliases": [
+    "Krause"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Art Cross",
+   "aliases": [
+    "Cross"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gerino Gerini",
+   "aliases": [
+    "Gerini"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tom Bridger",
+   "aliases": [
+    "Tommy Bridger",
+    "Thomas Bridger",
+    "Bridger"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "John Cordts",
+   "aliases": [
+    "Cordts"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jimmy Daywalt",
+   "aliases": [
+    "Daywalt"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Juan Jover",
+   "aliases": [
+    "Jover"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Toni Branca",
+   "aliases": [
+    "Antonio Branca",
+    "Branca"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chuck Daigh",
+   "aliases": [
+    "Charles George Daigh",
+    "Daigh"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Art Bisch",
+   "aliases": [
+    "Arthur James Bisch",
+    "Bisch"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Masami Kuwashima",
+   "aliases": [
+    "Kuwashima"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Herbert Müller",
+   "aliases": [
+    "Herbert Mueller",
+    "Müller"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "François Mazet",
+   "aliases": [
+    "Mazet"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tony Marsh",
+   "aliases": [
+    "Marsh"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hans Klenk",
+   "aliases": [
+    "Klenk"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Charles Van Acker",
+   "aliases": [
+    "Acker"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Colin Kolles",
+   "aliases": [
+    "Kolles"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jac Nellemann",
+   "aliases": [
+    "Jac Nelleman",
+    "Jacob Nelleman",
+    "Jacob Nellemann",
+    "Nellemann"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Raymond Mays",
+   "aliases": [
+    "Thomas Raymond Mays",
+    "Mays"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bruce Halford",
+   "aliases": [
+    "Halford"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bill Brack",
+   "aliases": [
+    "William Brack",
+    "Brack"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Desmond Titterington",
+   "aliases": [
+    "Titterington"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "André Testut",
+   "aliases": [
+    "Testut"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Roberto Lippi",
+   "aliases": [
+    "Lippi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Günther Bechem",
+   "aliases": [
+    "Bernhard Nacke",
+    "Karl-Günther Bechem",
+    "Bechem"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ken Downing",
+   "aliases": [
+    "Kenneth Henry Downing",
+    "Downing"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Frank Luptow",
+   "aliases": [
+    "Luptow"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Andy Sutcliffe",
+   "aliases": [
+    "Sutcliffe"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Robin Widdows",
+   "aliases": [
+    "Robin Michael Widdows",
+    "Widdows"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kurt Kuhnke",
+   "aliases": [
+    "Kuhnke"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tony Crook",
+   "aliases": [
+    "Anthony Crook",
+    "Thomas Anthony Donald Crook",
+    "Crook"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Brian Gubby",
+   "aliases": [
+    "Gubby"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alan Rollinson",
+   "aliases": [
+    "Allan Rollinson",
+    "Rollinson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Torsten Palm",
+   "aliases": [
+    "Palm"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Damien Magee",
+   "aliases": [
+    "Magee"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jay Chamberlain",
+   "aliases": [
+    "Chamberlain"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Roberto Bussinello",
+   "aliases": [
+    "Bussinello"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tommy Hinnershitz",
+   "aliases": [
+    "Thomas Paul Hinnershitz",
+    "Hinnershitz"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fred Wacker",
+   "aliases": [
+    "Wacker"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Andy Linden",
+   "aliases": [
+    "Linden"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Arthur Legat",
+   "aliases": [
+    "Legat"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cecil Green",
+   "aliases": [
+    "Green"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bob Christie",
+   "aliases": [
+    "Christie"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Karl Oppitzhauser",
+   "aliases": [
+    "Oppitzhauser"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Peter Monteverdi",
+   "aliases": [
+    "Monteverdi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gino Bianco",
+   "aliases": [
+    "Luigi Emilio Rodolfo Bertetti Bianco",
+    "Bianco"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tim Parnell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nasif Estéfano",
+   "aliases": [
+    "Estéfano"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alberto Rodríguez Larreta",
+   "aliases": [
+    "Larreta"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alberto Uría",
+   "aliases": [
+    "Uría"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Luki Botha",
+   "aliases": [
+    "Botha"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Giorgio Bassi",
+   "aliases": [
+    "Bassi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jorge Daponte",
+   "aliases": [
+    "Jorge Alberto Daponte",
+    "Daponte"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jean Lucas",
+   "aliases": [
+    "Lucas"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Roger Laurent",
+   "aliases": [
+    "Laurent"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Robert O'Brien",
+   "aliases": [
+    "O'Brien"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ernesto Prinoth",
+   "aliases": [
+    "Prinoth"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ettore Chimeri",
+   "aliases": [
+    "Ettore Muro Chimeri",
+    "Chimeri"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Henri Louveau",
+   "aliases": [
+    "Louveau"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Adolfo Schwelm Cruz",
+   "aliases": [
+    "Adolfo Carlos Julio Schwelm-Cruz",
+    "Adolfo Julio Carlos Schwelm-Cruz",
+    "Cruz"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mike MacDowel",
+   "aliases": [
+    "Michael George Hartwell MacDowel",
+    "MacDowel"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Antonio Creus",
+   "aliases": [
+    "Creus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Katsumi Yamamoto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roberto Bonomi",
+   "aliases": [
+    "Roberto Wenceslao Bonomi Oliva",
+    "Bonomi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jimmy Stewart",
+   "aliases": [
+    "James Robert Stewart"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jean-Louis Lafosse",
+   "aliases": [
+    "Jean-Louis Gabriel Lafosse",
+    "Lafosse"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eric Brandon",
+   "aliases": [
+    "Brandon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mikko Kozarowitzky",
+   "aliases": [
+    "Mikko Kozarowitsky",
+    "Michael Kozarowitzky",
+    "Kozarowitzky"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Heini Walter",
+   "aliases": [
+    "Walter"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Günther Seiffert",
+   "aliases": [
+    "Seiffert"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Johnny McDowell",
+   "aliases": [
+    "John Maxwell McDowell",
+    "McDowell"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bill Cheesbourg",
+   "aliases": [
+    "William Bernard Cheesbourg",
+    "Cheesbourg"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ernst Loof",
+   "aliases": [
+    "Loof"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "John Riseley-Prichard",
+   "aliases": [
+    "John Henry Augustin Prichard",
+    "Riseley-Prichard"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alberto Crespo",
+   "aliases": [
+    "Alberto Augusto Crespo",
+    "Crespo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Helm Glöckler",
+   "aliases": [
+    "Glöckler"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jimmy Reece",
+   "aliases": [
+    "Reece"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Luigi Piotti",
+   "aliases": [
+    "Piotti"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pablo Birger",
+   "aliases": [
+    "Birger"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Clive Puzey",
+   "aliases": [
+    "Puzey"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eddie Russo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Massimo Natili",
+   "aliases": [
+    "Natili"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Max de Terra",
+   "aliases": [
+    "Terra"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Al Keller",
+   "aliases": [
+    "Keller"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Harry Blanchard",
+   "aliases": [
+    "Harry Cutler Blanchard",
+    "Blanchard"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Van Johnson",
+   "aliases": [
+    "Dale Van Johnson",
+    "Van Dale Johnson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rob Schroeder",
+   "aliases": [
+    "Robert Schroeder",
+    "Schroeder"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Helmut Niedermayr",
+   "aliases": [
+    "Niedermayr"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jesús Iglesias",
+   "aliases": [
+    "Jesus Ricardo Iglesias",
+    "Iglesias"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bob Veith",
+   "aliases": [
+    "Veith"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Christian Goethals",
+   "aliases": [
+    "Goethals"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Guy Tunmer",
+   "aliases": [
+    "Percival Guy Tunmer",
+    "Tunmer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Richard Robarts",
+   "aliases": [
+    "Robarts"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jimmy Jackson",
+   "aliases": [
+    "Jackson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Peter Hirt",
+   "aliases": [
+    "Hirt"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Erwin Bauer",
+   "aliases": [
+    "Erwin Erich Bauer",
+    "Bauer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Arthur Owen",
+   "aliases": [
+    "Arthur William Owen",
+    "Owen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alex Blignaut",
+   "aliases": [
+    "Blignaut"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shorty Templeman",
+   "aliases": [
+    "Templeman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eddie Johnson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Syd van der Vyver",
+   "aliases": [
+    "Vyver"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dries van der Lof",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alfredo Pián",
+   "aliases": [
+    "Pián"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stephen Watson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Asdrúbal Fontes Bayardo",
+   "aliases": [
+    "Bayardo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jim Packard",
+   "aliases": [
+    "James Packard",
+    "James R. Packard",
+    "James Russell Packard",
+    "James Russell Packard Jr.",
+    "Packard"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "John Campbell-Jones",
+   "aliases": [
+    "Michael John Churchill Campbell-Jones",
+    "Campbell-Jones"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cuth Harrison",
+   "aliases": [
+    "Thomas Cuthbert Harrison",
+    "Harrison"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mike Taylor",
+   "aliases": [
+    "Michael Taylor"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "André Guelfi",
+   "aliases": [
+    "Guelfi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ernst Klodwig",
+   "aliases": [
+    "Klodwig"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mike Sparken",
+   "aliases": [
+    "Sparken"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Josef Peters",
+   "aliases": [
+    "Peters"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Juan Manuel Bordeu",
+   "aliases": [
+    "Bordeu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Marcel Balsa",
+   "aliases": [
+    "Marcel Lucien Balsa",
+    "Balsa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Don Beauman",
+   "aliases": [
+    "Donald Bentley Beauman",
+    "Beauman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gene Hartley",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Len Duncan",
+   "aliases": [
+    "Duncan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bob Cortner",
+   "aliases": [
+    "Robert Charles Cortner",
+    "Cortner"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Larry Crockett",
+   "aliases": [
+    "Crockett"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Renato Pirocchi",
+   "aliases": [
+    "Pirocchi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chuck Weyant",
+   "aliases": [
+    "Weyant"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lloyd Casner",
+   "aliases": [
+    "Lloyd Perry Casner",
+    "Casner"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Johnnie Tolan",
+   "aliases": [
+    "Tolan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Oswald Karch",
+   "aliases": [
+    "Karch"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aldo Gordini",
+   "aliases": [
+    "Gordini"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ockelbo-Lundgren",
+   "aliases": [
+    "Erik Lundgren"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Brausch Niemann",
+   "aliases": [
+    "Niemann"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "George Constantine",
+   "aliases": [
+    "George John Constantine",
+    "Constantine"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gus Hutchison",
+   "aliases": [
+    "Hutchison"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gino Munaron",
+   "aliases": [
+    "Munaron"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Danny Oakes",
+   "aliases": [
+    "Oakes"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Peter Broeker",
+   "aliases": [
+    "Peter William Broeker",
+    "Broeker"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Billy Devore",
+   "aliases": [
+    "Devore"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "George Lynch",
+   "aliases": [
+    "Lynch"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Paul Emery",
+   "aliases": [
+    "Emery"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vittorio Marzotto",
+   "aliases": [
+    "Vittorio Emanuele Marzotto"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Marvin Burke",
+   "aliases": [
+    "Burke"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vic Wilson",
+   "aliases": [
+    "Victor Wilson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jack Turner",
+   "aliases": [
+    "J. Turner",
+    "Cactus Jack",
+    "Turner"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ralph Liguori",
+   "aliases": [
+    "Liguori"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "André Milhoux",
+   "aliases": [
+    "Milhoux"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Al Herman",
+   "aliases": [
+    "Herman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Herbert MacKay-Fraser",
+   "aliases": [
+    "MacKay-Fraser"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tom Pistone",
+   "aliases": [
+    "Pistone"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Robin Montgomerie-Charrington",
+   "aliases": [
+    "Robert Montgomerie-Charrington",
+    "\"Monty\" Montgomerie-Charrington",
+    "Robert Victor Campbell Montgomerie",
+    "Montgomerie-Charrington"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "William Cantrell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bruce Johnstone",
+   "aliases": [
+    "William Bruce Gordon Johnstone",
+    "Johnstone"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hal Cole",
+   "aliases": [
+    "Cole"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Georges Grignard",
+   "aliases": [
+    "Auguste Georges Paul Grignard",
+    "Grignard"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Billy Garrett",
+   "aliases": [
+    "Garrett"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dick Gibson",
+   "aliases": [
+    "Richard Gibson",
+    "Gibson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mike Fisher",
+   "aliases": [
+    "Michael Jeffry Fisher",
+    "Fisher"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nestor García-Veiga",
+   "aliases": [
+    "García-Veiga"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cliff Griffith",
+   "aliases": [
+    "Griffith"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Willi Heeks",
+   "aliases": [
+    "Heeks"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Oscar Cabalén",
+   "aliases": [
+    "Cabalén"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shane Summers",
+   "aliases": [
+    "Shane Lister Summers",
+    "Summers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rudolf Schoeller",
+   "aliases": [
+    "Schoeller"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Philip Fotheringham-Parker",
+   "aliases": [
+    "Fotheringham-Parker"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ebb Rose",
+   "aliases": [
+    "Jesse Ebb Rose"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Piero Scotti",
+   "aliases": [
+    "Scotti"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dennis Taylor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "David Clapham",
+   "aliases": [
+    "David Philip Clapham",
+    "Clapham"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joel Thorne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guerino Bertocchi",
+   "aliases": [
+    "Bertocchi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gaetano Starrabba",
+   "aliases": [
+    "Prince Gaetano Starrabba di Giardinelli",
+    "Starrabba"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joe Barzda",
+   "aliases": [
+    "Barzda"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alain de Changy",
+   "aliases": [
+    "Alain Carpentier de Changy",
+    "Changy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rodney Nuckey",
+   "aliases": [
+    "Nuckey"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jean-Claude Rudaz",
+   "aliases": [
+    "Rudaz"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bill Whitehouse",
+   "aliases": [
+    "Whitehouse"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joe Sostilio",
+   "aliases": [
+    "Sostilio"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ludwig Fischer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Óscar González",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rob Slotemaker",
+   "aliases": [
+    "Rob",
+    "Slotemaker"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "John Barber",
+   "aliases": [
+    "John David Barber"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Menato Boffa",
+   "aliases": [
+    "Boffa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Johnny Mauro",
+   "aliases": [
+    "Mauro"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joe James",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Albert Scherrer",
+   "aliases": [
+    "Scherrer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sergio Sighinolfi",
+   "aliases": [
+    "Sighinolfi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tom Jones",
+   "aliases": [
+    "Earl Thomas Jones"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wayne Weiler",
+   "aliases": [
+    "Weiler"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jackie Holmes",
+   "aliases": [
+    "Holmes"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jim McWithey",
+   "aliases": [
+    "McWithey"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gene Force",
+   "aliases": [
+    "Force"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hervé Regout",
+   "aliases": [
+    "Regout"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ken Richardson",
+   "aliases": [
+    "William Kenneth Richardson",
+    "Richardson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Leslie Thorne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roger Loyer",
+   "aliases": [
+    "Loyer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "John James",
+   "aliases": [
+    "John Martin James"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bayliss Levrett",
+   "aliases": [
+    "Levrett"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Theo Fitzau",
+   "aliases": [
+    "Theodor Fitzau",
+    "Fitzau"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Casimiro de Oliveira",
+   "aliases": [
+    "Antonio Casimiro Pinto de Oliveira",
+    "Oliveira"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Giovanni de Riu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bob Drake",
+   "aliases": [
+    "Drake"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jim Rigsby",
+   "aliases": [
+    "James William Rigsby",
+    "Rigsby"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mike Magill",
+   "aliases": [
+    "Charles Michael Magill",
+    "Magill"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Brian Raubenheimer",
+   "aliases": [
+    "Raubenheimer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Phil Cade",
+   "aliases": [
+    "Philip Cade",
+    "Cade"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Willard Cantrell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "George Fonder",
+   "aliases": [
+    "George Thomas Fonder",
+    "Fonder"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "William Ferguson",
+   "aliases": [
+    "Willie Ferguson",
+    "Ferguson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wally Campbell",
+   "aliases": [
+    "Wallace Campbell",
+    "Campbell"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ray Reed",
+   "aliases": [
+    "Raymond William Reed",
+    "Reed"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Frank Dochnal",
+   "aliases": [
+    "Dochnal"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dempsey Wilson",
+   "aliases": [
+    "Dempsey Cothrin Wilson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hal Robson",
+   "aliases": [
+    "Robson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Willi Krakau",
+   "aliases": [
+    "Krakau"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Perry Grimm",
+   "aliases": [
+    "Grimm"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Al Miller",
+   "aliases": [
+    "Allen Miller",
+    "James Allen Miller"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bob Scott",
+   "aliases": [
+    "Scott"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Giovanni Bracco",
+   "aliases": [
+    "Bracco"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Luigi Taramazzo",
+   "aliases": [
+    "Taramazzo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mack Hellings",
+   "aliases": [
+    "Hellings"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bill Mackey",
+   "aliases": [
+    "Mackey"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ted Whiteaway",
+   "aliases": [
+    "Whiteaway"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bill Homeier",
+   "aliases": [
+    "Homeier"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cy Marshall",
+   "aliases": [
+    "Cyrus Caswell Marshall",
+    "Marshall"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Carl Forberg",
+   "aliases": [
+    "Carl Roy Forberg",
+    "Forberg"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jean Achard",
+   "aliases": [
+    "Jean-Jacques Grosman",
+    "Achard"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jean Lucienbonnet",
+   "aliases": [
+    "Lucienbonnet"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ernie McCoy",
+   "aliases": [
+    "McCoy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chuck Rodee",
+   "aliases": [
+    "Rodee"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Luigi Platé",
+   "aliases": [
+    "Platé"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bill Moss",
+   "aliases": [
+    "William Moss"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ernie de Vos",
+   "aliases": [
+    "Ernest Nathan de Vos"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Klaas Twisk",
+   "aliases": [
+    "Twisk"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bob Wente",
+   "aliases": [
+    "Wente"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Paul Smith",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Milt Fankhouser",
+   "aliases": [
+    "Fankhouser"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mike Salay",
+   "aliases": [
+    "Salay"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Norm Houser",
+   "aliases": [
+    "Houser"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chuck Hulse",
+   "aliases": [
+    "Hulse"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Leroy Warriner",
+   "aliases": [
+    "Warriner"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Richard Jones",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Robin Smith",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Harry Stockman",
+   "aliases": [
+    "Stockman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dutch Schaefer",
+   "aliases": [
+    "Schaefer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Norm Hall",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Edgar Elder",
+   "aliases": [
+    "Elder"
+   ],
+   "rank": 7
+  }
+ ]
+}

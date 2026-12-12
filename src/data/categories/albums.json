@@ -1,0 +1,11656 @@
+{
+ "id": "albums",
+ "prompt": "Name an album",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-12",
+ "answers": [
+  {
+   "name": "Sgt. Pepper's Lonely Hearts Club Band",
+   "aliases": [
+    "SPLHCB",
+    "Sgt peppa",
+    "Sgt pepper",
+    "Sgt Peppers",
+    "Sergeant Peppers",
+    "SGT Pepper Tracklist",
+    "Sgt pepper's lonely hearts club",
+    "Sgt Peppers Lonely Heart Club Band",
+    "Seargant Peppers Lonely Hearts Club",
+    "Sergeant Pepper's Lonely Hearts Club",
+    "Sgt. Pepper Lonely's Hearts Club Band",
+    "Sergeant Peppers Lonely Hearts Club Band",
+    "Seargent peppers lonely hearts club band"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Born This Way",
+   "aliases": [
+    "Born This Way Reimagined",
+    "Born This Way The Tenth Anniversary"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mayhem",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Thriller",
+   "aliases": [
+    "Thriller MJ",
+    "Legacy of Thriller",
+    "Michael Jackson's Thriller"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Pet Sounds",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Fame",
+   "aliases": [
+    "Thefame"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Artpop",
+   "aliases": [
+    "ARTP0P",
+    "Artpop Act 2",
+    "Artpop Act Two"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "B'Day",
+   "aliases": [
+    "The B'Day Boxie",
+    "B'Day-Deluxe Edition",
+    "B'Day's Strongest Love"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nevermind",
+   "aliases": [
+    "Nirvana Nevermind",
+    "Nirvana's Nevermind"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "1989",
+   "aliases": [
+    "1989 Era",
+    "T.S. 1989",
+    "1989 (Deluxe)"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "21",
+   "aliases": [
+    "Adele 21"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Teenage Dream",
+   "aliases": [
+    "Teenage Dreams"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Revolver",
+   "aliases": [
+    "Beatles revolver",
+    "Revolver beatles"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Dark Side of the Moon",
+   "aliases": [
+    "Dsotm",
+    "Tdsotm",
+    "Dark side of floyd",
+    "Pink Floyd/Dark Side of the Moon"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Folklore",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "I Am... Sasha Fierce",
+   "aliases": [
+    "IASF",
+    "Sasha Fierce",
+    "I Am... Sasha",
+    "Beyonce I am sasha Fierce"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Reputation",
+   "aliases": [
+    "Reputation TV",
+    "Reputation era"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Bad",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Rubber Soul",
+   "aliases": [
+    "Rubba soul",
+    "Rubber Sole"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dreaming of You",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "OK Computer",
+   "aliases": [
+    "Okay Computer"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Red",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "25",
+   "aliases": [
+    "Adele 25"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Hybrid Theory",
+   "aliases": [
+    "Hybird Theory",
+    "Hybrid Theroy"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Chromatica",
+   "aliases": [
+    "Chromatica I",
+    "Chromatica II",
+    "Chromatica III",
+    "Chromatica IIII"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Lover",
+   "aliases": [
+    "Lover Fest"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Circus",
+   "aliases": [
+    "Circus britney",
+    "Britney spears circus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dangerous",
+   "aliases": [
+    "Dangerous remix",
+    "Remixes from Dangerous",
+    "Michael jackson dangerous",
+    "Dangerous – The Remix Collection"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Abbey Road",
+   "aliases": [
+    "Abby Road",
+    "Abbey Road medley"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Fame Monster",
+   "aliases": [
+    "The Fame Mons†er",
+    "Lady Gaga the fame monster"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Fearless",
+   "aliases": [
+    "Taylor Swift \"Fearless\"",
+    "Fearless Platinum Edition"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Femme Fatale",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Lemonade",
+   "aliases": [
+    "Beyoncé Lemonade"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "American Idiot",
+   "aliases": [
+    "Kerrang! Covers American Idiot",
+    "Green Day Presents American Idiot",
+    "Kerrang! Does Green Day's American Idiot"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Future Nostalgia",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "When We All Fall Asleep, Where Do We Go?",
+   "aliases": [
+    "WWAFAWDWG",
+    "Where do we go?",
+    "When We All Fall Asleep",
+    "When We Fall Asleep Where Do We Go"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Midnights",
+   "aliases": [
+    "Midnights Mayhem with Me"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "...Baby One More Time",
+   "aliases": [
+    "BOMT"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Loud",
+   "aliases": [
+    "Loud Rihanna"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Joshua Tree",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Dangerously in Love",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Speak Now",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Life of a Showgirl",
+   "aliases": [
+    "TLOAS"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Beyoncé",
+   "aliases": [
+    "Beyoncé Beyoncé",
+    "Beyonce's Grown Woman"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Beatles",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Good Girl Gone Bad",
+   "aliases": [
+    "GGGB"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Joanne",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Confessions on a Dance Floor",
+   "aliases": [
+    "COADF",
+    "Confessions I",
+    "Confessions Remixed",
+    "Confessions From A Dancefloor",
+    "Confesions From This Dance Floor",
+    "Madonna Confessions on a Dance Floor"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Blackout",
+   "aliases": [
+    "Blackout Britney",
+    "Blackout Britney Spears",
+    "Britney Spears Blackout",
+    "Blackout Special Edition"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Viva la Vida or Death and All His Friends",
+   "aliases": [
+    "VLVODAAHF",
+    "Viva la Vida",
+    "Viva la Vida or Death and His Friends",
+    "Viva la Vida or Death and All of His Friends",
+    "Viva la Vida and Death and All of His Friends"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Hard Candy",
+   "aliases": [
+    "Candy Shop",
+    "Candy Store"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "A Thousand Suns",
+   "aliases": [
+    "1000 Suns",
+    "Thousand Sun",
+    "Thousand Suns",
+    "A Thousand Sun",
+    "The Meeting of a Thousand Suns"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Back to Black",
+   "aliases": [
+    "Back to Black – Deluxe Edition",
+    "Back to Black – The Deluxe Edition"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "MDNA",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Tortured Poets Department",
+   "aliases": [
+    "TTPD",
+    "The Bolter",
+    "The Prophecy",
+    "The Manuscript",
+    "Tortured Poets",
+    "Tortured Poets Dept"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "True Blue",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "X",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Ray of Light",
+   "aliases": [
+    "Rays Of Light"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "4",
+   "aliases": [
+    "4 Beyoncé",
+    "Beyoncé 4"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "HIStory: Past, Present and Future, Book I",
+   "aliases": [
+    "HIStory",
+    "HIStory Begins",
+    "History, Volume 1",
+    "HIStory Continues",
+    "Michael Jackson HIStory statue",
+    "History past present and future",
+    "Greatest Hits – HIStory Volume I"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Chinese Democracy",
+   "aliases": [
+    "Chinese Democrasy",
+    "Guns N' Roses' Chinese Democracy"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dangerous Woman",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Achtung Baby",
+   "aliases": [
+    "Atchung baby"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Born to Die",
+   "aliases": [
+    "Born to Die - The Paradise Edition"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Unapologetic",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Kid A",
+   "aliases": [
+    "Kid 17",
+    "Radiohead Kid A"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Metallica",
+   "aliases": [
+    "Metallica/Metallica"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Rebel Heart",
+   "aliases": [
+    "Graffiti Heart"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "In the Zone",
+   "aliases": [
+    "The Answer",
+    "The touch of my hand"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Renaissance",
+   "aliases": [
+    "Summer Renaissance"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Sour",
+   "aliases": [
+    "Sour Prom",
+    "Sour olivia rodrigo"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Anti",
+   "aliases": [
+    "Rihanna anti",
+    "Anti Rihanna"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Evermore",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Music",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Fever",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Oops!... I Did It Again",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Sweetener",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Fallen",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Marshall Mathers LP",
+   "aliases": [
+    "The Kids",
+    "Mathers LP",
+    "Marshall Mathers",
+    "Under the Influence"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Madonna",
+   "aliases": [
+    "Madonna EP",
+    "A Vision of Madonna"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kylie",
+   "aliases": [
+    "Kylie's Remixes",
+    "The Kylie Collection",
+    "Kylie's Remixes Volume 1",
+    "Kylie's Remix Hits Volume 1"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Up All Night",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Relapse",
+   "aliases": [
+    "RELAPSƎ",
+    "Relapse 1",
+    "Relapse I",
+    "Relapse Refill",
+    "Eminem relapse"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Light Years",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Like a Prayer",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "X&Y",
+   "aliases": [
+    "Coldplay X&Y"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Eminem Show",
+   "aliases": [
+    "TES",
+    "Em show",
+    "The Show",
+    "When the Music Stops",
+    "Eminem/The Eminem Show",
+    "The Conspiracy Freestyle"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "In Rainbows",
+   "aliases": [
+    "In rainbow",
+    "In Rainbows Disk 2",
+    "In Rainbows Disc 2"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Wall",
+   "aliases": [
+    "The Wall CD 1",
+    "The Wall CD 2",
+    "The Little Boy Who Santa Claus Forgot"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Cowboy Carter",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Graduation",
+   "aliases": [
+    "Graduation Kanye",
+    "Graduation Kanye West"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Erotica",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Meteora",
+   "aliases": [
+    "Meteora20",
+    "Making Of Meteora"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Death Magnetic",
+   "aliases": [
+    "Death Magnet"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "My Beautiful Dark Twisted Fantasy",
+   "aliases": [
+    "MBDTF",
+    "Twisted Fantasy",
+    "Dark Twisted Fantasy"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Bangerz",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "American Life",
+   "aliases": [
+    "American Life Mixshow Mix"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Random Access Memories",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+   "aliases": [
+    "Star",
+    "Trafozsatsfm",
+    "Ziggy Stardust",
+    "Rise and Fall of Ziggy Stardust",
+    "Ziggy Stardust and the Spiders from Mars"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Like a Virgin",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Christina Aguilera",
+   "aliases": [
+    "Christina Aguilera Christina Aguilera"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "30",
+   "aliases": [
+    "Adele 30"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Taylor Swift",
+   "aliases": [
+    "Taylor Swift TV"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Bedtime Stories",
+   "aliases": [
+    "Bedtime Story"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Appetite for Destruction",
+   "aliases": [
+    "AFD"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "No Line on the Horizon",
+   "aliases": [
+    "Nloth"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Let Go",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Dookie",
+   "aliases": [
+    "Green Day- Dookie"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Positions",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Happier Than Ever",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Thank U, Next",
+   "aliases": [
+    "Thank you next"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "808s & Heartbreak",
+   "aliases": [
+    "808s",
+    "808 & Heartbreak",
+    "808s & Heartbreaks"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Rated R",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Eternal Sunshine",
+   "aliases": [
+    "Eternal Sunshine Deluxe",
+    "Eternal sunshine ariana grande"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "After Hours",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Magical Mystery Tour",
+   "aliases": [
+    "Mystery tour",
+    "Magical Mistery Tour"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Cheek to Cheek",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Britney",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "A Star Is Born",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Stripped",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Rumours",
+   "aliases": [
+    "Rumors"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "FutureSex/LoveSounds",
+   "aliases": [
+    "Futuresex",
+    "LoveSounds",
+    "Future love sex sounds"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "...And Justice for All",
+   "aliases": [
+    "AJFA",
+    "Metallica/And Justice For All"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "My Everything",
+   "aliases": [
+    "My Everything ariana grande"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Wish You Were Here",
+   "aliases": [
+    "WYWH"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Prism",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "A Rush of Blood to the Head",
+   "aliases": [
+    "ROBTTH",
+    "AROBTTH",
+    "Rush of blood to the head"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Born in the U.S.A.",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "In Utero",
+   "aliases": [
+    "Nirvana's In Utero"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Life of Pablo",
+   "aliases": [
+    "TLOP",
+    "The Mind is Powerful"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mylo Xyloto",
+   "aliases": [
+    "Xyloto"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Invincible",
+   "aliases": [
+    "Michael Jackson's Invincible"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Californication",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Donda",
+   "aliases": [
+    "Donda deluxe"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Recovery",
+   "aliases": [
+    "RECOVƎRY"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Aphrodite",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Bionic",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Confessions II",
+   "aliases": [
+    "Confessions on a Dance Floor Part 2"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Loose",
+   "aliases": [
+    "Loose Mini DVD",
+    "Loose Mini fan DVD",
+    "Loose Deluxe Edition"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Purpose",
+   "aliases": [
+    "Justin bieber purpose"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Black Parade",
+   "aliases": [
+    "The Sharpest Lives",
+    "The Rise and Fall of My Chemical Romance"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Talk That Talk",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "A Head Full of Dreams",
+   "aliases": [
+    "AHFOD"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Open Door",
+   "aliases": [
+    "Weight of the World",
+    "Weight of the World Single"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Michael",
+   "aliases": [
+    "Michael Jackson's Michael"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "A Night at the Opera",
+   "aliases": [
+    "God Save the Queen"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Laundry Service",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Load",
+   "aliases": [
+    "Metallica/Load"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Guts",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Enema of the State",
+   "aliases": [
+    "Enema of the State Demo"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Yeezus",
+   "aliases": [
+    "Yeesus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Off the Wall",
+   "aliases": [
+    "Get on the Floor"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "AM",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Dua Lipa",
+   "aliases": [
+    "DL1",
+    "Dua Lipa Complete Edition"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Blackstar",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Velvet Underground & Nico",
+   "aliases": [
+    "TVUN",
+    "VU & Nico",
+    "Velvet Nico",
+    "The Velvet Undergrounds & Nico"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "(What's the Story) Morning Glory?",
+   "aliases": [
+    "WTSMG",
+    "Morning Glory",
+    "What's the Story",
+    "Morning Glory (singles box)"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The E.N.D.",
+   "aliases": [
+    "Party All the Time",
+    "The E.N.D. Volume 2",
+    "The Energy Never Dies"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Late Registration",
+   "aliases": [
+    "Late"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "A Girl Like Me",
+   "aliases": [
+    "Selfish Girl"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "To Pimp a Butterfly",
+   "aliases": [
+    "TPAB",
+    "To Catch a Butterfly",
+    "Tu Pimp a Caterpillar"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Born to Run",
+   "aliases": [
+    "Born to Run 30th Anniversary Edition"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Madame X",
+   "aliases": [
+    "Madam X"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Justified",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Bends",
+   "aliases": [
+    "The Bends Pinkpop",
+    "Radiohead the bends"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Are You Experienced",
+   "aliases": [
+    "Can You See Me"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Master of Puppets",
+   "aliases": [
+    "Master of Puppet",
+    "Metallica/Master Of Puppets"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Truth About Love",
+   "aliases": [
+    "Where Did the Beat Go?"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Glory",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Britney Jean",
+   "aliases": [
+    "I Am Britney Jean"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kiss Me Once",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Hit Me Hard and Soft",
+   "aliases": [
+    "HMHAS"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Love?",
+   "aliases": [
+    "JLOVE?"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hardwired... to Self-Destruct",
+   "aliases": [
+    "H...TSD",
+    "Hardwired"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Doo-Wops & Hooligans",
+   "aliases": [
+    "Hooligans in Wondaland"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Good Kid, M.A.A.D City",
+   "aliases": [
+    "Good Kid Mad City",
+    "Good Kid in a Mad City"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The College Dropout",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Fine Line",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Ultraviolence",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "One of the Boys",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Reload",
+   "aliases": [
+    "Metallica/Reload"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Endless River",
+   "aliases": [
+    "Beyond the Sky",
+    "The Big Spliff"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Breakaway",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Queen II",
+   "aliases": [
+    "White Queen",
+    "March of the Black Queen"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Aftermath",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Ghost Stories",
+   "aliases": [
+    "Ghost Story"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Goodbye Lullaby",
+   "aliases": [
+    "Goodbye Lullabye",
+    "Avril Lavigne Goodbye Lullaby"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Impossible Princess",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Body Language",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Let It Be",
+   "aliases": [
+    "Get Back/Let It Be",
+    "Get Back/Let It Be Sessions"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Yours Truly",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Watch the Throne",
+   "aliases": [
+    "The Throne",
+    "Watch My Throne",
+    "Watch da throne",
+    "Hold the throne"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kylie Minogue",
+   "aliases": [
+    "KM94"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Black Ice",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Ten",
+   "aliases": [
+    "Ten Redux",
+    "Pearl Jam Ten"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Doll Domination",
+   "aliases": [
+    "Doll Domination 2.0",
+    "Doll Domination 3.0"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pure Heroine",
+   "aliases": [
+    "Pure Heroin"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "MTV Unplugged in New York",
+   "aliases": [
+    "Nirvana Unplugged",
+    "Nirvana in New York",
+    "Unplugged in New York",
+    "Nirvana MTV Unplugged",
+    "Nirvana Unplugged in New York"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Living Things",
+   "aliases": [
+    "Inside Living Things"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Led Zeppelin IV",
+   "aliases": [
+    "LZIV",
+    "Led Zeppelin four",
+    "Led Zeppelin/Led Zeppelin IV",
+    "Untitled a.k.a. Led Zeppelin IV"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Merry Christmas",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Take Me Home",
+   "aliases": [
+    "One Direction Take Me Home"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Marshall Mathers LP 2",
+   "aliases": [
+    "Mathers LP 2"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "21st Century Breakdown",
+   "aliases": [
+    "Twenty First Century Breakdown"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "A Moon Shaped Pool",
+   "aliases": [
+    "Moonshaped Pool"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Hunting Party",
+   "aliases": [
+    "Mark the Graves",
+    "Keys to the Kingdom"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "19",
+   "aliases": [
+    "Adele 19"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Encore",
+   "aliases": [
+    "3NCORE",
+    "ƎNCORE"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Greatest Hits: My Prerogative",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Parachutes",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Missundaztood",
+   "aliases": [
+    "Misundaztood",
+    "M!ssundaztood"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Beauty Behind the Madness",
+   "aliases": [
+    "BBTM"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tubular Bells",
+   "aliases": [
+    "Tubular Bells 4",
+    "Tubular Bells 2009",
+    "Tubular Bells for Schools"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Back to Basics",
+   "aliases": [
+    "Back to Basics & Beyond"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "How to Dismantle an Atomic Bomb",
+   "aliases": [
+    "HTDAAB",
+    "How to dismantle atomic bomb",
+    "How to Re-Assemble an Atomic Bomb"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Songs of Innocence",
+   "aliases": [
+    "Films of Innocence"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Low",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Toxicity",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "E=MC²",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Best Damn Thing",
+   "aliases": [
+    "TBDT",
+    "The Best Dam Thing",
+    "The Best Damned Thing"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Immaculate Collection",
+   "aliases": [
+    "Holiday Collection",
+    "The Holiday Collection EP"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hail to the Thief",
+   "aliases": [
+    "HTTT",
+    "The Gloaming",
+    "Sail to the Moon",
+    "Hail to the Theif",
+    "A Wolf at the Door",
+    "The Sky Is Falling In",
+    "Brush the Cobwebs Out of the Sky",
+    "Softly Open Our Mouths in the Cold"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Antichrist Superstar",
+   "aliases": [
+    "Anticrist Superstar",
+    "Antichrist Svperstar"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Illmatic",
+   "aliases": [
+    "Illmatic XX",
+    "Nas illmatic"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Daydream",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Slim Shady LP",
+   "aliases": [
+    "I'm Shady",
+    "Slim Shady LP, The",
+    "As the World Turns"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Brat",
+   "aliases": [
+    "Kamala is brat",
+    "Brat aesthetic"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "I'm with You",
+   "aliases": [
+    "Even You Brutus?"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Stars Dance",
+   "aliases": [
+    "Star Dance"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hunky Dory",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Zooropa",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Minutes to Midnight",
+   "aliases": [
+    "Linkin park minutes to midnight",
+    "The Making of Minutes to Midnight",
+    "Minutes to Midnight – Live Around the World"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Holy Wood",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Starboy",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Jagged Little Pill",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "PCD",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Freewheelin' Bob Dylan",
+   "aliases": [
+    "Freewheelin'",
+    "Freewheeling Bob Dylan",
+    "Baby, I'm in the Mood for You",
+    "The Freewheelin' Bob Dylan Outtakes"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Music for the Masses",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Dawn FM",
+   "aliases": [
+    "Dawn",
+    "103.5 Dawn FM",
+    "The Dawn FM Experience"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Station to Station",
+   "aliases": [
+    "STATIONTOSTATIONDAVIDBOWIE"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Exile on Main St.",
+   "aliases": [
+    "Exile on Mainstreet"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Amnesiac",
+   "aliases": [
+    "Radiohead amnesiac",
+    "Amnesiac College EP",
+    "Morning Bell/Amnesiac",
+    "8 Outtakes from Amnesiac"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Beatles for Sale",
+   "aliases": [
+    "For Sale"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Led Zeppelin",
+   "aliases": [
+    "Led zep 1",
+    "Led Zep I",
+    "Led Zeppelin I",
+    "Led Zeppelin 1",
+    "Led Zeppelin/Led Zeppelin I"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Number of the Beast",
+   "aliases": [
+    "The Prisoner",
+    "The Beast On The Road",
+    "Children of the Damned"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "On the 6",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Life Is Peachy",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Definitely Maybe",
+   "aliases": [
+    "Definately Maybe",
+    "Definitely Maybe - The DVD",
+    "Definitely Maybe (singles box)"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Songs of Faith and Devotion",
+   "aliases": [
+    "SOFAD"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Unorthodox Jukebox",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "London Calling",
+   "aliases": [
+    "London's Calling"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Revival",
+   "aliases": [
+    "Revival Selena Gomez",
+    "Selena gomez revival"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Whitney Houston",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Witness",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Blood Sugar Sex Magik",
+   "aliases": [
+    "BloodSugarSexMagic",
+    "Blood suger sex magik",
+    "Blood Sugar Sex Magick",
+    "Blood red sugar hot sex chili magic peppers"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "All Things Must Pass",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Stadium Arcadium",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Please Please Me",
+   "aliases": [
+    "Please Please Please Me",
+    "The Beatles/Please Please Me"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Damn",
+   "aliases": [
+    "Damnation"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Highway 61 Revisited",
+   "aliases": [
+    "Higway 61 Revisited"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kill 'Em All",
+   "aliases": [
+    "Metallica/Kill Em All"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Breakout",
+   "aliases": [
+    "Breakout Platinum Editions"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Short n' Sweet",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Under My Skin",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Brothers in Arms",
+   "aliases": [
+    "Brothers In Arms - 20th Anniversary Edition"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Violator",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Doors",
+   "aliases": [
+    "The Doors/The Doors"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Four",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Rhythm of Love",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Three Cheers for Sweet Revenge",
+   "aliases": [
+    "TCFSR",
+    "Three cheers for",
+    "3 cheers for sweet revenge",
+    "I Never Told You What I Do For A Living"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Greatest Hits",
+   "aliases": [
+    "Red Greatest Hits",
+    "Queen greatest hits",
+    "Greatest hits queen"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "By the Way",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Something to Remember",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Help!",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Blink-182",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Demon Days",
+   "aliases": [
+    "Demon Dayz",
+    "Fourth single from Demon Days"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Piper at the Gates of Dawn",
+   "aliases": [
+    "PATGOD",
+    "Tpatgod",
+    "Piper at the Gates"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Animal",
+   "aliases": [
+    "Kesha Animal",
+    "Animal + Cannibal"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Miseducation of Lauryn Hill",
+   "aliases": [
+    "TMOLH",
+    "The Miseducation"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Melodrama",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Back in Black",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Emancipation of Mimi",
+   "aliases": [
+    "To The Floor",
+    "Stay the Night",
+    "Emancipation mimi",
+    "Emancipation of Miami"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Funhouse",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The 2nd Law",
+   "aliases": [
+    "The Second Law"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "I'm Breathless",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Enjoy Yourself",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Pop",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Love. Angel. Music. Baby.",
+   "aliases": [
+    "LAMB"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pink Friday",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Jesus Is King",
+   "aliases": [
+    "JIK",
+    "Jik2",
+    "JIKII",
+    "Sweet Jesus",
+    "Jesus Is King 2",
+    "Jesus Is King Pt. 2",
+    "Jesus Is King Part 2"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Avril Lavigne",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Music Box",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Band on the Run",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The 20/20 Experience",
+   "aliases": [
+    "The 20/20 Experience 1 of 2"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The King of Limbs",
+   "aliases": [
+    "King of limb",
+    "The Universal Sigh"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Elephant",
+   "aliases": [
+    "Elephant XX"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "All That You Can't Leave Behind",
+   "aliases": [
+    "ATYCLB"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Harry's House",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "My World 2.0",
+   "aliases": [
+    "My World",
+    "My World 2",
+    "My world 2.o",
+    "My World Part 2",
+    "My World Part Two"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Paranoid",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "She Wolf",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "King of Pop",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Take Off Your Pants and Jacket",
+   "aliases": [
+    "TOYPAJ",
+    "Please Take Me Home",
+    "Take Off Your Jacket and Pants"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rattle and Hum",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Let's Get to It",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "All Eyez on Me",
+   "aliases": [
+    "AEOM",
+    "All bout U",
+    "All About U",
+    "All Eyes on Me",
+    "All Eyez On Me Book 1",
+    "All Eyez On Me Book 2"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Made in the A.M.",
+   "aliases": [
+    "MITAM",
+    "End of the Day",
+    "Walking in the Wind"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "News of the World",
+   "aliases": [
+    "Fight from the Inside",
+    "Sleeping on the Sidewalk"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Led Zeppelin II",
+   "aliases": [
+    "Led Zep 2",
+    "The Led Zeppelin II Project",
+    "Led Zeppelin/Led Zeppelin II"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "1000 Forms of Fear",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Let's Dance",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Camila",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Physical Graffiti",
+   "aliases": [
+    "Physical Grafitti",
+    "Led Zeppelin/Physical Graffiti"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "L.A. Woman",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Unforgettable Fire",
+   "aliases": [
+    "The Unforgettable Fire Collection"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Dutchess",
+   "aliases": [
+    "The Duchess",
+    "The Dutchess Deluxe",
+    "The Dutchess Deluxe EP"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Album",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Amor Prohibido",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "J.Lo",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "In the Lonely Hour",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Norman Fucking Rockwell!",
+   "aliases": [
+    "NFR",
+    "Norman Rockwell",
+    "Norman F**King Rockwell",
+    "Norman Fricking Rockwell"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Music of the Sun",
+   "aliases": [
+    "The Last Time"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Celebration",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "\"Heroes\"",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Evita",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Bridge over Troubled Water",
+   "aliases": [
+    "Bridge Over Troubled Waters",
+    "A Bridge over Troubled Water"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Emotions",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Born Pink",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Mariah Carey",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Demi",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Xscape",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Monkey Business",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Songs of Experience",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Hotel California",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Spirit",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The High End of Low",
+   "aliases": [
+    "THEOL",
+    "I Want to Kill You Like They Do In the Movies"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Golden Age of Grotesque",
+   "aliases": [
+    "GAOG",
+    "TGAOG"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Led Zeppelin III",
+   "aliases": [
+    "LZIII",
+    "Led Zep III",
+    "Led zepplin 3",
+    "Led Zeppelin/Led Zeppelin III"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Some Girls",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Kind of Blue",
+   "aliases": [
+    "KoB",
+    "Kinda Blue"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Unbroken",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Pablo Honey",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "You Can Dance",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Bodyguard",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Next Day",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Kamikaze",
+   "aliases": [
+    "KAMIKAZƎ"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Music of the Spheres",
+   "aliases": [
+    "MOTS 2",
+    "People of the Pride",
+    "Music of the Spheres II"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Division Bell",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Midnight Memories",
+   "aliases": [
+    "Midnight memory"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Come On Over",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Chronic",
+   "aliases": [
+    "The Roach",
+    "Da Chronic",
+    "The Chronic Intro",
+    "The Doctor's Office",
+    "The $20 Sack Pyramid",
+    "who is the man with the master plan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "One Hot Minute",
+   "aliases": [
+    "One Big Mob"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "St. Anger",
+   "aliases": [
+    "Street Anger"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Diamond Dogs",
+   "aliases": [
+    "Diamond Dog"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ramones",
+   "aliases": [
+    "Ramones debut",
+    "Ramones selftitled"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "A Momentary Lapse of Reason",
+   "aliases": [
+    "AMLOR",
+    "Momentary Lapse",
+    "Momentary Lapse of Reason"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tommy",
+   "aliases": [
+    "Tommy Walker",
+    "Tommy's Holiday Camp",
+    "Tommy can you hear me"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Made in Heaven",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Blonde on Blonde",
+   "aliases": [
+    "Blond on blond",
+    "Bob Dylan/Blonde on Blonde"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Songs About Jane",
+   "aliases": [
+    "Jane Herman"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Evanescence",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Spice",
+   "aliases": [
+    "Spice25",
+    "Spice Girls"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Harry Styles",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Wasting Light",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "This Is Me... Then",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Mechanical Animals",
+   "aliases": [
+    "Mechanical Animal"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "1",
+   "aliases": [
+    "Beatles 1"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "White Blood Cells",
+   "aliases": [
+    "Redd Blood Cells"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Songs in A Minor",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Young Americans",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Christmas",
+   "aliases": [
+    "The Christmas Sweater"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pink Friday: Roman Reloaded",
+   "aliases": [
+    "Roman reloaded"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ride the Lightning",
+   "aliases": [
+    "The Call of Ktulu",
+    "The Call of Kthulu",
+    "Riding the lightning",
+    "Metallica/Ride The Lightning"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Aladdin Sane",
+   "aliases": [
+    "Alladin Sane",
+    "A Lad Insane"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Elephunk",
+   "aliases": [
+    "The Elephunk Theme"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Doggystyle",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Ye",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Drones",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Janet Jackson's Rhythm Nation 1814",
+   "aliases": [
+    "Rhythm Nation",
+    "Rhythm Nation 1814"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mi Reflejo",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Be Here Now",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Music to Be Murdered By",
+   "aliases": [
+    "MTBMB",
+    "Music to Be Murdered By - Side B"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Who's That Girl",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "72 Seasons",
+   "aliases": [
+    "Seventy-Two Seasons"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ram",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Senjutsu",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Bleach",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Believe",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Can't Be Tamed",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Did You Know That There's a Tunnel Under Ocean Blvd",
+   "aliases": [
+    "DYKTTATUOB"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "One More Light",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Voyage",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Purple Rain",
+   "aliases": [
+    "Purplish Rain",
+    "Music from the Motion Picture Purple Rain"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Imaginaerum",
+   "aliases": [
+    "Imaginarium"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Here We Go Again",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Scary Monsters",
+   "aliases": [
+    "Scary Monsters and Super Creeps"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nebraska",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Petal",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Brand New Eyes",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Kerplunk",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Animals",
+   "aliases": [
+    "Pink Floyd/Animals"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Endless Forms Most Beautiful",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Pale Emperor",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Oral Fixation, Vol. 2",
+   "aliases": [
+    "O.fix.vol.2",
+    "Oral Fixation 2",
+    "Oral Fixation, Volume 2"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ready to Die",
+   "aliases": [
+    "Ready 2 Die"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Garage Inc.",
+   "aliases": [
+    "Metallica/Garage Inc"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Lamb Lies Down on Broadway",
+   "aliases": [
+    "TLLDOB",
+    "In the Cage",
+    "The Waiting Room",
+    "The lamb lies down",
+    "The Chamber of 32 Doors"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Electra Heart",
+   "aliases": [
+    "Elektra Heart"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Post",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Memoirs of an Imperfect Angel",
+   "aliases": [
+    "MOAIA",
+    "Angel",
+    "Memoirs Remix Edition",
+    "Memoirs of an Imperfect Angel Remix Edition"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Book of Souls",
+   "aliases": [
+    "The Great Unknown",
+    "The Man of Sorrows",
+    "Shadows of the Valley",
+    "The Red and the Black",
+    "When the River Runs Deep"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "My Love Is Your Love",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "All I Ever Wanted",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Never Mind the Bollocks, Here's the Sex Pistols",
+   "aliases": [
+    "Never mind the bollox",
+    "Nevermind the bollocks",
+    "Here's the Sex Pistols"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Innuendo",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Whitney",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Velvet Rope",
+   "aliases": [
+    "Rope Burn"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Control",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Get Rich or Die Tryin'",
+   "aliases": [
+    "GRODT",
+    "Poor Lil Rich",
+    "Get Rich Or Die Trying"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nimrod",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Plastic Beach",
+   "aliases": [
+    "Welcome to the World of the Plastic Beach"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hackney Diamonds",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Blood on the Dance Floor: HIStory in the Mix",
+   "aliases": [
+    "History/Ghosts",
+    "Blood on the Dance Floor"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Resistance",
+   "aliases": [
+    "Muse the resistance"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Vultures 1",
+   "aliases": [
+    "Vultures Rave",
+    "Vultures Volume 1",
+    "Vultures Volume One"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Final Cut",
+   "aliases": [
+    "A Requiem For The Post-War Dream"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Reign in Blood",
+   "aliases": [
+    "Regin in blood"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "War",
+   "aliases": [
+    "U2's War"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kiss & Tell",
+   "aliases": [
+    "Selena gomez kiss and tell"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Miracle",
+   "aliases": [
+    "The Miracle Collector’s Edition"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Queen",
+   "aliases": [
+    "Queen I",
+    "Queen 1"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Houses of the Holy",
+   "aliases": [
+    "Houses of holy",
+    "House of the Holy",
+    "Led Zeppelin/Houses of the Holy"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sheer Heart Attack",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Whatever People Say I Am, That's What I'm Not",
+   "aliases": [
+    "WPSIATWIN",
+    "Whatever People Say I Am"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Lust for Life",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Boy",
+   "aliases": [
+    "U2 boy"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Debut",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Sticky Fingers",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Don't Forget",
+   "aliases": [
+    "Demi lovato dont forget"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Superunknown",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "All Hope Is Gone",
+   "aliases": [
+    "AHIG"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Alice in Chains",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "What's Going On",
+   "aliases": [
+    "Whats Goin On",
+    "What's Happening Brother"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "I'm Your Baby Tonight",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Rainbow",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Warning",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Everyday Life",
+   "aliases": [
+    "Everyday Life – Live in Jordan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Glitter",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Honeymoon",
+   "aliases": [
+    "Honeymoon Hotline",
+    "Del Rey's Honeymoon Hotline"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Imagine",
+   "aliases": [
+    "Imagine Sessions",
+    "Imagine Sessions EP"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Songs in the Key of Life",
+   "aliases": [
+    "Sitkol"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Beautiful Trauma",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Watermark",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Butterfly",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Pinkprint",
+   "aliases": [
+    "The Crying Game"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Unknown Pleasures",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Janet",
+   "aliases": [
+    "Go on Miss Janet"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Survivor",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "White Light/White Heat",
+   "aliases": [
+    "WL/WH",
+    "White Heat/White Light"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Slipknot",
+   "aliases": [
+    "Slipknot S/T",
+    "Slipknot Demo",
+    "Slipknot debut",
+    "Slipknot 10th Anniversary Edition",
+    "Slipknot 10th Anniversary – Limited Edition"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Diary of Alicia Keys",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "A Day at the Races",
+   "aliases": [
+    "The Millionaire Waltz"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "I'm Not Dead",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Fijación Oral, Vol. 1",
+   "aliases": [
+    "Fijación Oral",
+    "Fijación Oral 1",
+    "Oral Fixation, Vol. 1",
+    "Oral Fijacion volumen 1"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dirt",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "24K Magic",
+   "aliases": [
+    "XXIVK Magic"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of an American Family",
+   "aliases": [
+    "POAAF"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Outside",
+   "aliases": [
+    "1.OUTSIDE",
+    "Leon Takes Us Outside"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Stronger",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Disco",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Trench",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Black Holes and Revelations",
+   "aliases": [
+    "BHAR",
+    "Black Hles and Revelations"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hysteria",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "GHV2",
+   "aliases": [
+    "GHV@",
+    "GVH2",
+    "GHV2 Megamix",
+    "Thunderpuss GHV2 Megamix"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Black Sabbath",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Frank",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Hurry Up Tomorrow",
+   "aliases": [
+    "Hut"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Vespertine",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Is This It",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Blurryface",
+   "aliases": [
+    "BLURRYFΛCE"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Never Let Me Down",
+   "aliases": [
+    "Never Let Me Down 2018"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Lodger",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Loveless",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "A Fever You Can't Sweat Out",
+   "aliases": [
+    "AFYCSO"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Night Visions",
+   "aliases": [
+    "Every Night"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Thriller 25",
+   "aliases": [
+    "Thriller Twenty-Five",
+    "25th Anniversary of Thriller",
+    "Thriller - 25th Anniversary Edition"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "2001",
+   "aliases": [
+    "Dre 2001",
+    "Chronic 2001",
+    "Dr. Dre 2001",
+    "The sexo anal ahronic 2001"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "¡Uno!",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "McCartney",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Falling into You",
+   "aliases": [
+    "I Love You",
+    "Make You Happy",
+    "Dreamin' of You"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "A Year Without Rain",
+   "aliases": [
+    "Year Without Rain"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Getaway",
+   "aliases": [
+    "The Hunter",
+    "The Longest Wave",
+    "Feasting on the Flowers"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Me Against the World",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Endless Summer Vacation",
+   "aliases": [
+    "Endless Summer Vacation, Vol. 1"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Love Yourself: Tear",
+   "aliases": [
+    "Love Maze"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Black Celebration",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "This Is War",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Band of Gypsys",
+   "aliases": [
+    "Band of Gypsies"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tell Me You Love Me",
+   "aliases": [
+    "Ready for You"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "You Seem Pretty Sad for a Girl So in Love",
+   "aliases": [
+    "YSPSFAGSIL",
+    "U + Me = Love",
+    "Girl So in Love",
+    "You Seem Pretty Sad",
+    "Did You Get That Hint"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Speak & Spell",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Close to the Edge",
+   "aliases": [
+    "CTTE"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Infinity on High",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Queen Is Dead",
+   "aliases": [
+    "Tqid"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Yellow Submarine",
+   "aliases": [
+    "Yellow Submarine in Pepperland"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Smile",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Goats Head Soup",
+   "aliases": [
+    "Goat head soup"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Confident",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "John Lennon/Plastic Ono Band",
+   "aliases": [
+    "Plastic Ono Band"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tragic Kingdom",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Earthling",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Man Who Sold the World",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Colour and the Shape",
+   "aliases": [
+    "TCATS",
+    "Color and the shape"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Charmbracelet",
+   "aliases": [
+    "Charmbracelet! One Night Only"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Use Your Illusion I",
+   "aliases": [
+    "UYI1",
+    "UYII",
+    "Use Your Illusion 1",
+    "Use Your Illusion One"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sale el Sol",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Vulnicura",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Overexposed",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Michael Jackson's This Is It",
+   "aliases": [
+    "This Is It",
+    "This Is It, Billie Jean",
+    "Selections from Michael Jackson's This Is It"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Atom Heart Mother",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Follow the Leader",
+   "aliases": [
+    "Follow the Leadeя",
+    "Children of the Korn"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Countdown to Extinction",
+   "aliases": [
+    "Megadeth/Countdown To Extinction"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Lotus",
+   "aliases": [
+    "Lotus Intro"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hot Space",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Love for Sale",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Nothing but the Beat",
+   "aliases": [
+    "Nothing Really Matters",
+    "Nothing but the Beat 2.0"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "In the Court of the Crimson King",
+   "aliases": [
+    "Itcotck",
+    "Talk To The Wind",
+    "Court of the Crimson King"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mr. Morale & the Big Steppers",
+   "aliases": [
+    "Mr Morale",
+    "Big Steppers",
+    "Worldwide Steppers"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Shades of Deep Purple",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Discovery",
+   "aliases": [
+    "Daft Punk - Discovery"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Smoke + Mirrors",
+   "aliases": [
+    "Smokes + Mirrors",
+    "Smoke and Mirrors"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Double Fantasy",
+   "aliases": [
+    "Double Fantasy Stripped Down"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rust in Peace",
+   "aliases": [
+    "Megadeth/Rust In Peace"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Singles Collection",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Homogenic",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Darkness on the Edge of Town",
+   "aliases": [
+    "DotEoT"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "All for You",
+   "aliases": [
+    "Would You Mind",
+    "You Ain't Right",
+    "Two-way for You"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pin Ups",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Eat Me, Drink Me",
+   "aliases": [
+    "EMDM"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hot Fuss",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Sam's Town",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Korn",
+   "aliases": [
+    "KoЯn",
+    "Corn"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A Hard Day's Night",
+   "aliases": [
+    "Ahdn"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A Saucerful of Secrets",
+   "aliases": [
+    "A Saucerful",
+    "Saucerful of secrets",
+    "Saucer full of secrets"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Master of Reality",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Neighborhoods",
+   "aliases": [
+    "Neighbourhoods"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Channel Orange",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Come Away with Me",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Radical Optimism",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Frozen",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Volta",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The River",
+   "aliases": [
+    "The Price You Pay",
+    "The Ties That Bind",
+    "Meet Me in the City",
+    "The Time That Never Was"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "I Look to You",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Alright, Still",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Final Frontier",
+   "aliases": [
+    "The Alchemist",
+    "When the Wild Wind Blows",
+    "The Man Who Would Be King"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Machine Head",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Reality",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Fragile",
+   "aliases": [
+    "Fragile Yes"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dónde Están los Ladrones?",
+   "aliases": [
+    "Donde Esten Los Ladrones"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Essential Michael Jackson",
+   "aliases": [
+    "The Essential"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "No Angel",
+   "aliases": [
+    "I'm No Angel",
+    "Dido No Angel"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Works",
+   "aliases": [
+    "Queen The Works",
+    "Man on the Prowl",
+    "Keep Passing the Open Windows"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Igor",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Game",
+   "aliases": [
+    "Queen the game"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mother's Milk",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "From Zero",
+   "aliases": [
+    "From 0",
+    "From xero"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Get Behind Me Satan",
+   "aliases": [
+    "GBMS",
+    "Get Me Behind Satan"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "True",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Plastic Hearts",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Burn",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Oxygène",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Ultimate Kylie",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Who's Next",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Number Ones",
+   "aliases": [
+    "Michael Jackson Number Ones"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "13",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Out of Time",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Tranquility Base Hotel & Casino",
+   "aliases": [
+    "Tranquility Base Hotel + Casino"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Confessions Tour",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Selling England by the Pound",
+   "aliases": [
+    "Sebtp",
+    "Selling england",
+    "The Cinema Show",
+    "After the Ordeal",
+    "The Battle of Epping Forest",
+    "Dancing with the moonlit knight"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hours",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Blue",
+   "aliases": [
+    "Joni mitchell blue"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ultra",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Title",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Astroworld",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Foo Fighters",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Destroyer",
+   "aliases": [
+    "Destroyer Resurrected"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Absolution",
+   "aliases": [
+    "Absolution XX",
+    "Absolution XX Anniversary"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Born Villain",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "No.6 Collaborations Project",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "A Day Without Rain",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Electric Ladyland",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Invasion of Privacy",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Some Great Reward",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Insomniac",
+   "aliases": [
+    "Green Day Insomniac"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Heathen",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "David Bowie",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Iowa",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "ABBA Gold",
+   "aliases": [
+    "Gold",
+    "Gold - Greatest Hits",
+    "Gold - The Greatest Hits"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Trans-Europe Express",
+   "aliases": [
+    "Europe Endless",
+    "Trans-Europa Express"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Back to Bedlam",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Angel Dust",
+   "aliases": [
+    "Polvo de Angel"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Among the Living",
+   "aliases": [
+    "A Skeleton in the Closet"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "In the Aeroplane Over the Sea",
+   "aliases": [
+    "ITAOTS",
+    "The Fool",
+    "In the aeroplane",
+    "The King of Carrot Flowers",
+    "In the Airplane Over the Sea",
+    "In an aeroplane over the sea",
+    "The King of Carrot Flowers Part 1",
+    "The King of Carrot Flowers Part I",
+    "The King of Carrot Flowers Pt. Two",
+    "The King of Carrot Flowers Pt. One",
+    "The King of Carrot Flowers Part One",
+    "The King of Carrot Flowers Pt. Three",
+    "The King of Carrot Flowers Pts. Two & Three"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Grace",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "This Is Acting",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Vs.",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Sounds of the Universe",
+   "aliases": [
+    "Miles Away / The Truth Is"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rare",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Golden",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "A Broken Frame",
+   "aliases": [
+    "Broken Frame"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "In Through the Out Door",
+   "aliases": [
+    "ITTOD",
+    "Led Zeppelin/In Through the Out Door"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Chemtrails over the Country Club",
+   "aliases": [
+    "COCC",
+    "Chemtrails Over Country Clubs"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A Kind of Magic",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Tonight",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Waiting for the Sun",
+   "aliases": [
+    "Yes, the River Knows"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Heaven Upside Down",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Faith",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Peace Sells... but Who's Buying?",
+   "aliases": [
+    "PSBWB",
+    "Megadeth/Peace Sells"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Straight Outta Compton",
+   "aliases": [
+    "Stright outta compton",
+    "Straight outta campton",
+    "Striaght Outta Compton",
+    "Straight Outta Crompton",
+    "Straight Out of Compton"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Suck It and See",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Mellon Collie and the Infinite Sadness",
+   "aliases": [
+    "MCIS",
+    "MCATIS",
+    "Melon collie",
+    "Melloncollie",
+    "In the Arms of Sleep",
+    "Thru the Eyes of Ruby",
+    "Farewell and Goodnight",
+    "Porcelina of the Vast Oceans",
+    "Melancholy and the Infinite Sadness",
+    "Melon Collie and the Infinite Sadness"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "So",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Writing's on the Wall",
+   "aliases": [
+    "TWOTW"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dark Passion Play",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Echoes, Silence, Patience & Grace",
+   "aliases": [
+    "ESPG",
+    "Echos silence patience and grace"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Meddle",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Spiceworld",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Brain Salad Surgery",
+   "aliases": [
+    "Brain Salad Surgury"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Disintegration",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Christ Illusion",
+   "aliases": [
+    "Skeleton Christ"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "From the Muddy Banks of the Wishkah",
+   "aliases": [
+    "FTMBOTW",
+    "Muddy Banks"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Use Your Illusion II",
+   "aliases": [
+    "UYI2",
+    "UYIII",
+    "Use Your Illusion Two"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Curtain Call: The Hits",
+   "aliases": [
+    "Curtain Call"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dude Ranch",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Wings",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Come Taste the Band",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Smash",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Roots",
+   "aliases": [
+    "The Roots of Sepultura"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Highway to Hell",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Construction Time Again",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Power Up",
+   "aliases": [
+    "PWRUP"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Blonde",
+   "aliases": [
+    "Blond"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Vol. 3:",
+   "aliases": [
+    "Vol 3 The Subliminal Verses"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "My December",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "October",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Strange Days",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Remix",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Ummagumma",
+   "aliases": [
+    "Umagumma"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Arrival",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Tales from Topographic Oceans",
+   "aliases": [
+    "TFTO",
+    "Tales of Topographic Oceans"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "B in the Mix: The Remixes",
+   "aliases": [
+    "B in the Mix"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nightmare",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "This Is What the Truth Feels Like",
+   "aliases": [
+    "Truth"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Presence",
+   "aliases": [
+    "Led Zeppelin/Presence"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Vitalogy",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "30 Seconds to Mars",
+   "aliases": [
+    "Thirty Seconds to Mars"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Let's Talk About Love",
+   "aliases": [
+    "Just a Little Bit of Love"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shakira",
+   "aliases": [
+    "Shakira shakira"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rebirth",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "We Are Not Your Kind",
+   "aliases": [
+    "WANYK",
+    "Not Long for This World"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Riot!",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Jazz",
+   "aliases": [
+    "More of that jazz"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Biophilia",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Live After Death",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "MCMXC a.D.",
+   "aliases": [
+    "MCMXC a.D. Special Edition",
+    "MCMXC a.D. - The Limited Edition"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "With the Beatles",
+   "aliases": [
+    "And the Beatles",
+    "Beatlemania! With the Beatles",
+    "With the Beatles/Meet the Beatles!"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Voulez-Vous",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Paramore",
+   "aliases": [
+    "Paramore Paramore"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "8 Mile: Music from and Inspired by the Motion Picture",
+   "aliases": [
+    "8 Mile",
+    "8 Mile OST",
+    "OST 8 Mile",
+    "8 Miles and Running",
+    "More Music From 8 Mile"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Let It Bleed",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Enter the Wu-Tang",
+   "aliases": [
+    "ETWT",
+    "Enter the Wu",
+    "Enter the Wu-Tang Clan",
+    "Wu-Tang Clan Ain't Nuthing ta F' Wit"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Joyride",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Made in Japan",
+   "aliases": [
+    "Live in Japan"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "2112",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Scorpion",
+   "aliases": [
+    "Scorpion drake"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Love Yourself: Answer",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "\"The Spaghetti Incident?\"",
+   "aliases": [
+    "TSI?"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hannah Montana 2: Meet Miley Cyrus",
+   "aliases": [
+    "Meet Miley Cyrus",
+    "Hannah Montana 2"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Debí Tirar Más Fotos",
+   "aliases": [
+    "DTMF"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Badmotorfinger",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Americana",
+   "aliases": [
+    "A Piece of Americana"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pinkerton",
+   "aliases": [
+    "Weezer Pinkerton",
+    "Pinkerton Weezer",
+    "Pinkerton Diaries",
+    "The Pinkerton Years"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Remain in Light",
+   "aliases": [
+    "Remain in the light"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Slippery When Wet",
+   "aliases": [
+    "Bon Jovi/Slippery When Wet"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "One by One",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Untitled Rammstein album",
+   "aliases": [
+    "Rammstein",
+    "Match Rammstein",
+    "Matchstick Rammstein"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Graceland",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Justice",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Don Killuminati: The 7 Day Theory",
+   "aliases": [
+    "Killuminati",
+    "7 Day Theory",
+    "Don Kiluminati",
+    "Don Killuminati",
+    "Seven Day Theory",
+    "Don Killuminati - 7 Day Theory"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hollywood's Bleeding",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Born Again",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Change",
+   "aliases": [
+    "Everything Changes"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Delta Machine",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Thirteen",
+   "aliases": [
+    "Th1rt3en",
+    "Thirt3en"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Seventh Son of a Seventh Son",
+   "aliases": [
+    "SSOASS",
+    "7th Son of a 7th Son"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "200 km/h in the Wrong Lane",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "In the Wee Small Hours",
+   "aliases": [
+    "In the Wee Small Hour"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Somewhere in Time",
+   "aliases": [
+    "Caught Somewhere in Time"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ænima",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Book of Taliesyn",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Mind of Mine",
+   "aliases": [
+    "Mind Of Mind",
+    "Mind of Mindd"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Black Tie White Noise",
+   "aliases": [
+    "Btwn"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "All We Know Is Falling",
+   "aliases": [
+    "AWKIF"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Playing the Angel",
+   "aliases": [
+    "The Darkest Star"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Quadrophenia",
+   "aliases": [
+    "Quadrophenia – The Rock Opera"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Life After Death",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Harvest",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Madcap Laughs",
+   "aliases": [
+    "Iggy the Eskimo"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "It's Not Me, It's You",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Lulu",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Downward Spiral",
+   "aliases": [
+    "The Becoming"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Map of the Soul: 7",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Automatic for the People",
+   "aliases": [
+    "AFTP",
+    "Live at the 40 Watt Club 11/19/92"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "One Love",
+   "aliases": [
+    "One More Love"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Medúlla",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Evolve",
+   "aliases": [
+    "ƎVOLVE"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "39/Smooth",
+   "aliases": [
+    "1039 smooth",
+    "1039/Smoothed Out Slappy Hour"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "S&M",
+   "aliases": [
+    "Metallica S&M"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Morrison Hotel",
+   "aliases": [
+    "Morrison Hotel/Hard Rock Café"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Curtis",
+   "aliases": [
+    "Curtis SSK"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Weezer",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Powerslave",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "For Your Entertainment",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Younger Now",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Bat Out of Hell",
+   "aliases": [
+    "Bat Outta Hell",
+    "For Crying Out Loud"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Beginning",
+   "aliases": [
+    "The Best One Yet",
+    "Light Up the Night"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Homework",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Tattoo You",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "I Brought You My Bullets, You Brought Me Your Love",
+   "aliases": [
+    "I Brought You My Bullets"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Millennium",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Deep Purple",
+   "aliases": [
+    "Deep Purple III"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Axis: Bold as Love",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Cheshire Cat",
+   "aliases": [
+    "Cheshire cat blink 182"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Vulgar Display of Power",
+   "aliases": [
+    "VDOP",
+    "A Vulgar Display of Power"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Vol. 4",
+   "aliases": [
+    "Black Sabbath Vol 4"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Who Sell Out",
+   "aliases": [
+    "Sell Out",
+    "Armenia City In The Sky"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Whitesnake",
+   "aliases": [
+    "Whitesneak",
+    "Whitesnake 1987"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Element of Freedom",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Deep Purple in Rock",
+   "aliases": [
+    "In Rock"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dignity",
+   "aliases": [
+    "Dignity 2",
+    "Dignity hd",
+    "Hd dignity"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lightning Bolt",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Binaural",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Take Care",
+   "aliases": [
+    "Chop Care"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "GNX",
+   "aliases": [
+    "GN"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Smiley Smile",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Velvet Underground",
+   "aliases": [
+    "The Murder Mystery",
+    "Beginning to See the Light"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wild Life",
+   "aliases": [
+    "Wings Wild Life"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Whoa, Nelly!",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Moon Music",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Miley Cyrus & Her Dead Petz",
+   "aliases": [
+    "Dead Petz",
+    "Cyrus Skies",
+    "Miley Tibetan Bowlzzz",
+    "Miley Cyrus & Her Dead Pets"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Freak Out!",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Horses",
+   "aliases": [
+    "Horses/Horses",
+    "Patti Smith/Horses",
+    "Horses patti smith"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Reanimation",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Merry Christmas II You",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Marquee Moon",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Currents",
+   "aliases": [
+    "Tame Impala Currents"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Beggars Banquet",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Number 1's",
+   "aliases": [
+    "#1's",
+    "Mariah Carey's Number 1's"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "As I Am",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Thick as a Brick",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Super Trouper",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Saturday Night Fever",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Their Satanic Majesties Request",
+   "aliases": [
+    "Tsmr",
+    "Satanic Majesties",
+    "Their Satanic Majesties"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Delirium",
+   "aliases": [
+    "Ellie goulding delirium"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Chocolate Starfish and the Hot Dog Flavored Water",
+   "aliases": [
+    "Hot Dog",
+    "CSATHDFW",
+    "Hot Dog Flavored Water"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Piece by Piece",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Soft Parade",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Black Gives Way to Blue",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Confessions",
+   "aliases": [
+    "Confessions Part I"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Moving Pictures",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Hands All Over",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "V",
+   "aliases": [
+    "Five",
+    "New Love",
+    "Maroon 5's V",
+    "Leaving California"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nirvana",
+   "aliases": [
+    "Nirvana 2003"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Autobahn",
+   "aliases": [
+    "Kraftwerk/Autobahn"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Aqualung",
+   "aliases": [
+    "Aqualung Live",
+    "Aqualung Live 2005"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "It Won't Be Soon Before Long",
+   "aliases": [
+    "IWBSBL",
+    "It Won't Be Soon Before Long Deluxe Edition"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shepherd Moons",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Gorillaz",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Avenged Sevenfold",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Invisible Touch",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Supernatural",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "World Painted Blood",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "In Your Honor",
+   "aliases": [
+    "In Your Honour"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Killing Is My Business... and Business Is Good!",
+   "aliases": [
+    "Killing Is My Business",
+    "Megadeth/Killing Is My Business"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pulse",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Monster",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Metamorphosis",
+   "aliases": [
+    "Metamorphosis Remixes"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Who You Are",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Taking Chances",
+   "aliases": [
+    "Taking Chances Recording Session"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Doolittle",
+   "aliases": [
+    "Doolittle pixies"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Reality Killed the Video Star",
+   "aliases": [
+    "RKTVS",
+    "Shoot the Video Star"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A New Day Has Come",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Sweet Escape",
+   "aliases": [
+    "Sweet Escape, The"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Damita Jo",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Destiny Fulfilled",
+   "aliases": [
+    "Destiny Fullfilled"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A Matter of Life and Death",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Humbug",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Aaliyah",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Thankful",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Down on the Upside",
+   "aliases": [
+    "Never the Machine Forever"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Emotion",
+   "aliases": [
+    "Carly rae jepsen emotion"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Foxtrot",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Echo",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Lateralus",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Whole Lotta Red",
+   "aliases": [
+    "WLR",
+    "The Wonderful World of Red"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Man's Best Friend",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Hounds of Love",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Piece of Mind",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Closer",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Pretty. Odd.",
+   "aliases": [
+    "Welcome to the Sound of Pretty. Odd."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Liebe ist für alle da",
+   "aliases": [
+    "Lifad",
+    "Liebe ist fuer alle da"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Blur",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Rockferry",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Native",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Pies Descalzos",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Heaven & Hell",
+   "aliases": [
+    "Heaven",
+    "Take You to Hell"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fear Inoculum",
+   "aliases": [
+    "Fear Innoculum"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Favourite Worst Nightmare",
+   "aliases": [
+    "Favorite Worst Nightmare",
+    "My favourite worst nightmare"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Going for the One",
+   "aliases": [
+    "GFTO",
+    "Turn of the Century"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Day & Age",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Blue & Lonesome",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "When the Sun Goes Down",
+   "aliases": [
+    "We Own the Night",
+    "We Own the Night (Feat Pixie Lott)"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yield",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Me. I Am Mariah... The Elusive Chanteuse",
+   "aliases": [
+    "MIAMTEC",
+    "Me. I Am Mariah",
+    "The Elusive Chanteuse"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Reise, Reise",
+   "aliases": [
+    "Riese riese"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Froot",
+   "aliases": [
+    "Froot Acoustic"
+   ],
+   "rank": 4
+  },
+  {
+   "name": ".5: The Gray Chapter",
+   "aliases": [
+    "The Gray Chapter",
+    "The Grey Chapter",
+    "The One That Kills the Least"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Black and Blue",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Uplift Mofo Party Plan",
+   "aliases": [
+    "Uplift Mofo",
+    "Walkin' on Down the Road"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A Beautiful Lie",
+   "aliases": [
+    "Beautiful lie",
+    "A Beautiful Lie - Deluxe Edition"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "This Year's Model",
+   "aliases": [
+    "Spanish Model"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Handwritten",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Colour of My Love",
+   "aliases": [
+    "The Color of My Love",
+    "Love Doesn't Ask Why"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Toys in the Attic",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Coda",
+   "aliases": [
+    "Led Zeppelin/CODA"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Awake",
+   "aliases": [
+    "Pre-Awake Shows"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bridges to Babylon",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Cross Road",
+   "aliases": [
+    "Bon Jovi/Crossroad"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Can't Take Me Home",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "One-X",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Danger Days: The True Lives of the Fabulous Killjoys",
+   "aliases": [
+    "Danger Days",
+    "The Fabulous Killjoys",
+    "The Mad Gear and Missile Kid",
+    "The True Lives of the Fabulous Killjoys",
+    "Jet-Star and the Kobra Kid/Traffic Report"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "No Code",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Chaos A.D.",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Life for Rent",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Private Dancer",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Discipline",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Love, Lust, Faith and Dreams",
+   "aliases": [
+    "Love Lust Faith + Dreams"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Liberation",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Relayer",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "LOL",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "90125",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mezmerize",
+   "aliases": [
+    "Mesmerize",
+    "Mesmerise"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Once",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "143",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Warrior",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Cry Baby",
+   "aliases": [
+    "Cry Baby's Extra Clutter"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Keeps Gettin' Better: A Decade of Hits",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Fat of the Land",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Red Rose Speedway",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Pretty Hate Machine",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rising",
+   "aliases": [
+    "Rainbow Rising"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Youthanasia",
+   "aliases": [
+    "Youthinasia",
+    "Megadeth/Youthanasia"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pearl Jam",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Yes Album",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Arirang",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Cryptic Writings",
+   "aliases": [
+    "Megadeth/Cryptic Writings",
+    "Cryptic Sounds - No Voices in Your Head",
+    "Cryptic Sounds - No Voices In Your Head EP"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Urban Hymns",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Cowboys from Hell",
+   "aliases": [
+    "Cowboys from hell demos"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Layla and Other Assorted Love Songs",
+   "aliases": [
+    "Layla",
+    "Why Does Love Got to Be So Sad?"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Folie à Deux",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Bringing It All Back Home",
+   "aliases": [
+    "Biabh",
+    "Bringin' It All Back Home",
+    "Bob Dylan/Bringing It All Back Home"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Music from \"The Elder\"",
+   "aliases": [
+    "MFTE"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Blood on the Tracks",
+   "aliases": [
+    "Bob Dylan/Blood On The Tracks"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "DNA",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Kids See Ghosts",
+   "aliases": [
+    "KSG",
+    "Kids See Ghost"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Good Morning Revival",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ruby",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Goodbye Yellow Brick Road",
+   "aliases": [
+    "GYBR",
+    "Goodbye the Yellow Brick Road"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Call Me If You Get Lost",
+   "aliases": [
+    "CMIYGL"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Siamese Dream",
+   "aliases": [
+    "Siamese Dreams",
+    "Siamese Singles"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Iron Maiden",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Iron Man 2",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Icky Thump",
+   "aliases": [
+    "Iggy Thump"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Desire",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Octavarium",
+   "aliases": [
+    "Octovarium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Exciter",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rage Against the Machine",
+   "aliases": [
+    "RATM",
+    "Take the Power Back"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Unlimited Love",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Standing on the Shoulder of Giants",
+   "aliases": [
+    "SOTSOG"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Life in Cartoon Motion",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Funeral",
+   "aliases": [
+    "Arcade fire funeral"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sabotage",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Shawn Mendes",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Crush",
+   "aliases": [
+    "Bon Jovi/Crush"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Destiny's Child",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "City of Evil",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "A Dramatic Turn of Events",
+   "aliases": [
+    "ADTOE"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "A Love Supreme",
+   "aliases": [
+    "ALS"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Modern Life Is Rubbish",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Concrete and Gold",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Reasonable Doubt",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Hannah Montana: The Movie",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Systematic Chaos",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tomb of the Mutilated",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Live Through This",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Stone Roses",
+   "aliases": [
+    "This Is the One"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Year Zero",
+   "aliases": [
+    "Zero-Sum"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Greatest Hits... So Far!!!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "From Under the Cork Tree",
+   "aliases": [
+    "Nobody Puts Baby in the Corner",
+    "Of All the Gin Joints in All the World",
+    "Sophomore Slump or Comeback of the Year"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hemispheres",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Waterloo",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Virgin Killer",
+   "aliases": [
+    "Virgin Killers"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hurts 2B Human",
+   "aliases": [
+    "Hurts to Be Human"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bookends",
+   "aliases": [
+    "Simon and Garfunkel/Bookends"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "3 Words",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Incesticide",
+   "aliases": [
+    "Incestiside",
+    "Insecticide",
+    "Incessticide"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Blizzard of Ozz",
+   "aliases": [
+    "Blizzard of Oz"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Razors Edge",
+   "aliases": [
+    "Got You by the Balls"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Holy Bible",
+   "aliases": [
+    "Die in the Summertime",
+    "The Intense Humming of Evil"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Changes",
+   "aliases": [
+    "Changes Deluxe"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kiss",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Views",
+   "aliases": [
+    "Views FT6",
+    "Views From the 6",
+    "Views from the Six"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Breakfast in America",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Lost Highway",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Amarantine",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Astral Weeks",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ace of Spades",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Up",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Kylie Christmas",
+   "aliases": [
+    "Kylie Christmas Snow Queen Edition"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Massacre",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Echoes: The Best of Pink Floyd",
+   "aliases": [
+    "Echoes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Thrill of It All",
+   "aliases": [
+    "Leader of the Pack"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Riot Act",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "We Can't Dance",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dystopia",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Como Ama una Mujer",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "God Hates Us All",
+   "aliases": [
+    "GHUA",
+    "God Send Death"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Taller in More Ways",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Killers",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "My Kind of Christmas",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Save Rock and Roll",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sabbath Bloody Sabbath",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Clash",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "G N' R Lies",
+   "aliases": [
+    "Lies"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Never Say Die!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Origin of Symmetry",
+   "aliases": [
+    "Origins of Symmetry"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rocks",
+   "aliases": [
+    "Aerosmith rocks"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Visitors",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "A.K.A.",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Obscured by Clouds",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sign o' the Times",
+   "aliases": [
+    "Sign the Times",
+    "Play in the Sunshine"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lioness: Hidden Treasures",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Aerosmith",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "After the Gold Rush",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Death of Slim Shady",
+   "aliases": [
+    "TDOSS"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Life thru a Lens",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Man of the Woods",
+   "aliases": [
+    "Young Man",
+    "The Hard Stuff",
+    "Breeze Off the Pond",
+    "Livin' Off the Land"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "These Days",
+   "aliases": [
+    "Bon Jovi/These Days"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Surfer Rosa",
+   "aliases": [
+    "Surfer Rosa & Come on Pilgrim"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hail to the King",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Adore",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "My Generation",
+   "aliases": [
+    "The Who Sings My Generation"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nursery Cryme",
+   "aliases": [
+    "Nursery crime"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Songs for the Deaf",
+   "aliases": [
+    "SftD",
+    "Song For The Dead",
+    "A song for the dead",
+    "God Is In The Radio"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "An American Prayer",
+   "aliases": [
+    "American Night",
+    "An American Prayer - Jim Morrison"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "White Pony",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Hot",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "King for a Day... Fool for a Lifetime",
+   "aliases": [
+    "KFADFFAL"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bitches Brew",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Van Halen",
+   "aliases": [
+    "Van Halen I",
+    "Van halen 1"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "So Far, So Good... So What!",
+   "aliases": [
+    "SFSGSW",
+    "Megadeth/So Far So Good"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "South of Heaven",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dance of Death",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Forever",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "With Teeth",
+   "aliases": [
+    "Witha Teetha",
+    "Withuh Teethuh"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Blue Banisters",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Does This Look Infected?",
+   "aliases": [
+    "DTLI",
+    "Does This Look Infected Too?"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Play",
+   "aliases": [
+    "Moby play",
+    "Play Moby"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Look Sharp!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Stranger",
+   "aliases": [
+    "Get It Right the First Time"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Facelift",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dream Theater",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Memory of Trees",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Progress",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Unbreakable",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Man on the Moon: The End of Day",
+   "aliases": [
+    "MOTM1",
+    "Motmteod",
+    "The End of Day",
+    "Man on the Moon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "McCartney II",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Daydream Nation",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Greatest Hits II",
+   "aliases": [
+    "GREATEST HITS vol.2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Infinite",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Unplugged",
+   "aliases": [
+    "Clapton Unplugged",
+    "Eric Clapton Unplugged"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "A Quick One",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The System Has Failed",
+   "aliases": [
+    "Tshf"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Heart of Everything",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Bad 25",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Disraeli Gears",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Now You're Gone – The Album",
+   "aliases": [
+    "Now You're Gone"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Be",
+   "aliases": [
+    "BTS Be"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Their Greatest Hits",
+   "aliases": [
+    "Eagles' greatest hits",
+    "Their Greatest Hits 1971–75",
+    "Their Greatest Hits 1971-1975",
+    "Eagles/Their Greatest Hits 1971 - 1975"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "System of a Down",
+   "aliases": [
+    "SOAD"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Age Ain't Nothing but a Number",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Three Days Grace",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Indestructible",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Hopes and Fears",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Illuminate",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Drama",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sad Wings of Destiny",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Human. :II: Nature.",
+   "aliases": [
+    "human nature"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Enya",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "El Dorado",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "J to tha L–O! The Remixes",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Technical Ecstasy",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Trespass",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Hunting High and Low",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Days of Future Passed",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Voodoo Lounge",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Don't Believe the Truth",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Under the Mistletoe",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "¡Dos!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Certified Lover Boy",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Utopia",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "ABBA: The Album",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Zeitgeist",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Unmasked",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Flower Boy",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Invaders Must Die",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Amused to Death",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Endgame",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Barbie the Album",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Steal This Album!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Get Weird",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Shock Value",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "200 Po Vstrechnoy",
+   "aliases": [
+    "200 по встречной"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Family Jewels",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Score",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mutter",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Stand Up",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "From Genesis to Revelation",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "10,000 Days",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Brave",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Diamond Life",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Backspacer",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dynasty",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Romance",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Closer to the Truth",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tarkus",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Live at Leeds",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "All Killer No Filler",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "101",
+   "aliases": [
+    "Depeche Mode 101"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Beach Boys Today!",
+   "aliases": [
+    "Today!"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lines, Vines and Trying Times",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Try This",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dreaming Out Loud",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Shock Value II",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "El Camino",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Everything Must Go",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tha Carter III",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Lungs",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "1962–1966",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Album of the Year",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Parklife",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sandinista!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Wind & Wuthering",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ricky Martin",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Clockwork Angels",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "A Passion Play",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "...And Then There Were Three...",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Play On",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Captain Fantastic and the Brown Dirt Cowboy",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Harlequin",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "United Abominations",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "My Aim Is True",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Don't Shoot Me I'm Only the Piano Player",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Yesterday and Today",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Lest We Forget: The Best Of",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "One Touch",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "De Stijl",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Ultimate Collection",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Back to the Egg",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Far Beyond Driven",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Lights",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Fear of a Blank Planet",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "461 Ocean Boulevard",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "It's Only Rock 'n Roll",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dark Sky Island",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Smiths",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rio",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Born This Way: The Remix",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Fear of the Dark",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Pyromania",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rough and Rowdy Ways",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "We're Only in It for the Money",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Raw Power",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rust Never Sleeps",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Queen Forever",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Speakerboxxx/The Love Below",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Beerbongs & Bentleys",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Music for the Jilted Generation",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dig Out Your Soul",
+   "aliases": [
+    "DOYS"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Combat Rock",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Real Thing",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The New Classic",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Love Sux",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Get Your Wings",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "A Bigger Bang",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Reveal",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mezzanine",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Chuck",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Screaming for Vengeance",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "For You",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Hypnotize",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rainier Fog",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Pink Moon",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Red Pill Blues",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Joe's Garage",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Genesis",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Think Tank",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Diamond Eyes",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Issues",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Razorblade Romance",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Delicate Sound of Thunder",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Scaled and Icy",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Murmur",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Meat Is Murder",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Super Collider",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Barrett",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "More",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Reflektor",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dire Straits",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "House of Balloons",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Garbage",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "No Need to Argue",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Street-Legal",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Simulation Theory",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Surrealistic Pillow",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Documentary",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Fireball",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Memory Almost Full",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dark & Wild",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "21 at 33",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Slash",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Remixes",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Kiss Land",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Green",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Eraser",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Strictly 4 My N.I.G.G.A.Z...",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Suburbs",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Remixed & Revisited",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "New Jersey",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Louder Than Love",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Metropolis Pt. 2: Scenes from a Memory",
+   "aliases": [
+    "Scenes from a Memory"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Synchronicity",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Black Metal",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Final Countdown",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "She's So Unusual",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Slide It In",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "1984",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "A Farewell to Kings",
+   "aliases": [
+    "Farewell to kings",
+    "A Farwell To Kings"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Underclass Hero",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Bass Generation",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Listen Without Prejudice Vol. 1",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Love over Gold",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "British Steel",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sonic Highways",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Only by the Night",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "I Dreamed a Dream",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "And Winter Came...",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sheezus",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Time Out of Mind",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Head Above Water",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Charm School",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "No Jacket Required",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rocket to Russia",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Big Generator",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Headless Cross",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Signals",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "So Good",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Not That Kind",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rock or Bust",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Older",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Walls and Bridges",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Parallel Lines",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Talk",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "...But Seriously",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Great Escape",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Love Gun",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Teenage Dream: The Complete Confection",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Brave New World",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Infest",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dark Horse",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dehumanizer",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Images and Words",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Exodus",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Waking the Fallen",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Around the Fur",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Strangeways, Here We Come",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "A Little Bit Longer",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Another Side of Bob Dylan",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ring Ring",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Before I Self Destruct",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dangerous and Moving",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Repentless",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dog Man Star",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ten Summoner's Tales",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "CrazySexyCool",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Glory Days",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Girl on Fire",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "ABBA",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "A Northern Soul",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sucker",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Virtual XI",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Risk",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Idiot",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Is There Anybody Out There? The Wall Live 1980–81",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "It Takes a Nation of Millions to Hold Us Back",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Scream Bloody Gore",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Zeit",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tapestry",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Generation Terrorists",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Road to Revolution: Live at Milton Keynes",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Live in Texas",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Everyday Is Christmas",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "New",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Manic",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "With the Lights Out",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mi Plan",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Life Starts Now",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Astonishing",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Basement Tapes",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Abacab",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Doctor's Advocate",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Kick Inside",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Thank Me Later",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Neon Bible",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tormato",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Loved Me Back to Life",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Without You I'm Nothing",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Swing When You're Winning",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bob Dylan",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tug of War",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Between the Buttons",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Devil Put Dinosaurs Here",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ben",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Supposed Former Infatuation Junkie",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Chronicles of Life and Death",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Leave Home",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "B.o.B Presents: The Adventures of Bobby Ray",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Silent Force",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Freaky Styley",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Crazy Nights",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Sickness",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Wrecking Ball",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Wheels of Fire",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tumbleweed Connection",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Crime of the Century",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Stories",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mob Rules",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Flash Gordon",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Still Not Getting Any...",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Face Yourself",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Toto IV",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Concerto for Group and Orchestra",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Freak of Nature",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Creatures of the Night",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "John Wesley Harding",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pipes of Peace",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "15 Big Ones",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Out of Our Heads",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Some Hearts",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Get a Grip",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Show No Mercy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pump",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Frances the Mute",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "20 Y.O.",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mind Games",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Paul's Boutique",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Memories...Do Not Open",
+   "aliases": [
+    "MDNO"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Herzeleid",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Duke",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Live 2003",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Live at Reading",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dirty Work",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Black Clouds & Silver Linings",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Seasons in the Abyss",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "It Was Written",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Larks' Tongues in Aspic",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Human After All",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Another Green World",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Franz Ferdinand",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Wonderwall Music",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cut the Crap",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sting in the Tail",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "No Prayer for the Dying",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Xx",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Alive!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Songs of Leonard Cohen",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Diary of a Madman",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Times They Are a-Changin'",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Gish",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Significant Other",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Transformer",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Results May Vary",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Islands",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Painkiller",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "1967–1970",
+   "aliases": [
+    "The Beatles 1967-1970"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Keep the Faith",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Venus and Mars",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Please",
+   "aliases": [
+    "Pet Shop Boys Please"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Rolling Stones",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Now What?!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Song Remains the Same",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "De Mysteriis Dom Sathanas",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Unforgiving",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Into Glory Ride",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Intensive Care",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "A Trick of the Tail",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Adrenalize",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Nine Lives",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Fables of the Reconstruction",
+   "aliases": [
+    "Reconstruction of the Fables"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Stankonia",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Divine Intervention",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rosenrot",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Closing Time",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "XOXO",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Stiff Upper Lip",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Overkill",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Power Windows",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The World Needs a Hero",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "All Summer Long",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Goodies",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The X Factor",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hold Your Fire",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Permanent Waves",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sempiternal",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Abraxas",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Compton",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Love Metal",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Face Value",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Untouchables",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Showbiz",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "2Pacalypse Now",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Steel Wheels",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ágætis byrjun",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Escapology",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ghosts I–IV",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sticky & Sweet Tour",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "17",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Behaviour",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "¡Tré!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Flowers in the Dirt",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Fresh Cream",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "A Weekend in the City",
+   "aliases": [
+    "Awitc",
+    "Weekend in the City",
+    "Another Weekend in the City"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Montero",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Friends",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Selected Ambient Works 85–92",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Burlesque",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Everybody Knows This Is Nowhere",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "I'm Your Man",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Innervisions",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Untitled Unmastered",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Conspiracy of One",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Reggatta de Blanc",
+   "aliases": [
+    "Regatta de Blanc"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "This Is My Truth Tell Me Yours",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Fly by Night",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Three Dollar Bill, Y'all",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "1999",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Just Whitney",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Anthology 1",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Love It to Death",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Reckless",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Madman Across the Water",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "There Is Nothing Left to Lose",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "No Pads, No Helmets...Just Balls",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Music from Another Dimension!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Slip of the Tongue",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rush",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "In the Wake of Poseidon",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Actually",
+   "aliases": [
+    "Pet Shop Boys, actually."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Memento Mori",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Vessel",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "New Morning",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Defenders of the Faith",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bounce",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Young and the Hopeless",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Holy Diver",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Snakes & Arrows",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "D'eux",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tha Carter IV",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ocean Eyes",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Waking Up",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hydra",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ice on Fire",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Modern Times",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Katy Hudson",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Safe Trip Home",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "De-Loused in the Comatorium",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Heathen Chemistry",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Diabolus in Musica",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Turbo",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "These Are Special Times",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Out of the Blue",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kala",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Redeemer of Souls",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Aja",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Backstreet's Back",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Queen on Fire – Live at the Bowl",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Full Circle",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Radio-Activity",
+   "aliases": [
+    "Radio-Aktivität"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sehnsucht",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Chris Brown",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Roll the Bones",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dance Again... the Hits",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Stormbringer",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Pros and Cons of Hitch Hiking",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Duran Duran",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Have a Nice Day",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "High School Musical",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hot Rats",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Live Killers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Songs of a Lost World",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rudebox",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Adrenaline",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "New Adventures in Hi-Fi",
+   "aliases": [
+    "NAIHF"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Uncle Meat",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "I Am the Club Rocker",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Simple Plan",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hell Awaits",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Blue Lines",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Falling into Infinity",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Live at the BBC",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hilary Duff",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dirty Deeds Done Dirt Cheap",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sunflower",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Killing Machine",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hotter than Hell",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Making Movies",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Grace Under Pressure",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mr. Bad Guy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rain Dogs",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Zenyatta Mondatta",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Document",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Crash! Boom! Bang!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Under the Iron Sea",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "On an Island",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Screaming Bloody Murder",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Number 1 to Infinity",
+   "aliases": [
+    "#1 to Infinity",
+    "Mariah Carey Number 1 to Infinity"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Eliminator",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Fleetwood Mac",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Nightlife",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bon Jovi",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tunnel of Love",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Elvis Presley",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Trilogy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Forever, Michael",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kiss Me, Kiss Me, Kiss Me",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Calling Time",
+   "aliases": [
+    "Calling Time World"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Songs from the Wood",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Some Time in New York City",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sing When You're Winning",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Synthesis",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dummy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "FanMail",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Music & Me",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Aquarium",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bad Blood",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Who Do We Think We Are",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Man-Machine",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pornography",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Union",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Willy and the Poor Boys",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tourism",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "On Every Street",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Section.80",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The White Stripes",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ten Thousand Fists",
+   "aliases": [
+    "10 000 Fists"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Undercover",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tonight: Franz Ferdinand",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Korn III: Remember Who You Are",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Most Beautiful Moment in Life: Young Forever",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Arise",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Design of a Decade: 1986–1996",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Queen Rock Montreal",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Boston",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mothership",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Emotional Rescue",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rock and Roll Over",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Working on a Dream",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Stooges",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Toto",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Motörhead",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bat Out of Hell II: Back into Hell",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Nostradamus",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Let There Be Rock",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Angel of Retribution",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Licensed to Ill",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Caress of Steel",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tha Blue Carpet Treatment",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Talking Heads: 77",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Fox",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Crazy World",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Immortal",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Counterparts",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mother Earth",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Wishmaster",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Evil Empire",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Recharged",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Slip",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "All the Right Reasons",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Century Child",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Oceanborn",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Red Hot Chili Peppers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lizard",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Devil's Night",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rocka Rolla",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Trespassing",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tusk",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ghost in the Machine",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "For Your Pleasure",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Alchemy: Dire Straits Live",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ora",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Asylum",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Lion King",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Trout Mask Replica",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Untitled Korn album",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Girl",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Blue Moves",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Old Ideas",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "9.0: Live",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Twicetagram",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Beg for Mercy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Euphoria",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Elvis Is Back!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Starless and Bible Black",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Give 'Em Enough Rope",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Guilty Pleasure",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "D12 World",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Got to Be There",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "One of These Nights",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tha Doggfather",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Angels with Dirty Faces",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Got Live If You Want It!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Going Back",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "This Was",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "One Heart",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hannah Montana",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Paint the Sky with Stars",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Greatest Hits III",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rattle That Lock",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Revolution Radio",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Loaded",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Radio K.A.O.S.",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tyr",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Dreaming",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Made in Germany 1995–2011",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Absolutely Free",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sin After Sin",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Room on Fire",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "From Elvis in Memphis",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dressed to Kill",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Ballads",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tron: Legacy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Celine Dion",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "King Animal",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lick It Up",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Powerage",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Revenge",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Under Rug Swept",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Calling All Stations",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "...Like Clockwork",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Barcelona",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "You Want It Darker",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Emerson, Lake & Palmer",
+   "aliases": [
+    "Emerson, Lake & Palmer 1"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Test for Echo",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Notorious Byrd Brothers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Egypt Station",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Live at Wembley '86",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Medicine at Midnight",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Psycho Circus",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Slaves and Masters",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Wish",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Different Class",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Draw the Line",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Blueprint",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Forever Changes",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Deadache",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Love at First Sting",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "I've Been Expecting You",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Greatest Lovesongs Vol. 666",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Leisure",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "HAARP",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Very",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Introducing... The Beatles",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Surf's Up",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Forbidden",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "R U Still Down?",
+   "aliases": [
+    "are you still down"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Unfinished Music No. 1: Two Virgins",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Fear of Music",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Accelerate",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rock 'n' Roll",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Worship Music",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Take This to Your Grave",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Living Proof",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spiderland",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Perfect Strangers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nightfall in Middle-Earth",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Honky Château",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rise and Fall, Rage and Grace",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Simply Deep",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Headstrong",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bomber",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Circle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Meliora",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Live aus Berlin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Battle Rages On...",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eaten Back to Life",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Silver Side Up",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tago Mago",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "See You on the Other Side",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Blueprint 3",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "High Voltage",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Peter Gabriel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ozzmosis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tonight's the Night",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Misplaced Childhood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Little Earthquakes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Seventeen Seconds",
+   "aliases": [
+    "17 Seconds"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Animalize",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "No Sleep 'til Hammersmith",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Presto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Loyal to the Game",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Living in the Past",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Paris",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Human",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tales of Mystery and Imagination",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "There Is a Hell Believe Me I've Seen It. There Is a Heaven Let's Keep It a Secret.",
+   "aliases": [
+    "There Is a Hell..."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "My Winter Storm",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Screamworks: Love in Theory and Practice",
+   "aliases": [
+    "Screamworks"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eminem Presents: The Re-Up",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Era Vulgaris",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Battle of Los Angeles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flicker",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Always Outnumbered, Never Outgunned",
+   "aliases": [
+    "AONO"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "20/20",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Placebo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Great Southern Trendkill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cross",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blue Neighbourhood",
+   "aliases": [
+    "Blue Neighborhood"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Caribou",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Angels Fall First",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Reckoning",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stained Class",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Origins",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Day Is My Enemy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Cosmos Rocks",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The House of Blue Light",
+   "aliases": [
+    "The House of Blue Lights"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Backstreet Boys",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "My Story",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rapture of the Deep",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Another Perfect Day",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ballbreaker",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rock in Rio",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Get Your Heart On!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "In the Nightside Eclipse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bilingual",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "High School Musical 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Outlandos d'Amour",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "50 Words for Snow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Battle Hymns",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yessongs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Machina/The Machines of God",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Venus Doom",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Salute",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tim",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Harry Potter and the Philosopher's Stone",
+   "aliases": [
+    "Harry Potter and the Sorcerer's Stone"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Six Degrees of Inner Turbulence",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ram It Down",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Mark, Tom, and Travis Show",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sounding the Seventh Trumpet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rock of the Westies",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vapor Trails",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "What About Now",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Raising Sand",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "You Could Have It So Much Better",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Screamadelica",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "8 Days of Christmas",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Buddha of Suburbia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gold Against the Soul",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Equinoxe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Turn On the Bright Lights",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dark Light",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Catfights and Spotlights",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "About Face",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Undertow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "End of the Century",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "When Dream and Day Unite",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Leprosy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Infestissumam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "All the Lost Souls",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Janet Jackson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Poison",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "As Daylight Dies",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "(Miss)understood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jonas Brothers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Death on the Road",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Cross of Changes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ooooooohhh... On the TLC Tip",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Who Are You",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pilgrim",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Just Push Play",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "This Is Us",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Slow Train Coming",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Humanity: Hour I",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Scum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blackwater Park",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Identified",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ixnay on the Hombre",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Deep Shadows and Brilliant Highlights",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Better Dayz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Demons and Wizards",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Get Yer Ya-Ya's Out!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anastacia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Long Run",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dirty Mind",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "T.N.T.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Birdy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eagles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "R&G (Rhythm & Gangsta): The Masterpiece",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Three",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Arockalypse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Live Shit: Binge & Purge",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sonic Boom",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lift Your Skinny Fists like Antennas to Heaven",
+   "aliases": [
+    "LYSFLATH"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "London Town",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Train of Thought",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Elton John",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Northern Star",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Carnival Ride",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "K–12",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Suede",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Point of Entry",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Next Level",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Parsley, Sage, Rosemary and Thyme",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Babez for Breakfast",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Sufferer & the Witness",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "MMMBop",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Harry Potter and the Deathly Hallows – Part 1",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Computer World",
+   "aliases": [
+    "Computerwelt"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Other Voices",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Queen Rocks",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Victory",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Communiqué",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Eternal Idol",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Everybody Else Is Doing It, So Why Can't We?",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lifes Rich Pageant",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Autobiography",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Green River",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tempest",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cross Purposes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Songs of Love and Hate",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alive II",
+   "aliases": [
+    "KISS ALIVE II"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Meds",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ege Bamyasi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Long Road Out of Eden",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hergest Ridge",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "How the West Was Won",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "On the Beach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lana Del Ray",
+   "aliases": [
+    "Lana Del Ray a.k.a. Lizzy Grant"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Good to Be Bad",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "...Very 'Eavy ...Very 'Umble",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Paper Trail",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "No Limit Top Dogg",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Time and a Word",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flaming Pie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Take a Look in the Mirror",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The End of Heartache",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Long Road",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Völkerball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lumpy Gravy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The End, So Far",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sheik Yerbouti",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Never for Ever",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spiritual Healing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Love and Theft",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ultramega OK",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Déjà Vu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Future",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "For Those About to Rock We Salute You",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fresh Fruit for Rotting Vegetables",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Unison",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sleeping with Ghosts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Westlife",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Girls' Generation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Where We Are",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Diver Down",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Heavy Horses",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pearl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saints & Sinners",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War Child",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nobody Else",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Meet the Beatles!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Splinter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Filosofem",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sleeping with the Past",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Billion Dollar Babies",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Monsterican Dream",
+   "aliases": [
+    "The Monsterican Drea"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hot in the Shade",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Octahedron",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gourmandises",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spirit of Eden",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Abandon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cheap Thrills",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Together Through Life",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Live Magic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Get Heavy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Beneath the Remains",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Father of All Motherfuckers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Butchered at Birth",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Speak",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "U218 Singles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Appeal to Reason",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Desperado",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Rising Tied",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Magic Whip",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dr. Feelgood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Dream of the Blue Turtles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Theatre of Pain",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "5150",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Rolling Stones, Now!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ritchie Blackmore's Rainbow",
+   "aliases": [
+    "Catch The Rainbow"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Sound of Perseverance",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Welcome to Hell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Absolute Greatest",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First Impressions of Earth",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "To Beast or Not to Beast",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Greetings from Asbury Park, N.J.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "If You Want Blood You've Got It",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anywhere but Home",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Apostrophe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Iron Fist",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "7800° Fahrenheit",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Seventh Star",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Takk...",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cosmo's Factory",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Koi No Yokan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "52nd Street",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "MTV Unplugged",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Noel Gallagher's High Flying Birds",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Introduce Yourself",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "12 × 5",
+   "aliases": [
+    "12 X 5"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Wild, the Innocent & the E Street Shuffle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lovedrive",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Days Go By",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nothing Like the Sun",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Forever Your Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Sick, the Dying... and the Dead!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Queens of the Stone Age",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "3D",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Bleeding",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Magia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Messy Little Raindrops",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Heist",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "On Through the Night",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A New World Record",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "AC/DC Live",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Under a Blood Red Sky",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Until the End of Time",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "BBC Sessions",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Under the Pink",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Altars of Madness",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Here and Now",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1,039/Smoothed Out Slappy Hours",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "High School Musical 3: Senior Year",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Absolutely Live",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Relics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Done with Mirrors",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fly from Here",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Singles 81→85",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Wall – Live in Berlin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Singles 86–98",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zoolook",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Honkin' on Bobo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jugulator",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Symbolic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Audioslave",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blow Up Your Video",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mercury Falling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fistful of Metal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "We Don't Need to Whisper",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Let It Be... Naked",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Songs from a Room",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "We Care a Lot",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nashville Skyline",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bayou Country",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "100th Window",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Introspective",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bathory",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "We've Come for You All",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cruising with Ruben & the Jets",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Abbey Road Sessions",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Beatles Anthology",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Just a Little More Love",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "High 'n' Dry",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Niggaz4Life",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Room Service",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The One",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zuma",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ten New Songs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wild Mood Swings",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Reinventing the Steel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Collection of Great Dance Songs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Works Volume 1",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Salisbury",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "This Is the Life",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Thrak",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Goodbye",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Black Panties",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flashpoint",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Best of the Beast",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "On the Border",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Open Your Eyes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "End of an Era",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Year of the Gentleman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tha Last Meal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ghost Reveries",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Getz/Gilberto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saturday Night Wrist",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "No More Tears",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "We Are Born",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Melissa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "December's Children",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Peligro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Happy Nation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eye in the Sky",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Made in England",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shot of Love",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Balls to the Wall",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Too Weird to Live, Too Rare to Die!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Self Portrait",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crises",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fundamental",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Unleashed in the East",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Da Game Is to Be Sold, Not to Be Told",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Getting Away with Murder",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Oceania",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ego Trippin'",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mes courants électriques",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Out of Exile",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "On the Night",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The 1st Album",
+   "aliases": [
+    "The First Album"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Rolling Stones No. 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bark at the Moon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Thug Life, Volume I",
+   "aliases": [
+    "Thug Life, Vol. 1",
+    "Thug Life, Vol. I",
+    "Thug Life, Volume 1"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Taken by Force",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ommadawn",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Beach Boys' Party!",
+   "aliases": [
+    "Party!"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "F♯ A♯ ∞",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Renegades",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Stage",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Comes a Time",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Paid tha Cost to Be da Boss",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Keeper of the Seven Keys: Part II",
+   "aliases": [
+    "Keeper of the Seven Keys, Pt. 2"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ambient 1: Music for Airports",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Individual Thought Patterns",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Purpendicular",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Power to Believe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Will of the People",
+   "aliases": [
+    "WOTP"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Three Imaginary Boys",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Benefit",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wild Ones",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dream Street",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Path of Totality",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Sensual World",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Magic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Song for ××",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Undisputed Attitude",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Led Zeppelin Remasters",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Return of the Dream Canteen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pictures at an Exhibition",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Slider",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "For Unlawful Carnal Knowledge",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sorry for Party Rocking",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "More Songs About Buildings and Food",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Amarok",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Offspring",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sound of White Noise",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Decade of Aggression",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Art of Life",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schrei",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Empty Sky",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anthology 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crest of a Knave",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Peter Criss",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gene Simmons",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Single Man",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Road to Ruin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Broadsword and the Beast",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shout at the Devil",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Nice Pair",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blondie",
+   "aliases": [],
+   "rank": 7
+  }
+ ]
+}

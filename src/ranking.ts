@@ -175,3 +175,33 @@ export function pickPrompts<T>(ids: readonly T[], count = PROMPTS_PER_ROUND, ran
   }
   return pool.slice(0, Math.min(count, pool.length));
 }
+
+/**
+ * Deals prompts like cards: every prompt comes up once before any repeats,
+ * and a round never holds the same prompt twice.
+ */
+export class PromptDeck<T> {
+  private queue: T[] = [];
+
+  constructor(
+    private readonly ids: readonly T[],
+    private readonly random: () => number = Math.random,
+  ) {}
+
+  deal(count = PROMPTS_PER_ROUND): T[] {
+    const want = Math.min(count, this.ids.length);
+    const hand: T[] = [];
+    while (hand.length < want) {
+      if (this.queue.length === 0) {
+        // A fresh shuffle, minus what's already in this hand.
+        this.queue = pickPrompts(
+          this.ids.filter((id) => !hand.includes(id)),
+          this.ids.length,
+          this.random,
+        );
+      }
+      hand.push(this.queue.shift()!);
+    }
+    return hand;
+  }
+}

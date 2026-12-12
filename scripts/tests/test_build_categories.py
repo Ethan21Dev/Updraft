@@ -200,12 +200,30 @@ class Output(unittest.TestCase):
         self.assertEqual([a["rank"] for a in answers], sorted(a["rank"] for a in answers))
         self.assertIn({"name": "Extra", "aliases": ["Xtra"], "rank": 2}, answers)
 
-    def test_twelve_categories_with_unique_ids(self):
+    def test_sixty_categories_with_unique_ids(self):
         ids = [c.id for c in bc.CATEGORIES]
-        self.assertEqual(len(ids), 12)
-        self.assertEqual(len(set(ids)), 12)
+        self.assertEqual(len(ids), 60)
+        self.assertEqual(len(set(ids)), 60)
         for c in bc.CATEGORIES:
-            self.assertTrue(c.sources or c.titles, c.id)
+            self.assertTrue(c.sources or c.titles or c.wd_where, c.id)
+
+    def test_every_category_is_in_the_game_catalog(self):
+        catalog = (Path(__file__).resolve().parents[2] / "src/data/catalog.ts").read_text()
+        for c in bc.CATEGORIES:
+            self.assertIn(f"id: '{c.id}'", catalog)
+
+    def test_key_keeps_plus_and_sharp(self):
+        self.assertNotEqual(bc.key("C++"), bc.key("C"))
+        self.assertEqual(bc.key("C#"), bc.key("C Sharp"))
+
+    def test_crude_nicknames_are_dropped(self):
+        self.assertFalse(bc.good_alias("Big Cock Brock", "Brock Purdy"))
+        self.assertTrue(bc.good_alias("Hitch", "Alfred Hitchcock"))
+
+    def test_hand_picked_alias_may_be_a_number(self):
+        rows = [bc.Row("Nineteen Eighty-Four", [], "N", score=1)]
+        bc.restore_extra_aliases(rows, {"Nineteen Eighty-Four": ["1984"]})
+        self.assertEqual(rows[0].aliases, ["1984"])
 
     def test_africa_is_the_54_un_member_states(self):
         self.assertEqual(len(bc.AFRICA), 54)

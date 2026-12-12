@@ -1,0 +1,4172 @@
+{
+ "id": "superheroes",
+ "prompt": "Name a superhero",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-12",
+ "answers": [
+  {
+   "name": "Wonder Woman",
+   "aliases": [
+    "Wonder Tot",
+    "Wonder Lady",
+    "Wonder Women",
+    "Earth-2 Wonder Woman",
+    "Wonder Woman of Earth-Two",
+    "Wonder Woman as an LGBTQ icon",
+    "Alternate versions of wonder woman",
+    "Alternative versions of Wonder Woman"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Superman",
+   "aliases": [
+    "Supraman",
+    "Supaaman",
+    "Supertman",
+    "Superman suit",
+    "Superman robot",
+    "Superman robots",
+    "Superman android",
+    "Superman Costume",
+    "Superman androids",
+    "Superman/Clark Kent",
+    "Superman Secret Files",
+    "Clark Kent / Superman",
+    "Development of Superman",
+    "Cultural impact of Superman"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Spider-Man",
+   "aliases": [
+    "Spider-Suit",
+    "Spider-sense",
+    "Spider-tracer",
+    "Spider-Mobile",
+    "Spider senses",
+    "Spider-tracers",
+    "Scarlet Spider",
+    "Spider-Man suit",
+    "The Human Spider",
+    "Radioactive spider",
+    "Spider-Man's powers",
+    "Spider-Man in comics",
+    "Spider-Man's costumes",
+    "Creation of Spider-Man",
+    "The Rise of Spider-Man"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Harley Quinn",
+   "aliases": [
+    "Harley Quinne",
+    "Harley Quinn in other media",
+    "Harley Quinn and Power Girl"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Shazam",
+   "aliases": [
+    "Shazam Movie",
+    "Billy Batson and the Legend of Shazam"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Jean Grey",
+   "aliases": [
+    "Grey, Jean",
+    "Grey Genome",
+    "Young Jean Grey",
+    "Jean Elaine Grey",
+    "Jean Elaine Gray",
+    "Jean Grey-Summers",
+    "Jean Grey in other media",
+    "Jean Elaine Grey-Summers",
+    "Jean Elaine Grises Summers",
+    "Alternate versions of jean grey",
+    "Alternative versions of Jean Grey"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Scarlet Witch",
+   "aliases": [
+    "Silver Witch",
+    "Scarlett witch",
+    "Ultimate Scarlet Witch",
+    "Alternate versions of Scarlet Witch",
+    "Alternative versions of Scarlet Witch"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Hulk",
+   "aliases": [
+    "Grey hulk",
+    "Gray hulk",
+    "Hulk Smash",
+    "Green Hulk",
+    "Guilt Hulk",
+    "Mindless Hulk",
+    "Ultimate Hulk",
+    "Professor Hulk",
+    "The Incredible Hulk",
+    "Grey Hulk Joe Fixit",
+    "Incredible Hulk Annual",
+    "Alternate versions of hulk",
+    "Alternative versions of Hulk",
+    "Alternate versions of the hulk",
+    "Batman vs. The Incredible Hulk"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Venom",
+   "aliases": [
+    "Venom 2099",
+    "Venom suit",
+    "We are Venom",
+    "Ultimate Venom",
+    "Venom symbiote",
+    "Venom alien costume",
+    "Alternate versions of Venom",
+    "Alternative versions of Venom"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Doctor Strange",
+   "aliases": [
+    "Strange",
+    "Steven Strange",
+    "Stephen Strange",
+    "Dr Steven Strange",
+    "Dr Stephen Strange",
+    "Doctor Strange's Amulet",
+    "Stephen Vincent Strange",
+    "Doctor Strange in other media",
+    "Dr. Strange, Sorcerer Supreme"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Aquaman",
+   "aliases": [
+    "Aquaman I",
+    "Aquaman II"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Lex Luthor",
+   "aliases": [
+    "Luthor",
+    "Lex Lutor",
+    "Lex Luther",
+    "Luthor, Lex",
+    "Apex Luthor",
+    "Lex Luthor II",
+    "Alexander Joseph Luthor",
+    "Alexander Joseph \"Lex\" Luthor"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Daredevil",
+   "aliases": [
+    "Matthew Murdock/Daredevil"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kamala Khan",
+   "aliases": [
+    "Kamala Kahn",
+    "Kamala Kang"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Carol Danvers",
+   "aliases": [
+    "Carol Susan",
+    "Carol Susan Jane",
+    "Carol Susan Jane Danvers"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Black Panther",
+   "aliases": [
+    "Black Leopard",
+    "American Panther",
+    "Black Panther suit",
+    "Black Panther and the Agents of Wakanda"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Captain America",
+   "aliases": [
+    "Cap America",
+    "Capt. america",
+    "Captain americ",
+    "Captian america",
+    "Captain Armenia",
+    "Captain Americana",
+    "Captain Steve Rogers",
+    "Captian america serial",
+    "Captain America's uniform",
+    "Captain America's motorcycle",
+    "Political themes in Captain America",
+    "Stephen Grant Rogers/Captain America",
+    "Publication history of Captain America"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Miles Morales",
+   "aliases": [
+    "Myles Morales",
+    "Miles Gonzalo Morales"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Green Arrow",
+   "aliases": [
+    "Team Arrow",
+    "Alternate versions of Green Arrow"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Batgirl",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Black Cat",
+   "aliases": [
+    "Cat",
+    "Iron Cat",
+    "Black Cat Annual",
+    "Jackpot & Black Cat",
+    "Giant-Size Black Cat",
+    "Wolverine & Black Cat",
+    "The Black Cat Strikes",
+    "Spider-Man – Black Cat",
+    "Felicia Hardy/Black Cat",
+    "Spider-Man vs. Black Cat"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Deadpool",
+   "aliases": [
+    "Deapool",
+    "Deadpool Pulp",
+    "Ultimate Deadpool",
+    "Deadpool Killustrated",
+    "Deadpool Kills Deadpool",
+    "Fictional history of Deadpool",
+    "Alternative versions of Deadpool",
+    "Deadpool Kills the Marvel Universe Again"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Barbara Gordon",
+   "aliases": [
+    "Babs Gordon",
+    "Gordon, Barbara"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "She-Hulk",
+   "aliases": [
+    "Shulky",
+    "She-Hulks",
+    "Green She-Hulk",
+    "Savage She-Hulk",
+    "Planet She-Hulk",
+    "Sensational She-Hulk",
+    "She-Hulk Sensational",
+    "The Savage She-Hulks",
+    "Planet Without a Hulk",
+    "Sensational She-Hulk, The",
+    "Essential Savage She-Hulk"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Hawkeye",
+   "aliases": [
+    "Hawkeye's Quiver and Bows"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Wolverine",
+   "aliases": [
+    "Wolvie",
+    "Logan/Wolverine",
+    "Wolverine's Costumes",
+    "Wolverine's Skeleton",
+    "Wolverine (comics)/powers",
+    "Alternate versions of wolverine",
+    "Alternative versions of Wolverine"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Quicksilver",
+   "aliases": [
+    "Quicksilver in other media"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Storm",
+   "aliases": [
+    "Ultimate Storm",
+    "Alternate versions of storm",
+    "Alternative versions of Storm"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dick Grayson",
+   "aliases": [
+    "Ric Grayson",
+    "Richard Grayson",
+    "Robin/Dick Grayson",
+    "Dick Grayson/Robin",
+    "Richard John Grayson",
+    "Nightwing/Dick Grayson",
+    "Dick Grayson/Nightwing",
+    "Richard \"Dick\" Grayson",
+    "Richard John \"Dick\" Grayson"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Spawn",
+   "aliases": [
+    "Spawn.com",
+    "King Spawn",
+    "Untitled Spawn film",
+    "The Adventures of Spawn",
+    "Fictional biography of Spawn"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Iron Man",
+   "aliases": [
+    "Iron Maniac",
+    "Marvel Iron Man",
+    "Alternate versions of iron man",
+    "Alternative versions of Iron Man"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Robin",
+   "aliases": [
+    "Robin 3000",
+    "All Star Robin",
+    "Robin the Boy Wonder",
+    "Alternate versions of robin",
+    "Just Imagine Stan Lee's Robin",
+    "Alternative versions of Robin"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "X-23",
+   "aliases": [
+    "X23-23",
+    "Daken/X23",
+    "Untitled X-23 film"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Tony Stark",
+   "aliases": [
+    "Mr. Stark",
+    "Anthony Stark",
+    "Anthony Edward Stark"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Catwoman",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Mystique",
+   "aliases": [
+    "Mystique in other media"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Barry Allen",
+   "aliases": [
+    "Barry Allen / Flash",
+    "Bartholomew Henry Allen",
+    "Barry Allen / The Flash",
+    "Bartholomew Henry \"Barry\" Allen"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Batman",
+   "aliases": [
+    "New Batman",
+    "I'm Batman",
+    "Batman emblem",
+    "New Look Batman",
+    "Golden Age Batman",
+    "Silver Age Batman",
+    "Batman/Bruce Wayne",
+    "Bruce wayne batman",
+    "Cultural impact of Batman",
+    "Fictional history of Batman",
+    "Skills and abilities of Batman"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Moon Knight",
+   "aliases": [
+    "Mr. Knight",
+    "Moon Knight's Truncheon",
+    "Vengeance of Moon Knight",
+    "Moon Knight's Crescent-Darts",
+    "Vengeance of the Moon Knight"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Punisher",
+   "aliases": [
+    "The pnuisher",
+    "The Punisher v7",
+    "Punisher history",
+    "Fictional Biography of the Punisher"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Natasha Romanoff",
+   "aliases": [
+    "Natalia Ivanovna Romanoff",
+    "Natalia Alianovna Romanoff"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Vision",
+   "aliases": [
+    "Ultimate Vision"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Emma Frost",
+   "aliases": [
+    "Emma Grace Frost",
+    "Ultimate Emma Frost"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Silver Surfer",
+   "aliases": [
+    "Dark surfer",
+    "Silver Surfur",
+    "Silver Savage",
+    "Silver Searcher",
+    "Silver Surfer film",
+    "Silver Surfer movie",
+    "Ultimate Silver Surfer",
+    "Silver Surfer's Surfboard",
+    "Silver Surfer Issue Summaries"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Shang-Chi",
+   "aliases": [
+    "Shàng Qì",
+    "Shiang-Chi",
+    "Zheng Shang-Chi",
+    "The Legend of Shang-Chi",
+    "Shang-Chi and the Ten Rings",
+    "Shang-Chi, Master of Kung Fu"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Supergirl",
+   "aliases": [
+    "Matrix Supergirl",
+    "Alternate versions of supergirl",
+    "Alternative versions of Supergirl",
+    "Daring New Adventures of Supergirl"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Flash Gordon",
+   "aliases": [
+    "Speed Gordon",
+    "Flash Gordan",
+    "Flash Gordon 3D"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kitty Pryde",
+   "aliases": [
+    "Kate Pryde",
+    "Kitty Pride",
+    "Captain Pryde",
+    "Katherine Pryde",
+    "Captain Kate Pryde",
+    "Ultimate Kitty Pride",
+    "Katherine \"Kitty\" Pryde",
+    "Alternate versions of kitty pryde",
+    "Alternative versions of Kitty Pryde"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Gambit",
+   "aliases": [
+    "Gambit Annual",
+    "Gambit & Rogue",
+    "Ultimate Gambit",
+    "Gambit & Bishop",
+    "Gambit Annual '99",
+    "Gambit Annual 2000",
+    "Gambit Annual 1999",
+    "The Trial of Gambit",
+    "Gambit in other media",
+    "Alternate versions of gambit",
+    "Alternative versions of Gambit"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Eddie Brock",
+   "aliases": [
+    "Edward Brock",
+    "Eddie Brock Jr.",
+    "Edward Brock, Jr.",
+    "Edward Brock Junior",
+    "Ultimate Eddie Brock",
+    "Edward Charles Brock",
+    "Edward Charles Allan Brock",
+    "Eddie Brock the King in Black"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Invisible Woman",
+   "aliases": [
+    "Invisible girl",
+    "Invisible Woman Susan Richards",
+    "Alternate versions of Invisible Woman",
+    "Alternative versions of Invisible Woman"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Doctor Fate",
+   "aliases": [
+    "Fate",
+    "Book of Fate",
+    "Doctor Fate IV",
+    "Helmet of Fate"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Black Widow",
+   "aliases": [
+    "Black Widow suit"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Spider-Woman",
+   "aliases": [
+    "Spider-Verse",
+    "Essential Spider-Woman",
+    "Giant-Size Spider-Woman"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Elastigirl",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Marinette Dupain-Cheng",
+   "aliases": [
+    "Marinette",
+    "Marinette Cheng",
+    "Cheng Marinette",
+    "Marinette Dupain",
+    "Dupain Marinette",
+    "Dupain-Cheng Marinette",
+    "Marinette Dupain-Cheng/Ladybug",
+    "Ladybug/Marinette Dupain-Cheng",
+    "Marinette Dupain-Cheng/Miraculous Ladybug",
+    "Miraculous Ladybug/Marinette Dupain-Cheng"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Cyborg",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Star-Lord",
+   "aliases": [
+    "Legendary Star Lord"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Martian Manhunter",
+   "aliases": [
+    "Manhunter from Mars"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tim Drake",
+   "aliases": [
+    "Drake",
+    "Tim Wayne",
+    "Timothy Drake",
+    "Timothy Jackson Drake",
+    "Timothy Jackson \"Tim\" Drake"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Blade",
+   "aliases": [
+    "Blade comics",
+    "Blade in other media",
+    "Blade (comics) in film",
+    "Blade the Vampire Hunter"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jason Todd",
+   "aliases": [
+    "Jason Peter Todd"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Iron Fist",
+   "aliases": [
+    "Ghost Fist"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Shadow",
+   "aliases": [
+    "Shadow Comics",
+    "The Death Tower",
+    "Shadow Magazine",
+    "The Silent Seven",
+    "The Shadow knows"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Adrien Agreste",
+   "aliases": [
+    "Adrien",
+    "Agreste Adrien",
+    "Adrien Grassette",
+    "Adrien Agreste/Cat Noir",
+    "Cat Noir/Adrien Agreste",
+    "Adrien Agreste/Chat Noir",
+    "Chat Noir/Adrien Agreste"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Iceman",
+   "aliases": [
+    "Ultimate Iceman",
+    "Astonishing Iceman",
+    "X-Men Icons – Iceman",
+    "Iceman in other media",
+    "Alternative versions of Iceman"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Black Adam",
+   "aliases": [
+    "Teth-Adam",
+    "Khem-Adam",
+    "Theo Adam",
+    "Black Marvel"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Colossus",
+   "aliases": [
+    "Ultimate Colossus",
+    "Colossus in other media",
+    "Alternate versions of colossus",
+    "Alternative versions of Colossus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dazzler",
+   "aliases": [
+    "Disco Dazzler",
+    "Ultimate Dazzler"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hal Jordan",
+   "aliases": [
+    "Harold \"Hal\" Jordan",
+    "Green Lantern Hal Jordan"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Zatanna",
+   "aliases": [
+    "Zatanna Zatara"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jessica Jones",
+   "aliases": [
+    "Jessica Campbell Jones",
+    "Jessica Campbell Jones Cage"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "U.S. Agent",
+   "aliases": [
+    "U.S. Agent's uniform"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rogue",
+   "aliases": [
+    "Ultimate Rogue",
+    "Rogue in other media",
+    "Alternative versions of Rogue",
+    "Non-comic appearances of Rogue"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Thing",
+   "aliases": [
+    "Blue eyed thing",
+    "Alternate versions of the thing",
+    "Alternative versions of the Thing"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Warren Worthington III",
+   "aliases": [
+    "Warren Worthington",
+    "Kathryn Worthington",
+    "Warren Worthington, Jr.",
+    "Young Warren Worthington III",
+    "Warren Kenneth Worthington III"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jonah Hex",
+   "aliases": [
+    "Jonah Woodson Hex"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Spider-Man 2099",
+   "aliases": [
+    "Spider-Miguel",
+    "Peter Parker 2099",
+    "Spider-Man 2099 Omnibus",
+    "Spider-Man 2099 vs. Venom 2099"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Thor",
+   "aliases": [
+    "Mighty Thor",
+    "Thor Odinson",
+    "Thor's Hammer",
+    "Astonishing Thor",
+    "The Unworthy Thor",
+    "Thor and the Mighty Avengers"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Swamp Thing",
+   "aliases": [
+    "Search for the Swamp Thing"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Beast",
+   "aliases": [
+    "Beast (Marvel Comics) in other media"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "John Stewart",
+   "aliases": [
+    "John Marshall Stewart"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Stephanie Brown",
+   "aliases": [
+    "Brown"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hercules",
+   "aliases": [
+    "Heracles",
+    "Herakles",
+    "Hercules Panhellenios",
+    "Hercules Prince of Power"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Nightcrawler",
+   "aliases": [
+    "Nightcrawler in other media"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Flash",
+   "aliases": [
+    "Flash, The",
+    "Flash Beyond",
+    "Bizarro Flash",
+    "Flash Forward"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Spectre",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Polaris",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Juggernaut",
+   "aliases": [
+    "Ultimate juggernaut",
+    "The Unstoppable Juggernaut"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Black Bolt",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Damian Wayne",
+   "aliases": [
+    "Damian",
+    "Damian al Ghul",
+    "Damian Thomas Wayne"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Beast Boy",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Bucky Barnes",
+   "aliases": [
+    "Bucky",
+    "Bucky Barns",
+    "James Barnes",
+    "James Buchanan Barnes",
+    "Bucky Barnes' prosthetic arm",
+    "James Buchanan \"Bucky\" Barnes"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Raven",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Cyclops",
+   "aliases": [
+    "Cyclops's Visor",
+    "The Adventures of Cyclops & Phoenix",
+    "The Further Adventures of Cyclops & Phoenix"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sandman",
+   "aliases": [
+    "Ultimate Sandman"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kate Kane",
+   "aliases": [
+    "Kane, Kate",
+    "Batwoman, Kate Kane",
+    "Katherine Rebecca Kane"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Superboy",
+   "aliases": [
+    "Superbaby",
+    "Pocket Superboy",
+    "Pocket Universe Superboy"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Luke Cage",
+   "aliases": [
+    "Cage",
+    "Cage, Luke",
+    "Lucas Cage",
+    "Luke Cage, Power Man",
+    "Luke Cage, Hero for Hire"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mighty Mouse",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Groot",
+   "aliases": [
+    "Baby Groot",
+    "I am Groot",
+    "King Groot"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Human Torch",
+   "aliases": [
+    "Jonathan (Johnny) Storm/Human Torch II"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Danielle Moonstar",
+   "aliases": [
+    "Moonstar",
+    "Dani Moonstar"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Plastic Man",
+   "aliases": [
+    "Plas",
+    "Elastic Man",
+    "The Plastic Man Comedy-Adventure Hour"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hellboy",
+   "aliases": [
+    "Hellboy novels",
+    "Hellboy in Hell"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ben Reilly",
+   "aliases": [
+    "Ben Reily",
+    "Benjamin Reilly"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Power Girl",
+   "aliases": [
+    "Power Woman"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Homelander",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Wolfsbane",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Peter Parker",
+   "aliases": [
+    "Peter 3",
+    "Peter-Three",
+    "Peter Benjamin Parker"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mayday Parker",
+   "aliases": [
+    "May Parker",
+    "April Parker",
+    "May Parker II",
+    "May \"Mayday\" Parker"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rorschach",
+   "aliases": [
+    "Rorshach"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Red Tornado",
+   "aliases": [
+    "Tornado Champion",
+    "Tornado Tyrant of Rann"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Lobo",
+   "aliases": [
+    "Slobo",
+    "Li'l Lobo",
+    "Lobo the Main Man",
+    "The Lobo Paramilitary Christmas Special"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Patsy Walker",
+   "aliases": [
+    "Trish Walker",
+    "Patricia Walker",
+    "Patsy and Her Pals",
+    "Patricia Walker Baxter Hellstrom"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ochaco Uraraka",
+   "aliases": [
+    "Ochaco",
+    "Uraraka",
+    "Ochako Uraraka",
+    "Uraraka Ochaco",
+    "Ochako \"Uravity\" Uraraka"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Cassandra Cain",
+   "aliases": [
+    "Cass cain",
+    "Cassie Cain",
+    "Cassandra Wayne",
+    "Cassandra Wu-San"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Black Knight",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Firestorm",
+   "aliases": [
+    "Fury of Firestorm",
+    "Firestorm the Nuclear Man"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Magik",
+   "aliases": [
+    "Magiks"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Guy Gardner",
+   "aliases": [
+    "Guy Darrin Gardner"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Havok",
+   "aliases": [
+    "Havoc",
+    "Havok comics",
+    "Havok & Wolverine"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kyle Rayner",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Oliver Queen",
+   "aliases": [
+    "Oliver Jonas Queen"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Donna Troy",
+   "aliases": [
+    "Dona troy"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Thunderbolt Ross",
+   "aliases": [
+    "General Ross",
+    "Thaddeus Ross",
+    "Thaddeus E. Ross",
+    "General Thunderbolt Ross"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Clark Kent",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Wally West",
+   "aliases": [
+    "Wallace Rudolph \"Wally\" West"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Cable",
+   "aliases": [
+    "Ultimate cable"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mera",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Blue Beetle",
+   "aliases": [
+    "Beetle",
+    "Blue Beetle scarab"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mister Fantastic",
+   "aliases": [
+    "Mr Fantastic",
+    "Señor Fantástico",
+    "Fantastic Four Signal Device"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Alan Scott",
+   "aliases": [
+    "Scott, Alan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Booster Gold",
+   "aliases": [
+    "Blue and Gold"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Phantom",
+   "aliases": [
+    "21st Phantom",
+    "Twenty-first Phantom"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Question",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Doctor Manhattan",
+   "aliases": [
+    "Doc Manhattan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bruce Wayne",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Atom",
+   "aliases": [
+    "Sword of the Atom"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hawkgirl",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Green Lantern",
+   "aliases": [
+    "Green Beacon",
+    "Green Lanterns",
+    "Green Lantern oath",
+    "Tales of the Green Lantern",
+    "Green Lantern Secret Files",
+    "Alternate versions of Green Lantern"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jubilee",
+   "aliases": [
+    "Wolverine & Jubilee",
+    "Jubilation \"Jubilee\" Lee"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Krypto",
+   "aliases": [
+    "Kripto",
+    "Krypto the superdog"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Captain Marvel Jr.",
+   "aliases": [
+    "CM3",
+    "Captain Marvel III",
+    "Captain Shazam Jr.",
+    "Captain Marvel Junior"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Starfire",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Spirit",
+   "aliases": [
+    "The Octopus",
+    "Spirit Magazine",
+    "Will Eisner's The Spirit"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Etrigan the Demon",
+   "aliases": [
+    "Etrigan",
+    "The Demon",
+    "Ertigan the Demon",
+    "Blood of the Demon"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Green Hornet",
+   "aliases": [
+    "Green Hornet, The"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bishop",
+   "aliases": [
+    "Red Bishop",
+    "Lucas Bishop"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mary Marvel",
+   "aliases": [
+    "Mary Batson",
+    "Marvel, Mary",
+    "Mary Bromfield",
+    "Captain Marvel"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Black Lightning",
+   "aliases": [
+    "Black Lightening"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hippolyta",
+   "aliases": [
+    "Queen Hippolyta"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Izuku Midoriya",
+   "aliases": [
+    "Izuku",
+    "Midoriya",
+    "Midoriya Izuku"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Karma",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Crystal",
+   "aliases": [
+    "Crystalia",
+    "Crystalia Amaquelin",
+    "Crystalia Amaquelin Maximoff"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Medusa",
+   "aliases": [
+    "Medusalith Boltagon",
+    "Medusalith Amaquelin",
+    "Medusalith Amaquelin Boltagon"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jay Garrick",
+   "aliases": [
+    "Jason Garrick",
+    "Jason Peter Garrick"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Adam Strange",
+   "aliases": [
+    "Strange, Adam"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Wonder Man",
+   "aliases": [
+    "Wonder Man's Jet-Belt"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Huntress",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Chloe Sullivan",
+   "aliases": [
+    "Chloe Anne Sullivan",
+    "Chloe Sullivan-Queen",
+    "Chloe Sullivan-Olsen"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Man-Bat",
+   "aliases": [
+    "Man-Bat Commandos"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Captain Atom",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Silk",
+   "aliases": [
+    "Silkworm"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Domino",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Sentry",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Cypher",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Conner Kent",
+   "aliases": [
+    "Connor Kent"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Static",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Phantom Stranger",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Betty Ross",
+   "aliases": [
+    "Betty Banner",
+    "Betty Talbot",
+    "Elizabeth Ross",
+    "Betty Ross Banner",
+    "Elizabeth Ross Banner",
+    "Elizabeth Ross Talbot Banner"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Vixen",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Cassie Lang",
+   "aliases": [
+    "Cassandra Lang",
+    "Cassandra Eleanor Lang",
+    "Cassandra \"Cassie\" Lang"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jon Kent",
+   "aliases": [
+    "Jon-El",
+    "Jonathan Kent",
+    "Jonathan Samuel Kent"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jamie Madrox",
+   "aliases": [
+    "MadroX",
+    "James Madrox",
+    "James Arthur Madrox"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lana Lang",
+   "aliases": [
+    "Lana luthor",
+    "Lana Lazarenko"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rachel Summers",
+   "aliases": [
+    "Rachel Grey",
+    "Rachel Anne Summers",
+    "Rachel Grey-Summers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Franklin Richards",
+   "aliases": [
+    "Franklin Benjamin Richards"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wonder Girl",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Nightwing",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Metamorpho",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Animal Man",
+   "aliases": [
+    "The Last Days of Animal Man"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Roy Harper",
+   "aliases": [
+    "Roy William Harper Jr."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Legion",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Steel",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Cannonball",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Katana",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Spider-Man Noir",
+   "aliases": [
+    "Noir Spider-Man"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wildcat",
+   "aliases": [
+    "Ted \"Wildcat\" Grant"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Diana Prince",
+   "aliases": [
+    "Diana",
+    "Diana of Themyscira"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Firestar",
+   "aliases": [
+    "Firestar Comics"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Siryn",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Bart Allen",
+   "aliases": [
+    "Bartholomew Allen",
+    "Bartholomew Henry Allen II",
+    "Bartholomew Henry \"Bart\" Allen II"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Creeper",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Mister Miracle",
+   "aliases": [
+    "Mr Miracle",
+    "Mister Miracle II"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Renee Montoya",
+   "aliases": [
+    "Renee Maria Montoya"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ant-Man",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Sunfire",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Bronze Tiger",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Hellion",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Azrael",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Savage Dragon",
+   "aliases": [
+    "Dragon War",
+    "Angel Dragon",
+    "Maxine Dragon",
+    "Malcolm Dragon",
+    "Emperor Dragon",
+    "This Savage World",
+    "A Dragon in the White House"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Courtney Whitmore",
+   "aliases": [
+    "Courtney Whitmores",
+    "Courtney Elizabeth Whitmore"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Forge",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Banshee",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Sunspot",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Kaine Parker",
+   "aliases": [
+    "Kaine"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Thomas Wayne",
+   "aliases": [
+    "Dr. Thomas Wayne"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Superboy-Prime",
+   "aliases": [
+    "Prime",
+    "Supeman Prime",
+    "Superman prime",
+    "Earth Prime Superboy"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Anya Corazon",
+   "aliases": [
+    "Aña Corazón",
+    "Anya Sofia Corazon"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Warlock",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Luna Snow",
+   "aliases": [
+    "Luna"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Deadman",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Tigra",
+   "aliases": [
+    "Tigra & Dazzler"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Terra",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Sara Lance",
+   "aliases": [
+    "Sarah Lance",
+    "Lance, Sara"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Annie January",
+   "aliases": [
+    "Anne January",
+    "Rebecca Anne \"Annie\" January"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Garth",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Katsuki Bakugo",
+   "aliases": [
+    "Bakugo",
+    "Katsuki Bakugou"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "John Diggle",
+   "aliases": [
+    "John Thomas Diggle",
+    "John Diggle / Spartan"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Omni-Man",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Elongated Man",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Kato",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Duela Dent",
+   "aliases": [
+    "Duela Dent Napier Nigma"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ted Kord",
+   "aliases": [
+    "Ted Cord",
+    "Kord Industries",
+    "Kord Enterprises",
+    "Theodore Stephen Kord"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Amethyst, Princess of Gemworld",
+   "aliases": [
+    "Gemworld",
+    "Amethyst",
+    "Princess Amethyst",
+    "Princess of Gemworld"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Thunderbird",
+   "aliases": [
+    "Thunderbird I"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Orion",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Brainiac 5",
+   "aliases": [
+    "Brainiac 5.1",
+    "Brainiac Five"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Saitama",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Charles Xavier",
+   "aliases": [
+    "Professor Xavier"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kamandi",
+   "aliases": [
+    "Kamandi The Last Boy on Earth"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kilowog",
+   "aliases": [
+    "Killowog"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Carol Ferris",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Mister Terrific",
+   "aliases": [
+    "Mr. Terrific"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jesse Chambers",
+   "aliases": [
+    "Jesse Quick"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Black Noir",
+   "aliases": [
+    "Noir Homelander"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shoto Todoroki",
+   "aliases": [
+    "Shoto",
+    "Todoroki Shoto",
+    "Shouto Todoroki",
+    "Todoroki Shouto"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Miss Martian",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Saturn Girl",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Blink",
+   "aliases": [
+    "Clarise Fong / Blink"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lar Gand",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Ragman",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Jericho",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Tabitha Smith",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Jessica Cruz",
+   "aliases": [
+    "Jessica Viviana Cruz",
+    "Green Lantern Jessica Cruz"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "M",
+   "aliases": [
+    "Monet",
+    "M Twins",
+    "M-Plate",
+    "Monet-twins",
+    "Monet St. Croix",
+    "Monet Yvette Clarisse Maria Therese St. Croix"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lin Lie",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Aurora",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Connor Hawke",
+   "aliases": [
+    "Conor Hawke",
+    "Connor Hawk",
+    "Conner Hawke"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Doctor Mid-Nite",
+   "aliases": [
+    "Dr. Midnight",
+    "Golden Age Doctor Mid-Nite"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shatterstar",
+   "aliases": [
+    "Rusty Shatterstar"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shade",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Invincible",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Kid Flash",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Fire",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Blue Devil",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rose Wilson",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Warpath",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Nova",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Madame Xanadu",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Hope Summers",
+   "aliases": [
+    "Hope",
+    "Generation Hope"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Isis",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Vibe",
+   "aliases": [
+    "Justice League of America's Vibe"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Big Barda",
+   "aliases": [
+    "Barda",
+    "Big Breeda",
+    "Barda Free"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sasquatch",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rip Hunter",
+   "aliases": [
+    "Richard Hunter"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Superwoman",
+   "aliases": [
+    "Superwoman in other media"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Paperinik",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Simon Baz",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Nate Grey",
+   "aliases": [
+    "Nathaniel Grey"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Satana",
+   "aliases": [
+    "Satana comics",
+    "Satana Hellstrom"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hawkman",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Kathy Kane",
+   "aliases": [
+    "Katherine Webb Kane"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bill Foster",
+   "aliases": [
+    "William Foster",
+    "William Barrett Foster",
+    "Dr. William Barrett Foster",
+    "Dr. William Barrett \"Bill\" Foster"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Shade, the Changing Man",
+   "aliases": [
+    "Rac Shade",
+    "Shade, the Changing Girl"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mattie Franklin",
+   "aliases": [
+    "Martha Franklin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ace the Bat-Hound",
+   "aliases": [
+    "Ace",
+    "Bat dog",
+    "Bathound"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Blossom",
+   "aliases": [
+    "Hyper Blossom",
+    "Blossom Utonium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Adrian Veidt",
+   "aliases": [
+    "Adrien Veidt",
+    "Adrian Alexander Veidt"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Negative Man",
+   "aliases": [
+    "Nega-Man"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Arthur Curry",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Abin Sur",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Captain Comet",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Magma",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Warlord",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Duke Thomas",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Supreme",
+   "aliases": [
+    "Suprema",
+    "Supremium",
+    "Kid Supreme",
+    "Lady Supreme",
+    "Citadel Supreme"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Grifter",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Jade",
+   "aliases": [
+    "Jade Scott"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Shayera Hol",
+   "aliases": [
+    "Shayera Thal"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Garth Ranzz",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Husk",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Lockheed",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Wild Child",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Crow",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Bumblebee",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Avenger",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Robotman",
+   "aliases": [
+    "Robotman Cliff Steele"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "V",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Resurrection Man",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sebastian Faust",
+   "aliases": [
+    "Faust"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Magneto",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Bette Kane",
+   "aliases": [
+    "Betty Kane",
+    "Elizabeth Kane",
+    "Bette/Betty Kane",
+    "Mary Elizabeth Kane"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Trini Kwan",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Zauriel",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Carrie Kelley",
+   "aliases": [
+    "Carrie Kelly",
+    "Caroline Kelley",
+    "Caroline Keene Kelley"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Isaiah Bradley",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Kaldur'ahm",
+   "aliases": [
+    "Kaldur"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Atom Smasher",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Frankenstein",
+   "aliases": [
+    "Eric Frankenstein",
+    "Frankenstein, Agent of S.H.A.D.E."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Richard Dragon",
+   "aliases": [
+    "Dragon, Richard",
+    "Richard Drakunovski",
+    "Richard Dragon, Kung Fu Master",
+    "Richard Dragon Kung Fu Fighter"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ice",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Slam Bradley",
+   "aliases": [
+    "Samuel Emerson Bradley",
+    "Samuel Emerson \"Slam\" Bradley"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tick",
+   "aliases": [
+    "The Tick Comic Book",
+    "The Tick And Arthur"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Congorilla",
+   "aliases": [
+    "Congo Bill",
+    "The Origin of Congorilla"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ambush Bug",
+   "aliases": [
+    "Ambush Bug Nothing Special"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Batman of Zur-En-Arrh",
+   "aliases": [
+    "Zur-En-Arrh"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Darwin",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mimic",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Nubia",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Thea Queen",
+   "aliases": [
+    "Thea Merlyn",
+    "Thea Dearden Queen"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Obsidian",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sage",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Streaky the Supercat",
+   "aliases": [
+    "Streaky"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nightshade",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Kong Kenan",
+   "aliases": [
+    "Kenan Kong"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mogo",
+   "aliases": [
+    "Mogo Doesn't Socialize"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Crazy Jane",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ace West",
+   "aliases": [
+    "Wallace West",
+    "Wally West II",
+    "Wallace Rudolph West II",
+    "Wallace Rudolph \"Wally\" West II"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Max Guevara",
+   "aliases": [
+    "Max Guevera"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Maxima",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Strong Guy",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Maker",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Cecilia Reyes",
+   "aliases": [
+    "Cecilia Rayes",
+    "Cecelia Reyes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "B'wana Beast",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Plastique",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Natasha Irons",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Guardian",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Snowbird",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Anita Blake",
+   "aliases": [
+    "Anita Blake, Vampire Hunter"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "OMAC",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Meggan",
+   "aliases": [
+    "Meggan Puceanu",
+    "Meggan Braddock"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Phantom Lady",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tomar-Re",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Shield",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Lilith",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Changeling",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Caliban",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ronnie Raymond",
+   "aliases": [
+    "Ronald Raymond",
+    "Ronald Roy Raymond"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Detective Chimp",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sportacus",
+   "aliases": [
+    "Sporticus",
+    "Sportacus 9",
+    "Sportacus 10"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Darkstar",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Luornu Durgo",
+   "aliases": [
+    "Luorno Durgo"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jason Rusch",
+   "aliases": [
+    "Jason Thomas Rusch"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Traci Thirteen",
+   "aliases": [
+    "Traci 13",
+    "Terri Thirteen"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Atom Eve",
+   "aliases": [
+    "Samantha Eve Wilkins"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Geo-Force",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Speedy",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Betsy Braddock",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Silk Spectre",
+   "aliases": [
+    "Silk Specter",
+    "Silk Specter 2",
+    "Silk Spectre 2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Doctor Occult",
+   "aliases": [
+    "Richard Occult"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Icon",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ma Hunkel",
+   "aliases": [
+    "Ma Hunkle",
+    "Abigail Hunkel",
+    "Abigail Mathilda \"Ma\" Hunkel"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Iron Lad",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Max Mercury",
+   "aliases": [
+    "Max Crandall"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kid Eternity",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Black Terror",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Zor-El",
+   "aliases": [
+    "Zor-L"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Osiris",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Adrian Chase",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Comedian",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Monitor",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Immortal Man",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Phantom Girl",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Condoman",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Valeria Richards",
+   "aliases": [
+    "Valeria Von Doom",
+    "Valeria Meghan Von Doom",
+    "Valeria Meghan Richards"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Haunt",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Manhunter",
+   "aliases": [
+    "Paul Kirk Manhunter",
+    "Paul Kirk version of Manhunter"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Voodoo",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Doll Man",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cosmic Boy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Karate Kid",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Thunder",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Miss Fury",
+   "aliases": [
+    "Black Fury"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Anne Weying",
+   "aliases": [
+    "Ann Weying"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lightray",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Nocturne",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Saint Walker",
+   "aliases": [
+    "Bro'Dee Walker"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Black Condor",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Klarion the Witch Boy",
+   "aliases": [
+    "Klarion",
+    "Witchboy",
+    "Klarion Bleak"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ion",
+   "aliases": [
+    "Ion entity"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lightning",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Liberty Belle",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Nite Owl",
+   "aliases": [
+    "Nite Owl II"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hank Hall",
+   "aliases": [
+    "Henry Hall"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gypsy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tex Thompson",
+   "aliases": [
+    "Tex Thomson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nemesis",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Red Devil",
+   "aliases": [
+    "Kid Devil"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ganthet",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Antiope",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Red Robin",
+   "aliases": [
+    "Red robin comics",
+    "Red Robin comic book"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cyclone",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Holly Robinson",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Uncle Sam",
+   "aliases": [
+    "Uncle Sam Quarterly"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jeffrey Mace",
+   "aliases": [
+    "Jeff Mace"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Harbinger",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ray",
+   "aliases": [
+    "Blackray",
+    "Ray Terrill",
+    "Raymond Terrill",
+    "Raymond C. “Ray” Terrill"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sasha Bordeaux",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lor-Zod",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Shaman",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ferro Lad",
+   "aliases": [
+    "Ferro"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chitti",
+   "aliases": [
+    "Chitti Babu",
+    "Chitti the Robot"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pat Dugan",
+   "aliases": [
+    "Patrick Dugan"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pandora",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Heather Hudson",
+   "aliases": [
+    "Heather McNeil",
+    "Hudson, Heather",
+    "Heather McNeil Hudson",
+    "Heather MacNeil Hudson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Looker",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Zeus",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Will Magnus",
+   "aliases": [
+    "Doc Magnus",
+    "Magnus Labs",
+    "Doctor Magnus",
+    "William Magnus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lori Lemaris",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Prophet",
+   "aliases": [
+    "John Prophet"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Greg Saunders",
+   "aliases": [
+    "Greg Saunders, the Vigilante"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lagoon Boy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Spyke",
+   "aliases": [
+    "Spike"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pantha",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Barb Wire",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hourman",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Copycat",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Alexander Luthor Jr.",
+   "aliases": [
+    "Alex Luthor",
+    "Alexander Luthor",
+    "Alex Luthor, Jr.",
+    "Alexsander Lex Luthor"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bouncing Boy",
+   "aliases": [
+    "Bouncy Boy"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Harper Row",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Vartox",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Waverider",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Timber Wolf",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Nightstar",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Miss America",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Superduperman",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Forager",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Reep Daggle",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Uncle Marvel",
+   "aliases": [
+    "Uncle Dudley"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Katma Tui",
+   "aliases": [
+    "Katma Tui Stewart"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dolphin",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mr. A",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Black Alice",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Halo",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Vril Dox",
+   "aliases": [
+    "Vril Dox II"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Princess Projectra",
+   "aliases": [
+    "Projectra",
+    "Queen Projectra",
+    "Annaxandra Projectra Velorya"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hawkwoman",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Red Star",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Star-Spangled Kid",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Eradicator",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Crimson Avenger",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Thom Kallor",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Wild Dog",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Gim Allon",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ayla Ranzz",
+   "aliases": [
+    "Ayla Ranz"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Talisman",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Fly",
+   "aliases": [
+    "Fly Man",
+    "Adventure of the Fly",
+    "Adventures of the Fly"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Zatara",
+   "aliases": [
+    "John Zatara",
+    "Giovanni Zatara"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Amazing-Man",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rocket",
+   "aliases": [
+    "Rocket Comics"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sodam Yat",
+   "aliases": [
+    "Sodam",
+    "Sodom Yat"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Claw the Unconquered",
+   "aliases": [
+    "Claw"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Johnny Thunder",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Magdalena",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Impulse",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mr. Majestic",
+   "aliases": [
+    "Mister Majestic"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tyroc",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Boodikka",
+   "aliases": [
+    "Boodika"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Emiko Queen",
+   "aliases": [
+    "Emi Queen",
+    "Emiko Lacroix"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Iron Munro",
+   "aliases": [
+    "Arn Munro",
+    "Arnold Raymond \"Iron\" Munro"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jimmy Hudson",
+   "aliases": [
+    "James Hudson Jr."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Armor",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Atomic Knight",
+   "aliases": [
+    "Atomic Knights",
+    "Shining Knight"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nightwatch",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bekka",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kole",
+   "aliases": [
+    "Kole Weathers"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Phil Urich",
+   "aliases": [
+    "Philip Urich",
+    "Philip Benjamin Urich"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Blue Jay",
+   "aliases": [
+    "Jay Abrams"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Damage",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lilith Clay",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Crimson Fox",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mister America",
+   "aliases": [
+    "Mr. America"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Misfit",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Agent Liberty",
+   "aliases": [
+    "Agent Liberty Special"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cogliostro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Paula Brooks",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Soranik Natu",
+   "aliases": [
+    "Soranik",
+    "Soranik Sinestro"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rocket Red",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hoppy the Marvel Bunny",
+   "aliases": [
+    "Marvel Bunny"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Starman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Proty",
+   "aliases": [
+    "Proty II"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Human Bomb",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Air Wave",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Magenta",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sylvester Pemberton",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Harvey Birdman",
+   "aliases": [
+    "Birdman Coast to Coast"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Outlaw",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pepsiman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Peter Cannon, Thunderbolt",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shadow Lass",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ultra Boy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Argent",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crispus Allen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ch'p",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sun Boy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zealot",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Isamot Kol",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sandy Hawkins",
+   "aliases": [
+    "Sand",
+    "Sandy",
+    "Hawkins",
+    "Sanderson Hawkins",
+    "Sandy the Golden Boy",
+    "Sanderson \"Sandy\" Hawkins"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Glory",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Solovar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "G'nort",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mento",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dev-Em",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Minute-Man",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jakeem Thunder",
+   "aliases": [
+    "J.J. Thunder",
+    "Jakeem Johnny Williams"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chris Bradley",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yankee Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Prez",
+   "aliases": [
+    "Prez Rickard"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ruby Summers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pariah",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ke'Haan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rusty Collins",
+   "aliases": [
+    "Rusty",
+    "Russell Collins"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Matter-Eater Lad",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "XS",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Glacier",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Apache Chief",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Danny Phantom",
+   "aliases": [
+    "Danny Fenton",
+    "Daniel \"Danny\" Fenton",
+    "||Daniel W. \"Danny\" Fenton",
+    "Daniel William \"Danny\" Fenton",
+    "Daniel William \"Danny\" Phantom"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ink",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Major Disaster",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Salaak",
+   "aliases": [
+    "Salakk"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Goliath",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Darkwing Duck",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stalker",
+   "aliases": [
+    "Stalker the Soulless"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Golden Eagle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Son of Vulcan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Johnny Quick",
+   "aliases": [
+    "Johnny Chambers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Miss Victory",
+   "aliases": [
+    "Ms. Victory"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bombshell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Grace Choi",
+   "aliases": [
+    "Grace"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Doctor Light",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Amanda Sefton",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Thunderbolt",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Doctor Mist",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "All Might",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Brainwave",
+   "aliases": [
+    "Brainwave Jr"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tomar-Tu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Normie Osborn",
+   "aliases": [
+    "Norman Osborn II",
+    "Norman Harold Osborn"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tommy Tomorrow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bedlam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Night Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Red Bee",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bozo the Iron Man",
+   "aliases": [
+    "Bozo the Robot"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gnarrk",
+   "aliases": [
+    "Gnaark"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Manhattan Guardian",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "General Glory",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Secret",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arkham Knight",
+   "aliases": [
+    "Astrid Arkham"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "King Faraday",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Takion",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Polar Boy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Invisible Hood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Joseph",
+   "aliases": [
+    "Joseph Lensherr"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Merry Pemberton",
+   "aliases": [
+    "Merry",
+    "Merry, Girl of 1000 Gimmicks"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Strange Visitor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Green Man",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Samurai",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gay Ghost",
+   "aliases": [
+    "Grim Ghost",
+    "Gray Ghost"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chapulin colorado",
+   "aliases": [
+    "El Chapulín Colorado",
+    "Chapulín Colorado Lane"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kreon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rainbow Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shikari",
+   "aliases": [
+    "Shikari Lonestar"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nightrunner",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bizarra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Silver Sorceress",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dragonfly",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Seraph",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rama",
+   "aliases": [
+    "Rama Chandra"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hiro Hamada",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bubbles",
+   "aliases": [
+    "Bubbles Utonium",
+    "Bubbles Powerpuff"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Artemis Crock",
+   "aliases": [
+    "Artemis",
+    "Artemis Lian Crock"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mermaid Man",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Barnacle Boy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Felicity Hardy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hector Hall",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nightmaster",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gloss",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arm-Fall-Off-Boy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Red Lotus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aquagirl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Irey West",
+   "aliases": [
+    "Irey",
+    "Iris West"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rising Sun",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Orana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maystorm",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ultraa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blok",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Onyx",
+   "aliases": [
+    "Onyx Adams"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Black Canary",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Caitlin Fairchild",
+   "aliases": [
+    "Fairchild"
+   ],
+   "rank": 7
+  }
+ ]
+}

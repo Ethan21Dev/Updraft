@@ -1,0 +1,6522 @@
+{
+ "id": "programming_languages",
+ "prompt": "Name a programming language",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-12",
+ "answers": [
+  {
+   "name": "PHP",
+   "aliases": [
+    "PHP4",
+    "Php5",
+    "Php6",
+    "Php3",
+    "Php2",
+    "Php1",
+    "PHP7",
+    "PHP8",
+    "Phtml",
+    "PHPNG",
+    "Phpdev",
+    "PHP/FI",
+    "Zephir",
+    "Php.net",
+    "Php 5.3"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Python",
+   "aliases": [
+    ".py",
+    "PEP",
+    ".pyo",
+    "PEP8",
+    ".pyd",
+    "Mypy",
+    ".pyc",
+    "Pyston",
+    "Bpython",
+    "Python2",
+    "Coconut",
+    "PEP 572",
+    "Pythonic",
+    "Python 3k",
+    "Pythonista"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Perl",
+   "aliases": [
+    "JAPH",
+    "YAPC",
+    "Perl5",
+    "X-perl",
+    "Perl 7",
+    "TMTOWTDI",
+    "TIMTOWDI",
+    "Perl.org",
+    "Perl/CGI",
+    "Perl golf",
+    "TIMTOWTDI",
+    "Perl code",
+    "Tim Toady"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "C",
+   "aliases": [
+    "C78",
+    "K&R C",
+    "C prog",
+    "C lang",
+    "C program",
+    "C language",
+    "C programming",
+    "Criticism of C",
+    "Data types in C",
+    "Computer language C",
+    "C programing language",
+    "C programming language",
+    "Programming language C",
+    "Memory management in C",
+    "32/16 bit C programming"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "COBOL",
+   "aliases": [
+    "X3J4",
+    ".cbl",
+    ".cob",
+    ".cpy",
+    "PICTURE",
+    "COBOL74",
+    "COBOL85",
+    "COBOL68",
+    "MF-COBOL",
+    "RM/COBOL",
+    "88 level",
+    "OO COBOL",
+    "COBOL 60",
+    "ISO 1989",
+    "COBOL 2002"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "C Sharp",
+   "aliases": [
+    "CS",
+    "C++++",
+    "C hash",
+    "Csproj",
+    "C Pound",
+    "ECMA-334",
+    "ISO 23270",
+    "C hashtag",
+    "Coctothorpe",
+    "C Sharp 5.0",
+    "C sharp 6.0",
+    "Cocktothorpe",
+    "ISO/IEC 23270",
+    "Visual C Sharp"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Fortran",
+   "aliases": [
+    "Ft",
+    "F77",
+    "F95",
+    "X3J3",
+    "F2003",
+    "Fort77",
+    "ECMA-9",
+    "FORTRAN77",
+    "Fortran 5",
+    "FORTRAN I",
+    "FORTRAN II",
+    "FORTRAN IV",
+    "Fortran 90",
+    "FORTRAN 66"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "JavaScript",
+   "aliases": [
+    "JS",
+    "CSJS",
+    "SSJS",
+    "Alert",
+    "Mocha",
+    "Escript",
+    "Js syntax",
+    "Vanilla JS",
+    "JavaScripts",
+    "Scope chain",
+    "DOM scripting",
+    "JS online IDE",
+    "Online JS IDE",
+    "Native object"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Rust",
+   "aliases": [
+    "Rustc",
+    "Cargo",
+    "Ferris",
+    "Unsafe",
+    "Rustfmt",
+    "Rustlang",
+    "Rustacean",
+    "Crates.io",
+    "Unsafe Rust",
+    "Rust language",
+    "Rust-lang.org",
+    "Graydon Hoare",
+    "Rust-analyzer",
+    "Rust compiler",
+    "Borrow checker"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "CSS",
+   "aliases": [
+    "CSS3",
+    "CSS4",
+    "CSS2",
+    "CSS1",
+    "Float",
+    "CSS2.1",
+    "Css 2.0",
+    "CSS 3.0",
+    "CSS 1.0",
+    "Position",
+    "Text/css",
+    "User CSS",
+    "CSS style",
+    "CSS class",
+    "Userstyle"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Assembly language",
+   "aliases": [
+    "asm",
+    "Mnemonic",
+    "assembly",
+    "Mnemonics",
+    "Assembly code",
+    "Assembly time",
+    "Assembly file",
+    "Assembler code",
+    "Macroassembler",
+    "Meta-assembler",
+    "Cross assembler",
+    "Opcode mnemonics",
+    "Op code mnemonic",
+    "Assembler program"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Java",
+   "aliases": [
+    "JPD",
+    "Tostring",
+    "Javalang",
+    "Java prog",
+    "Flow Java",
+    "Java code",
+    "OpenFrame",
+    "Notifyall",
+    "Java games",
+    "Java Posse",
+    "Java language",
+    "Java technology",
+    "Java programming",
+    "Java source code",
+    "Java for Windows"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Lisp",
+   "aliases": [
+    "Lithp",
+    "Defun",
+    "MuLISP",
+    "LISP 1.5",
+    "Lisp atom",
+    "JIS X 3012",
+    "Lisp language",
+    "Lisp operators",
+    "List processor",
+    "List Processing",
+    "Lisp renaissance",
+    "Lisp computer language",
+    "Object systems in Lisp",
+    "List processing language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Scala",
+   "aliases": [
+    "Scala3",
+    "Spylon",
+    "ScalaJs",
+    "ScalaNative",
+    "Scala language",
+    "Scala-lang.org",
+    "Criticism of Scala",
+    "Type inference in Scala",
+    "Pattern matching in Scala",
+    "Scala programming language",
+    "Anonymous functions in Scala"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Pascal",
+   "aliases": [
+    ".pas",
+    "X3J9",
+    "BS 6192",
+    "ISO 7185",
+    "Pascal-P",
+    "Pascal-S",
+    "Pascal-F",
+    "ISO 10206",
+    "Pascal-SC",
+    "Pascal-p2",
+    "Pascal-P1",
+    "Pascal-P3",
+    "Pascal-P4",
+    "Pascal-P5",
+    "Pascal 86"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Go",
+   "aliases": [
+    "Gccgo",
+    "Golang",
+    "Issue9",
+    "Go.dev",
+    "Goroutine",
+    "Go google",
+    "Go syntax",
+    "Golang.org",
+    "Go language",
+    "Go statement",
+    "Generics in Go",
+    "Go Programming Language",
+    "Go syntax and semantics"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "BASIC",
+   "aliases": [
+    "USR",
+    "X3J2",
+    ".bas",
+    "GOSUB",
+    "PRINT",
+    "ANSI BASIC",
+    "BASIC in ROM",
+    "BASIC language",
+    "Compiled BASIC",
+    "Structured BASIC",
+    "Unstructured BASIC",
+    "Basic computer language",
+    "Symbolic Instruction Code",
+    "Basic programming language",
+    "BASAIC programming language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "C++",
+   "aliases": [
+    "cpp",
+    "++C",
+    "Cxx",
+    "C+++",
+    ".ixx",
+    "C++98",
+    "X3J16",
+    ".cppm",
+    "ISO C++",
+    "Sepples",
+    "C++ 2.0",
+    "C++ 1.0",
+    "ANSI C++",
+    "C++ code",
+    "ISO 14882"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "APL",
+   "aliases": [
+    "APL2",
+    "X3J10",
+    "Dyalog",
+    "APL\\360",
+    "ISO 8485",
+    "NARS2000",
+    "ISO 13751",
+    "Dyalog APL",
+    "APL language",
+    "Criticism of APL",
+    "Iverson notation",
+    "A Programming Language",
+    "APL programming language",
+    "Array Processing Language",
+    "Criticism of the APL programming language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Objective-C",
+   "aliases": [
+    "ObjC",
+    "ObjC++",
+    "Object C",
+    "Objective C++",
+    "C and Smalltalk",
+    "Smalltalk and C",
+    "Objective-C 2.0",
+    "Objective-C categories",
+    "ObjC programming language",
+    "Objective-C programming language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Swift",
+   "aliases": [
+    "SwiftNIO",
+    "Swiftlang",
+    "Swift.org",
+    "Apple Swift",
+    "Swift language",
+    "Swift programming language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "XML",
+   "aliases": [
+    "+xml",
+    "Web3S",
+    "DS-XML",
+    "XML tag",
+    "XML feed",
+    "Text/xml",
+    "MicroXML",
+    "XML feeds",
+    "Start-tag",
+    "XML parser",
+    "XML tag set",
+    "Pull parser",
+    "XML comment",
+    "Dynamic XML",
+    "XML document"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ruby",
+   "aliases": [
+    "rb",
+    ".rbw",
+    "YJIT",
+    "Rubylang",
+    "Ruby prog",
+    "ISO 30170",
+    "Ruby Rogues",
+    "Ruby language",
+    "Ruby-lang.org",
+    "ISO/IEC 30170",
+    "Ruby programming",
+    "Eigenclass model",
+    "Interactive Ruby Shell",
+    "Ruby computer language",
+    "Ruby Enterprise Edition"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "PowerShell",
+   "aliases": [
+    "MSH",
+    "PoSH",
+    ".ps1",
+    "Pash",
+    "Pwsh",
+    ".psc1",
+    ".psd1",
+    ".psm1",
+    ".pssc",
+    ".psrc",
+    "Cmdlet",
+    "Cmdlets",
+    ".ps1xml",
+    "Monad shell",
+    "Powershell.exe"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Prolog",
+   "aliases": [
+    "Prolog II",
+    "ISO 13211",
+    "ISO-Prolog",
+    "Prolog-MPI",
+    "Prolog III",
+    "Prolog atom",
+    "ISO/IEC 13211",
+    "ISO/IEC 13211-1",
+    "ISO/IEC 13211-2",
+    "Prolog language",
+    "Prologue language",
+    "Criticism of Prolog",
+    "Programming in Logic",
+    "Design patterns in Prolog",
+    "Prolog programming language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Julia",
+   "aliases": [
+    ".jl",
+    "Julialang",
+    "FemtoLisp",
+    "Julialang.org",
+    "Julia language",
+    "Julia programming language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Smalltalk",
+   "aliases": [
+    "Smalltak",
+    "ParcPlace",
+    "Smalltalk/X",
+    "Smalltalk-80",
+    "Smalltalk-72",
+    "ObjectStudio",
+    "OpenSmalltalk",
+    "Little Smalltalk",
+    "Visual Smalltalk",
+    "Smalltalk syntax",
+    "ParcPlace Systems",
+    "Reflection in Smalltalk",
+    "SmallTalk programming language",
+    "Control structures in Smalltalk"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Scheme",
+   "aliases": [
+    "R5RS",
+    "R4RS",
+    "R6RS",
+    "Set!",
+    "LAML",
+    "RnRS",
+    "R7RS",
+    "Err5rs",
+    "Dr. Scheme",
+    "R5RS Scheme",
+    "Scheme Lisp",
+    "Scheme Links",
+    "Scheme language",
+    "Scheme progamming language",
+    "Scheme Programming language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "PL/I",
+   "aliases": [
+    "PL/1",
+    "X3J1",
+    "SL/1",
+    "PL/MP",
+    "PL/MI",
+    "PLI-86",
+    "PL/I-80",
+    "VAX PL/I",
+    "DEC PL/I",
+    "Visual PL/1",
+    "PL1 language",
+    "Raincode PL/1",
+    "Criticism of PL/I",
+    "PLI programming language",
+    "PL1 programming language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Common Lisp",
+   "aliases": [
+    "Lisp-1",
+    "2-lisp",
+    "2-lsip",
+    "Tagbody",
+    "Macrolet",
+    "Quicklisp",
+    "Corman lisp",
+    "Common Lisper",
+    "OKI Common Lisp",
+    "ANSI Common Lisp",
+    "ANSI X3.226-1994",
+    "Lisp-1 vs. Lisp-2",
+    "Lucid Common Lisp",
+    "Corman Common Lisp"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ada",
+   "aliases": [
+    "Ada95",
+    "Ada83",
+    "Ada 9X",
+    "Adalang",
+    "Ada 2005",
+    "Ada prog",
+    "Ada 2012",
+    "Ada 2022",
+    "Libadalang",
+    "Access type",
+    "Ada language",
+    "MIL-STD-1815",
+    "Access types",
+    "Limited type",
+    "Ada programming"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Lua",
+   "aliases": [
+    "AAuto",
+    "Luafy",
+    "Aardio",
+    "Lua 5.1",
+    "Lua.org",
+    "Luafied",
+    "Lua script",
+    "Lua syntax",
+    "MoonScript",
+    "Luafication",
+    "Lua language",
+    "LUA Scripting",
+    "Inheritance in Lua",
+    "Lua scripting language",
+    "Lua Programming Language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Haskell",
+   "aliases": [
+    "hs",
+    "Haskil",
+    "Haskill",
+    "Hackage",
+    "HackageDB",
+    "O'Haskell",
+    "Haskell 98",
+    "Haskell.org",
+    "Haskell 2010",
+    "Eager Haskell",
+    "Haskell-prime",
+    "Haskell language",
+    "Homotopy Haskell",
+    "Haskell programming",
+    "Criticism of Haskell"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Scratch",
+   "aliases": [
+    ".sb2",
+    ".sb3",
+    ".sb file",
+    "Stax.fun",
+    ".sb2 file",
+    ".sb3 file",
+    "Scratch 3",
+    "PenguinMod",
+    "Scratch.org",
+    "Scratch 3.0",
+    "Scratch Lab",
+    "Scratch mit",
+    "Scratch Wiki",
+    "Turbowarp.org"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "SQL",
+   "aliases": [
+    "Type",
+    "Grant",
+    "Types",
+    "SEQUEL",
+    "Revoke",
+    "Comment",
+    "ANSI SQL",
+    "SQL type",
+    "Sql types",
+    "Data type",
+    "SQL script",
+    "Data types",
+    "Field type",
+    "SQL Servers",
+    "Field types"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "OpenCL",
+   "aliases": [
+    "Clinfo",
+    "OpenCL C",
+    "OpenCL 1.2",
+    "OpenCL 2.0",
+    "OpenCL 1.1",
+    "OpenCL 3.0",
+    "Compute device",
+    "Open Compute Library",
+    "Open Computing Language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "TeX",
+   "aliases": [
+    "Teχ",
+    "TeKh",
+    "TeX82",
+    "TeX Macro",
+    "Plain TeX",
+    "Math mode",
+    "TeX markup",
+    "TeX license",
+    "TeX Primitive",
+    "TeX Users Group",
+    "Tau Epsilon Chi"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "D",
+   "aliases": [
+    "Dlang",
+    "D language",
+    "D programming",
+    "Digital Mars D",
+    "Stupid D Compiler",
+    "D programming language",
+    "Digital Mars D programming language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kotlin",
+   "aliases": [
+    ".kt",
+    "Kotlin syntax",
+    "Kotlinlang.org",
+    "Kotlin programming language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "MATLAB",
+   "aliases": [
+    ".mat",
+    "M file",
+    "Nntool",
+    "EConnectome",
+    "MATLAB syntax",
+    "MatLab Software",
+    "Matrix laboratory",
+    "Alternatives to MATLAB",
+    "Matlab programming language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "ABAP",
+   "aliases": [
+    "ABAP/4",
+    "T-code",
+    "SAP ABAP",
+    "Abap Objects",
+    "Transaction code",
+    "ABAP programming language",
+    "Advanced Business Application Programming",
+    "Allgemeiner Berichts Aufbereitungs Prozessor"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "WebAssembly",
+   "aliases": [
+    ".wat",
+    "WASM",
+    "Webasm",
+    "Binaryen",
+    "Webassembly.org",
+    "Bytecode Alliance",
+    "WebAssembly text format",
+    "Linear Assembly Bytecode",
+    "WebAssembly System Interface"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "AWK",
+   "aliases": [
+    "Nawk",
+    "Gawk",
+    "Tawk",
+    "GNU Awk",
+    "Awk language",
+    "One true AWK",
+    "Awk programming language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Forth",
+   "aliases": [
+    "MacFORTH",
+    "Forth-II",
+    "ANS Forth",
+    "FIG-Forth",
+    "ISO 15145",
+    "ISO/IEC 15145",
+    "Forth language",
+    "Reverse Polish",
+    "Forth Interest Group",
+    "Forth virtual machine",
+    "Forth programming language"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Visual Basic",
+   "aliases": [
+    "VB",
+    "VB6",
+    "VB3",
+    "VB4",
+    "VBDOS 1.0",
+    "Virtual Basic",
+    "Visual basic 6",
+    "Visual Basic 5",
+    "Visual Basic 3",
+    "Visual Basic 6.0",
+    "Visual Basic Control",
+    "Visual Basic Classic",
+    "Classic Visual Basic",
+    "Visual Basic for DOS",
+    "Visual Basic 6 Portable"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "F Sharp",
+   "aliases": [
+    ".fs",
+    "Foctothorpe",
+    "Microsoft F",
+    "F sharp language",
+    "Sequence expression",
+    "F♯ programming language",
+    "Computation expressions",
+    "F sharp programming language",
+    "F Pound programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Eiffel",
+   "aliases": [
+    "ECMA-367",
+    "Eiffel lang",
+    "ISO/IEC 25436",
+    "Eiffel language",
+    "Eiffel programming",
+    "Generics in Eiffel",
+    "Eiffel programming language",
+    "Eifeel programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "R",
+   "aliases": [
+    "RGL",
+    "RPro",
+    "GNU S",
+    "GNU R",
+    "Rlang",
+    "R-Stat",
+    "R News",
+    "R code",
+    "R Open",
+    "Rstats",
+    "R Project",
+    "ParallelR",
+    "Program R",
+    "R language",
+    "R core team"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "ActionScript",
+   "aliases": [
+    "AS",
+    "AS3",
+    "ActionScript 2",
+    "ActionScript 3",
+    "ActionScript 2.0",
+    "ActionScript 3.0",
+    "Flash Action Script",
+    "ActionScript code protection"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Clojure",
+   "aliases": [
+    "Babashka",
+    "Compojure",
+    "ClojureScript",
+    "Extensible Data Notation"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "XSLT",
+   "aliases": [
+    "XLST",
+    ".xsl",
+    "XSLT 2.0",
+    "XSLT processor",
+    "Muenchian method",
+    "XSL Transformation",
+    "Muenchian grouping",
+    "XML template engine",
+    "XSL Transformations",
+    "XML template processor",
+    "XSLT/Muenchian grouping"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "TypeScript",
+   "aliases": [
+    "TS",
+    ".tsx",
+    "Typescriptlang.org",
+    "Microsoft TypeScript",
+    "TypeScript syntax and semantics"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Erlang",
+   "aliases": [
+    "HiPE",
+    "CEAN",
+    "Erlang/OTP",
+    "Erlang.org",
+    "Core Erlang",
+    "Erlang language",
+    "Data types in Erlang",
+    "Erlang programming language",
+    "Comprehensive Erlang Archive Network"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Turbo Pascal",
+   "aliases": [
+    "TURBO.EXE",
+    "Borland Pascal",
+    "Runtime error 200",
+    "Turbo Pascal for Windows"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "ALGOL",
+   "aliases": [
+    "Algol-like",
+    "Triplex-ALGOL",
+    "Algol language",
+    "Triplex-ALGOL 60",
+    "Algorithmic language",
+    "Computer language ALGOL",
+    "Triplex-ALGOL Karlsruhe",
+    "Algol programming language",
+    "Triplex-ALGOL 60 Karlsruhe"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tcl",
+   "aliases": [
+    "TclTk",
+    "TcLib",
+    "Upvar",
+    "TclLib",
+    "Uplevel",
+    "Tclllib",
+    "Safe-Tcl",
+    "Tool Command Language",
+    "Tcl programming language",
+    "Object-oriented programming in Tcl"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "ALGOL 68",
+   "aliases": [
+    "ALGOL X",
+    "UЭль-76",
+    "GOST 27974-88",
+    "GOST 27975-88",
+    "ALGOrithmic Language 1968",
+    "AL-76 programming language",
+    "ALGOL X programming language",
+    "ALGOL 68 programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "OCaml",
+   "aliases": [
+    "MetaOCaml",
+    "Ocamlyacc",
+    "Ocaml.org",
+    "Objective CAML",
+    "OCaml Package Manager",
+    "Ocaml programming language",
+    "Objective Caml programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "PostScript",
+   "aliases": [
+    "PS",
+    "PostScipt",
+    "PSCRIPT.DRV",
+    "PostScript 3",
+    "PScript5.dll",
+    "Adobe PostScript",
+    "PostScript language",
+    "PostScript programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "AppleScript",
+   "aliases": [
+    ".scpt",
+    "Osascript",
+    "AppleScript Studio",
+    "JavaScript for Automation",
+    "Open Scripting Architecture",
+    "AppleScript programming language",
+    "Open Scripting Architecture extensions"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dart",
+   "aliases": [
+    "DartLang",
+    "ECMA-408",
+    "Dart.dev",
+    "ECMA Dart",
+    "Google Dash",
+    "Google Dart",
+    "Dart Editor",
+    "Dart language",
+    "Dart programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Make",
+   "aliases": [
+    "Mk",
+    "Gmake",
+    "Nmake",
+    "Dmake",
+    ".PHONY",
+    "Makefile",
+    "GNU make",
+    "Makefiles",
+    "Make clean",
+    "Make software"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Apache Groovy",
+   "aliases": [
+    "Groovy",
+    "JSR 241",
+    "Grooscript",
+    "James Strachan",
+    "Groovy language",
+    "Groovy-lang.org",
+    "Groovy programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "GNU Octave",
+   "aliases": [
+    "Octave",
+    "QtOctave",
+    "Octave software",
+    "Octave programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "VisiCalc",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Visual Basic for Applications",
+   "aliases": [
+    "VBA",
+    "Word Macro",
+    "VBA macros",
+    "Microsoft word macro",
+    "Macro microsoft word",
+    "Microsoft visual basic for applications"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Job Control Language",
+   "aliases": [
+    "JCL",
+    "JECL",
+    "IBM JCL",
+    "Job statement",
+    "Job Control Statements",
+    "Job management language",
+    "Job entry control language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Nim",
+   "aliases": [
+    "Nimrod",
+    "Nimlang",
+    "Nim language",
+    "Nim programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "C shell",
+   "aliases": [
+    "csh",
+    "tcsh",
+    "csh.1",
+    "Berkeley shell"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "PL/SQL",
+   "aliases": [
+    "P/SQL",
+    "StepSqlite",
+    "Data types in PL/SQL",
+    "Procedural Language/Structured Query Language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "XPath",
+   "aliases": [
+    "XPath 1",
+    "XML Path",
+    "XPath 1.0",
+    "XML Path Language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Gambas",
+   "aliases": [
+    "HBasic",
+    "KBasic",
+    "Basic For Qt",
+    "Gambas Software Farm",
+    "Gambas Almost Means Basic",
+    "Gambas programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Logo",
+   "aliases": [
+    "DR LOGO",
+    "Logowiki",
+    "Lego Logo",
+    "ObjectLOGO",
+    "LogoPlayer",
+    "Apple Logo",
+    "Logo turtle",
+    "Acornsoft Logo",
+    "Logo programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "IBM RPG",
+   "aliases": [
+    "RPG",
+    "RPGLE",
+    "RPG IV",
+    "RPG-II",
+    "Program cycle",
+    "Right Program Guide",
+    "Report program generator",
+    "RPG programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Modula-2",
+   "aliases": [
+    "PIM4",
+    "ISO 10514",
+    "ISO/IEC 10514",
+    "Turbo Modula-2",
+    "Modula-2 language",
+    "Modula2 programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Object Pascal",
+   "aliases": [
+    "Object-Oriented Pascal"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Standard ML",
+   "aliases": [
+    "SML",
+    "Mosml",
+    "Poly/ML",
+    "MoscowML",
+    "Opaque ascription",
+    "SML programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Brainfuck",
+   "aliases": [
+    "BF",
+    "BrainF",
+    "Mod bf",
+    "Ook Ook",
+    "Brainoof",
+    "Brainf**k",
+    "Brainf*ck",
+    "Brainfork",
+    "Brainfsck",
+    "Brain****",
+    "Brainyucky",
+    "Brainfrick",
+    "branflakes",
+    "Brainfuck language",
+    "Brainfuck programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Zig",
+   "aliases": [
+    "Ziglang",
+    "Zig language",
+    "Andrew Kelley",
+    "Zig programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Raku",
+   "aliases": [
+    "NQP",
+    ".pm6",
+    "Perl6",
+    "Niecza",
+    ".rakumod",
+    "Pointy block",
+    "Niecza Perl 6",
+    "Macros in Raku",
+    "Camelia, the Raku Bug"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Maple",
+   "aliases": [
+    "Maple V",
+    "MapleNet",
+    "Maple TA",
+    "Maple software",
+    "Maple programming language",
+    "Maple computer algebra system"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Plankalkül",
+   "aliases": [
+    "Plankalcul",
+    "Rechenplan",
+    "Plankalkuel",
+    "Plan Calculus",
+    "Der Plankalkül",
+    "Zuse Plankalkül",
+    "Computation plan",
+    "Planfertigungsgerät",
+    "Plan assembly device"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Icon",
+   "aliases": [
+    "SL5",
+    "Icon language",
+    "Icon programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "ALGOL 60",
+   "aliases": [
+    "LEAP",
+    "ECMA-2",
+    "ISO 1538",
+    "LEAP programming language",
+    "Algorithmic Language 1960",
+    "ALGOL 60 programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Wolfram Mathematica",
+   "aliases": [
+    "mma",
+    "Publicon",
+    "MathLink",
+    "Mathmatica",
+    "Mathematica 9",
+    "WebMathematica",
+    "Wolfram's Mathematica",
+    "Wolfram Data Framework",
+    "Wolfram Mathematica 7.0"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "WebGL",
+   "aliases": [
+    "WebGL2",
+    "Canvas3D",
+    "Sylvester.js",
+    "Web Graphics Library"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Processing",
+   "aliases": [
+    "P5",
+    ".pde",
+    "P5.js",
+    "Proce55ing",
+    "Processing 4",
+    "Processing IDE",
+    "Processing.org"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Racket",
+   "aliases": [
+    "DrRacket",
+    "MzScheme",
+    "DrScheme",
+    "Plt scheme",
+    "PLT Racket",
+    "Racket lang",
+    "Racket scheme",
+    "Racket language",
+    "Racket programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "CICS",
+   "aliases": [
+    "CICS TS",
+    "IBM CICS",
+    "Exec cics",
+    "CICS Project",
+    "CICS Transaction Server",
+    "Customer Information Control System"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Simula",
+   "aliases": [
+    "Simula67",
+    "Simula I",
+    "Simula programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Datalog",
+   "aliases": [
+    "Magic Sets algorithm",
+    "Semi-naïve evaluation"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sinclair BASIC",
+   "aliases": [
+    "BASIC48",
+    "ZX BASIC",
+    "Symbol shift",
+    "Spectrum BASIC",
+    "Sinclair BASIC programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Lean",
+   "aliases": [
+    "Lean 3",
+    "Lean 4",
+    "Mathlib",
+    "Lean FRO",
+    "Lean proof",
+    "Lean prover",
+    "Lean compiler",
+    "Mathlib Initiative",
+    "Lean theorem prover",
+    "Lean proof assistant"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rexx",
+   "aliases": [
+    "Pmrexx",
+    "IBM REXX",
+    "Personal REXX",
+    "Portable REXX",
+    "Enterprise REXX",
+    "Quercus Personal REXX",
+    "Kilowatt Portable REXX",
+    "Rexx programming language",
+    "Enterprise Alternatives REXX",
+    "Restructured Extended Executor"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "MUMPS",
+   "aliases": [
+    "ISO 15851",
+    "ISO 15852",
+    "ISO 11756",
+    "MUMPS users",
+    "M technology",
+    "MUMPS syntax",
+    "ISO/IEC 11756",
+    "ISO/IEC 15852",
+    "ISO/IEC 15851",
+    "MUMPS language",
+    "Mumps compiler",
+    "Major Users Of MUMPS",
+    "MUMPS Language Syntax",
+    "Digital Standard MUMPS",
+    "MUMPS programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "KornShell",
+   "aliases": [
+    "ksh",
+    "Mksh",
+    "Pdksh",
+    "Ksh93",
+    "Ksh88",
+    "ast-ksh"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Oberon",
+   "aliases": [
+    "OberonX",
+    "Oberon-V",
+    "Oberon-1",
+    "Oberon-07",
+    "Oberon programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "XQuery",
+   "aliases": [
+    "XQL",
+    "XQuery Update",
+    "XML query language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Blitz BASIC",
+   "aliases": [
+    "B3d",
+    "Monkey",
+    "Blitz3D",
+    "Blitz2D",
+    "BlitzMAX",
+    "Monkey X",
+    "BlitzPlus",
+    "Mark Sibly",
+    "Mark Silby",
+    "Blitz Research",
+    "Blitz Basic example code",
+    "Blitz BASIC programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Integer BASIC",
+   "aliases": [
+    "Apple BASIC",
+    "Apple I BASIC",
+    "Integer BASIC programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Microsoft BASIC",
+   "aliases": [
+    "MS BASIC",
+    "BASIC-80",
+    "BASIC-86",
+    "BASIC-68",
+    "BASIC-69",
+    "N88-BASIC",
+    "8K BASIC-80",
+    "NCR Basic+6",
+    "BASIC-80 5.0",
+    "TRS-80 BASIC",
+    "BASIC-80 4.51",
+    "Disk BASIC-80",
+    "Disk BASIC-86",
+    "Xerox BASIC-80",
+    "Level II BASIC"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Inform",
+   "aliases": [
+    "Inform7",
+    "Natural Inform",
+    "Inform programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "VBScript",
+   "aliases": [
+    "VBS",
+    ".vbe",
+    "VBSScript",
+    "Visual Basic Script",
+    "VBScript Programming",
+    "Visual Basic Scripting",
+    "Visual Basic Script Edition",
+    "VBScript programming language",
+    "Visual Basic Scripting Edition",
+    "Microsoft Visual Basic Scripting Edition"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Synchronized Multimedia Integration Language",
+   "aliases": [
+    "SMIL",
+    "Application/smil+xml",
+    "Synchronous Multimedia Integration Language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "JScript",
+   "aliases": [
+    ".jse",
+    "JS script",
+    "Managed JScript",
+    "Microsoft JScript"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Visual FoxPro",
+   "aliases": [
+    "Microsoft Visual FoxPro",
+    "Visual FoxPro programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sed",
+   "aliases": [
+    "Ssed",
+    "Super-sed",
+    "Holdspace",
+    "Patternspace",
+    "Stream EDitor",
+    "Sed programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Atari BASIC",
+   "aliases": [
+    "Atari BASIC programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Vala",
+   "aliases": [
+    ".gir",
+    ".vapi",
+    "Genie",
+    "Valalang",
+    "Vala language",
+    "Vala programming language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "SNOBOL",
+   "aliases": [
+    "Vanilla SNOBOL",
+    "SNOBOL programming language",
+    "String oriented symbolic language"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Metafont",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "High-Level Shader Language",
+   "aliases": [
+    "HLSL",
+    "Slang",
+    "Nvidia Cg",
+    "Shader Model",
+    "Shader Model 3",
+    "Shader model 2",
+    "Shader Model 4",
+    "Shader model 3.0",
+    "Shader Model 2.0",
+    "Shader Model 2.x",
+    "Shader model 4.0",
+    "DirectX Bytecode",
+    "Cg Programming Language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Modula-3",
+   "aliases": [
+    "Modula language",
+    "Generics in Modula-3",
+    "Modula3 programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "IDL",
+   "aliases": [
+    "IDL programming language",
+    "Interactive data language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tiny BASIC",
+   "aliases": [
+    "Tiny basic software",
+    "Palo Alto TinyBASIC",
+    "Tiny BASIC programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dartmouth BASIC",
+   "aliases": [
+    "Dartmouth BASIC programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Microsoft Small Basic",
+   "aliases": [
+    "Small Basic Online",
+    "Small Basic Desktop"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Stata",
+   "aliases": [
+    "Stata J",
+    "Stata Press",
+    "Stata Journal"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mathcad",
+   "aliases": [
+    "PTC Mathcad"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "INTERCAL",
+   "aliases": [
+    "CLWNPA",
+    "Jim Lyon",
+    "C-INTERCAL",
+    "CLC-INTERCAL",
+    "InterCal language",
+    "Abandon all sanity",
+    "InterCal programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Commodore BASIC",
+   "aliases": [
+    "CBM BASIC",
+    "BASIC 2.0",
+    "BASIC 7.0",
+    "PET BASIC",
+    "Commodore BASIC programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Malbolge",
+   "aliases": [
+    "Malboge",
+    "Malbodge",
+    "Malbloge",
+    "Ben Olmstead",
+    "Malbolge Unshackled",
+    "Malbolge programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rebol",
+   "aliases": [
+    "Rebol 3",
+    "REBOL programming language",
+    "Relative Expression-Based Object Language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Modelica",
+   "aliases": [
+    "Dynasim",
+    "Martin Otter"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sass",
+   "aliases": [
+    "Scss",
+    "Libsass",
+    "Sass CSS",
+    "Sassy CSS",
+    "Sass-lang.com",
+    "Syntactically awesome style sheets"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "XUL",
+   "aliases": [
+    "XBL",
+    "XBL2",
+    "ZOOL",
+    "XBL 2.0",
+    "UI Chrome",
+    "UI language",
+    "Chrome Mozilla",
+    "There.is.only.xul",
+    "XML Binding Language",
+    "XML User Interface Language",
+    "EXtensible Bindings Language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "SCUMM",
+   "aliases": [
+    "SCUMM engine",
+    "Script Creation Utility for Maniac Mansion"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "AMOS",
+   "aliases": [
+    "AMOS Pro",
+    "Easy AMOS",
+    "AMOS BASIC",
+    "AMOS Professional",
+    "AMOS BASIC programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "PowerBASIC",
+   "aliases": [
+    ".TBH",
+    "TBHELP.TBH",
+    "Turob Basic",
+    "PowerBASIC Console Compiler",
+    "PowerBasic programming language",
+    "Turbo BASIC programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Svelte",
+   "aliases": [
+    "Sapper",
+    "Ractive",
+    "Sveltejs",
+    "SvelteKit",
+    "Ractive.js",
+    "Svelte.dev"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "SystemVerilog",
+   "aliases": [
+    "IEEE 1800"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bc",
+   "aliases": [
+    "GNU bc",
+    "UNIX bc",
+    "Basic Calculator",
+    "Bc programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "BCPL",
+   "aliases": [
+    "O-code",
+    "BCPL language",
+    "O-code machine",
+    "BCPL programming language",
+    "Before C Programming Language",
+    "Basic Combined Programming Language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "ML",
+   "aliases": [
+    "ML language",
+    "ML programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Self",
+   "aliases": [
+    "Selflang",
+    "Self computer language",
+    "Self programing language",
+    "SELF programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "TECO",
+   "aliases": [
+    "TECO/Example",
+    "Text Editor & Corrector",
+    "Teco programming language",
+    "Tape Editor and Corrector",
+    "Text Editor and sCorrector"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "AutoHotkey",
+   "aliases": [
+    "AHK",
+    "AuotHotkey",
+    "Autohotkey.com"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "NetLogo",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Dylan",
+   "aliases": [
+    "OpenDylan",
+    "Gwydion Dylan",
+    "Dylan language",
+    "Dylan programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Elm",
+   "aliases": [
+    "Elmlang"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Object REXX",
+   "aliases": [
+    "Roo!",
+    ".cls",
+    ".rxs",
+    ".rex",
+    ".orx",
+    "OREXX",
+    "RxFtp",
+    ".rexg",
+    ".rexp",
+    "OoREXX",
+    "RxSock",
+    "RxMath",
+    "IBM Oryx",
+    "OoDialog"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bourne shell",
+   "aliases": [
+    "sh",
+    "/bin/sh",
+    "Bournegol",
+    "Born shell",
+    "Bourn shell",
+    "BSD Bourne Shell",
+    "System V Bourne Shell"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ladder logic",
+   "aliases": [
+    "Start/stop logic",
+    "Relay Ladder Logic",
+    "Ladder programming",
+    "Ladder programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Whitespace",
+   "aliases": [
+    "Whitespace programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Apache Ant",
+   "aliases": [
+    "Ant",
+    "Build.xml",
+    "Ant Script",
+    "Jakarta Ant",
+    "Another neat tool"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "CoffeeScript",
+   "aliases": [
+    "Coffeescript.org",
+    "Iced CoffeeScript",
+    "CoffeeScript syntax"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Common Intermediate Language",
+   "aliases": [
+    "CIL",
+    "MSIL",
+    "Intermediate Language",
+    "Windows Intermediary Language",
+    "Microsoft Intermediate Language",
+    "Common Intermediate Language syntax"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "GNU Guile",
+   "aliases": [
+    "GEL",
+    "Guile",
+    "Guile Scheme",
+    "GNU Extension Language",
+    "Guile programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Emacs Lisp",
+   "aliases": [
+    ".el",
+    ".elc",
+    "Elisp",
+    "Emacs Lisp programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "HyperTalk",
+   "aliases": [
+    "XCMD",
+    "XFCN",
+    "XTalk",
+    "HyperTalk programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "BBC BASIC",
+   "aliases": [
+    "BBC BASIC programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Business Process Execution Language",
+   "aliases": [
+    "BPEL",
+    "XLANG",
+    "BPEL4WS",
+    "WS-BPEL",
+    "BPEL4People",
+    "Process choreography",
+    "WS-BPEL Extension for People",
+    "IBM Web Services Flow Language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Q Sharp",
+   "aliases": [
+    "Quantum Development Kit"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Altair BASIC",
+   "aliases": [
+    "MITS BASIC",
+    "MITS 4K BASIC",
+    "MITS 8K BASIC",
+    "Altair 4K BASIC",
+    "Altair 8K BASIC",
+    "Altair Disk BASIC",
+    "MITS Altair BASIC",
+    "MITS Altair 4K BASIC",
+    "MITS Altair 8K BASIC",
+    "Altair Extended BASIC",
+    "Altair Extended ROM BASIC",
+    "Altair BASIC programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Cython",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "J",
+   "aliases": [
+    "J Language",
+    "J programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Applesoft BASIC",
+   "aliases": [
+    "badgear NT POINT BREAK",
+    "Applesoft BASIC programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "JOSS",
+   "aliases": [
+    "CITRAN",
+    "JOSS II",
+    "EasyFox",
+    "JOSS programming language",
+    "JOHNNIAC Open Shop System"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Quartz Composer",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "DRAKON",
+   "aliases": [
+    "Drakon-chart",
+    "DRAKON Editor"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mojo",
+   "aliases": [
+    "Mojo Lang",
+    "Modular AI",
+    "Modular Inc.",
+    "Mojo language",
+    "Mojo programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Extended Backus–Naur form",
+   "aliases": [
+    "EBNF",
+    "ISO 14977",
+    "Extended BNF",
+    "ISO/IEC 14977"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Xojo",
+   "aliases": [
+    "RBScript",
+    "REALBasic",
+    "Real Studio",
+    "Real Software",
+    "Geoff Perlman",
+    "REAL Software, Inc.",
+    "REALBASIC programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Oz",
+   "aliases": [
+    "Oz programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rocq",
+   "aliases": [
+    "Coq",
+    "Coq project",
+    "Rocq Prover",
+    "Coq.inria.fr",
+    "Coq proof assistant"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "AutoIt",
+   "aliases": [
+    "AI3",
+    ".au3",
+    "AutoIt3",
+    "Autoit script"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Scilab",
+   "aliases": [
+    "Xcos"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Paradox",
+   "aliases": [
+    "Paradox 8",
+    "Corel Paradox",
+    "Borland Paradox",
+    "Corel Paradox 8",
+    "Paradox database",
+    "Paradox Database 8",
+    "PARADOX programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "OpenGL Shading Language",
+   "aliases": [
+    "Glsl",
+    "Glslang",
+    "GLSL ES",
+    "OpenGL Shader Language",
+    "OpenGL ES Shading Language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "GPSS",
+   "aliases": [
+    "Gordon's Programmable Simulation System"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Wolfram Language",
+   "aliases": [
+    "Mathematica language",
+    "Mathematica programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "QML",
+   "aliases": [
+    "QT Meta Language",
+    "Qt Modeling Language",
+    "Qt Meta-object Language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ceylon",
+   "aliases": [
+    "Ceylon Project",
+    "Eclipse Ceylon"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Euphoria",
+   "aliases": [
+    "Openeuphoria",
+    "Robert Craig",
+    "Rapid euphoria",
+    "Euphoria language",
+    "Openeuphoria group",
+    "Euphoria programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "XACML",
+   "aliases": [
+    "Xacl",
+    "XACML PDP",
+    "Policy Enforcement Point",
+    "Policy Information Point",
+    "Extensible Access Control Markup Language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Elixir",
+   "aliases": [
+    "José Valim",
+    "Elixirlang",
+    "Elixir language",
+    "Elixir programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Miranda",
+   "aliases": [
+    "Miranda language",
+    "Miranda programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Cilk",
+   "aliases": [
+    "Cilk++",
+    "OpenCilk",
+    "CilkChess",
+    "Cilk Arts",
+    "Task stealing",
+    "Intel Cilk Plus",
+    "Cilk programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "SuperCollider",
+   "aliases": [
+    "SuperCollider programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "CLU",
+   "aliases": [
+    "CLU programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "FRACTRAN",
+   "aliases": [
+    "PRIMEGAME"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Extensible Application Markup Language",
+   "aliases": [
+    "XALM",
+    "XOML",
+    "XAML",
+    "XMAL",
+    ".xbf",
+    "XAMLPad",
+    "Extensible Object Markup Language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Uniface",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "QuickBASIC",
+   "aliases": [
+    "QB",
+    "Qb45",
+    "QuickBASIC 4.00",
+    "QuickBASIC 4.50",
+    "Microsoft BASIC PDS",
+    "Microsoft QuickBasic",
+    "Microsoft QuickBASIC compiler",
+    "Professional Development System",
+    "Quick BASIC programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "B",
+   "aliases": [
+    "NB",
+    "B-language",
+    "B programming language",
+    "NB programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Locomotive BASIC",
+   "aliases": [
+    "Locomotive BASIC programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "LOLCODE",
+   "aliases": [
+    "ArnoldC",
+    "LOLPython"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pure Data",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Clean",
+   "aliases": [
+    "Concurrent Clean",
+    "Clean programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "RPL",
+   "aliases": [
+    "ARPL",
+    "SRPL",
+    "RPL/2",
+    "DB48X",
+    "SysRPL",
+    "HP RPL",
+    "NewRPL",
+    "CL50NR",
+    "UserRPL",
+    "System RPL",
+    "Algebraic RPL",
+    "Reverse Polish LISP",
+    "Hewlett-Packard RPL",
+    "RPL programming language",
+    "ROM-based Procedural Language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Curry",
+   "aliases": [
+    "Curry programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "FOCAL",
+   "aliases": [
+    "COKE",
+    "FOCAL8",
+    "FOCAL-W",
+    "FOCAL-69",
+    "U/W FOCAL",
+    "DEC FOCAL",
+    "PS/8 FOCAL",
+    "FOCAL 1969",
+    "FOCAL, 1971",
+    "DEC FOCAL-69",
+    "Digital FOCAL",
+    "OMSI PS/2 FOCAL",
+    "DIGITAL FOCAL-69",
+    "PS/8 FOCAL, 1971",
+    "FOrmula CALculator"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "PL/M",
+   "aliases": [
+    "PL/M-86",
+    "PL/M-80",
+    "PL/M-51",
+    "PL/M-96",
+    "PL/M-286",
+    "Intel PL/M",
+    "PL/M 86/88",
+    "VAX-PL/M-86",
+    "IRMX 86 PL/M",
+    "Intel PL/M-86",
+    "Intel PL/M-80",
+    "Intel PL/M-51",
+    "Intel PL/M-96",
+    "Intel PL/M 286",
+    "Intel PL/M 86/88"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "GW-BASIC",
+   "aliases": [
+    "Gee-Whiz BASIC",
+    "GW-BASIC programming language",
+    "Microsoft GW-BASIC interpreter"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Simulink",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "ColdFusion Markup Language",
+   "aliases": [
+    "CFML"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "TLA+",
+   "aliases": [
+    "TLAPS",
+    "TLA Toolbox",
+    "TLA+ Toolbox",
+    "TLA+ Proof System"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "G-code",
+   "aliases": [
+    "G & M",
+    "RS-274",
+    "RS274D",
+    "G-codes",
+    "ISO 6983",
+    "ISO 6983-1",
+    "EIA RS-274-D",
+    "Gerber RS-274D",
+    "G Programming Language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "LiveCode",
+   "aliases": [
+    "RunRev",
+    "RevTalk",
+    "MetaCard",
+    "Transcript",
+    "Revolution",
+    "Runtime Revolution",
+    "Runtime Revolution Ltd",
+    "Revolution programming language",
+    "Transcript programming language",
+    "Revolution Transcript programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "JOVIAL",
+   "aliases": [
+    "JOVIAL J3",
+    "JOVIAL J73",
+    "MIL-STD-1589",
+    "JOVIAL language",
+    "JOVIAL programming language"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Asm.js",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "TI-BASIC",
+   "aliases": [
+    "TI-84 Plus Programming",
+    "TI-BASIC programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Max",
+   "aliases": [
+    "MaxMSP",
+    "Patcher",
+    "Max for Live",
+    "Max MSP Jitter"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "UCSD Pascal",
+   "aliases": [
+    "P-System",
+    "UCSD p-System"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Visual J Sharp",
+   "aliases": [
+    "J＃",
+    "J Sharp programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Solidity",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Visual J++",
+   "aliases": [
+    "J Plus Plus",
+    "Microsoft Visual J++",
+    "Microsoft J Plus Plus",
+    "Windows Foundation Classes"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Oxygene",
+   "aliases": [
+    "Delphi Prism",
+    "Chrome programming language",
+    "Oxygene programming language",
+    "Next Generation Object Pascal",
+    "Oxygene Programming Language Syntax"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "AMPL",
+   "aliases": [
+    "AMPL programming language",
+    "A Mathematical Programming Language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Harbour",
+   "aliases": [
+    "XHarbour",
+    "Harbour compiler"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pharo",
+   "aliases": [
+    "Pharo-Project"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Metamath",
+   "aliases": [
+    "Set.mm",
+    "Metamath.org",
+    "Metamath program",
+    "Metamath Proof Explorer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Music Macro Language",
+   "aliases": [
+    "MML",
+    "Standard Musical Expression"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "IDEF1X",
+   "aliases": [
+    "IDEF1",
+    "Logical database design technique",
+    "Integration DEFinition - Data Modeling",
+    "Integration DEFinition for Data Modeling"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "LOOP",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Lasso",
+   "aliases": [
+    "LassoSoft",
+    "Lasso programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Snap!",
+   "aliases": [
+    "BYOB",
+    "Snap berkeley",
+    "Fully licensed",
+    "Snap.berkeley.edu",
+    "Build Your Own Blocks",
+    "Construye tus propios bloques"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "AspectJ",
+   "aliases": [
+    "AJDT",
+    "JAspect",
+    "Chris Maeda",
+    "AspectWerkz"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "PureBasic",
+   "aliases": [
+    "PureBasic programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Informix-4GL",
+   "aliases": [
+    "Informix 4GL/SQL",
+    "IBM Informix 4GL"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Squirrel",
+   "aliases": [
+    "Squirrel programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Printer Command Language",
+   "aliases": [
+    "PCL",
+    "PCL6",
+    "PCL1",
+    "PCL2",
+    "PCL3",
+    "PCL4",
+    "PCL5",
+    "Pcl5e",
+    "HP PCL",
+    "Pcl driver",
+    "Hewlett-Packard PCL",
+    "HP Printer Command Language",
+    "Hewlett-Packard Printer Command Language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Clipper",
+   "aliases": [
+    "CA-Clipper",
+    "Clipper prog",
+    "Nantucket Corporation",
+    "Clipper programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Carbon",
+   "aliases": [
+    "Carbonlang",
+    "Carbon language",
+    "Carbon programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Befunge",
+   "aliases": [
+    "Trefunge",
+    "Befunge-93",
+    "Chris Pressey",
+    "Befunge language",
+    "Befunge programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "COMAL",
+   "aliases": [
+    "UNICOMAL",
+    "OpenComal",
+    "COMAL programming language",
+    "Common Algorithmic Language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "V",
+   "aliases": [
+    "Vlang",
+    "V Language",
+    "V programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "P′′",
+   "aliases": [
+    "Language P\"",
+    "P Prime Prime"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "CHIP-8",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Planner",
+   "aliases": [
+    "Micro-Planner",
+    "PLANNER programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Squeak",
+   "aliases": [
+    "Queak",
+    "SqueakJS",
+    "Andreas Raab",
+    "Squeak License",
+    "Squeak Smalltalk",
+    "Squeak Virtual Machine",
+    "Squeak programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Unobtrusive JavaScript",
+   "aliases": [
+    "Unobtrusive scripting"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "BLISS",
+   "aliases": [
+    "BLISS language",
+    "BLISS programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "C++/CLI",
+   "aliases": [
+    "C /CLI",
+    "C++.NET",
+    "C++ clr",
+    "ECMA-372",
+    "C++/Common Language Infrastructure"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Csound",
+   "aliases": [
+    "CsoundAV"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nemerle",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "PascalABC.NET",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "QBasic",
+   "aliases": [
+    "Remline",
+    "Qbasic notes",
+    "Microsoft QBASIC",
+    "QBasic programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Haxe",
+   "aliases": [
+    ".hx",
+    ".hxml",
+    "HashLink",
+    "Haxe Foundation"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "SPARK",
+   "aliases": [
+    "Ada Spark",
+    "RavenSPARK",
+    "SPARK Toolset",
+    "SPARK language",
+    "SPARK Examiner",
+    "SPADE Ada Kernel",
+    "SPARK Programming Language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Agda",
+   "aliases": [
+    "Agda2",
+    "Agda theorem prover"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Cyclone",
+   "aliases": [
+    "Cyclone programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shakespeare Programming Language",
+   "aliases": [
+    "SPL",
+    "Jon Åslund",
+    "Shakespeare",
+    "Shakespeare PL",
+    "Karl Hasselström",
+    "Shakespeare programming languag"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Limbo",
+   "aliases": [
+    "Dis",
+    "Dis virtual machine",
+    "Limbo programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "High Level Assembly",
+   "aliases": [
+    "HLA",
+    "High Level Assembler"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "SAS language",
+   "aliases": [
+    "SAS",
+    "SAS programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "S",
+   "aliases": [
+    "S language",
+    "S programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "IBM BASIC",
+   "aliases": [
+    "BASICA",
+    "ROM BASIC",
+    "Disk BASIC",
+    "IBM BASICA",
+    "BASICA.COM",
+    "BASIC Advanced",
+    "Advanced BASIC",
+    "IBM Disk BASIC",
+    "Cassette BASIC",
+    "Cartridge BASIC",
+    "Microsoft BASICA",
+    "IBM Cassette BASIC",
+    "IBM Advanced BASIC",
+    "IBM Cartridge BASIC",
+    "Microsoft Advanced BASIC"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hack",
+   "aliases": [
+    "Hacklang.org",
+    "Hack language",
+    "Hack programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mesa",
+   "aliases": [
+    "Cedar",
+    "Mesa/Cedar",
+    "Mesa programming language",
+    "Cedar programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Occam",
+   "aliases": [
+    "OCCAM2",
+    "Occam 3",
+    "Occam 2.1",
+    "OCCAM programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Singularity",
+   "aliases": [
+    "Bartok",
+    "Singularity OS",
+    "Microsoft Singularity",
+    "Singularity operating system"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "ROOT",
+   "aliases": [
+    "BLUE",
+    "Root.cern",
+    "CERN ROOT"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "4DOS",
+   "aliases": [
+    "NDOS",
+    ".ION",
+    "JPSoft",
+    "KSTACK",
+    "BATCOMP",
+    "4DOS.COM",
+    "NDOS.COM",
+    "4DOS.INI",
+    "NDOS.INI",
+    "Rex Conn",
+    "4DOSSTAK",
+    "NDOSSTAK",
+    "4HELP.EXE",
+    "4EXIT.BAT",
+    "4EXIT.BTM"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Catrobat",
+   "aliases": [
+    "Catroid",
+    "Pocket Code"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "4th Dimension",
+   "aliases": [
+    "4D",
+    "ACIUS",
+    "4D Software"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "FreeBASIC",
+   "aliases": [
+    "fbc",
+    "Fbasic",
+    "VisualFBEditor"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Server Side Includes",
+   "aliases": [
+    "SSI",
+    ".stm",
+    "Shtml",
+    ".shtm",
+    "Mod include",
+    "Server-parsed HTML",
+    "Server-side include",
+    "Client Side Includes"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Factor",
+   "aliases": [
+    "Factor lang",
+    "Slava Pestov",
+    "Svyatoslav Pestov",
+    "Factor programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Expect",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "AutoLISP",
+   "aliases": [
+    "Vlx",
+    "Vital LISP",
+    "Visual LISP",
+    "AutoLISP programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mizar system",
+   "aliases": [
+    "Mizar",
+    "Mizar project",
+    "Mizar Language",
+    "Mizar Mathematical Library"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "SYCL",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "QB64",
+   "aliases": [
+    "QB32"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "FAUST",
+   "aliases": [
+    "faust.grame.fr"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Maclisp",
+   "aliases": [
+    "Maclips"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Action!",
+   "aliases": [
+    "Action programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Microsoft Macro Assembler",
+   "aliases": [
+    "MASM",
+    "ML64"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Amiga E",
+   "aliases": [
+    "AmigaE programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mercury",
+   "aliases": [
+    "Zoltan Somogyi",
+    "Mercury programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Chicken",
+   "aliases": [
+    "Chicken Scheme",
+    "Cheney on the M.T.A.",
+    "Chicken Scheme compiler"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "ALGOL 58",
+   "aliases": [
+    "IAL",
+    "BALGOL",
+    "IAL programming language",
+    "ALGOrithmic Language 1958",
+    "ALGOL 58 programming language",
+    "International Algebraic Language",
+    "International algorithmic language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Active Server Pages",
+   "aliases": [
+    "ASP",
+    "ASP3",
+    "ASP.Net",
+    "ASP Hints",
+    "Asp Apache",
+    "Classic ASP",
+    "Active Server Page",
+    "ASP programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "MIRC scripting language",
+   "aliases": [
+    "MRC",
+    "MIRC",
+    "MIRC game",
+    "MIRC script",
+    "MRC Scripting Language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "ATS",
+   "aliases": [
+    "ATS2",
+    "ATS language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Robik",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "MAD",
+   "aliases": [
+    "GOM",
+    "MAD/I",
+    "Good Old Mad",
+    "MAD programming language",
+    "Michigan Algorithm Decoder",
+    "Michigan algorithmic decoder"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "SQL Plus",
+   "aliases": [
+    "Sqlplusw.exe",
+    "SQLPlus, SQL Plus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "M4",
+   "aliases": [
+    "GNU m4",
+    "UNIX m4",
+    "M4 macros",
+    "M4 macro language",
+    "M4 programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "JSFuck",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Seed7",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Information Processing Language",
+   "aliases": [
+    "IPL",
+    "IPL-V"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Managed Extensions for C++",
+   "aliases": [
+    "Managed C",
+    "Managed C++",
+    "C++ Managed Extensions",
+    "Managed Extensions for C",
+    "Managed C++ programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Cangjie",
+   "aliases": [
+    "Cangjie programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Haml",
+   "aliases": [
+    "PhpHaml",
+    "HTML Abstraction Markup Language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Turbo C++",
+   "aliases": [
+    "tcc",
+    "Borland Turbo C++"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "MBASIC",
+   "aliases": [
+    "BASCOM",
+    "MBASIC.COM",
+    "BASCOM BASIC",
+    "Microsoft BASCOM",
+    "MBASIC programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Karel",
+   "aliases": [
+    "Karel++",
+    "Karel the robot",
+    "Karel programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hollywood",
+   "aliases": [
+    "Hollywood Designer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Curl",
+   "aliases": [
+    "Curl Surge",
+    "Curl, Inc.",
+    "Curl Contents Language",
+    "Curl programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Netwide Assembler",
+   "aliases": [
+    "NASM",
+    "RDOFF",
+    "Netwide",
+    "Relocatable Dynamic Object File Format"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "STEP-NC",
+   "aliases": [
+    "AP238",
+    "ISO 14649",
+    "ISO 10303-238"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "General algebraic modeling system",
+   "aliases": [
+    "GAMS",
+    "MPSGE",
+    "General Algebraic Modelling System"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Google Apps Script",
+   "aliases": [
+    "GAS",
+    "Code.gs",
+    "Apps Script"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Turing",
+   "aliases": [
+    "Turing+",
+    "Object-Oriented Turing",
+    "Holt Software Associates",
+    "Turing programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "HP-GL",
+   "aliases": [
+    "AGL",
+    "HPGL2",
+    "A Graphics Language",
+    "Hewlett-Packard Graphics Language",
+    "Hewlett-Packard Graphics Language/2"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Caml",
+   "aliases": [
+    "Caml Light",
+    "Catagorical Abstract Machine",
+    "Categorical Abstract Machine Language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Io",
+   "aliases": [
+    "Io language",
+    "Io programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "ABC",
+   "aliases": [
+    "JSON",
+    "Abc programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Linda",
+   "aliases": [
+    "PyLinda",
+    "Linda Programming System"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Idris",
+   "aliases": [
+    "Idris 2"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "VisSim",
+   "aliases": [
+    "SolidThinking Embed"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Arc",
+   "aliases": [
+    "Arc language",
+    "Arc programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Crystal",
+   "aliases": [
+    "Crystallang",
+    "Crystal Language",
+    "Crystal programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Autocode",
+   "aliases": [
+    "Titan Autocode",
+    "Mark 1 Autocode",
+    "Mark I Autocode",
+    "Mercury Autocode",
+    "PEGASUS AUTOCODE"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gremlin",
+   "aliases": [
+    "Apache TinkerPop"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "DYNAMO",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "E",
+   "aliases": [
+    "ERights",
+    "E programming language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "JADE",
+   "aliases": [
+    "JADE 6",
+    "Jade programming language",
+    "Jade Software Corporation",
+    "JADE development environment"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "GnuCOBOL",
+   "aliases": [
+    "OpenCOBOL"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Blockly",
+   "aliases": [
+    "Google Blockly"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "ChucK",
+   "aliases": [
+    "ChiP",
+    "ChucK Programming Language"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "JS++",
+   "aliases": [
+    "JavaScript++"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cuneiform",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "AIMMS",
+   "aliases": [
+    "AIMMS Outer Approximation"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "CPL",
+   "aliases": [
+    "CPL programming language",
+    "Combined Programming Language",
+    "Cambridge Programming Language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "JavaFX Script",
+   "aliases": [
+    "F3"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "FoxPro",
+   "aliases": [
+    "FoxBASE",
+    "FoxPro 2",
+    "FoxBase+",
+    "Fox Software"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cypher",
+   "aliases": [
+    "CQL",
+    "Cypher Query Language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "MetaPost",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Red",
+   "aliases": [
+    "Redlang",
+    "Red language",
+    "Nenad Rakocevic"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "PL/0",
+   "aliases": [
+    "Oberon-0",
+    "PL/0 programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Zonnon",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Lingo",
+   "aliases": [
+    "Lingo programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ballerina",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "DIGITAL Command Language",
+   "aliases": [
+    "DCL",
+    "VAX/VMS DCL",
+    "DCL command language",
+    "Program Development System"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Telescript",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "ALGOL W",
+   "aliases": [
+    "Algol-W programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "BeanShell",
+   "aliases": [
+    "JSR 274"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "ISLISP",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "FLOW-MATIC",
+   "aliases": [
+    "B-0",
+    "Business Language version 0"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Opa",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Etoys",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "SAIL",
+   "aliases": [
+    "MAINSAIL",
+    "Machine Independent SAIL",
+    "SAIL programming language",
+    "Stanford Artificial Intelligence Language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "GT.M",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "FP",
+   "aliases": [
+    "FFP",
+    "FP84",
+    "Formal FP",
+    "FP programming language",
+    "FFP programming language",
+    "FP84 programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "BASIC-PLUS",
+   "aliases": [
+    "BASIC Plus 2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Unlambda",
+   "aliases": [
+    ".unl",
+    "UnLamda programming language",
+    "Unlambda programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "SETL",
+   "aliases": [
+    "ISETLW",
+    "SETL programming language",
+    "SETL2 programming language",
+    "ISETL programming language",
+    "ISETLW programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Oberon-2",
+   "aliases": [
+    "Seneca",
+    "Keiko bytecode"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "NewLISP",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Visual Prolog",
+   "aliases": [
+    "Turbo Prolog"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Java Agent Development Framework",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Grasshopper 3D",
+   "aliases": [
+    "Grasshopper",
+    "David Rutten"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "WATFIV",
+   "aliases": [
+    "Watfor",
+    "Paul H. Dirksen",
+    "WATerloo FORTRAN IV",
+    "WATFIV programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alice",
+   "aliases": [
+    ".a3p"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Stackless Python",
+   "aliases": [
+    "Stackless"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "EGL",
+   "aliases": [
+    "EGL Programming Language",
+    "Enterprise Generation Language",
+    "IBM Enterprise Generation Language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "CLIPS",
+   "aliases": [
+    "CLIPS programming language",
+    "C Language Integrated Production System"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Charm++",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "DataFlex",
+   "aliases": [
+    "Visual DataFlex"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Boo",
+   "aliases": [
+    "Boo interpreter",
+    "Boo programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ezhil",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Fantom",
+   "aliases": [
+    "Fan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "MSX BASIC",
+   "aliases": [
+    "MSX BASIC programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dafny",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "JScript .NET",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "ScratchJr",
+   "aliases": [
+    "Scratchjr.org",
+    "Scratch Junior"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Interlisp",
+   "aliases": [
+    "Interlisp-D",
+    "Interlisp-10",
+    "Medley Interlisp"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "GAP",
+   "aliases": [
+    "Gap-system",
+    "GAP computer algebra system",
+    "Groups, Algorithms and Programming"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Liberty BASIC",
+   "aliases": [
+    "LB",
+    "Liberty BASIC programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "UCBLogo",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Component Pascal",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "QuakeC",
+   "aliases": [
+    "QuakeC programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Transact-SQL",
+   "aliases": [
+    "TSQL"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Magik",
+   "aliases": [
+    "Magik programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "ARexx",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Jakarta Expression Language",
+   "aliases": [
+    "JUEL",
+    "EL 1.1",
+    "EL 2.1",
+    "EL 2.2",
+    "EL 3.0",
+    "EL 3.1",
+    "Expression Language",
+    "Unified Expression Language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "K",
+   "aliases": [
+    "K language",
+    "K programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "PILOT",
+   "aliases": [
+    "Pilot programming language",
+    "Programmed Instruction, Learning, Or Teaching"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "OpenOffice Basic",
+   "aliases": [
+    "OOoBasic",
+    "StarBasic",
+    "StarOffice Basic",
+    "OpenOffice.org Basic"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gleam",
+   "aliases": [
+    "Gleamlang",
+    "Gleam language",
+    "Gleam programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "PL/pgSQL",
+   "aliases": [
+    "Jan Wieck"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "PureScript",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Reaktor",
+   "aliases": [
+    "Native Instruments Reaktor"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "XPL",
+   "aliases": [
+    "XPL programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "P4",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Lucid",
+   "aliases": [
+    "Intensional programming"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "BETA",
+   "aliases": [
+    "chhattisgarhi",
+    "BETA programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "XProc",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Address programming language",
+   "aliases": [
+    "Address",
+    "Address language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Stan",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Turbo-BASIC XL",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "FutureBASIC",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Web",
+   "aliases": [
+    "WEAVE",
+    "TANGLE",
+    "Tangle and weave"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "CORAL",
+   "aliases": [
+    "CORAL66",
+    "Coral 64",
+    "CORAL66 language",
+    "CORAL66 programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Grammatical Framework",
+   "aliases": [
+    "GF"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "HAL/S",
+   "aliases": [
+    "HAL/S-FC",
+    "HAL/S-360",
+    "HAL/S programming language",
+    "High-order Assembly Language/Shuttl"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Text Adventure Development System",
+   "aliases": [
+    "TADS",
+    "TADS3",
+    "TADS interpreter",
+    "TADS programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Control Language",
+   "aliases": [
+    "CLLE",
+    "CL Programming",
+    "IBM i Control Language",
+    "AS/400 Command Language",
+    "AS/400 Control Language",
+    "Control Language Programming"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Atari Microsoft BASIC",
+   "aliases": [
+    "Atari Microsoft BASIC II"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "NewtonScript",
+   "aliases": [
+    "NewtonScript computer language",
+    "NewtonScript programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Speedcoding",
+   "aliases": [
+    "SpeedCo",
+    "Speedcode",
+    "SpeedCo I",
+    "IBM SpeedCo",
+    "IBM Speedcoding",
+    "Speedcoding System",
+    "IBM Speedcoding system",
+    "IBM Type 701 Speedcoding System"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rc",
+   "aliases": [
+    "Es",
+    "Rcsh",
+    "Rc shell",
+    "Es shell",
+    "run commands"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Color BASIC",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Pike",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "TRAC",
+   "aliases": [
+    "TRAC Language",
+    "Trac programming language",
+    "Track programming language",
+    "Text Reckoning And Compiling"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Keysight VEE",
+   "aliases": [
+    "HP VEE",
+    "Agilent VEE",
+    "Visual Engineering Environment"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Stencyl",
+   "aliases": [
+    "Stencylworks"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Game Description Language",
+   "aliases": [
+    "Game Definition Language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bubble",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Cobra",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Clarion",
+   "aliases": [
+    "AppGen",
+    "Softvelocity",
+    "Clarion .NET",
+    "Clarion Programming Language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Open Roberta",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "OpenLisp",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Esterel",
+   "aliases": [
+    "Esterel language",
+    "Esterel programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sieve",
+   "aliases": [
+    "Sieve - mail filtering language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Constraint Handling Rules",
+   "aliases": [
+    "CHR",
+    "LEAPS",
+    "CHR.js"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "A+",
+   "aliases": [
+    "A plus programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "F*",
+   "aliases": [
+    "Fstar"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Asymptote",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Prograph",
+   "aliases": [
+    "Prograph CPX"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ur",
+   "aliases": [
+    "Ur/Web"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "GRASS",
+   "aliases": [
+    "Zgrass",
+    "GRASS programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "ADMB",
+   "aliases": [
+    "AD Model Builder"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fortress",
+   "aliases": [
+    "Fortress programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "YAWL",
+   "aliases": [
+    "Yet Another Workflow Language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sather",
+   "aliases": [
+    "Sather programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Whiley",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "URBI",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "ISWIM",
+   "aliases": [
+    "ISWYM",
+    "The next 700",
+    "I See What You Mean",
+    "If you See What I Mean",
+    "ISWIM programming language",
+    "The Next 700 Programming Languages"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Refal",
+   "aliases": [
+    "Refal programming language",
+    "Recursive functions algorithmic language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "PARI/GP",
+   "aliases": [
+    "GP/PARI",
+    "PARI-GP computer algebra system"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Reason",
+   "aliases": [
+    "ReasonML"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jq",
+   "aliases": [
+    "Yq"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Windows App Studio",
+   "aliases": [
+    "Template Studio",
+    "Windows Template Studio",
+    "Windows Phone App Studio"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Coarray Fortran",
+   "aliases": [
+    "CAF",
+    "Co-array Fortran programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Open Programming Language",
+   "aliases": [
+    "OPL",
+    "Open",
+    "Psion OPL",
+    "OPL programming language",
+    "Organiser Programming Language",
+    "Organizer Programming Language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "GFA BASIC",
+   "aliases": [
+    "GFA BASIC programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "TMG",
+   "aliases": [
+    "TransMoGrifier"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "C++/CX",
+   "aliases": [
+    "C++ component extensions"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "ATLAS Transformation Language",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Close to Metal",
+   "aliases": [
+    "CTM",
+    "DPVM",
+    "THIN",
+    "Close-to-the-Metal",
+    "Thin Hardware INterface",
+    "Data Parallel Virtual Machine"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "MIVA Script",
+   "aliases": [
+    "Htmlscript",
+    "MivaScript programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Basic4android",
+   "aliases": [
+    "B4A"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Xtend",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "MIT/GNU Scheme",
+   "aliases": [
+    "Edwin",
+    "MIT Scheme"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Structured text",
+   "aliases": [
+    "ST",
+    "STX",
+    "St programming",
+    "Structured Control Language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Alef",
+   "aliases": [
+    "Alef programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ratfor",
+   "aliases": [
+    "Ratfiv",
+    "Rational Fortran",
+    "Ratfiv programming language",
+    "Ratfor programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "ALTRAN",
+   "aliases": [
+    "ALPAK"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "True BASIC",
+   "aliases": [
+    "True BASIC programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wiring",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "CMS-2",
+   "aliases": [
+    "CMS-2 programming language"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Open Shading Language",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Basic4ppc",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Atlas Autocode",
+   "aliases": [
+    "AA",
+    "Atlas Autocode programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Game Oriented Assembly Lisp",
+   "aliases": [
+    "GOAL",
+    "OpenGOAL"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Amiga Basic",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "OpenModelica",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "GAUSS",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hy",
+   "aliases": [
+    "Hylang"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Handel-C",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Qore",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "OpenEdge Advanced Business Language",
+   "aliases": [
+    "Webspeed",
+    "Progress",
+    "Progress4GL",
+    "OpenEdge ABL",
+    "Progress DBMS",
+    "Progress RDBMS",
+    "OpenEdge Database",
+    "Advanced Business Language",
+    "OpenEdge Advance Business Language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ch",
+   "aliases": [
+    "Ch interpreter"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "STOS BASIC",
+   "aliases": [
+    "STOS BASIC programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Interpress",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jess",
+   "aliases": [
+    "Jess programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "OpenQASM",
+   "aliases": [
+    "Open Quantum Assembly Language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Abbreviated Test Language for All Systems",
+   "aliases": [
+    "ATLAS",
+    "ALTAS"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "S-PLUS",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "SuperBASIC",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Generative Modelling Language",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "SmallBASIC",
+   "aliases": [
+    "SmallBasic programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chapel",
+   "aliases": [
+    "Chapel programming language",
+    "Cascade High Productivity Language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Flowgorithm",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "InterSystems Caché",
+   "aliases": [
+    "Cache"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Concurrent Haskell",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Assembler",
+   "aliases": [
+    "assembly program"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "ASIC programming language",
+   "aliases": [
+    "ASIC"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Vilnius BASIC",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "APT",
+   "aliases": [
+    "X3J7",
+    "ISO 4343",
+    "APT Computer Language",
+    "APT programming language",
+    "Automatically Programmed Tool"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kodu Game Lab",
+   "aliases": [
+    "Boku",
+    "Kodu"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "QUEL query languages",
+   "aliases": [
+    "QUEL",
+    "PostQUEL",
+    "POSTQUEL query language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Joy",
+   "aliases": [
+    "Manfred von Thun",
+    "Joy programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Charm",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Modula",
+   "aliases": [
+    "Modula programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Unified Parallel C",
+   "aliases": [
+    "UPC",
+    "Parallel C"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Algebraic semantics",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "ESC/P",
+   "aliases": [
+    "ESC/P2",
+    "ESC/POS",
+    "ESC/P-R",
+    "Escape/P",
+    "ESC/P J84",
+    "Epson ESC/P",
+    "Epson ESC/P2",
+    "Epson ESC/P-R",
+    "Epson ESC/P J84",
+    "Epson Standard Code for Printers"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "TouchDesigner",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "CLISP",
+   "aliases": [
+    "GNU CLISP"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "A Sharp",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "PyScript",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kojo",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Microsoft Power Fx",
+   "aliases": [
+    "Power Fx"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "TTCN-3",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "OpenROAD",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "PicoLisp",
+   "aliases": [
+    "PilOS",
+    "Pil21",
+    "PilMCU",
+    "PilBox",
+    "PicoLisp Box",
+    "MiniPicoLisp",
+    "Ersatz PicoLisp",
+    "PicoLisp Operating System"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "CHILL",
+   "aliases": [
+    "Object CHILL",
+    "ISO/IEC 9496",
+    "CCITT High Level Language",
+    "CHILL programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "AngelScript",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Standard ML of New Jersey",
+   "aliases": [
+    "Smlnj",
+    "Standard ML of NJ",
+    "SML of New Jersey",
+    "Standard Meta-Language of New Jersey"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Superbase",
+   "aliases": [
+    "Superbase 4",
+    "Superbase 2",
+    "Superbase database"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Linotte",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "StarLogo",
+   "aliases": [
+    "StarLogoT",
+    "MacStarLogo",
+    "StarLogo TNG",
+    "OpenStarLogo",
+    "StarLogo programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hamilton C shell",
+   "aliases": [
+    "Nicole Hamilton"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Zebra Programming Language",
+   "aliases": [
+    "Zebra"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Euler",
+   "aliases": [
+    "Euler programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nyquist",
+   "aliases": [
+    "Nyquist prompt",
+    "Nyquist programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lustre",
+   "aliases": [
+    "Lustre language",
+    "Lustre programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Unicon",
+   "aliases": [
+    "Unicon programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Rapira",
+   "aliases": [
+    "Rapira programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Visual DialogScript",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Concurrent ML",
+   "aliases": [
+    "CML"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "ALGOL 68C",
+   "aliases": [
+    "ZCODE"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "3DMLW",
+   "aliases": [
+    "3D markup language for web"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Allegro Common Lisp",
+   "aliases": [
+    "Allegro",
+    "Allegro cl",
+    "Allegro lisp",
+    "Franz Allegro Common Lisp"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Game Maker Language",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "X10",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Iota and Jot",
+   "aliases": [
+    "Jot",
+    "Iota, Jot",
+    "Iota combinator"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "CMU Common Lisp",
+   "aliases": [
+    "CMUCL",
+    "Carnegie Mellon University Common Lisp"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "CLIST",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "WMLScript",
+   "aliases": [
+    ".wmls"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Stylus",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Data Language Interface",
+   "aliases": [
+    "DL/I",
+    "DL/1",
+    "Data Language/1",
+    "Data Language/I",
+    "Data Language/One",
+    "IBM Data Language One"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "SIMSCRIPT",
+   "aliases": [
+    "SIMSCRIPT II.5"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Maya Embedded Language",
+   "aliases": [
+    "MEL",
+    "Maya",
+    "Maya programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "SQL/PSM",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "ToonTalk",
+   "aliases": [
+    "ToonTalk computer programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hope",
+   "aliases": [
+    "Hope+",
+    "Hope programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Logtalk",
+   "aliases": [
+    "StackPortal-Labs",
+    "Logtalk programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gosu",
+   "aliases": [
+    "GScript",
+    "About GScript"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yorick",
+   "aliases": [
+    "Yorick programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Incr Tcl",
+   "aliases": [
+    "ITCL",
+    "Incremented Tcl"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "COMIT",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Piet",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "TTCN",
+   "aliases": [
+    "Testing and Test Control Notation"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Compiler Description Language",
+   "aliases": [
+    "CDL",
+    "CDL2"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "CycL",
+   "aliases": [
+    "CycL language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bluespec",
+   "aliases": [
+    "Bluespec, Inc.",
+    "Bluespec SystemVerilog"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Script.NET",
+   "aliases": [
+    "Scipt.NET"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Argus",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "PL360",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cg",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Geometric Description Language",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Instruction list",
+   "aliases": [
+    "Statement List"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Turbo Basic",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "NesC",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "JModelica.org",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "GNU Common Lisp",
+   "aliases": [
+    "GCL"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Microsoft Pascal",
+   "aliases": [
+    "IBM Pascal"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sawzall",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Altera Hardware Description Language",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pascal Script",
+   "aliases": [
+    "IFPS3",
+    "CajScript",
+    "Innerfuse Pascal Script",
+    "RemObjects Pascal Script"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "UnrealScript",
+   "aliases": [
+    "UScript"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "OpenMusic",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Qalb",
+   "aliases": [
+    "Alb",
+    "Qlb"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "High Performance Fortran",
+   "aliases": [
+    "HPF"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Franz Lisp",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "MATH-MATIC",
+   "aliases": [
+    "AT-3",
+    "AT-3 programming language",
+    "MATH-MATIC programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "MLAB",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "AspectC++",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "PEARL",
+   "aliases": [
+    "PEARL programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Protel",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Visual Objects",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Transaction Application Language",
+   "aliases": [
+    "TAL",
+    "Tandem Application Language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Variable Assembly Language",
+   "aliases": [
+    "Val"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Analitik",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Vvvv",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Short Code",
+   "aliases": [
+    "Brief Code",
+    "Short order code"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "LotusScript",
+   "aliases": [
+    "LotusScript programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "LSE",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Aldor",
+   "aliases": [
+    "Aldor programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "TACL",
+   "aliases": [
+    "Tandem Advanced Command Language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "KiXtart",
+   "aliases": [
+    "Kix script"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Halide",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Axum",
+   "aliases": [
+    "Maestro"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "DIBOL",
+   "aliases": [
+    "DIBOL programming language",
+    "Digital's Business Oriented Language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pyomo",
+   "aliases": [
+    "Coopr"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "LiveScript",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "PLEX",
+   "aliases": [
+    "Programming Language for EXchanges"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "WxBasic",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Flow chart language",
+   "aliases": [
+    "FCL"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Casio BASIC",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rocky Mountain BASIC",
+   "aliases": [
+    "RMB",
+    "HTBasic",
+    "RM-BASIC",
+    "High Tech BASIC"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pyrex",
+   "aliases": [
+    "Pyrex programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chez Scheme",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Maude system",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "LYaPAS",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Linden Scripting Language",
+   "aliases": [
+    "LSL"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Newsqueak",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "LPC",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "XBLite",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "XSB",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "FreeFem++",
+   "aliases": [
+    "PCFem",
+    "MacFem",
+    "FreeFem",
+    "FreeFem+"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Forté 4GL",
+   "aliases": [
+    "Forté",
+    "Forté Software",
+    "TOOL Programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bosque",
+   "aliases": [
+    "Bosque programming language"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Common Workflow Language",
+   "aliases": [
+    "CWL"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Oak",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "ACL2",
+   "aliases": [
+    "ACL2 theorem prover"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Stagecast Creator",
+   "aliases": [
+    "Cocoa",
+    "KidSim",
+    "Stagecast"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Active Oberon",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cirq",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "GrGen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hop",
+   "aliases": [
+    "Hop.js"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "T",
+   "aliases": [
+    "T Lisp",
+    "T programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "XL",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alma-0",
+   "aliases": [
+    "Alma",
+    "Alma programming language",
+    "Alma-0 programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Z-level programming language",
+   "aliases": [
+    "ZPL programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gödel",
+   "aliases": [
+    "Goedel",
+    "Godel programming language",
+    "Goedel programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Easy Programming Language",
+   "aliases": [
+    "EPL"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "WQL",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "PIC",
+   "aliases": [
+    "Tpic",
+    "Pikchr",
+    "Pic language",
+    "Pic programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Python for S60",
+   "aliases": [
+    "PyS60",
+    "Python for Symbian"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "C/AL",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Manufacturing Language",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "3APL",
+   "aliases": [
+    "3APL-M",
+    "An Abstract Agent Programming Language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "WordBASIC",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Project Builder",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Microsoft Visual Programming Language",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Futhark",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "JAL",
+   "aliases": [
+    "Just Another Language",
+    "Jal programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "DEC Text Processing Utility",
+   "aliases": [
+    "TPU",
+    "VITPU",
+    "DECTPU",
+    "VAXTPU",
+    "Text Processing Utility",
+    "TPU programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Flapjax",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "BASIC Programming",
+   "aliases": [
+    "Atari 2600 Basic Programming"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Global Arrays",
+   "aliases": [
+    "GA",
+    "Global array"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "FORMAC",
+   "aliases": [
+    "FORMAC programming language",
+    "Formula Manipulation Compiler"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mary",
+   "aliases": [
+    "Kvatro Telecom",
+    "Kvatro Telecom AS",
+    "Mary programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fjölnir",
+   "aliases": [
+    "Fjoelnir",
+    "Fjölnir Programming Language",
+    "Fjoelnir Programming Language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "TurboWarp",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Orc",
+   "aliases": [
+    "Orc programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "FL",
+   "aliases": [
+    "FL programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pizza",
+   "aliases": [
+    "Pizza programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "GeneXus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Absys",
+   "aliases": [
+    "ABSYS programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Basic/Four",
+   "aliases": [
+    "MAI/Basic Four"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tea",
+   "aliases": [
+    "Tea programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "TELCOMP",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "XOTcl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kent Recursive Calculator",
+   "aliases": [
+    "KRC",
+    "KRC programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Algebraic Logic Functional programming language",
+   "aliases": [
+    "ALF",
+    "Algebraic Logic Functional"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pro*C",
+   "aliases": [
+    "Pro*C++",
+    "Pro*C/C++"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chinese BASIC",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "AgentSheets",
+   "aliases": [
+    "Visual AgenTalk"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gambit",
+   "aliases": [
+    "gambc",
+    "Gambit-C",
+    "Termite scheme"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "COWSEL",
+   "aliases": [
+    "POP-1",
+    "COWSEL programming language",
+    "COntrolled Working SpacE Language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tom",
+   "aliases": [
+    "TOM computer language",
+    "TOM programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Boomerang",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Programming Language for Business",
+   "aliases": [
+    "PL/B",
+    "DB/C",
+    "DATABUS",
+    "PL/B programming language",
+    "DATABUS programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vim script",
+   "aliases": [
+    "VimL"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kawa",
+   "aliases": [
+    "GNU Kawa",
+    "Kawa Scheme"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chipmunk Basic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dartmouth Oversimplified Programming Experiment",
+   "aliases": [
+    "DOPE"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Le Lisp",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Draco",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Modula-2+",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Extended ML",
+   "aliases": [
+    "Extended ML programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Clascal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "SLIP",
+   "aliases": [
+    "Symmetric LIst Processor",
+    "SLIP programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Not eXactly C",
+   "aliases": [
+    "NXC"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "DATATRIEVE",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "MiniZinc",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Embedded C",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flavors",
+   "aliases": [
+    "New Flavors",
+    "Flavors lisp",
+    "Flavor computer science",
+    "Flavors computer science"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "AmbientTalk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lisp Machine Lisp",
+   "aliases": [
+    "ZetaLisp"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "RGSS",
+   "aliases": [
+    "Ruby Game Scripting System"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "EXEC 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mozart Programming System",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "LibreOffice Basic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ARITH-MATIC",
+   "aliases": [
+    "A-3",
+    "A-3 programming language",
+    "ARITH-MATIC programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "SASL",
+   "aliases": [
+    "SASL programming language",
+    "St Andrews Static Language",
+    "St Andrews Standard Language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "SISAL",
+   "aliases": [
+    "SISAL programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "BASIC A+",
+   "aliases": [
+    "BASIC A + programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Averest",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Scriptol",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Optimization Programming Language",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ObjectPAL",
+   "aliases": [
+    "ObjectPAL programming language",
+    "Object-Oriented Paradox Application Language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gforth",
+   "aliases": [
+    "GNU Forth"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "XBasic",
+   "aliases": [
+    "Max Reason",
+    "XBasic programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Advice taker",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Euclid",
+   "aliases": [
+    "Euclid programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hot Soup Processor",
+   "aliases": [
+    "HSP"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stateflow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wyvern",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "SabreTalk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ubercode",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pnuts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cadence SKILL",
+   "aliases": [
+    "SKILL"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Not Quite C",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Printer Job Language",
+   "aliases": [
+    "HP PJL",
+    "Hewlett-Packard PJL",
+    "HP Printer Job Language",
+    "Hewlett-Packard Printer Job Language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "B4x",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "PL/Perl",
+   "aliases": [
+    "Procedural Language/Perl"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "TinyScheme",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gofer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Noop",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "SR",
+   "aliases": [
+    "SR language",
+    "SR programming language",
+    "Synchronizing Resources programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "MPD",
+   "aliases": [
+    "MPD programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Caché ObjectScript",
+   "aliases": [
+    "ObjectScript"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "IBM Cross System Product",
+   "aliases": [
+    "CSP",
+    "Cross System Product"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "ALGO",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Actor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Embedded Visual Basic",
+   "aliases": [
+    "EVB"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "RPython",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "CommonLoops",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chef",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "SMALL",
+   "aliases": [
+    "SMALL programming language",
+    "Small Machine Algol Like Language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Spice Lisp",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "RUR-PLE",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dolittle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "OBJ",
+   "aliases": [
+    "OBJ2",
+    "OBJ3"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Processing.js",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Syntax Definition Formalism",
+   "aliases": [
+    "SDF",
+    "Modular Syntax Definition Formalism"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cilk Plus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Parser",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pastel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "QuickPascal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "RAPID",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Agora",
+   "aliases": [
+    "Agora programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "OTcl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "IBM Query Management Facility",
+   "aliases": [
+    "QMF",
+    "Query Management Facility"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "JEAN",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ExtendScript",
+   "aliases": [
+    "ESTK",
+    "Adobe ExtendScript"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "MapBasic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Opal",
+   "aliases": [
+    "Opal programming language",
+    "OPtimized Applicative Language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "R++",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "KL1",
+   "aliases": [
+    "Kernel Language 1"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "CobolScript",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Parlog",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Scriptlet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "BBN LISP",
+   "aliases": [
+    "stylized BBN-Lisp"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mobile BASIC",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Robic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lynx",
+   "aliases": [
+    "Lynx programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "ABSET",
+   "aliases": [
+    "ABSET programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "ATOLL",
+   "aliases": [
+    "ATOLL programming language",
+    "Acceptance, Test Or Launch Language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "CWEB",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ZOPL",
+   "aliases": [
+    "Version Z, Our Programming Language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Reia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Microsoft C",
+   "aliases": [
+    "MSC",
+    "Microsoft C/C++"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Accent",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "JASS",
+   "aliases": [
+    "Just Another Scripting Syntax"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Robot Battle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Babbage",
+   "aliases": [
+    "Babbage programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "SNOBOL4",
+   "aliases": [
+    "String Oriented symbolic Language number 4"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "1C:Enterprise programming language",
+   "aliases": [
+    "1C Programming language"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "ISETL",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "PONIE",
+   "aliases": [
+    "Perl On New Internal Engine"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "SETL2",
+   "aliases": [],
+   "rank": 7
+  }
+ ]
+}

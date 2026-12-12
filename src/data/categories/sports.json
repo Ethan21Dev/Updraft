@@ -1,0 +1,6017 @@
+{
+ "id": "sports",
+ "prompt": "Name a sport",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-12",
+ "answers": [
+  {
+   "name": "Chess",
+   "aliases": [
+    "Chesss",
+    "Cheess",
+    "Chess game",
+    "Orthochess",
+    "Play chess",
+    "Chess match",
+    "Chess games",
+    "Chess career",
+    "Chess Revers",
+    "Western chess",
+    "Game of chess",
+    "European chess",
+    "Orthodox chess",
+    "Chess board game",
+    "Chess psychology"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Formula One",
+   "aliases": [
+    "Formula1",
+    "Formula I",
+    "Formula1.com",
+    "FIA Formula One",
+    "Formula One team",
+    "Www.formula1.com",
+    "Formula One Champion",
+    "Formula One constructor",
+    "Formula One Championship",
+    "Formula One constructors",
+    "The Formula One race team",
+    "Formula 1 World Championship",
+    "Formula One World Championship",
+    "Grand Prix formula auto racing",
+    "FIA Formula 1 World Championship"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Boxing",
+   "aliases": [
+    "Boxxing",
+    "Boxing moves",
+    "Boxing match",
+    "Sports boxing",
+    "Modern boxing",
+    "English boxing",
+    "Boxing punches",
+    "Boxing-fighter",
+    "Western boxing",
+    "Boxing injuries",
+    "Concussions in boxing",
+    "Ancient Indian boxing",
+    "Head injuries in boxing",
+    "Boxing Styles and Techniques"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Association football",
+   "aliases": [
+    "Soccer",
+    "Soccer football",
+    "Football soccer",
+    "Rules of football",
+    "Association soccer",
+    "Assocation football",
+    "Associated football",
+    "Asocciation football",
+    "Assocciation football",
+    "Association footballer",
+    "Association footballers",
+    "Association Football Club",
+    "International club football"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Baseball",
+   "aliases": [
+    "Basebal",
+    "Basebol",
+    "Basball",
+    "Baseballer",
+    "Baseball team",
+    "Baseball game",
+    "Baseball teams",
+    "Baseball player",
+    "Baseball players",
+    "Baseball in Asia",
+    "Amateur baseball",
+    "American baseball",
+    "Globalization of baseball",
+    "Baseball in the Caribbean",
+    "Baseball rules and gameplay"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Tennis",
+   "aliases": [
+    "Tenniz",
+    "Tenniser",
+    "lawntennis",
+    "Tennis player",
+    "Indoor tennis",
+    "Tennis coaching",
+    "Professional tennis player"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Cricket",
+   "aliases": [
+    "Criket",
+    "Kricket",
+    "Crickte",
+    "Cricketer",
+    "Cricketed",
+    "Cricketers",
+    "Cricketing",
+    "Cricketeer",
+    "Cricket team",
+    "Sport cricket",
+    "Cricketplayer",
+    "Cricket games",
+    "Cricket Clubs",
+    "Cricket match",
+    "Cricket sport"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Basketball",
+   "aliases": [
+    "basket",
+    "Baketball",
+    "Baksetball",
+    "Basketballer",
+    "Basketball net",
+    "Basketball rim",
+    "Basketball team",
+    "Basketball club",
+    "Basketball gear",
+    "Men's basketball",
+    "Boy's Basketball",
+    "Basketball teams",
+    "Basketball player",
+    "Unicycle basketball",
+    "Basketball Worldwide"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Karate",
+   "aliases": [
+    "Karatedo",
+    "Karateka",
+    "Karate San",
+    "Sport Karate",
+    "Karate master",
+    "Okinawa karate",
+    "Karate in Europe",
+    "Karate in Canada"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mixed martial arts",
+   "aliases": [
+    "Mma",
+    "Mixed martial art",
+    "Mixed Martial Artist",
+    "Mixed martial artists",
+    "Global Association of Mixed Martial Arts"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Figure skating",
+   "aliases": [
+    "Figure skater",
+    "Figure skaters",
+    "Figure skaiting",
+    "Women's Figure Skating",
+    "Figure skating elements",
+    "Professional figure skating"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ice hockey",
+   "aliases": [
+    "Ice polo",
+    "Ishockey",
+    "Ice hocky",
+    "Eishockey",
+    "Hockey tape",
+    "Canadian hockey",
+    "Girls ice hockey",
+    "Hockey with puck",
+    "Ice hockey match",
+    "Men's ice hockey",
+    "Ice hockey player",
+    "Women's Ice Hockey",
+    "Ice hockey players"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Golf",
+   "aliases": [
+    "Golfer",
+    "Golfing",
+    "Pro golf",
+    "Ball golf",
+    "Men's Golf",
+    "Golf tournament",
+    "Professional golf",
+    "Golf conditioning"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Professional wrestling",
+   "aliases": [
+    "Pro Wrestling",
+    "Fake wrestling",
+    "Fixed wrestling",
+    "Comedy wrestling",
+    "Staged wrestling",
+    "Bloodsport wrestling",
+    "Powerhouse wrestling",
+    "Professional wrestler",
+    "Profesional Wrestling",
+    "Proffesional Wrestler",
+    "Professional wrestlers",
+    "Proffesional wrestlers",
+    "Profesionnal Wrestling",
+    "Proffesional Wrestling"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Muay Thai",
+   "aliases": [
+    "Mu Thai",
+    "Muy Thai",
+    "Mouy tai",
+    "Muai Thai",
+    "Mauy Thai",
+    "Thai boxing",
+    "Thai Kickboxing",
+    "Muay Thai boxer",
+    "Muay-thai kickboxing",
+    "World Muay Thai Federation"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Rugby union",
+   "aliases": [
+    "rugby",
+    "Rugby tours",
+    "Union rugby",
+    "Ten man rugby",
+    "Rugby à quinze",
+    "Rugby union tours",
+    "Rugby union player",
+    "Rugby union scoring",
+    "Rugby Union Football",
+    "Rugby union footballer",
+    "Rugby union playing field"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Curling",
+   "aliases": [
+    "Curling rock",
+    "Curling rink",
+    "Curling broom",
+    "Curling shoes",
+    "Curling stone",
+    "Curling sheet",
+    "Floor curling",
+    "Curling stones"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Sport of athletics",
+   "aliases": [
+    "Athletics",
+    "light athletics",
+    "Women's athletics",
+    "History of athletics",
+    "Athletics competitor"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Esports",
+   "aliases": [
+    "ESport",
+    "V-Sports",
+    "Cybersports",
+    "Video game sports",
+    "ESports Trade Association",
+    "Esports at the Olympic games"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Judo",
+   "aliases": [
+    "Zudo",
+    "Jyudo",
+    "Judoka",
+    "Juudou",
+    "Juhdoh",
+    "Juudoo",
+    "Judoist",
+    "Judokas",
+    "Judo kata",
+    "Atemi Judo",
+    "French Judo",
+    "Korean Judo",
+    "Kodokan Judo",
+    "Russian Judo",
+    "Israeli Judo"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Surfing",
+   "aliases": [
+    "surfin'",
+    "Longboard surfing",
+    "Physics of surfing",
+    "Shortboard surfing",
+    "Maneuvers in surfing"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Parkour",
+   "aliases": [
+    "Parkor",
+    "Parcor",
+    "Parcour",
+    "Parcours",
+    "Leparkour"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Sumo",
+   "aliases": [
+    "Sumou",
+    "Sumoh",
+    "Sumos",
+    "Amateur sumo",
+    "Sumo wrestling",
+    "Professional sumo"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Volleyball",
+   "aliases": [
+    "Vollyball",
+    "Bolleyball",
+    "Volleyballer",
+    "Volleyball dig",
+    "Volleyball court",
+    "Volleyball rules",
+    "Indoor volleyball",
+    "Women's volleyball",
+    "Volleyball positions",
+    "Volleyball jump serve",
+    "High school volleyball"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Bandy",
+   "aliases": [
+    "Bandey",
+    "Banndy",
+    "Bandying",
+    "Landbandy",
+    "Bandy team",
+    "Bandy stick",
+    "Bandy teams",
+    "Bandy Hockey",
+    "Bandy sticks",
+    "Bandy player",
+    "Women's bandy"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Table tennis",
+   "aliases": [
+    "T tennis",
+    "Table tennis ball",
+    "Table tennis table",
+    "Table tennis balls",
+    "Table tennis tables",
+    "Table Tennis Ping-Pong"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Softball",
+   "aliases": [
+    "Softballs",
+    "Softball park",
+    "Softball rover",
+    "Softball field",
+    "Softball glove",
+    "Softball gloves",
+    "Women's Softball",
+    "Intramural softball",
+    "Slow-pitch softball",
+    "Softball in the United States"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Taekwondo",
+   "aliases": [
+    "Taekwando",
+    "Taegwondo",
+    "Taikwondo",
+    "TaeKwonDu",
+    "Taekwondoe",
+    "Tae kown do",
+    "Tai kwan do",
+    "Tae kune do",
+    "Taikwon dou",
+    "Taekwondoin",
+    "Sport Taekwondo",
+    "Taekwondo forms",
+    "Taekwondo history",
+    "Extreme Taekwondo",
+    "Traditional taekwondo"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Australian rules football",
+   "aliases": [
+    "Ball",
+    "Aussie rules",
+    "Rules Football",
+    "Aussie Football",
+    "Victorian rules",
+    "Australian Rules",
+    "Australian handegg",
+    "Australian Football",
+    "Aussie Rules football",
+    "Australian rules soccer",
+    "Victorian rules football",
+    "Australia rules football",
+    "Australian rules handegg",
+    "Australian rules footballer"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Bodybuilding",
+   "aliases": [
+    "Bodybuilder",
+    "Bodybuilders",
+    "Teenage bodybuilding",
+    "Natural bodybuilding",
+    "Competitive bodybuilding"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Beach volleyball",
+   "aliases": [
+    "Beachvolley",
+    "Sand volleyball",
+    "4x4 beach volleyball",
+    "Sand volleyball court",
+    "Beach volleyball player",
+    "Beach volleyball uniform controversy"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Polo",
+   "aliases": [
+    "Old polo",
+    "Polo club",
+    "Polo ball",
+    "Roda polo",
+    "Polo stick",
+    "Horse polo",
+    "Polo pitch",
+    "Arena polo",
+    "Polo field",
+    "Early polo",
+    "Polo mallet",
+    "Polo player",
+    "Ancient polo",
+    "Archaic polo",
+    "Antique polo"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Tenpin bowling",
+   "aliases": [
+    "Tenpin",
+    "10 pin bowling",
+    "Ten-pin bowler",
+    "big-ball bowling",
+    "Youth Bowling Club",
+    "World Bowling scoring"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "100 metres",
+   "aliases": [
+    "100m",
+    "100 metre",
+    "100 meter",
+    "100m dash",
+    "100 meters",
+    "100m sprint",
+    "100 meter run",
+    "100-metre run",
+    "100 Meter Dash",
+    "100 metre dash",
+    "100 metres run",
+    "100 Meters Dash",
+    "100 Metres Dash",
+    "100 metre sprint",
+    "100 metres rules"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Archery",
+   "aliases": [
+    "Archer",
+    "Archers",
+    "Archerie",
+    "Para-archery",
+    "Archery games",
+    "Archery range",
+    "Indoor archery",
+    "Primitive archery",
+    "Paralympic archery"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Lacrosse",
+   "aliases": [
+    "Lacross",
+    "Lacrosse team",
+    "Lacrosse teams",
+    "Lacrosse player",
+    "Lacrosse players",
+    "Indians created lacrosse"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Triathlon",
+   "aliases": [
+    "Triathalon",
+    "Triathlons",
+    "Triathlon Distance",
+    "Triathlon training",
+    "Equilateral triathlon",
+    "Full distance triathlon",
+    "Long Distance Triathlon",
+    "Iron distance triathlon",
+    "Sprint Distance Triathlon",
+    "Olympic Distance Triathlon",
+    "Beginner triathlon training"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kickboxing",
+   "aliases": [
+    "Kickbox",
+    "Dutch kickboxing",
+    "Draka Kickboxing",
+    "Korean Kickboxing",
+    "Japanese kickboxing",
+    "American kickboxing",
+    "European Kickboxing",
+    "Freestyle Kickboxing",
+    "Kickboxing rule sets",
+    "New Zealand Kickboxing",
+    "Professional kickboxing",
+    "Semi Contact Kickboxing",
+    "Southeast Asian kickboxing"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Shooting sports",
+   "aliases": [
+    "Shooting",
+    "Sport shooting",
+    "Rifle shooting",
+    "Shooting sport",
+    "Sports shooter",
+    "Shooting match",
+    "Target shooting",
+    "Pistol shooting",
+    "Sports shooting",
+    "Issf-sports.org",
+    "Amateur shooting",
+    "Revolver shooting",
+    "Gun shooting sports",
+    "Competitive shooting",
+    "Competition shooting"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Gymnastics",
+   "aliases": [
+    "Gymnast",
+    "Gymnasts",
+    "Gymnastic",
+    "Gymnastikos",
+    "Men's Gymnastics",
+    "Modern gymnastics",
+    "General gymnastics",
+    "Women's gymnastics",
+    "Freestyle gymnastics"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Rock climbing",
+   "aliases": [
+    "Rock climb",
+    "Rockclimber",
+    "Rockclimbers",
+    "Climbing system",
+    "Climbing command",
+    "Climbing commands",
+    "Technical climbing",
+    "Rock-climbing technique"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Rowing",
+   "aliases": [
+    "Crew rowing",
+    "Rowing crew",
+    "Rowing team",
+    "Sport rowing",
+    "Novice rowing",
+    "Rowing equipment",
+    "Physics of rowing",
+    "Competitive rowing",
+    "Benefits of rowing",
+    "Side-by-side rowing",
+    "Rowing beach sprint",
+    "Western Intercollegiate Rowing Association"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Skateboarding",
+   "aliases": [
+    "Skabourding",
+    "Skateboarder",
+    "Skateboarders",
+    "Sk8teboarding",
+    "Skateboard rider",
+    "Skating boarding",
+    "TAK Skateboarding",
+    "Skateboard brands",
+    "Skate board tricks",
+    "Park skateboarding",
+    "Skateboarding Brands",
+    "Professional skateboarding"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Breakdancing",
+   "aliases": [
+    "Breaking",
+    "Breakdance",
+    "Breakdancer",
+    "Breakdancers",
+    "Break-danced",
+    "Breakdanceing"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Badminton",
+   "aliases": [
+    "Badmiton",
+    "Badmitten",
+    "Badmitton",
+    "Batminton",
+    "Badmington",
+    "Badminton court",
+    "Badminton player",
+    "Badminton players",
+    "Rules of badminton",
+    "Etymology of badminton"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mountaineering",
+   "aliases": [
+    "Mountaineer",
+    "Mountaineers",
+    "Winter mountaineering",
+    "Mountaineering history",
+    "Mountaineering technique",
+    "High altitude mountaineering"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Diving",
+   "aliases": [
+    "Diving techniques",
+    "Competitive diving",
+    "Sychronized diving",
+    "Synchronized platform diving",
+    "Springboard and platform diving",
+    "Synchronized springboard diving"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rallying",
+   "aliases": [
+    "Rally",
+    "Rally racing",
+    "Car rallying",
+    "Rally Driving",
+    "Stage Rallying",
+    "Cross country rallying",
+    "Performance Stage Rallying"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Martial arts",
+   "aliases": [
+    "Martial Art",
+    "Combat arts",
+    "Marital arts",
+    "Martial style",
+    "Martial dance",
+    "Martial sport",
+    "Martial artist",
+    "Martial school",
+    "Martial artists",
+    "Martial science",
+    "Martial artistry",
+    "Martial arts fraud",
+    "Martial arts craze",
+    "Martial arts industry",
+    "Martial arts tournament"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Football",
+   "aliases": [
+    "Feetball",
+    "Footboll",
+    "Football code",
+    "Football move",
+    "Football rules",
+    "Football codes",
+    "Football games",
+    "Men's football",
+    "Football action",
+    "Code of football",
+    "types of football",
+    "Football tournament",
+    "Football in Oceania",
+    "Games called football"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rodeo",
+   "aliases": [
+    "Rodeos",
+    "Rodeo show",
+    "Rodeo cattle",
+    "Rodeo in art and media",
+    "Rodeo in mainstream media",
+    "Rodeo in mainstream American media",
+    "Rodeo Associations in the United States"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Powerlifting",
+   "aliases": [
+    "Powerlifts",
+    "Powerlifter",
+    "Powerlifters",
+    "Amateur Powerlifting",
+    "Hellenic Powerlifting Federation"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Wrestling",
+   "aliases": [
+    "Wrestle",
+    "Mud Wrestling",
+    "Show wrestling",
+    "Men's Wrestling",
+    "Wrestling match",
+    "Traditional wrestling",
+    "International Federation of Celtic Wrestling"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Freediving",
+   "aliases": [
+    "Freedive",
+    "Freedive training",
+    "Competitive freediving"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Handball",
+   "aliases": [
+    "Handballs",
+    "Handballer",
+    "Team Handball",
+    "Handball court",
+    "Handball player",
+    "Indoor handball",
+    "Olympic handball",
+    "Handball referee",
+    "European Handball",
+    "Handball positions",
+    "european team handball"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kiteboarding",
+   "aliases": [
+    "Kite board",
+    "Kiteboarder",
+    "Kyteboarding"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "History of chess",
+   "aliases": [
+    "Chess history",
+    "Origin of chess",
+    "Origins of chess"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Futsal",
+   "aliases": [
+    "Futsol",
+    "Futbal",
+    "Footsal",
+    "Futsall",
+    "Futsalist",
+    "Streetfutsal",
+    "Futsal field",
+    "Futsal technique"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Capoeira",
+   "aliases": [
+    "Capoera",
+    "Kapoira",
+    "Capoira",
+    "Capoiera",
+    "Capalera",
+    "Capoeria",
+    "Capioera",
+    "Capoiero",
+    "Caporera",
+    "Capoeirista",
+    "Capoeiragem",
+    "Capoeiristas"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ultimate frisbee",
+   "aliases": [
+    "Ultimate",
+    "Ultimate disc",
+    "Beach Ultimate",
+    "Ulimate frisbee",
+    "Ultimate frisbee rules",
+    "Greek/Latin Frisbee Match",
+    "Collegiate Ultimate Frisbee"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Netball",
+   "aliases": [
+    "Injuries In Netball",
+    "International netball"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ski jumping",
+   "aliases": [
+    "Ski jump",
+    "Ski jumper",
+    "Ski-flying",
+    "Ski jumpers",
+    "Ski jumpings",
+    "Olympic Ski jumping",
+    "Women's ski jumping"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Competitive swimming",
+   "aliases": [
+    "Swimming race",
+    "Sport swimming",
+    "Professional swimming"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Snowboarding",
+   "aliases": [
+    "snowboard",
+    "Snowboarder",
+    "Snowboarders",
+    "Alpine snowboarding",
+    "Extreme snowboarding",
+    "Freestyle snowboarding",
+    "Snowboarding equipment",
+    "All-mountain snowboarding"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pickleball",
+   "aliases": [
+    "UTR-Pickleball",
+    "Pickleball net",
+    "PWR Pickleball",
+    "Para pickleball",
+    "Pickleball court",
+    "Pickleball rules",
+    "Pickleball Smash",
+    "Pickle ball, Inc.",
+    "Pickleball paddle",
+    "Olympic pickleball",
+    "Adaptive pickleball",
+    "Rules of pickleball",
+    "World Pickleball Day",
+    "Origin of pickleball",
+    "Pickleball etymology"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Fencing",
+   "aliases": [
+    "Fencing mask",
+    "Sport fencing",
+    "Modern fencing",
+    "Fencing jacket",
+    "European Fencing",
+    "Electric fencing",
+    "Fencing instructor",
+    "Olympic Sport of Fencing"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Field hockey",
+   "aliases": [
+    "Hockey5s",
+    "Land hockey",
+    "Hockey ball",
+    "Grass hockey",
+    "Outdoor hockey",
+    "Women's Field Hockey",
+    "Field hockey goalkeeper",
+    "International field hockey"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Cross-country skiing",
+   "aliases": [
+    "XC skiing",
+    "Skiing marathon",
+    "Cross-country ski race",
+    "Cross country skiing sprint",
+    "Cross-country ski competition"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Auto racing",
+   "aliases": [
+    "Autorace",
+    "Racing car",
+    "Car racing",
+    "Auto races",
+    "Racing cars",
+    "Motor racing",
+    "Racing driver",
+    "motorcar racing",
+    "Automobile racing",
+    "Automotive racing",
+    "Racing car driver",
+    "Automobile racing driver"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kabaddi",
+   "aliases": [
+    "cabadi",
+    "kabadi",
+    "Kabbadi",
+    "Khabadi",
+    "Kabbaddi",
+    "Indoor kabaddi",
+    "Yuva Kabaddi Series",
+    "Rectangular kabaddi",
+    "World Kabaddi Federation",
+    "Kabaddi Would Cup Tournament"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Synchronised swimming",
+   "aliases": [
+    "Artistic swimming",
+    "Rhythmic swimming",
+    "Synchronized swimmer",
+    "Synchronized Swimming",
+    "Synchronized Swimming Suits"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Arnis",
+   "aliases": [
+    "Arnisador",
+    "Arnis de mano",
+    "Filipino Arnis",
+    "LaPunti Arnis de Abanico"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Paragliding",
+   "aliases": [
+    "Paraglide",
+    "Paraglider"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bowling",
+   "aliases": [
+    "Bowling shoe",
+    "Bowling ramp",
+    "bowling game",
+    "Bowling shoes",
+    "Bowling pathway",
+    "Straight and Hook Bowling"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Windsurfing",
+   "aliases": [
+    "Windsurf",
+    "Windsurfer",
+    "Water windsurfing",
+    "Indoor windsurfing",
+    "Windsurfing International"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hockey",
+   "aliases": [
+    "Hocky",
+    "Hockey team",
+    "Hockey teams",
+    "Hockey on ice",
+    "hockey sports",
+    "Hockey positions",
+    "Hockey on the ice",
+    "Sub-aqua ice hockey",
+    "Etymology of hockey"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Gliding",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Orienteering",
+   "aliases": [
+    "Orienteer",
+    "Ultrasprint orienteering"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kyokushin",
+   "aliases": [
+    "Kyukoshin",
+    "Kyukushin",
+    "Kyokushinkai",
+    "Kyokushinkaikan",
+    "Kyokushin Karate",
+    "Karate Kyokushin"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Squash",
+   "aliases": [
+    "Squash ball",
+    "Squash game",
+    "Squash court",
+    "Squash sport",
+    "Sport squash",
+    "Squash courts",
+    "Squash player",
+    "squash rackets"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jujutsu",
+   "aliases": [
+    "Jujitsu",
+    "Jujutso",
+    "Juujutsu",
+    "Juhjutsu",
+    "Jiujitsu",
+    "JuJiitsu",
+    "Juijutsu",
+    "Jui Jitsu",
+    "Jujutsuka",
+    "Jujitsuka",
+    "JTR Jujutsu",
+    "Sport Jujutsu",
+    "Combat Jujutsu",
+    "Japanese jujutsu",
+    "Jigo Tensin-Ryu Jujutsu"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Modern pentathlon",
+   "aliases": [
+    "Modern pentathlete",
+    "Modern pentathalon",
+    "Pentathlon moderne",
+    "Modern pentathlons",
+    "Modern pentathletes"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pankration",
+   "aliases": [
+    "Pankrato",
+    "Pankratos",
+    "Pancration",
+    "Pangration",
+    "Pankratiast",
+    "Ano Pankration",
+    "Kato pakration",
+    "Kato Pankration",
+    "Modern Pankration",
+    "Pankration athlima",
+    "Ancient Pankration"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Qigong",
+   "aliases": [
+    "Qi gung",
+    "Chigong",
+    "Heigong",
+    "Qigongology",
+    "Health Qigong",
+    "Chinese Qigong",
+    "Zhineng Qigong",
+    "Criticism of Qi gong",
+    "Wisdom Healing Qigong",
+    "Qigong Sensory Training",
+    "Qi-gong psychotic reaction"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Croquet",
+   "aliases": [
+    "Croquet ball",
+    "Croquet lawn",
+    "Lawn croquet",
+    "Croquet court",
+    "Croquet mallet",
+    "Extreme croquet",
+    "Association croquet"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Roller derby",
+   "aliases": [
+    "Derby girl",
+    "Roller girl"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tug of war",
+   "aliases": [
+    "Tug war",
+    "Rope war",
+    "Tug-o-war",
+    "war of tug",
+    "Tugging war",
+    "Tug of war competition"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Biathlon",
+   "aliases": [
+    "Biathalon",
+    "Winter biathlon",
+    "Snowshoe biathlon",
+    "Primitive biathlon",
+    "Biathlon ski racing"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mesoamerican ballgame",
+   "aliases": [
+    "Aztec ballgame"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sambo",
+   "aliases": [
+    "Sombo",
+    "Samboist",
+    "Beach sambo",
+    "Sport Sambo",
+    "Combat Sambo",
+    "Commando sambo",
+    "Sambo martial art",
+    "Sambo practitioner",
+    "Full Contact Fighting Sambo",
+    "World Combat Sambo Federation",
+    "Combat Sambo Federation of Russia"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kendo",
+   "aliases": [
+    "Kendou",
+    "Kendoka",
+    "Sport kendo",
+    "Modern kendo",
+    "Sports kendo",
+    "Classical kendo",
+    "Traditional Kendō"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pencak silat",
+   "aliases": [
+    "Pencak",
+    "Silat Mubai",
+    "penca silat",
+    "Pentjak silat",
+    "Pencak Silat Sharaf",
+    "Pencak Silat Gerakan Suci",
+    "2022 World Pencak Silat Championships",
+    "International Pencak Silat Association",
+    "Persekutuan Pencak Silat Antara Bangsa"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Disc golf",
+   "aliases": [
+    "Disc",
+    "dgolf",
+    "Disk golf",
+    "Frisbee golf",
+    "Disc golf course",
+    "Frisbee golf discs",
+    "Disc Golf Hall of Fame",
+    "Disc golf course designer",
+    "Swedish Disc Golf Association"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Squat",
+   "aliases": [
+    "Squats",
+    "Ear squat",
+    "Air squat",
+    "Back Squat",
+    "Full squat",
+    "Front squat",
+    "Sissy squat",
+    "Squat record",
+    "Pistol squat",
+    "Goblet squat",
+    "Overhead squat",
+    "Parallel squat",
+    "Bulgarian squat",
+    "Single leg squat",
+    "Face the wall squat"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sepak takraw",
+   "aliases": [
+    "Sepak",
+    "Takraw",
+    "Hoop takraw",
+    "Beach sepaktakraw",
+    "Sepak Takraw Association of Canada"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Water polo",
+   "aliases": [
+    "H2o polo",
+    "Water polo goal",
+    "Water polo clubs",
+    "Beach water polo",
+    "Water polo player",
+    "Water polo positions"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Fly fishing",
+   "aliases": [
+    "Fly fisherman",
+    "Fly fishermen",
+    "Saltwater fly fishing"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Air hockey",
+   "aliases": [
+    "Disc hockey",
+    "Air hockey tables"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "K-1",
+   "aliases": [
+    "K1 Rules",
+    "K-1 sport",
+    "K-1 Global",
+    "K-1 History",
+    "K1 kickboxing",
+    "The History of K-1",
+    "K-1 World GP 2010 in Moscow",
+    "K-1/Showtime WGP 2011 Nanjing"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Water skiing",
+   "aliases": [
+    "Waterski",
+    "Waterskii",
+    "Waterskier",
+    "Water skiers",
+    "Water Ski Racing",
+    "Slalom water ski",
+    "Waterski jumping",
+    "Slalom waterskiing"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kyūdō",
+   "aliases": [
+    "Kyuudou"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Airsoft",
+   "aliases": [
+    "Chairsoft",
+    "Paintsoft",
+    "Airsofting",
+    "Airsoftsplat",
+    "Common Airsoft",
+    "Classic airsoft",
+    "Airsoft bazooka",
+    "Backyard airsoft",
+    "AHG airsoft grenades"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hurling",
+   "aliases": [
+    "Hurnling",
+    "Irish hurling"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Parachuting",
+   "aliases": [
+    "Parachutism",
+    "Parachutist",
+    "Parachutists",
+    "Tandem parachuting"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Savate",
+   "aliases": [
+    "Savete",
+    "Savateur",
+    "Savate Kickboxing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Wushu",
+   "aliases": [
+    "Wusu",
+    "Sport wushu",
+    "Modern wushu",
+    "Competitive wushu",
+    "Contemporary wushu"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Motorsport",
+   "aliases": [
+    "Motosport",
+    "Motosports",
+    "Motorsports",
+    "Motorsport Engineering"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jallikattu",
+   "aliases": [
+    "Jalikattu",
+    "Jellikattu",
+    "Sallikattu",
+    "Sallikkattu",
+    "Jallikattu Premier League"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Underwater hockey",
+   "aliases": [
+    "Water Hockey"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Skeleton",
+   "aliases": [
+    "Bob skeleton",
+    "Skeleton bob",
+    "Skeleton racer",
+    "skeleton sport",
+    "Skeleton racing",
+    "Skeleton+racers",
+    "Women's skeleton",
+    "Skeleton Sledding",
+    "Skeleton Junior World Championships"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Olympic weightlifting",
+   "aliases": [
+    "lifting",
+    "Weightlifting",
+    "Olympic lifts",
+    "Olympic lifting",
+    "Olympic weightlifter",
+    "Weightlifting Exercises",
+    "Paralympic weightlifting",
+    "Competitive weightlifting",
+    "Weightlifting competition",
+    "Weightlifting Weight Classes"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Juggling",
+   "aliases": [
+    "Sport juggling",
+    "Juggling scarves",
+    "Juggling theorem",
+    "Juggling competition",
+    "Competitive juggling",
+    "Juggling competitions",
+    "Mathematics of juggling",
+    "Shannon's juggling theorem"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Motocross",
+   "aliases": [
+    "Motorcross",
+    "Motocross race",
+    "Motocross racing",
+    "Vintage motocross"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ice skating",
+   "aliases": [
+    "skating",
+    "Ice skater",
+    "Ice skaters",
+    "Ice skateing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sim racing",
+   "aliases": [
+    "ERacing",
+    "Sim racer",
+    "Racing sim",
+    "Racing simulator",
+    "Racing simulators",
+    "Racing simulation",
+    "Simulation racing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kings League",
+   "aliases": [
+    "Kings World Cup",
+    "Kings League Italia",
+    "Kings League Infojobs"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Speed skating",
+   "aliases": [
+    "Speedskater",
+    "Speed skaters",
+    "Ice speedskating",
+    "Women's speed skating"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Padel",
+   "aliases": [
+    "Padelball",
+    "Padel Tennis",
+    "Padel Australia",
+    "Padel in Australia"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "BASE jumping",
+   "aliases": [
+    "B.A.S.E.",
+    "BASE jump",
+    "Basejumper",
+    "Bridge jumping",
+    "BBASE jumping/b",
+    "Jumping off a cliff",
+    "Parachuting/BASE Jumping"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Floorball",
+   "aliases": [
+    "Floorball ball"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Quadball",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Alpine skiing",
+   "aliases": [
+    "Alpine ski",
+    "Alpine skier",
+    "Alpine skiers",
+    "Alpine skiier",
+    "Downhill skiing",
+    "Alpine ski racer",
+    "Alpine ski racing",
+    "Women's alpine skiing",
+    "Triple crown of alpine skiing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ringette",
+   "aliases": [
+    "Ringet",
+    "Ringette ring"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ice climbing",
+   "aliases": [
+    "Ice-climber",
+    "WI climbing",
+    "Ice climbing route",
+    "Ice climbing equipment",
+    "Ice climbing technique",
+    "Competition ice climbing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Speedcubing",
+   "aliases": [
+    "cubing",
+    "Speedcube",
+    "Speedcuber",
+    "Speedcubing methods",
+    "Petrus Method Speedcubing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bungee jumping",
+   "aliases": [
+    "Bungee jump",
+    "Bungie Jump",
+    "Bungyjumping",
+    "Bungee jumper",
+    "Bungie jumping",
+    "Bunjee jumping"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Spearfishing",
+   "aliases": [
+    "Spearfisher",
+    "Spearfishers",
+    "Scuba fishing",
+    "Spearfisherman",
+    "Spearfishermen"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Flag football",
+   "aliases": [
+    "Flag gridiron",
+    "Beach flag football",
+    "NFL/CFL Flag Football",
+    "Canadian flag football",
+    "Flag American football",
+    "Middle School Flag Football"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bobsleigh",
+   "aliases": [
+    "Bobsled",
+    "Bobsledding",
+    "Bobsleighing",
+    "Bobbsledding",
+    "Bobsleigh run",
+    "4-man bobsleigh"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Racquetball",
+   "aliases": [
+    "Raquetball",
+    "Racketball",
+    "Racquetball court",
+    "Blue square racquetball",
+    "International Racquetball Federation"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Basque pelota",
+   "aliases": [
+    "Pelota Mano",
+    "Hand-pelota",
+    "Basque pelote",
+    "Basque pilota",
+    "Federación Internacional de Pelota Vasca"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Luge",
+   "aliases": [
+    "Lugers",
+    "Lugeing",
+    "Double luge",
+    "Two man luge",
+    "Natural luge",
+    "Natural track luge",
+    "Natural luge track",
+    "luge on natural track",
+    "luge on artificial track",
+    "artificial luge olympic luge"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bouldering",
+   "aliases": [
+    "boulder climbing",
+    "Highball bouldering"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Inline hockey",
+   "aliases": [
+    "Roller inline hockey",
+    "Inline roller hockey",
+    "Inline skater hockey",
+    "International Inline Skater Hockey Federation"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Japanese martial arts",
+   "aliases": [
+    "Japanese martial art",
+    "Martial arts of Japan",
+    "martial arts in Japan",
+    "Japanese martial artist"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Greyhound racing",
+   "aliases": [
+    "Dog Racing",
+    "Racing dog",
+    "Greyhound race",
+    "Greyhound track",
+    "Grayhound racing",
+    "Greyhound competition"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pétanque",
+   "aliases": [
+    "Pentanque"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Extreme sport",
+   "aliases": [
+    "Action sport",
+    "Extreme Sports",
+    "Adventure sport",
+    "Lifestyle sport",
+    "Extreme athlete",
+    "Extreme athelete",
+    "Alternative sport",
+    "Extreme Action Sports",
+    "Extreme sport enthusiast",
+    "Extreme sports and health"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Recreational diving",
+   "aliases": [
+    "Diving location",
+    "Recreational dive",
+    "Recreational diver",
+    "Recreational divers",
+    "Recreational scuba diver",
+    "Recreational scuba diving",
+    "Recreational diving safety"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Arena football",
+   "aliases": [
+    "Arenaball",
+    "indoor football",
+    "Indoor American football",
+    "Indoor American football team",
+    "Indoor American football teams"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pigeon racing",
+   "aliases": [
+    "Pigeon race",
+    "Racing Homer",
+    "Pigeon races",
+    "Racing pigeon",
+    "Pigeon-flying",
+    "Racing pigeons",
+    "Pigeon Racing Clock",
+    "Drugs in pigeon racing",
+    "Doping in pigeon racing",
+    "Cheating in pigeon racing",
+    "Performance-enhancing drugs in pigeon racing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Off-roading",
+   "aliases": [
+    "Offroad",
+    "Off road driving"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Vale Tudo",
+   "aliases": [
+    "Vales Tudo"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Combat sport",
+   "aliases": [
+    "fight sport",
+    "Combat sports",
+    "Sport fighting",
+    "Fighting sport",
+    "Combative sport"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sport climbing",
+   "aliases": [
+    "Spy climbing",
+    "Sport climber",
+    "Sports climber",
+    "Sports climbing",
+    "bolted climbing",
+    "indoor climbing",
+    "Sport climbing route"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sitting volleyball",
+   "aliases": [
+    "Seated volleyball",
+    "Paralympic Volleyball",
+    "Sitting volleyball player",
+    "World Para Volleyball Championships",
+    "European Para Volleyball Championships"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Skipping rope",
+   "aliases": [
+    "Skiprope",
+    "Jump-rope",
+    "Jumping rope",
+    "Rope skipping",
+    "Skipping ropes"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Wadō-ryū",
+   "aliases": [
+    "Wado-Ryu Kata",
+    "Wado-Ryu Karate"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bowls",
+   "aliases": [
+    "Lawn bowls",
+    "Para bowls",
+    "Crown bowls",
+    "Flat-green bowls",
+    "Crown-green bowls",
+    "Lawn bowls classification"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Shotokan",
+   "aliases": [
+    "Shotokan-ryu",
+    "Shotokan kata",
+    "Shotokan Karate"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Climbing",
+   "aliases": [
+    "Climbing style",
+    "Climbing styles",
+    "Types of climbing",
+    "Different Climbing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Real tennis",
+   "aliases": [
+    "Royal tennis",
+    "Court tennis",
+    "Real tennis rules"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Goalball",
+   "aliases": [
+    "Gaalball",
+    "Paralympic Goalball"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pesäpallo",
+   "aliases": [
+    "Pasepallo",
+    "Pesaepallo"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Charrería",
+   "aliases": [
+    "Charreada"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kho kho",
+   "aliases": [
+    "Circle kho kho",
+    "Standing kho kho",
+    "Variations of kho kho",
+    "International Kho Kho Federation"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Inline speed skating",
+   "aliases": [
+    "Inline racing",
+    "Inline speed skater",
+    "Track speed skating",
+    "Roller speed skating",
+    "Roller skating speed"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dancesport",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "SlamBall",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Paralympic sports",
+   "aliases": [
+    "CCC sports",
+    "Amputee sports",
+    "Paralympic sport",
+    "Paralympic athlete",
+    "Summer paralympic sports",
+    "Winter paralympic sports"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Formula 4",
+   "aliases": [
+    "Formula Four",
+    "FIA Formula 4"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Short-track speed skating",
+   "aliases": [
+    "short track skating",
+    "Short track speedskater",
+    "Short track speed skaters"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gōjū-ryū",
+   "aliases": [
+    "Goju",
+    "Ryu Goju",
+    "Goju-Ryu Karate"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Wheelchair rugby",
+   "aliases": [
+    "WC Rugby",
+    "Quad Rugby",
+    "Wheelchair Tag Rugby",
+    "wheelchair rugby union"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Combined driving",
+   "aliases": [
+    "Competitive driving"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Para alpine skiing",
+   "aliases": [
+    "Disabled skiing",
+    "adaptive skiing",
+    "Para-alpine skier",
+    "Paralympic Alpine Skiing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Standup paddleboarding",
+   "aliases": [
+    "Stand up paddle",
+    "Standup paddling",
+    "Standup paddleboard",
+    "Standup paddleboarder",
+    "Stand up paddle boards",
+    "Stand Up Paddle Surfing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Korfball",
+   "aliases": [
+    "Korfbal",
+    "Korfballer"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Zumba",
+   "aliases": [
+    "Zumba Kids",
+    "Kosher Zumba",
+    "Zumba Burn It Up!"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fistball",
+   "aliases": [
+    "Faustball"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Drone racing",
+   "aliases": [
+    "FPV racing",
+    "FPV drone racing",
+    "Indoor drone racing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Big wall climbing",
+   "aliases": [
+    "Big wall",
+    "Big wall climb",
+    "Big wall climber",
+    "Big wall climbing route",
+    "Big wall climbing technique"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Professional boxing",
+   "aliases": [
+    "Pro boxing",
+    "Boxing scoring",
+    "Boxing scorecard",
+    "Professional boxer",
+    "The History of Professional Boxing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Medieval football",
+   "aliases": [
+    "Folk football",
+    "Village football",
+    "Mediæval football",
+    "Shrovetide football",
+    "Traditional football"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hung Ga",
+   "aliases": [
+    "Hunggar",
+    "Hung Kuen",
+    "Hung Fist",
+    "Hung Ga Keun",
+    "Hung Ga Kuen",
+    "Hung Gar Kuen",
+    "Sil Lum Hung Gar"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Robot combat",
+   "aliases": [
+    "Robot fight",
+    "Combat robot",
+    "Combat robots",
+    "Robot fighting",
+    "Combat robotics",
+    "Robot Fighting League",
+    "Combat Robot Hall of Fame"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hoop rolling",
+   "aliases": [
+    "Hoop sticks",
+    "Hoop roller",
+    "Hoop and stick",
+    "Hoop trundling",
+    "Rolling the hoop"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Chilean rodeo",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Foosball",
+   "aliases": [
+    "Foozball",
+    "Fuseball",
+    "Fuusball",
+    "Fooseball",
+    "Foozeball",
+    "Foosballer"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Slacklining",
+   "aliases": [
+    "Slackline",
+    "Slackliner"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Free solo climbing",
+   "aliases": [
+    "Free solo",
+    "Free-soloing",
+    "Free soloist",
+    "Free solo climb",
+    "Climbing without a rope"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Crossminton",
+   "aliases": [
+    "2015 ICO Crossminton World Championships",
+    "2017 ICO Crossminton World Championships"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rafting",
+   "aliases": [
+    "River rafting",
+    "Whitwater rafting",
+    "Whitewater rafting"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Land sailing",
+   "aliases": [
+    "Landsail",
+    "Land Yacht",
+    "Sand sailing",
+    "Land yachting",
+    "Sailing carriage"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Camogie",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Skiing",
+   "aliases": [
+    "Sking",
+    "Snowskiing",
+    "winter skiing",
+    "Mountain skiing"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Battle rap",
+   "aliases": [
+    "Rap battle",
+    "Rap battles",
+    "Rap battling",
+    "Battle rapper",
+    "Battle rappers",
+    "Battle rapping"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ludo",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Shoot boxing",
+   "aliases": [
+    "Shoot boxer",
+    "Shoot Boxing Association",
+    "Shoot Boxing World Tournament",
+    "World Shoot Boxing Association",
+    "Shoot Boxing World Tournament 2008",
+    "Shoot Boxing World Tournament 1997",
+    "Shoot Boxing World Tournament 2012",
+    "Shoot Boxing World Tournament 2006",
+    "Shoot Boxing World Tournament 2002"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bare-knuckle boxing",
+   "aliases": [
+    "Bareknuckle",
+    "Regency boxing",
+    "Bare-knuckle boxer",
+    "Bare-knuckle fighter",
+    "Bare-knuckled boxing",
+    "Bare-knuckle fighting",
+    "Bare-knuckled fighter",
+    "Ancient Bare-Knuckle Boxing"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nine-ball",
+   "aliases": [
+    "9ball",
+    "Six-ball",
+    "9-Ball Pool",
+    "Nine-ball pool"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Aid climbing",
+   "aliases": [
+    "Clean aid climbing",
+    "Aid climbing technique"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Canoe polo",
+   "aliases": [
+    "Kayak polo",
+    "Canoe Polo Links"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Indoor soccer",
+   "aliases": [
+    "Arena soccer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mountainboarding",
+   "aliases": [
+    "Moutain board",
+    "Mountainboard"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Asian Games sports",
+   "aliases": [
+    "Asian Indoor Games sports"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nordic combined",
+   "aliases": [
+    "Nordic combination",
+    "Nordic combined skier",
+    "Nordic combined skiing",
+    "Nordic combined skiers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dodgeball",
+   "aliases": [
+    "Dogeball",
+    "Dogdeball",
+    "Dodgeball rules",
+    "Circle dodgeball",
+    "Stikbold! A Dodgeball Adventure"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jugger",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Clay pigeon shooting",
+   "aliases": [
+    "Clay bird",
+    "Clay Pigeon",
+    "Clay target",
+    "Clay Targets",
+    "Clay pigeons",
+    "Clay-shooting",
+    "Flight Shooting",
+    "Clay Target Club",
+    "Clay pigeon shoot",
+    "Laser Clay Shooting",
+    "Clay pigeon shooter",
+    "Clay target shooting",
+    "inanimate Bird Shooting",
+    "Laser Clay Pigeon Shooting",
+    "Electrocibles or Helice shooting"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mountain bike trials",
+   "aliases": [
+    "Trials bike",
+    "Bike Trials",
+    "Trials bikes",
+    "Trials Riding",
+    "Bike Trials Riding",
+    "Observed bike trial"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Eight-ball",
+   "aliases": [
+    "8Ball",
+    "Black Ball",
+    "8-ball pool",
+    "Chinese 8-Ball",
+    "Eight-ball pool",
+    "Chinese eight-ball",
+    "Chinese eight-ball pool",
+    "Chinese-style eight-ball"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ssireum",
+   "aliases": [
+    "Ssirum",
+    "Cheonhajangsa Ssireum Championship"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sailing",
+   "aliases": [
+    "Sport sailing",
+    "Sailing as a sport"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Silat",
+   "aliases": [
+    "Bersilat",
+    "KuntaoSilat",
+    "Silat Cekak",
+    "Borneo Silat",
+    "Silat Melayu"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Okinawan kobudō",
+   "aliases": [
+    "Kobudo kata",
+    "Okinawan weapon",
+    "Okinawan weapons",
+    "Comparison of kobudō styles"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Footgolf",
+   "aliases": [
+    "footballgolf"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Cycle sport",
+   "aliases": [
+    "Cycle race",
+    "bike sport",
+    "Cycle racing",
+    "Cycle sports",
+    "Cycling sport",
+    "Bicycle sport",
+    "Sport cyclist",
+    "sport cycling",
+    "Cycling sports",
+    "Cycling as sport",
+    "Cycling as a sport"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Para powerlifting",
+   "aliases": [
+    "Paralifting",
+    "Paralympic powerlifting",
+    "World records in Paralympic powerlifting"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Vovinam",
+   "aliases": [
+    "Vo Vi Nam"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Relay race",
+   "aliases": [
+    "Relay",
+    "Relay team",
+    "Relay races",
+    "Track relay",
+    "Relay racing",
+    "Sprint relay",
+    "Medley relay",
+    "Relay running",
+    "track relay races",
+    "4x150 metres relay",
+    "4x500 metres relay",
+    "4x300 metres relay",
+    "4x250 metres relay",
+    "4 × 150 metres relay",
+    "4 × 500 metres relay"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bull riding",
+   "aliases": [
+    "Bull rider",
+    "Rodeo Bull riding",
+    "Mexican bull rider",
+    "Professional Bull Rider"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Skijoring",
+   "aliases": [
+    "Skijor",
+    "Skijoering",
+    "Skijouring"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Artistic roller skating",
+   "aliases": [
+    "Artistic skating",
+    "Roller figure skating",
+    "Roller skating artistic"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Roller hockey",
+   "aliases": [
+    "Rink hockey",
+    "Quad hockey",
+    "Roller polo",
+    "Roller hockey rink",
+    "roller hockey quad"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shitō-ryū",
+   "aliases": [
+    "Shito-ryu Karate"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hand-to-hand combat",
+   "aliases": [
+    "H2H Combat",
+    "Hand-to-hand",
+    "close combat",
+    "Unarmed combat",
+    "Personal combat",
+    "Hand-to-hand combats",
+    "Hand-to-hand fighting",
+    "Hand to hand martial arts",
+    "Hand-to-hand combat training"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Motorcycle racing",
+   "aliases": [
+    "Moto racing",
+    "Sidecar racing",
+    "Race motorcycle",
+    "Motorcycle race",
+    "Motorcycle racer",
+    "Motorbike racing",
+    "Motorcycle races",
+    "Racing motorcycle",
+    "Racing motorcyclist",
+    "Motorcycle road racing"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Motorcycle sport",
+   "aliases": [
+    "Motocycle sport",
+    "motorbike sport",
+    "Motorcycle riders"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sledge hockey",
+   "aliases": [
+    "Sled hockey",
+    "Para ice hockey",
+    "Ice sled hockey",
+    "Sledge ice hockey",
+    "Ice Sledge Hockey",
+    "Canadian Sledge Hockey Championship"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Deep-water soloing",
+   "aliases": [
+    "DWS",
+    "Deep-water solo",
+    "Deep-water soloing route",
+    "Competition deep-water soloing"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tank biathlon",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Racketlon",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Kung fu",
+   "aliases": [
+    "Kongfu"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Teqball",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Traditional climbing",
+   "aliases": [
+    "Trad climbing",
+    "Climbing ethics",
+    "Adventure climbing",
+    "Trad free climbing",
+    "Traditional climber",
+    "Traditional climbers",
+    "Traditional climbing route"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Freestyle skiing",
+   "aliases": [
+    "freestyle",
+    "Freestyle skier",
+    "Freestyle skiier",
+    "Freestyle skiers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Boccia",
+   "aliases": [
+    "Paralympic Boccia"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wife-carrying",
+   "aliases": [
+    "Wife-Carrying Championship",
+    "North American Wife Carrying Championships"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bocce",
+   "aliases": [
+    "Boċċi",
+    "Boccer",
+    "Boccie",
+    "Bocce Ball"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Canyoning",
+   "aliases": [
+    "Canyoneering"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Beach tennis",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Oil wrestling",
+   "aliases": [
+    "yagli wrestling",
+    "Grease wrestling",
+    "Turkish Wrestling",
+    "Turkish oil wrestling",
+    "traditional oil wrestling"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Boules",
+   "aliases": [
+    "Jeu de boules",
+    "Boules sports",
+    "Jue De Boules"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rounders",
+   "aliases": [
+    "Irish rounders"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Street hockey",
+   "aliases": [
+    "Dek hockey",
+    "Deck hockey",
+    "Road hockey",
+    "Cosom hockey",
+    "Hockey cosom",
+    "Ground hockey",
+    "Driveway hockey"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wakeboarding",
+   "aliases": [
+    "Wakeboard",
+    "Wakeboards",
+    "Wakeboarder"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Cornish wrestling",
+   "aliases": [
+    "Cornish wrestler",
+    "Cornish wrestlers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tent pegging",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Baguazhang",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Wheelchair basketball",
+   "aliases": [
+    "WC Basketball",
+    "Wheelchair basket",
+    "Wheelchair 3x3 basketball",
+    "3x3 wheelchair basketball"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Cuju",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Cornhole",
+   "aliases": [
+    "Cornhole bag"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Amateur wrestling",
+   "aliases": [
+    "Amateur wrestler",
+    "Amateur wrestlers",
+    "Women's amateur wrestling"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bodyboarding",
+   "aliases": [
+    "Bodyboard",
+    "Bodyboards",
+    "Bodyboarder",
+    "Belly boarding",
+    "boogieboarding"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Camel racing",
+   "aliases": [
+    "Camel races",
+    "Camel jockey",
+    "Camel riding",
+    "Camel jockeys",
+    "Child camel jockey",
+    "Child Camel Jockeys"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tambourelli",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Footvolley",
+   "aliases": [
+    "Footvolley Australia"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mixed climbing",
+   "aliases": [
+    "Mixed climber",
+    "M-grade climbing",
+    "Mixed climbing technique"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pigeon keeping",
+   "aliases": [
+    "Pigeoning",
+    "Pigeon coop",
+    "Pigeon loft",
+    "Pigeon fancy",
+    "Pigeon keeper",
+    "Pigeon fancier",
+    "Pigeon-fancying",
+    "Pigeon fanciers",
+    "Pigeon husbandry",
+    "Domestication of the pigeon"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hot air ballooning",
+   "aliases": [
+    "ballooning",
+    "Hot Air Balloon Racing"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fives",
+   "aliases": [
+    "Bat Fives",
+    "Long Fives",
+    "Winchester Fives",
+    "Warminster Fives"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Canoe freestyle",
+   "aliases": [
+    "Freestyle canoe",
+    "Kayak freestyle",
+    "Freestyle kayaking",
+    "Freestyle canoeing"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Enduro",
+   "aliases": [
+    "Motorcycle enduro"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Memory sport",
+   "aliases": [
+    "Memory skill",
+    "Memory sports",
+    "sport mnemonics",
+    "Competitive memory",
+    "Memory competitions",
+    "Mind sport of memory"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Soft tennis",
+   "aliases": [
+    "International Soft Tennis Federation"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Cliff jumping",
+   "aliases": [
+    "Cliff jump",
+    "cliff diving",
+    "Jumping platform",
+    "Rock to water jumping"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Para equestrian",
+   "aliases": [
+    "Para-driving",
+    "Para-jumping",
+    "Para-dressage",
+    "Para-showjumping",
+    "Paraequestrianism",
+    "equestrian Para sport",
+    "Para equestrian sport",
+    "Paralympic equestrian classification"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kayaking",
+   "aliases": [
+    "Kayakking"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Formula 5000",
+   "aliases": [
+    "F5000",
+    "Formula A",
+    "US Formula 5000 Championship",
+    "L&M Continental 5000 Championship",
+    "Rothmans European F5000 Championship"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Swimrun",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Bossaball",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "World Games sports",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Alpine climbing",
+   "aliases": [
+    "Alpine style",
+    "Alpine climber"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "High diving",
+   "aliases": [
+    "High dive",
+    "High diver",
+    "Female Olympic high diver"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pentathlon",
+   "aliases": [
+    "Pentathlete",
+    "Pentathalon",
+    "Pentathlons",
+    "Olympic pentathlon"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Canter and gallop",
+   "aliases": [
+    "Gallop",
+    "Canter",
+    "Horse gallop",
+    "Counter canter",
+    "Canterbury gallop",
+    "Canter and gallops"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Calcio storico fiorentino",
+   "aliases": [
+    "Calcio storico",
+    "Calcio fiorentino"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Full contact karate",
+   "aliases": [
+    "Knockdown karate",
+    "Semi contact karate"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mallakhamba",
+   "aliases": [
+    "Malkhamb",
+    "Mallakhamb"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Canne de combat",
+   "aliases": [
+    "Canne",
+    "La canne",
+    "Grand canne",
+    "Grande canne"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Longboarding",
+   "aliases": [
+    "Longboarder",
+    "Longboarders"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Formula One race weekend",
+   "aliases": [
+    "Sprint race",
+    "F1 race weekend",
+    "Formula 1 racing",
+    "Formula One race",
+    "Formula One Racing",
+    "Formula One sprint",
+    "Grand Prix weekend",
+    "Formula One practice",
+    "Formula One qualifying",
+    "Formula One motor race",
+    "Formula One sprint race",
+    "Formula One sprint racing",
+    "Formula One Grand Prix event"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Worm charming",
+   "aliases": [
+    "Worm gruntin",
+    "Worm grunting",
+    "Worm fiddling",
+    "earthworm charming",
+    "World Worm Charming Championships"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Taidō",
+   "aliases": [
+    "Taidou",
+    "Taidoh"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Roundnet",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Wheelchair tennis",
+   "aliases": [
+    "WC Tennis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Acrobatics",
+   "aliases": [
+    "Acrobat",
+    "Acrobats",
+    "Acrobatic",
+    "Acrobatically",
+    "Acro-Gymnastics"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Metallic silhouette shooting",
+   "aliases": [
+    "Silhouette target",
+    "Metallic Silhouette",
+    "Silhouette shooting"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Isshin-ryū",
+   "aliases": [
+    "Ishin Ryu"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ultra-distance cycling",
+   "aliases": [
+    "ultracycling",
+    "long-distance cycling",
+    "Ultra-distance cyclist"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rally raid",
+   "aliases": [
+    "Marathon rally",
+    "rally raid racing"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Whitewater kayaking",
+   "aliases": [
+    "Whitewater kayak"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sled dog racing",
+   "aliases": [
+    "Husky racing",
+    "Dog sled race",
+    "Sled dog race",
+    "Dog-sled races",
+    "Dogsled racing",
+    "sled dog sport",
+    "Sled dog racers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dirt track racing",
+   "aliases": [
+    "Flat track",
+    "Dirt racing",
+    "Grass track racing",
+    "Dirt speedway racing",
+    "Dirt-track race cars",
+    "dirt track automobile racing"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Blind football",
+   "aliases": [
+    "Blind soccer",
+    "Football 5-a-side",
+    "Football five-a-side",
+    "Blind association football",
+    "Association football 5-a-side",
+    "Association football five-a-side"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "River surfing",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Gaelic handball",
+   "aliases": [
+    "Wall Handball",
+    "Irish handball",
+    "Court Handball"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "English billiards",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Para taekwondo",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Belt wrestling",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Horseball",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ice stock sport",
+   "aliases": [
+    "Ice stock",
+    "International Federation Icestocksport"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pahlevani and zoorkhaneh rituals",
+   "aliases": [
+    "pahlevani and zurkhaneh rituals",
+    "Pahlevani and Zoorkhanei Rituals"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dry-tooling",
+   "aliases": [
+    "Dry-tool",
+    "Dry Tooling Style",
+    "Dry-tooling climber"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Snow volleyball",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Para athletics",
+   "aliases": [
+    "Parathlete",
+    "Parathletes",
+    "Para-athlete",
+    "Para-athletes",
+    "Disabled athletics",
+    "Paralympic athletics",
+    "Para track and field",
+    "disability athletics"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Extreme ironing",
+   "aliases": [
+    "Extreme Ironing Bureau"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Five-pin billiards",
+   "aliases": [
+    "Five pins",
+    "5 Pin billiards",
+    "Italian five-pins",
+    "Nine-pine billiards",
+    "Italian five-pin billiards",
+    "Five-pins World Championship",
+    "Five-pin Billiards World Championship"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Equitation",
+   "aliases": [
+    "Western equitation",
+    "Hunt seat equitation",
+    "Saddleseat equitation"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wheelchair fencing",
+   "aliases": [
+    "Disabled fencing",
+    "Wheelchair fencer",
+    "Wheelchair fencers"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ski orienteering",
+   "aliases": [
+    "SkiO",
+    "Ski orienteer"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Western riding",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Bull-leaping",
+   "aliases": [
+    "Bull dancer",
+    "Bull-jumping"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gateball",
+   "aliases": [
+    "Gateball court"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cycle polo",
+   "aliases": [
+    "Bike polo",
+    "Bicycle polo"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Single-handed sailing",
+   "aliases": [
+    "Solo sailing",
+    "Singlehanded sailor",
+    "Shorthanded sailing",
+    "Singlehanded sailors"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jianzi",
+   "aliases": [
+    "Jiànqiú",
+    "Ti jianzi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Shuffleboard",
+   "aliases": [
+    "Shuffleboarding",
+    "Deck shuffleboard",
+    "Cruise-ship shuffleboard"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Valencian pilota",
+   "aliases": [
+    "Pilota valenciana"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Underwater rugby",
+   "aliases": [
+    "Underwater rugby in Colombia"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ladies' Gaelic football",
+   "aliases": [
+    "Ladies' Gaelic",
+    "Ladies football",
+    "Womens Gaelic football"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Multi-pitch climbing",
+   "aliases": [
+    "Multi-pitch climbing technique",
+    "Competition multi-pitch climbing"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Inline skating",
+   "aliases": [
+    "Inline Skatings",
+    "Inline alpine skating",
+    "Inline downhill skating"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rackets",
+   "aliases": [
+    "Racquets"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Para swimming",
+   "aliases": [
+    "Para swimmer",
+    "Disability swimming",
+    "Paralympic swimming"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Field target",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Street football",
+   "aliases": [
+    "Street Soccer"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Yacht racing",
+   "aliases": [
+    "Yacht race",
+    "Racer yacht",
+    "Racing yacht",
+    "Ocean racing",
+    "Ocean racing yacht"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Duathlon",
+   "aliases": [
+    "Duothlon",
+    "Duathlons",
+    "Off-road duathlon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Harpastum",
+   "aliases": [
+    "Harpaston",
+    "Harpustum"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Solar car racing",
+   "aliases": [
+    "Solar racing",
+    "Solar car race",
+    "Solar car races",
+    "Solar vehicle racing",
+    "Model Solar Car Challenge",
+    "Model Solar Vehicle Challenge",
+    "Victorian Model Solar Vehicle Challenge"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Street workout",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Five-a-side football",
+   "aliases": [
+    "5-a-side",
+    "6-a-side",
+    "Five aside",
+    "Six-a-side",
+    "Baby football",
+    "football five",
+    "5-a-side soccer",
+    "6-a-side soccer",
+    "5-a-side football",
+    "Six-a-side soccer",
+    "6-a-side football",
+    "Five-a-side soccer",
+    "Six-a-side football",
+    "Small sided football"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jeu de paume",
+   "aliases": [
+    "Courte paume",
+    "Jeu de paume court"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Indoor cycling",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Football tennis",
+   "aliases": [
+    "Foot tennis",
+    "soccer tennis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Trick roping",
+   "aliases": [
+    "Trick roper"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Budō",
+   "aliases": [
+    "Budou",
+    "Budōkai"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Roque",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Para table tennis",
+   "aliases": [
+    "ITTF Para Table Tennis",
+    "Paralympic table tennis",
+    "Wheelchair table tennis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Animals in sport",
+   "aliases": [
+    "Animal sport",
+    "Sport animal",
+    "Animal sports",
+    "Sport animals",
+    "Sports animals",
+    "Sporting animals",
+    "Animals in sports",
+    "Sports and animals"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sports at the FISU World University Games",
+   "aliases": [
+    "Universiade sports",
+    "Sports at the Universiade"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Barrel racing",
+   "aliases": [
+    "Barrel race",
+    "Barrel racer",
+    "Barrel horse",
+    "Barrel racers",
+    "Barrel horses"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mushing",
+   "aliases": [
+    "Mush",
+    "Dug mushing",
+    "Dog Mushing"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Para triathlon",
+   "aliases": [
+    "Paratriathlete"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Trail riding",
+   "aliases": [
+    "Trail ride",
+    "Trail horse",
+    "Trail biking"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Snatch",
+   "aliases": [
+    "Power snatch",
+    "Squat snatch"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "CP football",
+   "aliases": [
+    "Football 7-a-side",
+    "Football seven-a-side",
+    "Cerebral palsy football",
+    "CP association football",
+    "Association football 7-a-side",
+    "cerebral Palsy Football 7-a-side",
+    "Association football seven-a-side",
+    "Cerebral palsy association football"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Frisbee sports",
+   "aliases": [
+    "DDC Frisbee",
+    "Disc sports",
+    "Disk sports",
+    "Flying disc sports"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Blind cricket",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Wheelchair curling",
+   "aliases": [
+    "Disabled curling",
+    "Wheelchair curler",
+    "Paralympic Curling",
+    "Paralympic wheelchair curling"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kemari",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Power Snooker",
+   "aliases": [
+    "Nine-red snooker",
+    "2013 Power Snooker"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Commonwealth Games sports",
+   "aliases": [
+    "Commonwealth Sports",
+    "Commonwealth Games sport",
+    "Commonwealth Youth Games sports"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tennikoit",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "International draughts",
+   "aliases": [
+    "Polish draughts",
+    "International checkers"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Long range shooting",
+   "aliases": [
+    "Precision Rifle Shooting"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sjoelen",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tricking",
+   "aliases": [
+    "Martial arts tricking"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Candlepin bowling",
+   "aliases": [
+    "Candlepin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pacu jawi",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Turkish archery",
+   "aliases": [
+    "Turkish bow",
+    "Turkish mounted archers"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Oină",
+   "aliases": [
+    "hoina"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Basque bowls",
+   "aliases": [
+    "Basque bowling"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Novuss",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sports tourism",
+   "aliases": [
+    "Golf tourism",
+    "Sport Tourism",
+    "Sports travel",
+    "Sports tourist",
+    "Sports tourists",
+    "sporting event tourism",
+    "spectator sports tourism"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Yoseikan budō",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Town ball",
+   "aliases": [
+    "Town game",
+    "Olympic Ball Club of Philadelphia"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Speed skiing",
+   "aliases": [
+    "Speedskier",
+    "Speed Skiers"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chow Gar",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Gaelic games",
+   "aliases": [
+    "Gaelic game",
+    "Gaelic Sports",
+    "Gaelic athletics"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wheelchair dancesport",
+   "aliases": [
+    "Para dancesport",
+    "Wheelchair dancing"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jogo do pau",
+   "aliases": [
+    "Xogo do pau"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Air sports",
+   "aliases": [
+    "Air sport",
+    "Air games",
+    "Aerial sports"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Freeskiing",
+   "aliases": [
+    "FreeSki",
+    "Street skiing"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Glíma",
+   "aliases": [
+    "Glimaking",
+    "Byxtagsglima"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Schwingen",
+   "aliases": [
+    "Schwingen wrestling"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Freestyle scootering",
+   "aliases": [
+    "scootering",
+    "kick scootering",
+    "Freestyle scooter",
+    "Freestyle Scooters"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Biathle",
+   "aliases": [
+    "Biathle World Championships"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cresta Run",
+   "aliases": [
+    "Cresta rider",
+    "The Cresta Club",
+    "Cresta Sledding"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Punjabi kabaddi",
+   "aliases": [
+    "Circle kabaddi",
+    "Circle style kabaddi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Irish road bowling",
+   "aliases": [
+    "Road bowls",
+    "Road bowling",
+    "Irish bowling"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Shooting Para sport",
+   "aliases": [
+    "Para-shooting",
+    "Para sport shooter",
+    "Paralympic shooting",
+    "Para shooting sport"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Parasailing",
+   "aliases": [
+    "Parasail",
+    "Parasails",
+    "Parakiting",
+    "Paraskiing"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Axe throwing",
+   "aliases": [
+    "Ax throwing"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pond hockey",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Aquathlon",
+   "aliases": [
+    "Aquathon",
+    "Aquathlons"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Indoor hockey",
+   "aliases": [
+    "Indoor field hockey"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Para biathlon",
+   "aliases": [
+    "Para biathlete",
+    "Paralympic Biathlon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Woodchopping",
+   "aliases": [
+    "Woodchop",
+    "Wood-chopper",
+    "Wood-chopping contest"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Space diving",
+   "aliases": [
+    "Spacedive",
+    "Space Jump",
+    "Spacediver"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Duckpin bowling",
+   "aliases": [
+    "Duckpin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sagol kāngjei",
+   "aliases": [
+    "Sagon Kangjei",
+    "Shagol Kangjei",
+    "Sakol Kangchei",
+    "Shagon Kangjei",
+    "Kangjei Sanaba",
+    "Shakol Kangchei",
+    "Sagol Kangjei Sanaba",
+    "Sagon Kangjei Sanaba",
+    "Shagol Kangjei Shanaba",
+    "Shagon Kangjei Shanaba"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Street luge",
+   "aliases": [
+    "Street luging"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Minifootball",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Trail orienteering",
+   "aliases": [
+    "TrailO",
+    "Precision orienteering"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gravel bicycle",
+   "aliases": [
+    "Gravel bike",
+    "gravel road bike"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dirt jumping",
+   "aliases": [
+    "Dirt jump"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pato",
+   "aliases": [
+    "Pato Pato",
+    "juego de pato",
+    "juego del pato"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Masters athletics",
+   "aliases": [
+    "Masters",
+    "Masters athlete",
+    "Master athletics",
+    "Masters athletes",
+    "Masters track and field",
+    "Masters W55 1 mile world record progression"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wheelchair rugby league",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Surf ski",
+   "aliases": [
+    "Surf skis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ancient Olympic pentathlon",
+   "aliases": [
+    "Greek pentathlon",
+    "Ancient pentathlon",
+    "Ancient Greek pentathlon",
+    "Ancient Olympic Games pentathlon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pole sports",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Truck racing",
+   "aliases": [
+    "Truck race",
+    "European Truck Racing"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rock and Roll",
+   "aliases": [
+    "Rock'n'roll",
+    "Acrobatic rock \"n\" roll",
+    "acrobatic rock and roll"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Walking football",
+   "aliases": [
+    "Walking soccer",
+    "Walking Football World Cup",
+    "Walking association football"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fast draw",
+   "aliases": [
+    "quick draw"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wheelchair handball",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Jow-Ga kung fu",
+   "aliases": [
+    "Jow Ga",
+    "Jow Gar"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Extreme pogo",
+   "aliases": [
+    "Stunt Pogo"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Formula Regional",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Welsh handball",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "BoxRec",
+   "aliases": [
+    "BoxRec.com"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hobby horsing",
+   "aliases": [
+    "Hobby Horse Revolution"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Para snowboard",
+   "aliases": [
+    "Para-snowboarding",
+    "Adaptive snowboard",
+    "Paralympic snowboard"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Swamp football",
+   "aliases": [
+    "Swamp soccer",
+    "Bog football"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bubble football",
+   "aliases": [
+    "Zorb Football",
+    "Bubble soccer",
+    "Bubble bump soccer",
+    "Bubble bump football"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kite buggy",
+   "aliases": [
+    "Kite buggying"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pedestrianism",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dinghy sailing",
+   "aliases": [
+    "Sailing dinghy",
+    "Sailing dinghies"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jūkendō",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bodysurfing",
+   "aliases": [
+    "Bodysurf",
+    "Bodysurfer"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Vinkensport",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kin-Ball",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cammag",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Touch rugby",
+   "aliases": [
+    "touch",
+    "touch football",
+    "Touch rugby union",
+    "Touch Rugby match officials"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Goat racing",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Roll ball",
+   "aliases": [
+    "International Rollball Federation"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Competitive karuta",
+   "aliases": [
+    "kyogi karuta"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Universal football",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Wildwater canoeing",
+   "aliases": [
+    "wildwater",
+    "wildwater kayaking"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sack race",
+   "aliases": [
+    "Sack racing",
+    "Potato sack race"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Casting",
+   "aliases": [
+    "International Casting Sport Federation"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sport diving",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Koluchstyle",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Military pentathlon",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Para canoe",
+   "aliases": [
+    "Paracanoeing",
+    "Para canoeist"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Table hockey",
+   "aliases": [
+    "board hockey",
+    "stick hockey",
+    "bubble hockey",
+    "rod hockey game",
+    "Table ice hockey",
+    "table hockey game",
+    "Table hockey games"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Egg-and-spoon race",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Modern Arnis",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Para cross-country skiing",
+   "aliases": [
+    "Para cross-country skier",
+    "Paralympic Cross-country Skiing"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Beach golf",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Paddle tennis",
+   "aliases": [
+    "POP tennis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Military patrol",
+   "aliases": [
+    "military ski patrol"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chinlone",
+   "aliases": [
+    "Chinlon"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Para badminton",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Klootschieten",
+   "aliases": [
+    "Klootshiten",
+    "Klootschießen"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Brännboll",
+   "aliases": [
+    "Brennball",
+    "Braennboll"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Classical dressage",
+   "aliases": [
+    "High School Dressage"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "One-wall handball",
+   "aliases": [
+    "1-wall",
+    "one-wall",
+    "wall ball"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bo-taoshi",
+   "aliases": [
+    "Boutaoshi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Moraingy",
+   "aliases": [
+    "Morengy",
+    "Moringue",
+    "Moraingy Boxing",
+    "Moraingy Kickboxing"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Formula Kite",
+   "aliases": [
+    "IKA Formula Kite",
+    "Formula Kiteboard World Championships",
+    "IKA Formula Kiteboard World Championships"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Freeriding",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Women's sumo",
+   "aliases": [
+    "Women sumo",
+    "Female sumo"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Five-pin bowling",
+   "aliases": [
+    "Fivepin",
+    "5-pin bowling"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Canicross",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dambe",
+   "aliases": [
+    "Dembe",
+    "Dambe Boxing"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Freestyle inline skating",
+   "aliases": [
+    "Cone skating",
+    "Slalom skating",
+    "Freestyle slalom",
+    "Inline freestyle",
+    "Freestyle slalom skaters",
+    "Freestyle slalom skating"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kiiking",
+   "aliases": [
+    "Estonian Kiiking Association"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Para cycling",
+   "aliases": [
+    "Paracyclist",
+    "Para-cyclists",
+    "Para road cycling",
+    "Paralympic cycling",
+    "Para track cycling"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bar billiards",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Aizkolaritza",
+   "aliases": [
+    "Aizcolari",
+    "Aizkolari"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Leg cricket",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Seven-a-side football",
+   "aliases": [
+    "7-a-side soccer",
+    "Seven-a-side soccer",
+    "7-a-side association football",
+    "Seven-a-side association football"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "National Hunt racing",
+   "aliases": [
+    "Jump racing",
+    "National Hunt",
+    "National Hunt Cup"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Namur stilt jousting",
+   "aliases": [
+    "Namur stilt walkers"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Para surfing",
+   "aliases": [
+    "adaptive surfing"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ski touring",
+   "aliases": [
+    "Ski tourist",
+    "Touring skis",
+    "Alpine touring",
+    "Nordic ski touring"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Wing foiling",
+   "aliases": [
+    "Wingfoil",
+    "wing surf",
+    "Wing-Surfing",
+    "wing boarding"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Aquatic sports",
+   "aliases": [
+    "aquatics",
+    "water sports"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Individual pursuit",
+   "aliases": [
+    "Track Cycling/Individual Pursuit"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mountain running",
+   "aliases": [
+    "hill running",
+    "Mountain runner",
+    "Long distance mountain running"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tour skating",
+   "aliases": [
+    "Trip skating",
+    "Nordic skating",
+    "Nordic ice skating"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ball game",
+   "aliases": [
+    "ball sport"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lathi khela",
+   "aliases": [
+    "Lathi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tamburello",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Gymkhana",
+   "aliases": [
+    "Gymkana"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tower running",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pitch and putt",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Equestrian sport",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jeu de mail",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Japanese-style baseball",
+   "aliases": [
+    "Nankyu baseball",
+    "rubber baseball",
+    "nanshiki baseball",
+    "Rubber-ball baseball"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sepak raga",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Yongmudo",
+   "aliases": [
+    "Yongmoodo"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Skyrunning",
+   "aliases": [
+    "Skyrun"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Radiosport",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Team roping",
+   "aliases": [
+    "Roping",
+    "Roping artist"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Canoeing",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Juldarigi",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Women's surfing",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Quintain",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Throwing sports",
+   "aliases": [
+    "Target sports",
+    "Throwing game",
+    "Throwing event",
+    "Throwing games",
+    "Throwing sport",
+    "Throwing events",
+    "Two-handed throwing"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jegichagi",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "TeamGym",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Woodball",
+   "aliases": [
+    "Beach woodball"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Indiaca",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Para judo",
+   "aliases": [
+    "Blind judo",
+    "Para judoka",
+    "Paralympic Judo",
+    "visually impaired judo",
+    "Judo for the visually impaired"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "International sport",
+   "aliases": [
+    "International sports",
+    "International sport and world"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Six-red snooker",
+   "aliases": [
+    "6-red",
+    "Six red",
+    "Six reds",
+    "6-red snooker",
+    "10 red snooker",
+    "Ten-red snooker"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kite landboarding",
+   "aliases": [
+    "Landboarding",
+    "Land kiteboarding"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Frisian handball",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Peteca",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lifesaving",
+   "aliases": [
+    "lifesaving as a sport"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jereed",
+   "aliases": [
+    "jerreed"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kaisa",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Individual sport",
+   "aliases": [
+    "Individual sports"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pallone",
+   "aliases": [
+    "Pallone elastico",
+    "gioco del pallone",
+    "Pallone col bracciale"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kazakh wrestling",
+   "aliases": [
+    "Kazakh kuresi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Scorpion kick",
+   "aliases": [
+    "back hammer kick",
+    "reverse bicycle kick"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Roller soccer",
+   "aliases": [
+    "roller foot",
+    "Roller football"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Riverboarding",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kyz kuu",
+   "aliases": [
+    "Kyhz kuu",
+    "Khyz Kuu",
+    "Kyz Kuumai"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Underwater target shooting",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Indoor games and sports",
+   "aliases": [
+    "Indoor game",
+    "Indoor games",
+    "indoor sport",
+    "indoor sports"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Piguaquan",
+   "aliases": [
+    "Pi Qua Quan"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Table shuffleboard",
+   "aliases": [
+    "sandy table",
+    "indoor shuffleboard",
+    "Bar-style shuffleboard"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Frontenis",
+   "aliases": [
+    "Frontennis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Freerunning",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tafheet",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Competitive dance",
+   "aliases": [
+    "Dance off",
+    "Tournament dance",
+    "Competition dance",
+    "Dance competition",
+    "Competitive dancing",
+    "Stage dance festival",
+    "Dancing at Dance Competitions"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Water basketball",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pahlevani wrestling",
+   "aliases": [
+    "Iranian wrestling",
+    "Pahlavāni wrestling"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yak racing",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ludosport",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rinkball",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Freak show fight",
+   "aliases": [
+    "freak fight"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tae Bo",
+   "aliases": [
+    "Tai-Bo"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Paralympic football",
+   "aliases": [
+    "Para-football",
+    "Paralympic soccer",
+    "para association football",
+    "Paralympic association football"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Langdi",
+   "aliases": [
+    "Box langdi",
+    "Box langadi",
+    "Variations of langdi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Whitewater canoeing",
+   "aliases": [
+    "Whitewater canoe",
+    "Whitewater canoeist"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Squash tennis",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Autoslalom",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Juego del palo",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Locksport",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Paddle ball",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Military sports",
+   "aliases": [
+    "Military sport"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Døds diving",
+   "aliases": [
+    "Døds",
+    "Dødsing",
+    "Death diving"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tōgyū",
+   "aliases": [
+    "Tougyu"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chuiwan",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Czech handball",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Powerboating",
+   "aliases": [
+    "motorboating"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ball hockey",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Aki Kiti",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tenkara fishing",
+   "aliases": [
+    "Tenkara",
+    "Tenkara fly fishing"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Water jousting",
+   "aliases": [
+    "Sea jousting",
+    "River jousting",
+    "Nautical jousting"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Grass skiing",
+   "aliases": [
+    "Grass skis"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dirtsurfing",
+   "aliases": [
+    "Dirtsurfer"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fly casting",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "IQFoil",
+   "aliases": [
+    "iQFOiL Class"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sand skiing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Frisian draughts",
+   "aliases": [
+    "Frisian-rules draughts"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Laser run",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lekan Salami Stadium",
+   "aliases": [
+    "Adamasingba Stadium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Choy gar",
+   "aliases": [
+    "Choy ga",
+    "Choi ga",
+    "Choi gar"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Padbol",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Swiss national sports",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Speed-ball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "IBU Summer Biathlon",
+   "aliases": [
+    "Cross biathlon",
+    "Roller biathlon",
+    "Summer biathlon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Barrel jumping",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hamster racing",
+   "aliases": [
+    "Hamster racetrack"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Roliball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aunt Sally",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "River trekking",
+   "aliases": [
+    "River hiking",
+    "River tracing",
+    "River climbing",
+    "River trecking",
+    "River Backpacking"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sidestroke",
+   "aliases": [
+    "Swimming/Side stroke"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wallyball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jeu provençal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ringo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Swedish football",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Elle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aerial dance",
+   "aliases": [
+    "Aerial dancer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "International game",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Composite rules shinty–hurling",
+   "aliases": [
+    "Shinty Hurling",
+    "Hurling-Shinty",
+    "Compromise rules Shinty/Hurling"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fut Gar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Idi probak",
+   "aliases": [
+    "Idi demak"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Harri-jasotzaileak",
+   "aliases": [
+    "Harri jasotze"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Australian handball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Logrolling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "VX",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Palla",
+   "aliases": [
+    "Pallaeh",
+    "Palla 21",
+    "Pallaventuno"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wakeskating",
+   "aliases": [
+    "Wakeskate",
+    "Wakeskater"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nouka Baich",
+   "aliases": [
+    "Nouka"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Deaf basketball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ice yachting",
+   "aliases": [
+    "ice sailing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pole climbing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hydroflight sports",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Outrigger ski",
+   "aliases": [
+    "outrigger skis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bocce volo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rope jumping",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Combat de Reines",
+   "aliases": [
+    "Combats de reines"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Haggis hurling",
+   "aliases": [
+    "Haggis throwing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vitilla",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Winter triathlon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Autoball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "SpoGomi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Duck netting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Extreme skiing",
+   "aliases": [
+    "Extreme skier",
+    "Big mountain skiing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fire-fighting sport",
+   "aliases": [
+    "fire sport"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ritinis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Beach basketball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Longue paume",
+   "aliases": [
+    "Fédération française de longue paume"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Barette",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ice canoeing",
+   "aliases": [
+    "Ice canoe"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kitō-ryū",
+   "aliases": [
+    "Kito-ryu Ju-Jitsu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Inuoumono",
+   "aliases": [
+    "Inuōmono"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ballon au poing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Biribol",
+   "aliases": [
+    "Biriball"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Calva",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jukskei",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crosskart",
+   "aliases": [
+    "Cross car"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ampe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Socca",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pig wrestling",
+   "aliases": [
+    "Greased pig",
+    "Pig scramble",
+    "Pig wrestler",
+    "Greased pig chase",
+    "Greased pig contest",
+    "Greased pig catching"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Goriziana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cat agility",
+   "aliases": [
+    "feline agility"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chun Kuk Do",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mutton busting",
+   "aliases": [
+    "Mutton bust"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vert skateboarding",
+   "aliases": [
+    "vert",
+    "Vert Skate",
+    "Vert skaters",
+    "vert skating",
+    "Vertical skateboarding"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aeronautical pentathlon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Masters Rugby League",
+   "aliases": [
+    "Masters RL",
+    "Masters Rugby",
+    "Masters League",
+    "Masters of Rugby",
+    "Masters of Rugby League"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Synchronized diving",
+   "aliases": [
+    "synchro diving"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Surf kayaking",
+   "aliases": [
+    "Surf kayakers",
+    "Surf kayaking and canoeing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pistol dueling",
+   "aliases": [
+    "Pistol duel",
+    "Pistol Duelling"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Waveski",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aquaplaning",
+   "aliases": [
+    "Aquaplaner",
+    "Aquaplaning sport"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sayokan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Thai kites",
+   "aliases": [
+    "Thai Kite"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ground golf",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Para-gymnastics",
+   "aliases": [
+    "Disability gymnastics"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Khmer traditional wrestling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Diving chess",
+   "aliases": [
+    "dive chess",
+    "Underwater chess"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Flag throwing",
+   "aliases": [
+    "Flag tossing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Moose biathlon",
+   "aliases": [
+    "Moose biathon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mountain sport",
+   "aliases": [
+    "alpine sport",
+    "Mountain sports"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Naval pentathlon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Combat archery",
+   "aliases": [
+    "Archery tag"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wild cow milking",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hawaiian lava sledding",
+   "aliases": [
+    "Lava sledding",
+    "Holua sledding"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Para Nordic skiing",
+   "aliases": [
+    "Paralympic Nordic Skiing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ranch sorting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chaza",
+   "aliases": [
+    "Chazas"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Xare",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Waffenlauf",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Farmersgolf",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mounted games",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nordic shooting with cross-country running",
+   "aliases": [
+    "running biathlon",
+    "Nordic Field-Run with Shooting"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sevens football",
+   "aliases": [
+    "Sevens",
+    "Sevens football in Kerala",
+    "All India Sevens football",
+    "Sevens Football Association"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Balle à la main",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cross triathlon",
+   "aliases": [
+    "Offroad triathlon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Combat",
+   "aliases": [
+    "Combat juggling",
+    "Juggling combat"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Varpa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Street sports",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mok Gar",
+   "aliases": [
+    "Mok Ga"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ricochet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Special hockey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Accuracy landing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hori Habba",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sawanobori",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pin billiards",
+   "aliases": [
+    "Pin pool"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Standing volleyball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lucha del garrote",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Er Enish",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ploughing match",
+   "aliases": [
+    "Ploughing Contest",
+    "Ploughing competition"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fiorentina Waterpolo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fox oring",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Raffa",
+   "aliases": [
+    "Raffa bocce",
+    "Punto, raffa, volo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Road tennis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Carriage driving",
+   "aliases": [
+    "Carriage driver"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aquacycling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hestavíg",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nzango",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bull surfing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bataireacht",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Under-18 athletics",
+   "aliases": [
+    "U18 athletics"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Leg wrestling",
+   "aliases": [
+    "Leg wrestle"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Welsh baseball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stilt walking",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Footbag net",
+   "aliases": [
+    "Net footbag"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Whitewater sports",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hardbat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Colpbol",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kneeboarding",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Malhe sport",
+   "aliases": [
+    "Malhe"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gena",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Squash 57",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mob football",
+   "aliases": [],
+   "rank": 7
+  }
+ ]
+}

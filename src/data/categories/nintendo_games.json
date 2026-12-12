@@ -1,0 +1,7080 @@
+{
+ "id": "nintendo_games",
+ "prompt": "Name a Nintendo game",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-12",
+ "answers": [
+  {
+   "name": "Pokémon Go",
+   "aliases": [
+    "PokéGo",
+    "Pokeman GO",
+    "Pokemongo.com",
+    "Pokémon Go Plus",
+    "Pokémon Go in Syria",
+    "Pokemon go frappucino",
+    "Pokémon GO Battle League"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Mario Bros.",
+   "aliases": [
+    "SMB",
+    "SMB1",
+    "Mario 1",
+    "Super Mario 1",
+    "Mario Bros. 1",
+    "Supa Mario Bros",
+    "Super Luigi Bros",
+    "Super Mairo Bros.",
+    "Super mario bros 1",
+    "Supa Mario Brothers",
+    "Sūpā Mario Burazāzu",
+    "Super Mario Brothers",
+    "Super Mario Brothers 1"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Legend of Zelda: Breath of the Wild",
+   "aliases": [
+    "BotW",
+    "LOZBOTW",
+    "Zelda U",
+    "Tlozbotw",
+    "Zelda 2017",
+    "Zelda BOTW",
+    "Zelda Wii U",
+    "Wii U Zelda",
+    "The Master Trials",
+    "Breath of the Wild",
+    "Breathe of the Wild",
+    "Breadth of the Wild",
+    "The Champion's Ballad",
+    "Zelda breath of the wild"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Mario 64",
+   "aliases": [
+    "SM64",
+    "Mario64",
+    "Metal Mario",
+    "Supa Mario 64",
+    "Mario Bros 64",
+    "Mario 64 Glitch",
+    "Mario sixty four",
+    "Mario 64 Glitches",
+    "Super Mario 64 HD",
+    "Super Mario 64 DD",
+    "Super Mario 64 FPS",
+    "Super Mario Run 64",
+    "Super Mario Bros 64",
+    "Super Mario Bros. 6",
+    "Sūpā Mario Rokujūyon"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Donkey Kong",
+   "aliases": [
+    "Donkī Kongu",
+    "Classic Kong",
+    "Donkey Kong 1",
+    "Donkey Kong 1981",
+    "Donkey Kong Classics",
+    "Classic Kong Complete"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Legend of Zelda: Ocarina of Time",
+   "aliases": [
+    "OoT",
+    "Oot 98",
+    "LOZ OOT",
+    "Zelda 5",
+    "Zelda V",
+    "Tloz oot",
+    "Zelda 64",
+    "Oot 1998",
+    "Ura Zelda",
+    "Zelda oot",
+    "Another Zelda",
+    "Zelda ocarina",
+    "Ocarina Of Time",
+    "Okarina of Time",
+    "Toki no ocarina"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mario Kart 8",
+   "aliases": [
+    "MK8",
+    "Kart 8",
+    "Mario Kart U",
+    "Mario Cart 8",
+    "Kart 8 Deluxe",
+    "Mario Kart Wii U",
+    "Mario Kart Eight",
+    "Mario Kart Switch",
+    "Mario Cart 8 Deluxe",
+    "Mario Kart 8 Booster Course Pass",
+    "Mario Kart 8 Deluxe – Booster Course Pass"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Smash Bros. Ultimate",
+   "aliases": [
+    "Ssbu",
+    "SSB5",
+    "Smash 5",
+    "Smash 6",
+    "Ultimate",
+    "Smash switch",
+    "Smash Bros. 5",
+    "Bros Ultimate",
+    "Smash Ultimate",
+    "Smash bros switch",
+    "Super Smash Bros. 5",
+    "Smash Bros Ultimate",
+    "Super Smash Ultimate",
+    "Smash Brothers Ultimate"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Mario Odyssey",
+   "aliases": [
+    "Mario Odyssey",
+    "Super Mario 2017",
+    "Super Mario Switch",
+    "Super Mario Cereal",
+    "Jump Up Super Star",
+    "Sūpā Mario Odessei",
+    "Let's Do the Odyssey",
+    "Super Mario Bros. Odyssey",
+    "Development of Super Mario Odyssey"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "StarCraft",
+   "aliases": [
+    "Starcraft 1",
+    "StarCraft I",
+    "StarCraft Campaign Editor"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Legend of Zelda: Twilight Princess",
+   "aliases": [
+    "LOZTP",
+    "TLOZTP",
+    "Zelda tp",
+    "Twilight King",
+    "Twilight realm",
+    "Twilight Princes",
+    "Twilight princess",
+    "Mirror of Twilight",
+    "Twilight Princess Wii",
+    "2006 Twilight Princess",
+    "Zelda Twilight Princess"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Animal Crossing: New Horizons",
+   "aliases": [
+    "ACNH",
+    "AC New Horizons",
+    "Animal Crossing 5",
+    "Animal Crossing NH",
+    "Animal Crossing Switch",
+    "Animal Crossing switch 2",
+    "Animal Crossing for Switch"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Legend of Zelda: Majora's Mask",
+   "aliases": [
+    "MM",
+    "LOZMM",
+    "Majora",
+    "Zelda MM",
+    "Majora Mask",
+    "Zelda Gaiden",
+    "Zelda majora",
+    "Majoras Mask",
+    "Mujula's Mask",
+    "Mask of Mujula",
+    "The Indigo-Go's",
+    "Majora's Mask OST",
+    "2000 Majora's Mask",
+    "Fierce Deity's Mask"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Legend of Zelda: Skyward Sword",
+   "aliases": [
+    "LoZ SS",
+    "Zelda SS",
+    "Zelda 2010",
+    "Skyward sword",
+    "Zelda Revolution",
+    "2011 Skyward Sword",
+    "Zelda SkyWard Sword",
+    "Legend of Zelda Project",
+    "The legend of zelda 2010",
+    "Legend of Zelda Revolution",
+    "The Legend of Zelda for Wii"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "GoldenEye 007",
+   "aliases": [
+    "GoldenEye",
+    "Goldeneye 64",
+    "Goldeneye n64"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Smash Bros. Brawl",
+   "aliases": [
+    "SSBB",
+    "SSB3",
+    "Brawl",
+    "Smash 3",
+    "Ssb brawl",
+    "Smash brawl",
+    "Final Smash",
+    "Smash bros 3",
+    "Smash bros brawl",
+    "Super smash brawl",
+    "Super smash bros 3",
+    "Smash Bros. DOJO!!",
+    "Super Smash Bros. X",
+    "Super Smash Bros Wii",
+    "Smash Brothers Brawl"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Wii Sports",
+   "aliases": [
+    "Wii Golf",
+    "Wii Sport",
+    "We Sports",
+    "Wii Tennis",
+    "Wii Boxing",
+    "Wii Soprts",
+    "Wii Bowling",
+    "Wii Baseball",
+    "Wii Sports 1",
+    "Wii Sports Tennis",
+    "Nintendo Wii Sports"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Mario Bros. 3",
+   "aliases": [
+    "SMB3",
+    "Bros 3",
+    "Mario 3",
+    "Mario bros 3",
+    "Super Mario 3",
+    "Super Bros. 3",
+    "Super Mario 3 Special",
+    "Super Mario Brothers 3"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Donkey Kong Country",
+   "aliases": [
+    "DKC 1",
+    "Donkey Kong 4",
+    "Super Donkey Kong",
+    "Donky Kong Country",
+    "Donkey Kong County",
+    "Donkey Kong Country 1",
+    "Donkey Kong Country GBA",
+    "Development of Donkey Kong Country"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Mario Galaxy",
+   "aliases": [
+    "SMG",
+    "SMG1",
+    "Mariogalaxy",
+    "Luigi Galaxy",
+    "Mario Galaxy 1",
+    "Super Luigi Galaxy",
+    "Super Mario Galaxies",
+    "Super Mario Galaxy 1",
+    "Sūpā Mario Gyarakushī",
+    "Mario Galaxy Orchestra",
+    "Super Mario Galaxy 1 + 2",
+    "Super Mario Bros. Galaxy",
+    "Development of Super Mario Galaxy"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Legend of Zelda",
+   "aliases": [
+    "TLoZ1",
+    "Zelda I",
+    "Zelda 1",
+    "Zelda One",
+    "Zelda no Densetsu",
+    "The Hyrule Fantasy",
+    "The Legend of Zelda 1",
+    "Zelda no Densetsu Charumera Version",
+    "Zelda no Densetsu 1 - The Hyrule Fantasy"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Legend of Zelda: The Wind Waker",
+   "aliases": [
+    "Zelda CE",
+    "Waker hd",
+    "Zelda ww",
+    "Zelda 128",
+    "Zelda tww",
+    "Wind Waker",
+    "The Wind Waker 2",
+    "Zelda Wind Waker",
+    "Zelda Collection",
+    "Wind Waker Wii U",
+    "Zelda Wind Waker HD",
+    "Zelda the wind waker",
+    "The Legend of Zelda 128"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Mario 3D World",
+   "aliases": [
+    "SM3DW",
+    "3D World",
+    "Cat Mario",
+    "Mario 3D World",
+    "Supa Mario Suri Di Warudo",
+    "Super Mario Bros. 3D World",
+    "Super Mario 3D World + Bowser's Fury"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Legend of Zelda: A Link to the Past",
+   "aliases": [
+    "LTTP",
+    "ALttP",
+    "Zelda 3",
+    "Zelda SNES",
+    "SNES Zelda",
+    "Zelda alttp",
+    "Link to the past",
+    "A Link to the Past",
+    "Triforce of the Gods",
+    "The Chris Houlihan room",
+    "1991 A Link to the Past",
+    "Zelda no Densetsu Sound & Drama",
+    "Legend of Zelda Link to the Past",
+    "Zelda no Densetsu Kamigami no Triforce"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Splatoon",
+   "aliases": [
+    "Splatoon 1",
+    "Splatoon for Wii U"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "New Super Mario Bros. Wii",
+   "aliases": [
+    "Nsmbw",
+    "Smb wii",
+    "NSMBWii",
+    "Bros Wii",
+    "Mario Bros Wii",
+    "Propeller Mario",
+    "New スーパーマリオブラザーズ Wi",
+    "New Super Mario Wii",
+    "NSMB Wii Coin World",
+    "Super mario bros wii",
+    "New スーパーマリオブラザーズ Wii",
+    "Bros. Wii Coin World",
+    "Super Mario Brothers Wii",
+    "Nyū Sūpā Mario Burazāzu Wī",
+    "New Super Mario Brothers Wii"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Bayonetta",
+   "aliases": [
+    "Bayonetta 1",
+    "Bayonetta I"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Mario World",
+   "aliases": [
+    "Mario 4",
+    "Mario world",
+    "Super Feather",
+    "Super Mario 4",
+    "Mario World 1",
+    "Mario Advance 2",
+    "Super Mario Bros 4",
+    "Super Mario World 1",
+    "Super Mario Advance 2",
+    "Super Mario Brothers 4",
+    "Super Mario Bros. World",
+    "Super Mario Bros. Advance 2",
+    "Super Mario Bros. 2 Advance",
+    "Super Mario Brothers 2 Advance",
+    "Super Mario Brothers Advance 2"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "EarthBound",
+   "aliases": [
+    "EarthBound IPM"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Smash Bros. for Nintendo 3DS and Wii U",
+   "aliases": [
+    "SSB4",
+    "Smash 4",
+    "Ssb wii u",
+    "Smash 3ds",
+    "Smash Wii U",
+    "SSB for 3DS",
+    "Smash bros 4",
+    "SSB for Wii U",
+    "Smash Bros 3DS",
+    "Smash Bros Wii U",
+    "Super Smash Bros 4",
+    "Super smash bros u",
+    "Settle it in Smash!",
+    "Super Smash Bros. DS"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Banjo-Kazooie",
+   "aliases": [
+    "Banjo 64",
+    "Banjo kazooie n64",
+    "Banjo to Kazooie no Daiboken"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Legend of Zelda: Tears of the Kingdom",
+   "aliases": [
+    "TOTK",
+    "Zelda TOTK",
+    "Breath of the Wild 2",
+    "Tears of the Kingdom",
+    "Zelda Tears of the Kingdom",
+    "Untitled Breath of the Wild sequel"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Mario Kart",
+   "aliases": [
+    "Mario Kart 1",
+    "Mario kart snes",
+    "Sūpā Mario Kāto",
+    "Super Mario Cart",
+    "Super Mario Kart 1"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Xenoblade Chronicles",
+   "aliases": [
+    "XC",
+    "Xenoblade 1",
+    "Xenoblade 3D",
+    "Xenoblade Chronicles 1",
+    "Xenoblade Chronicles 3D",
+    "Xenoblade Chronicles Definitive Edition"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Donkey Kong 64",
+   "aliases": [
+    "DK64",
+    "Donkey Kong 64 DD",
+    "Donkey Kong Country 64"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Mario Maker",
+   "aliases": [
+    "SMM",
+    "SMM1",
+    "Mario Maker",
+    "Builder Mario",
+    "Mario Maker 1",
+    "Sūpā Mario Mēkā",
+    "Super Mario Maker 1",
+    "Super Mario Bros. Maker",
+    "Super Mario Maker for Wii U"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Smash Bros. Melee",
+   "aliases": [
+    "SSBM",
+    "SSB2",
+    "Melee",
+    "Smash 2",
+    "Smash Melee",
+    "Smash bros 2",
+    "Smash Bros. DX",
+    "Smash bros melee",
+    "Super Smash Melee",
+    "Smash bros. melle",
+    "Smash Brothers DX",
+    "Super smash bros 2",
+    "Smash brother melee",
+    "Smash brothers melee",
+    "Super smash bros mele"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Metroid Prime",
+   "aliases": [
+    "Metriod prime",
+    "Metroid prime 1",
+    "Development of Metroid Prime"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Conker's Bad Fur Day",
+   "aliases": [
+    "Cbfd",
+    "Bad fur day",
+    "Conker's BFD",
+    "Conker's Quest"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Legend of Zelda: Spirit Tracks",
+   "aliases": [
+    "LOZST",
+    "Spirit Track",
+    "Spirit Tracks",
+    "TLoZ Spirit Tracks",
+    "Zelda spirit tracks"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Wii Fit",
+   "aliases": [
+    "We fit",
+    "Wii Fit 2",
+    "Wii Health",
+    "Wii Health Pack",
+    "Wii Fit Trainer"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Luigi's Mansion: Dark Moon",
+   "aliases": [
+    "LM2",
+    "LMDM",
+    "Dark Moon",
+    "Luigi mansion 2",
+    "Luigi's Mansion 3DS",
+    "Luigi's Mansion Arcade",
+    "Luigi Mansion Dark Moon",
+    "Luigis Mansion 2 Dark Moon",
+    "Luigi's Mansion Dark Moon HD",
+    "Development of Luigi's Mansion 2"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Mario Galaxy 2",
+   "aliases": [
+    "Smg2",
+    "Mario Galaxy 2",
+    "Starship Mario",
+    "Super Mario Galaxy Two",
+    "Super Mario Galaxy 1.5",
+    "Super Mario Galaxy More",
+    "Super Mario Galaxy sequel",
+    "Sūpā Mario Gyarakushī Tsū",
+    "Super Mario Bros. Galaxy 2"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Splatoon 2",
+   "aliases": [
+    "Spla2oon",
+    "Splatoon Two"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mario Bros.",
+   "aliases": [
+    "Luigi bros",
+    "Mario Brothers",
+    "Mario Bros. VB",
+    "Mario Bros. Special",
+    "Mario Bros. Classic",
+    "Return of mario bros",
+    "Kaettekita mario bros",
+    "Punch Ball Mario Bros."
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Command & Conquer",
+   "aliases": [
+    "Command & Conquer 64",
+    "Command & Conquer Gold",
+    "1995 Command & Conquer",
+    "Command & Conquer Tiberian Dawn",
+    "Command & Conquer – The Covert Operations"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Metroid",
+   "aliases": [
+    "Metroid 3",
+    "Super Metroid plot",
+    "Development of Super Metroid"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Super Mario Run",
+   "aliases": [
+    "Mario Run",
+    "Super Mario Bros. Run"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mario Kart Wii",
+   "aliases": [
+    "MKWII",
+    "Kart Wii",
+    "Mario Kart 6",
+    "Mario cart wii",
+    "Wii Mario Kart",
+    "Luigi Kart Wii"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "EarthBound Beginnings",
+   "aliases": [
+    "EB0",
+    "EarthBound 0",
+    "Earthbound Zero"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Xenoblade Chronicles X",
+   "aliases": [
+    "XCX",
+    "Xenoblade X",
+    "Xenoblade Cross"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Luigi's Mansion",
+   "aliases": [
+    "Luigi Mansion",
+    "Luigi's Mansion 1",
+    "Ghosts of Luigi's Mansion"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mario Kart 64",
+   "aliases": [
+    "MK64",
+    "Kart 64",
+    "Mario Kart 2",
+    "Mario Cart 2",
+    "Mario Kart R",
+    "Mario Cart 64",
+    "Mario kart n64",
+    "Super Mario Kart R",
+    "Super Mario Kart 64",
+    "Mario Kart 64 speedrunning"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Yoshi's Island",
+   "aliases": [
+    "Yossy Island",
+    "Yoshi Island",
+    "Yossy's Island",
+    "Yoshi island wii",
+    "SMW2 Yoshis Island",
+    "Super Mario World 2 Yoshi's Island",
+    "Yoshi's Island - Super Mario World 2"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Super Mario RPG",
+   "aliases": [
+    "Mario RPG",
+    "Mario RPG remake",
+    "Mario Seven Stars",
+    "Super Mario RPG remake",
+    "Super Mario RPG Original Sound Version",
+    "Super Mario RPG Legend of the Seven Stars"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Donkey Kong Country Returns",
+   "aliases": [
+    "DKCR",
+    "DKC4",
+    "DKC Returns",
+    "DKC Returns HD",
+    "Donkey Kong Wii",
+    "Country Returns",
+    "Donkey Kong Return",
+    "Donkey Kong Returns",
+    "Donkey Kong Country 4",
+    "Donkey kong country wii",
+    "Donkey Kong Country Returns 3D",
+    "Donkey Kong Country Returns HD"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Legend of Zelda: A Link Between Worlds",
+   "aliases": [
+    "ALBW",
+    "ZALBW",
+    "LoZ ALBW",
+    "Link to the past 2",
+    "Link Between Worlds",
+    "A Link to the Past 2",
+    "A Link Between Worlds",
+    "Triforce of the Gods 2"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Donkey Kong Bananza",
+   "aliases": [
+    "DK Bananza",
+    "Poppy Kong",
+    "Grumpy Kong",
+    "Donkey Kong Banana",
+    "Donkey Kong Bonanza"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Zelda II: The Adventure of Link",
+   "aliases": [
+    "TAoL",
+    "Zelda 2",
+    "Zelda Two",
+    "Zelda AOL",
+    "Link no Bouken",
+    "Adventure of Link",
+    "Legend of Zelda II",
+    "Adventures of Link"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Legend of Zelda: Link's Awakening",
+   "aliases": [
+    "LA",
+    "Lozla",
+    "Zelda 4",
+    "The Wind Fish",
+    "Links awakening",
+    "Legend of Zelda DX",
+    "The Dreaming Island",
+    "The Legend of Zelda 4",
+    "Zelda links awakening",
+    "1993 Link's Awakening",
+    "Instruments of the sirens",
+    "Game Boy Link's Awakening",
+    "The Wind Fish's Nightmares"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pokémon Platinum",
+   "aliases": [
+    "Pkmn Platinum",
+    "Pokemon Platinum Version"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hyrule Warriors",
+   "aliases": [
+    "Zelda Warriors",
+    "Hyrule Warrior",
+    "Hyrule Warriors Legends",
+    "Hyrule Warriors Definitive Edition"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pokémon Legends: Arceus",
+   "aliases": [
+    "PLA",
+    "Pokemon LA",
+    "Legend Arceus",
+    "Pokemon legend",
+    "Legends Arceus",
+    "Arceus Legends",
+    "Pokemon Legends",
+    "Pokémon Hisuian Snow"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bayonetta 2",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "New Super Mario Bros.",
+   "aliases": [
+    "NSMB",
+    "NSMB1",
+    "New SMB",
+    "Bros DS",
+    "New Mario",
+    "Super Mario DS",
+    "New Super Mario",
+    "Super Mario Bros DS",
+    "New Super Mario Bros. 1",
+    "New Super Mario Brothers",
+    "New Super Mario Bros. DS",
+    "New Super Mario Bros. Bosses",
+    "New Super Mario Brothers Bosses"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Super Mario 64 DS",
+   "aliases": [
+    "64 DS",
+    "Mario 64 DS",
+    "Balloon Mario",
+    "Super Mario 64x4",
+    "Mario Bros 64 DS",
+    "Super Mario 64x4 DS",
+    "Super Mario Bros 64 DS",
+    "Mario 64 for Nintendo DS",
+    "Super Mario 64 DS Version",
+    "Mario Bros 64 for Nintendo DS",
+    "Super Mario 64 for Nintendo DS",
+    "Super Mario Bros 64 for Nintendo DS",
+    "Super Mario Bros. 6 for Nintendo DS",
+    "Super Mario Brothers 6 for Nintendo DS"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mother 3",
+   "aliases": [
+    "Mother 64",
+    "Mother 3.5",
+    "Mother 3 Love Theme",
+    "Development of Mother 3"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Xenoblade Chronicles 2",
+   "aliases": [
+    "XC2",
+    "Xenoblade 2"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Metroid: Other M",
+   "aliases": [
+    "Other M",
+    "Metroid M",
+    "Metroid The Other M"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Paper Mario: The Origami King",
+   "aliases": [
+    "PMTOK",
+    "King Olly",
+    "Origami King",
+    "Paper Mario 6",
+    "Origami Castle",
+    "Paper Mario TOK",
+    "Origami Festival",
+    "Origami Craftsman",
+    "Paper Mario Origami King",
+    "Paper Mario and the Origami King"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pokémon Snap",
+   "aliases": [
+    "Todd Snap",
+    "Pokémon Island",
+    "Pocket Monster Snap"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pokémon Legends: Z-A",
+   "aliases": [
+    "Plza",
+    "Pokemon z",
+    "Pokémon ZA",
+    "Legends ZA",
+    "Pokémon Legends Z"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Captain Toad: Treasure Tracker",
+   "aliases": [
+    "Captain Toad",
+    "Treasure Tracker"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Donkey Kong Country 2",
+   "aliases": [
+    "DKC2",
+    "Diddy Kong Country",
+    "Diddy's Kong Quest",
+    "Super Donkey Kong 2",
+    "Donkey Kong Country 2 - Diddy's Kong Quest"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mario & Sonic at the Olympic Games",
+   "aliases": [
+    "Mario & Sonic 2008",
+    "Sonic at the Olympic Games",
+    "Mario & Sonic Olympic Games",
+    "Sonic & Mario Olympic Games",
+    "Mario & Sonic at the Olympics",
+    "Sonic & Mario at the Olympics",
+    "Sonic & Mario at the Olympic Games",
+    "Mario vs Sonic at the Olympic Games",
+    "Mario vs sonic at the olimpic winter games"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Super Mario Bros. Wonder",
+   "aliases": [
+    "SMBW",
+    "SMB Wonder",
+    "Bros Wonder",
+    "Wonder Seed",
+    "Mario Wonder",
+    "Wonder Flower",
+    "Elephant Mario",
+    "Mario Bros Wonder",
+    "Super Mario Wonder",
+    "Sūpā Mario Burazāzu Wandā",
+    "New Super Mario Bros Wonder",
+    "Super Mario Brothers Wonder",
+    "Development of Super Mario Bros. Wonder"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tomodachi Life",
+   "aliases": [
+    "Tomodachi Life For Nintendo 3DS"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Animal Crossing: New Leaf",
+   "aliases": [
+    "ACNL",
+    "New Leaf",
+    "Animal Crossing 4",
+    "Animal Crossing 3DS"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Wii Sports Resort",
+   "aliases": [
+    "Wii Resort",
+    "Wii Frisbee",
+    "Wii Archery",
+    "Wii Cycling",
+    "Wii Sports 2",
+    "Wii Canoeing",
+    "Sports Resort",
+    "Wii Swordplay",
+    "Wii Basketball",
+    "Wii Air Sports",
+    "Wii Sport Resort",
+    "Wii Wakeboarding",
+    "Wii Table Tennis",
+    "Wii Power Cruising",
+    "Wii Sports + Wii Sports Resort"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Fire Emblem: Three Houses",
+   "aliases": [
+    "Fe16",
+    "Three Houses",
+    "Fire Emblem 16",
+    "Fire Emblem 3 Houses",
+    "Fire Emblem Fūkasetsugetsu"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mario Kart World",
+   "aliases": [
+    "MK World",
+    "Kart World",
+    "Mario Kart 9",
+    "Mario kart 10",
+    "Mario Cart World",
+    "Mario kart switch 2"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mario & Luigi: Bowser's Inside Story",
+   "aliases": [
+    "Mario & Luigi 3",
+    "Mario & Luigi 3DX",
+    "Mario & Luigi RPG 3",
+    "Bowsers Inside Story",
+    "Bowser's Inside Story DX"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "New Super Mario Bros. U",
+   "aliases": [
+    "NSMBU",
+    "Bros U",
+    "Mario U",
+    "Super Acorn",
+    "Super Crown",
+    "Mario Bros. U",
+    "Super Mario Bros U",
+    "Super Mario Bros. Mii",
+    "New Super Mario Bros. 4",
+    "New Super Mario Bros. Mii",
+    "New Super Mario Brothers U",
+    "New Super Mario Bros Wii U",
+    "New Super Mario Bros. U + New Super Luigi U"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Splatoon 3",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Star Fox 64",
+   "aliases": [
+    "SF64",
+    "Starfox 3",
+    "Star Fox 64 remake"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Super Mario Sunshine",
+   "aliases": [
+    "SMS",
+    "Shadow Mario",
+    "Mario Sunshine",
+    "Super Mario Bros. Sunshine"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Metroid Prime 3: Corruption",
+   "aliases": [
+    "MP3C",
+    "Metroid prime 3",
+    "Metroid Corruption",
+    "Metroid Prime Corruption"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dragon Quest IX",
+   "aliases": [
+    "Dq9",
+    "Dragon Quest DS",
+    "Dragon warrior 9",
+    "Dragon quest ix hoshizora no mamoribito"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bravely Default",
+   "aliases": [
+    "Bravely Default I",
+    "Bravely Default Flying Fairy"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Final Fantasy Crystal Chronicles",
+   "aliases": [
+    "Crystal Chalice",
+    "Crystal chronicles",
+    "Crystal Chronicles series",
+    "Final Fantasy Crystal Chronicles series"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Super Mario Bros.: The Lost Levels",
+   "aliases": [
+    "Lost levels",
+    "Super Mario 2",
+    "Smb lost levels",
+    "Mario lost levels",
+    "1990 Super Bros. 4",
+    "Super Mario Bros 2",
+    "Super Mario Bros. 1.1",
+    "Super Mario Bros. 2 JP",
+    "Super Mario Brothers 2",
+    "Super Mario Lost Levels",
+    "Super Mario Brothers 1.1",
+    "Super Mario Bros. 2 Japan",
+    "Super Mario Brothers 2 JP",
+    "Super Mario The Lost Levels",
+    "Super Mario Brothers 2 Japan"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bayonetta 3",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Metroid",
+   "aliases": [
+    "Nestroid"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Lego City Undercover",
+   "aliases": [
+    "LCU",
+    "LEGO City Stories"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Super Mario All-Stars",
+   "aliases": [
+    "Mario All-Stars",
+    "Super Mario Collection",
+    "Super Mario Bros All-Stars",
+    "Super Mario All-Stars & World",
+    "Super Mario Collection Special Pack",
+    "Super Mario All-Stars Switch Online",
+    "Super Mario All Stars Limited Edition",
+    "Super Mario Collection Special Package",
+    "Super Mario All-Stars/Super Mario World"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Paper Mario: The Thousand-Year Door",
+   "aliases": [
+    "PM2",
+    "TTYD",
+    "PMTTYD",
+    "Paper Mario 2",
+    "Mario Story 2",
+    "1000 year door",
+    "Paper Mario RPG",
+    "Paper Mario Two",
+    "Paper Mario TTYD",
+    "The Shadow Queen",
+    "The Great Gonzales",
+    "Thousand-year door",
+    "Paper Mario 2 remake",
+    "Paper Mario GameCube",
+    "Paper Mario 2 The Thousand-Year Door"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kirby Air Riders",
+   "aliases": [
+    "Air Riders",
+    "Kirby Air Rider",
+    "Kirby's Airrider"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Metroid Dread",
+   "aliases": [
+    "Metroid 5",
+    "Metroid V",
+    "Development of Metroid Dread"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dr. Mario",
+   "aliases": [
+    "Dr. Wario",
+    "D℞. Mario",
+    "BS Dr. Mario",
+    "VS. Dr. Mario",
+    "Dr. Mario & Puzzle League"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tomodachi Life: Living the Dream",
+   "aliases": [
+    "Tomodachi Life 2",
+    "Tomodachi Life switch"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Wii Play",
+   "aliases": [
+    "Wii tanks",
+    "My First Wii",
+    "Duck Hunt Wii",
+    "Ping Pong Wii",
+    "Wiiplay Tanks",
+    "Wii Play Pool",
+    "Hajimete no Wii",
+    "Wii Play Billiards",
+    "Starting Out With Wii",
+    "Your First Step to Wii"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Legend of Zelda: Phantom Hourglass",
+   "aliases": [
+    "LOZPH",
+    "TLoZPH",
+    "Zelda ds",
+    "Zelda PH",
+    "Phantom Hourglass",
+    "LoZ Phantom Hourglass",
+    "The Legend of Zelda DS",
+    "Zelda Phantom Hourglas",
+    "TLoZ Phantom Hourglass",
+    "Zelda Phantom Hourglass"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "New Pokémon Snap",
+   "aliases": [
+    "Snap 2",
+    "New Snap",
+    "Snap sequel",
+    "Pokémon Snap 2",
+    "Pokemon Snap New",
+    "Pokemon Snap sequel",
+    "Pokemon Snap Switch"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Metroid Prime 2: Echoes",
+   "aliases": [
+    "MP2E",
+    "Dark Echoes",
+    "Metroid Echoes",
+    "Metroid Prime 2",
+    "Metroid Prime Echoes"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Super Mario Land",
+   "aliases": [
+    "SML",
+    "SML1",
+    "Marioland",
+    "Sarasa Land",
+    "Mario Land 1",
+    "Super Mario Land 1",
+    "New Super Mario Land"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Fire Emblem Awakening",
+   "aliases": [
+    "Fe13",
+    "Fire emblem 13",
+    "Fire Emblem Kakusei"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Donkey Kong Jungle Beat",
+   "aliases": [
+    "DKJB",
+    "Sumo Kong",
+    "Dread Kong",
+    "Ninja Kong",
+    "Karate Kong",
+    "DK Jungle Beat",
+    "Donkey Konga Jungle Beat",
+    "Donkey Kong Jungle Beat bosses",
+    "New Play Control! Donkey Kong Jungle Beat"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mario & Luigi: Superstar Saga",
+   "aliases": [
+    "Mario & Luigi",
+    "Superstar Saga",
+    "Mario & Luigi 1",
+    "Mario & Luigi 1DX",
+    "Superstar Saga DX"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Super Mario 3D Land",
+   "aliases": [
+    "SM3DL",
+    "3D Land",
+    "Mario 3DS",
+    "Super Mario",
+    "Mario 3D Land",
+    "Super Mario 3DS",
+    "Super Mario Bros 3DS",
+    "Super Mario Bros. 3D Land"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kirby's Adventure",
+   "aliases": [
+    "Kirby Adventure"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pokémon Colosseum",
+   "aliases": [
+    "Shadow Pokémon",
+    "Poké. Colosseum",
+    "Pokemon Colluseum",
+    "Pokemon Colosesum",
+    "Pokemon Colosseum bonus disk",
+    "Pokémon Colosseum Area Leaders"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kirby's Epic Yarn",
+   "aliases": [
+    "Yin-Yarn",
+    "Epic Yarn",
+    "Kirby Epic Yarn",
+    "Extra Epic Yarn",
+    "Kirby's Extra Epic Yarn"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pokémon Crystal",
+   "aliases": [
+    "Pkmn Crystal",
+    "Crystal version",
+    "Pokémon Crystal Version"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Nintendogs",
+   "aliases": [
+    "Nintendog",
+    "Nintendo Dogs",
+    "Nintendogs Wii",
+    "Nintendogs dalmation and friends"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pikmin 3",
+   "aliases": [
+    "Rock Pikmin",
+    "Pikmin 3 Info",
+    "Winged Pikmin",
+    "Pikmin 3 Deluxe"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pokémon Stadium",
+   "aliases": [
+    "Pocket Monster Stadium 2",
+    "Pocket Monsters Stadium 2",
+    "Pokémon Gotta Catch the Sound!"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kirby and the Forgotten Land",
+   "aliases": [
+    "KatFL",
+    "Car-Mouth Kirby",
+    "Kirby Discovery",
+    "The Forgotten Land",
+    "Kirby in the forgotten land"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tokyo Mirage Sessions ♯FE",
+   "aliases": [
+    "Tokyo Mirage Sessions",
+    "Tokyo Mirage Sessions ♯FE Encore"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Octopath Traveler",
+   "aliases": [
+    "Octopath",
+    "Octopath Traveller",
+    "Project Octopath Traveler"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "New Super Mario Bros. 2",
+   "aliases": [
+    "NSMB2",
+    "Super Mario 2D",
+    "New Super Mario Bros 3",
+    "New Super Mario Bros 3DS",
+    "New Super Mario Bros. Two",
+    "New Super Mario Brothers 2"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pokémon Emerald",
+   "aliases": [
+    "Pkmn Emerald",
+    "Pokemon Emerald Version"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Eternal Darkness",
+   "aliases": [
+    "Eternal Darkness 2",
+    "Tome of Eternal Darkness"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Brain Age: Train Your Brain in Minutes a Day!",
+   "aliases": [
+    "Brainage",
+    "Brain Training for Adults",
+    "Dr. Kawashima’s Brain Training"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Luigi's Mansion 3",
+   "aliases": [
+    "Luigi Mansion 3",
+    "Luigi’s Mansion Three"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mario Kart DS",
+   "aliases": [
+    "Kart DS",
+    "Mario Kart 5",
+    "Mario Cart DS"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Donkey Kong Country: Tropical Freeze",
+   "aliases": [
+    "DKC5",
+    "Dkctf",
+    "Tropical Freeze",
+    "Dkc tropical freeze",
+    "Donkey Kong Country 5",
+    "Donkey kong returns 2",
+    "Donkey kong country wii u",
+    "Donkey Kong Country Returns 2"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Super Paper Mario",
+   "aliases": [
+    "SPM",
+    "PM3",
+    "Paper Mario 3",
+    "Paper Mario Wii",
+    "Sūpā Pēpā Mario",
+    "Paper Mario Super",
+    "Super Paper Mario Bros."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mario Kart: Super Circuit",
+   "aliases": [
+    "MKSC",
+    "Mario Kart 3",
+    "Super Circuit",
+    "Mario Kart GBA",
+    "Mario Kart Advance",
+    "Super Mario Kart Advance"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Paper Mario",
+   "aliases": [
+    "Mario Story",
+    "Mario RPG 2",
+    "Paper Mario 1",
+    "Paper mario 64",
+    "Super Mario Story"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Paper Mario: Color Splash",
+   "aliases": [
+    "Color Splash",
+    "Paper Mario 5",
+    "Colour Splash",
+    "Paper Mario Wii U",
+    "Paper mario colour splash"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Star Fox",
+   "aliases": [
+    "StarFox 1",
+    "Star Fox I",
+    "1993 Starfox",
+    "Star Fox SNES",
+    "Star Fox / Star Wing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Kart 7",
+   "aliases": [
+    "MK7",
+    "Kart 7",
+    "Mario Cart 7",
+    "Mario Kart 3DS",
+    "Mario Kart Seven"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Metroid Prime Hunters",
+   "aliases": [
+    "Metroid DS",
+    "Metroid Hunters",
+    "Metroid Prime DS",
+    "Metriod Prime Hunters"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "F-Zero",
+   "aliases": [
+    "F-Zero 2",
+    "F-Zero 1",
+    "BS F-Zero",
+    "BS F-Zero Grand Prix",
+    "BS F-Zero Grand Prix 1+2"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Kart: Double Dash",
+   "aliases": [
+    "MKDD",
+    "DD!!",
+    "Kart 4",
+    "Double Dash",
+    "Mario Kart 4",
+    "Mario Kart DD",
+    "Mario Kart GCN",
+    "MK Double Dash",
+    "Mario Kart Gamecube",
+    "Mario Kart Double Dash Bonus Disc"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Animal Crossing",
+   "aliases": [
+    "Animal Forest+",
+    "Animal Crossing 1",
+    "Animal Forest plus",
+    "Animal Crossing GBA",
+    "Animal Forest e plus",
+    "Animal Crossing GameCube"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kid Icarus",
+   "aliases": [
+    "Kid icarus wii",
+    "Kid Icarus for NES and Virtual Console"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Metroid Fusion",
+   "aliases": [
+    "Metroid 4",
+    "Fusion Suit"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kirby's Dream Land",
+   "aliases": [
+    "KDL",
+    "KDL1",
+    "Kirby Dream Land",
+    "Kirby Dream Land 1",
+    "Kirby's Dream Land 1"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Shin Megami Tensei V",
+   "aliases": [
+    "SMT5",
+    "SMTV",
+    "Shin Megami Tensei 5",
+    "SHINN MEGAMI-TENNSEI V",
+    "Shin Megami Tensei Vengeance",
+    "Shin Megami Tensei V Vengeance"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Super Smash Bros.",
+   "aliases": [
+    "SSB",
+    "SSB1",
+    "Ssb64",
+    "Smash",
+    "Smash 1",
+    "Smash 64",
+    "Smash Bros",
+    "Super Smash",
+    "Smash Bros 1",
+    "Smash Bros 64",
+    "Smash Bros N64",
+    "Smash Brothers",
+    "Smash brother 64",
+    "Smash Brothers 64",
+    "Smash Brothers N64"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Professor Layton and the Curious Village",
+   "aliases": [
+    "Prof. Layton and the Curious Village",
+    "Professor Layton and the Arcane Villa",
+    "Prof. Layton and the Mysterious Village",
+    "Professor Layton and the Mysterious Village"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Donkey Kong Country 3",
+   "aliases": [
+    "DKC3",
+    "Dixie Kong Country",
+    "Super Donkey Kong 3"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Legend of Zelda: The Minish Cap",
+   "aliases": [
+    "Minish",
+    "Minish cap",
+    "Zelda minish cap",
+    "Zelda the Minish Cap"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Metroid: Samus Returns",
+   "aliases": [
+    "Samus Returns"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Last Story",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Wonderful 101",
+   "aliases": [
+    "W101",
+    "TW101",
+    "The Wonderful 100",
+    "Wonderful 101 Remastered"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fire Emblem Heroes",
+   "aliases": [
+    "FEH",
+    "Fire Emblem Mobile"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Metroid II: Return of Samus",
+   "aliases": [
+    "Return of samus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Arms",
+   "aliases": [
+    "Nintendo Arms"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Yoshi's Story",
+   "aliases": [
+    "Yoshi Story",
+    "Yoshi's Island 64",
+    "Yoshi's Story tech demo"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Super Mario Party",
+   "aliases": [
+    "Mario Party 11",
+    "Mario Party Switch"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pokkén Tournament",
+   "aliases": [
+    "Pokken",
+    "Pokémon Tournament",
+    "Pokkén Tournament DX"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Kart Tour",
+   "aliases": [
+    "MK Tour",
+    "Kart Tour",
+    "Mario Kat iOS",
+    "Mario kart phone",
+    "Mario Kart Mobile",
+    "Mario Kart Android"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Power Tennis",
+   "aliases": [
+    "Mario Tennis GC",
+    "Mario Tennis GCN",
+    "New Play Control Mario Power Tennis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Metroid Prime 4: Beyond",
+   "aliases": [
+    "Prime 4",
+    "Metroid Prime 4",
+    "Metroid Prime Beyond"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Star Wars: Rogue Squadron",
+   "aliases": [
+    "Rogue Squadron 3D"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nintendo Land",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "1080° Snowboarding",
+   "aliases": [
+    "1080deg Snowboarding",
+    "1080deg Snowboarding 2",
+    "TenEighty Snowboarding",
+    "1080 Degree Snowboarding",
+    "1080 Ten Eighty Snowboarding"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Super Mario Maker 2",
+   "aliases": [
+    "Smm2",
+    "Mario Maker 2",
+    "Sūpā Mario Mēkā 2",
+    "Super Mario Bros. Maker 2"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Miitopia",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Yoshi's New Island",
+   "aliases": [
+    "YNI",
+    "Egg Island",
+    "Yoshi New Island",
+    "Yoshi's Island 3DS"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Party 10",
+   "aliases": [
+    "Bowser Party",
+    "Mario Party U",
+    "Mario Party Wii U"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "F-Zero GX",
+   "aliases": [
+    "F-Zero AX"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Duck Hunt",
+   "aliases": [
+    "Duck Hunt Duo",
+    "Vs. Duck Hunt",
+    "Duck Hunt Dog",
+    "Duck Hunt cameos"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Super Princess Peach",
+   "aliases": [
+    "SPP"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Banjo-Tooie",
+   "aliases": [
+    "Tooie",
+    "Banjo 2",
+    "Banjo two",
+    "Banjo-Kazooie 2",
+    "Banjo to Kazooie no Daiboken 2"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Super Mario Land 2: 6 Golden Coins",
+   "aliases": [
+    "SML2",
+    "Mario land 2",
+    "6 Golden Coins",
+    "Six Golden Coins",
+    "Super Mario Land 2",
+    "Super Mario Land 2 DX",
+    "Mario's Six Golden Coins"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario & Luigi: Dream Team",
+   "aliases": [
+    "Dream Team",
+    "Dream Team Bros",
+    "Dream Adventure",
+    "Mario & Luigi 4",
+    "Mario & Luigi RPG 4"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kirby's Return to Dream Land",
+   "aliases": [
+    "KRTD",
+    "KRtDL",
+    "Return to Dreamland",
+    "Kirby's Adventure Wii",
+    "Kirby Returns to Dreamland"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fire Emblem Warriors",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Professor Layton and the Last Specter",
+   "aliases": [
+    "Last Specter",
+    "Professor Layton 4",
+    "Layton-kyōju to Majin no Fue",
+    "Professor Layton's London Life",
+    "Professor Layton and the Last Spectre",
+    "Professor Layton and the Devil's Flute",
+    "Professor Layton and the Spectre's Call",
+    "Professor Layton and the Specter's Call",
+    "Professor Layton and the Specter's Flute"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Party 2",
+   "aliases": [
+    "Mario Party Two"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Party: Star Rush",
+   "aliases": [
+    "Star Rush"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Xenoblade Chronicles 3",
+   "aliases": [
+    "XC3",
+    "Xenoblade 3"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Star Fox Adventures",
+   "aliases": [
+    "Starfox Adventure"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fire Emblem Engage",
+   "aliases": [
+    "FEE",
+    "FE17",
+    "Emblem Ring",
+    "Fire Emblem 17"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Party: Island Tour",
+   "aliases": [
+    "Island Tour"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pilotwings 64",
+   "aliases": [
+    "Pilotwings 2",
+    "Pilotwings 64 2"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pikmin 4",
+   "aliases": [
+    "Ice Pikmin",
+    "Glow Pikmin"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Yoshi's Woolly World",
+   "aliases": [
+    "YWW",
+    "Woolly World",
+    "Yoshi's Wooly World",
+    "Poochy & Yoshis Woolly World"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Party DS",
+   "aliases": [
+    "Mario Party DS Anti Piracy",
+    "Mario Party DS anti-piracy screen"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fire Emblem Echoes: Shadows of Valentia",
+   "aliases": [
+    "FE15",
+    "Fire Emblem 15",
+    "Fire Emblem Echoes",
+    "Shadows of Valentia"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kirby Super Star",
+   "aliases": [
+    "Kirby DX",
+    "Kirby Fun Pack"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Terranigma",
+   "aliases": [
+    "Terranimga",
+    "Terraenigma"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Excitebike",
+   "aliases": [
+    "Exitebike",
+    "Vs. Excitebike",
+    "Excitebike Rider",
+    "Mario Excite Bike",
+    "BS Mario Excite Bike"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fatal Frame: Maiden of Black Water",
+   "aliases": [
+    "Fatal Frame V",
+    "Fatal Frame 5",
+    "Maiden of Black Water"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Paint",
+   "aliases": [
+    "BS Mario Paint",
+    "Mario Paint Composer"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Paper Mario: Sticker Star",
+   "aliases": [
+    "PM4",
+    "Sticker Star",
+    "Paper Mario 4",
+    "Sticker Comet",
+    "Thing Sticker",
+    "Paper Mario DS",
+    "Paper mario ss",
+    "Paper Mario 3DS",
+    "Paper Mario Super Seal"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Astral Chain",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Star Fox Zero",
+   "aliases": [
+    "Star Fox 0",
+    "Star Fox Wii U"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Animal Crossing: Wild World",
+   "aliases": [
+    "ACww",
+    "Animal Crossing 2",
+    "Animal Crossing DS",
+    "Come to Animal Forest"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Animal Crossing: Pocket Camp",
+   "aliases": [
+    "ACPC",
+    "Pocket Camp",
+    "Animal Crossing Mobile"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Advance Wars",
+   "aliases": [
+    "Advanced Wars",
+    "Game Boy Wars Advance"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pikmin",
+   "aliases": [
+    "Pikmin 1",
+    "New Play Control! Pikmin"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Party 8",
+   "aliases": [
+    "Mario Part 8",
+    "Mario Party Eight"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fire Emblem: The Blazing Blade",
+   "aliases": [
+    "FE7",
+    "Fire Emblem 7",
+    "Blazing Sword",
+    "Blazing Blade",
+    "The Sword of Flame"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Donkey Kong Jr.",
+   "aliases": [
+    "DK2",
+    "Donkey Kong 2",
+    "Donkey Kong Junior",
+    "Saving Donkey Kong"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Legend of Zelda: A Link to the Past and Four Swords",
+   "aliases": [
+    "Zelda Four Swords",
+    "A Link to the Past and Four Swords",
+    "Triforce of the Gods and Four Swords"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Star Fox 2",
+   "aliases": [
+    "Star Fox Two",
+    "Star Fox 2 video game"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Party 7",
+   "aliases": [
+    "MP7",
+    "Mario Party Seven"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fire Emblem: Shadow Dragon and the Blade of Light",
+   "aliases": [
+    "FE1",
+    "Fire Emblem 1",
+    "Dark Dragon and the Sword of Light",
+    "Dark Dragon and the Blade of Light",
+    "Shadow Dragon and the Blade of Light",
+    "Shadow Dragon and the Sword of Light"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Detective Pikachu",
+   "aliases": [
+    "Great Detective Pikachu",
+    "Great Detective Pikachu ~Birth of a New Duo~"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Party",
+   "aliases": [
+    "MP1",
+    "MP64",
+    "Mario Party 1",
+    "Mario Party 64",
+    "Mario Party One"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Wii Music",
+   "aliases": [
+    "We Music",
+    "Wii Orchestra",
+    "Wii Music Orchestra"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario & Sonic at the Olympic Winter Games",
+   "aliases": [
+    "Mario & Sonic 2010",
+    "Mario & Sonic at the Winter Games",
+    "Sonic at the Olympic Winter Games",
+    "Mario & Sonic at the Winter Olympic Games"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fire Emblem: Path of Radiance",
+   "aliases": [
+    "FE9",
+    "Fire emblem 9",
+    "Path of Radiance"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario & Sonic at the London 2012 Olympic Games",
+   "aliases": [
+    "Mario & Sonic 2012"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Professor Layton and the Diabolical Box",
+   "aliases": [
+    "Professor Layton 2",
+    "Layton-kyōju to Akuma no Hako",
+    "Professor Layton and Pandora's Box",
+    "Professor Latyon and the Devil's Box",
+    "Professor Layton and the Devil's Box"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Super Mario Party Jamboree",
+   "aliases": [
+    "Mario Jamboree",
+    "Mario Party 13",
+    "Super Mario Party 2",
+    "Mario Party Jamboree"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Splatoon Raiders",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Golden Sun",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Trauma Center: New Blood",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "WarioWare: Smooth Moves",
+   "aliases": [
+    "Smoothmoves",
+    "WarioWare Wii",
+    "Wii Warioware",
+    "Wario Smooth Moves"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pikmin 2",
+   "aliases": [
+    "White pikmin",
+    "Purple pikmin",
+    "New Play Control! Pikmin 2"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kuru Kuru Kururin",
+   "aliases": [
+    "Kururin"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Elite Beat Agents",
+   "aliases": [
+    "E.B.A.",
+    "Elite Beat",
+    "Elete Beet Agints",
+    "Super Sonic Agents"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Killer Instinct",
+   "aliases": [
+    "Killer Cuts",
+    "1994 Killer Instinct",
+    "Killer Instinct Classic"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Tennis Aces",
+   "aliases": [
+    "Aces",
+    "Tennis Aces",
+    "Mario Tennis Ace"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Legend of Zelda: Ocarina of Time 3D",
+   "aliases": [
+    "OOT3D",
+    "Ocarina 3D",
+    "Zelda Oot 3D",
+    "Ocarina of Time 3D",
+    "Ocarina of Time 3DS",
+    "2011 Ocarina of Time 3D"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kirby 64: The Crystal Shards",
+   "aliases": [
+    "Kirby64",
+    "Crystal shards",
+    "Hoshi no Kirby 64",
+    "Kirby crystal shards",
+    "Kirby of the Stars 64"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario & Luigi: Partners in Time",
+   "aliases": [
+    "Mario & Luigi 2",
+    "Partner in Time",
+    "Partners in time",
+    "Mario & Luigi 2x2",
+    "Mario & Luigi RPG 2",
+    "Mario & Luigi RPG 2x2",
+    "Mario ando Ruīji Ārupījī Tsū"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mario Party 3",
+   "aliases": [
+    "Mario Party Three"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Meteos",
+   "aliases": [
+    "Meteos DS",
+    "Meteos Mobile"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Metroid: Zero Mission",
+   "aliases": [
+    "Zero mission",
+    "Metroid zero"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Yoshi's Crafted World",
+   "aliases": [
+    "Yoshi Craft World"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "F-Zero X",
+   "aliases": [
+    "F-Zero 64",
+    "F-Zero Expansion Kit",
+    "F-Zero X Expansion Kit"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kirby Star Allies",
+   "aliases": [
+    "Friend Star",
+    "Star Allies",
+    "Kirby Star Arise",
+    "Kirby for Nintendo Switch"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fatal Frame: Mask of the Lunar Eclipse",
+   "aliases": [
+    "Fatal Frame 4",
+    "Mask of the Lunar Eclipse"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ice Climber",
+   "aliases": [
+    "Climber",
+    "Ice Climbers",
+    "Vs. Ice Climber",
+    "Vs. Ice Climbers",
+    "Ice Climber cameos"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pokémon Stadium 2",
+   "aliases": [
+    "Stadium 2",
+    "Pokémon Stadium Kin Gin",
+    "Pokemon Sutajiamu Kin Gin",
+    "Pokémon Stadium Gold Silver",
+    "Pokémon Stadium Gold & Silver",
+    "Pocket Monsters' Stadium Kin Gin",
+    "Pokémon Stadium 2/Pokémon Stadium GS",
+    "Pocket Monsters' Stadium Gōrudo Shirubā"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Professor Layton and the Unwound Future",
+   "aliases": [
+    "Unwound Future",
+    "Professor Layton 3",
+    "Layton-kyōju to Saigo no Jikan Ryokō",
+    "Professor Layton and the Lost Future",
+    "Professor Layton and the Last Time Travel",
+    "Professor Layton and the Last Time Traveler",
+    "Professor Layton and the Final Time Journey"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "WarioWare: Touched!",
+   "aliases": [
+    "Touched!",
+    "WarioWare Inc. DS"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Balloon Fight",
+   "aliases": [
+    "Ballon Fight",
+    "Balloon Trip",
+    "Balloon Fighter",
+    "Vs. Balloon Fight",
+    "Ballon Fight cameos"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario's Tennis",
+   "aliases": [
+    "Mario's Dream Tennis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario Party 4",
+   "aliases": [
+    "Mario Party Four"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Animal Crossing: City Folk",
+   "aliases": [
+    "ACCF",
+    "City Folk",
+    "AC City Folk",
+    "Animal Crossing 3",
+    "Animal Crossing Wii",
+    "Let's Go to the City",
+    "Animal crossing city folks",
+    "Animal Crossing lets go to the city"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Super Mario Strikers",
+   "aliases": [
+    "Super Team",
+    "Mario Soccer",
+    "Mario Strikers",
+    "Mario Football",
+    "Mario Smash Football",
+    "Super Mario Football"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Baten Kaitos Origins",
+   "aliases": [
+    "Baten Kaitos 2",
+    "Baten Kaitos 2 HD",
+    "Baten Kaitos 2 Remaster",
+    "Baten Kaitos Origins HD",
+    "Baten Kaitos Origins Remaster"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Legend of Zelda: Echoes of Wisdom",
+   "aliases": [
+    "EoW",
+    "Zelda EoW",
+    "Echoes of Wisdom",
+    "Zelda Echoes of Wisdom"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario Party 5",
+   "aliases": [
+    "Mario Party V",
+    "Mario Party Five",
+    "Mario Party Arcade",
+    "Super Mario Fushigi no Korokoro Party"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fire Emblem Warriors: Three Hopes",
+   "aliases": [
+    "Three Hopes",
+    "Fire Emblem Warriors 2",
+    "Fire Emblem Musou Fūkasetsugetsu"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Punch-Out!!",
+   "aliases": [
+    "NES Punch-Out",
+    "1987 Punch-Out",
+    "Punch-Out!! NES",
+    "Mike Tyson Punchout",
+    "Mike Tyson's PunchOut",
+    "Punch-Out!! featuring Mr. Dream"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nintendo Switch Sports",
+   "aliases": [
+    "NSS",
+    "Switch sports",
+    "Wii Switch Sports",
+    "Wii Sports Switch",
+    "Nintendo Switch Sport"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Super Mario Bros. 35",
+   "aliases": [
+    "SMB35",
+    "Mario 35",
+    "Super Mario 35",
+    "Super Mario Battle Royale",
+    "Super Mario Bros Battle Royale",
+    "Super Mario Bros 35 Battle Royale"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario vs. Donkey Kong",
+   "aliases": [
+    "Donkey Kong Plus",
+    "2004 Mario vs. Donkey Kong"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Legend of Zelda: Four Swords Adventures",
+   "aliases": [
+    "LOZFSA",
+    "2004 Four Swords",
+    "4 Swords Adventures",
+    "Four Swords Adventure",
+    "Four Swords Adventures",
+    "TLoZ Four Swords Adventures",
+    "Zelda Four Swords Adventures"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Advance Wars: Days of Ruin",
+   "aliases": [
+    "AWDOR",
+    "Days of Ruin",
+    "Advance Wars 4",
+    "Advance wars DOR"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Virtual Boy Wario Land",
+   "aliases": [
+    "VBWL",
+    "Wario Cruise",
+    "Wario Land VR",
+    "Wario Land 1.5"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kirby: Planet Robobot",
+   "aliases": [
+    "Robobot Armor",
+    "Planet Robobot",
+    "Kirby 3D Rumble",
+    "Team Kirby Clash Deluxe"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tomodachi Collection",
+   "aliases": [
+    "Friend Collection"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Golden Sun: The Lost Age",
+   "aliases": [
+    "GSTLA",
+    "Golden Sun 2",
+    "The Lost Age"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Advance Wars: Dual Strike",
+   "aliases": [
+    "AWDS",
+    "Dual Strike",
+    "Advance Wars 3",
+    "Advance Wars DS",
+    "Famicom Wars DS",
+    "Advance Wars DS Campaign",
+    "Advanced wars dual strike"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sin and Punishment",
+   "aliases": [
+    "Sin & Punishment Chikyu no Keishousha",
+    "Sin and Punishment Successor of the Earth"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Brain Age 2: More Training in Minutes a Day!",
+   "aliases": [
+    "Brain Age 2",
+    "More Brain Age",
+    "Brain Training 2",
+    "More Brain Training",
+    "Dr. Kawashima’s Brain Training 2"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Professor Layton and the Miracle Mask",
+   "aliases": [
+    "Professor Layton 5",
+    "The Mask of Miracle",
+    "Layton-kyōju to Kiseki no Kamen",
+    "Professor Layton and the Mask of Miracle",
+    "Professor Layton and the Mask of Miracles"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pilotwings",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Fire Emblem: The Sacred Stones",
+   "aliases": [
+    "Fire Emblem 8",
+    "Fire Emblem Sacred Stones"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yo-kai Watch",
+   "aliases": [
+    "Yo-kai Watch 1",
+    "Yo-kai Watch 1 for Nintendo Switch"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Golden Sun: Dark Dawn",
+   "aliases": [
+    "GSDD",
+    "Dark dawn",
+    "Golden Sun 3",
+    "Golden sun ds"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Trauma Center: Under the Knife",
+   "aliases": [
+    "TCUTK",
+    "Trauma Center Wii",
+    "Trauma Center Revolution",
+    "Trauma Center 2nd Opinion",
+    "Trauma Centre 2nd Opinion",
+    "Trauma centre second opinion"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Snipperclips",
+   "aliases": [
+    "Snipperclips Plus",
+    "Snipperclips video game"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "StreetPass Mii Plaza",
+   "aliases": [
+    "Find Mii",
+    "StreetPass Quest",
+    "StreetPass Chef / Feed Mii",
+    "StreetPass Mansion / Monster Manor",
+    "StreetPass Fishing / Ultimate Angler"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Princess Peach: Showtime!",
+   "aliases": [
+    "PPS!",
+    "Kung Fu Peach",
+    "Peach showtime",
+    "Detective Peach",
+    "Patissier Peach",
+    "Swordfighter Peach"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wrecking Crew",
+   "aliases": [
+    "Wrecking Crew 2",
+    "Wrecking crew nes",
+    "VS. Wrecking Crew",
+    "Wrecking Crew enemies",
+    "Wrecking Crew '98 enemies"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Trauma Center: Second Opinion",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Fire Emblem: Radiant Dawn",
+   "aliases": [
+    "Radiant Dawn",
+    "Fire Emblem X",
+    "Fire Emblem 10",
+    "Fire Emblem Wii",
+    "Goddess of Dawn",
+    "Fire Emblem Goddess of Dawn"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fire Emblem: Fortune's Weave",
+   "aliases": [
+    "FE18",
+    "Fire Emblem 18",
+    "Fortune's Weave"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Another Code: Two Memories",
+   "aliases": [
+    "Another"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yoshi's Island DS",
+   "aliases": [
+    "YI2",
+    "Yoshis island 2",
+    "Yoshi Island DS"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ring Fit Adventure",
+   "aliases": [
+    "Ring Fit",
+    "Ring Fit Adventures"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Metroid Prime: Federation Force",
+   "aliases": [
+    "Federation Force"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Metroid Prime Pinball",
+   "aliases": [
+    "Metroid pinball"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tetris",
+   "aliases": [
+    "Nestris",
+    "NES Tetris",
+    "1989 Tetris",
+    "Classic Tetris"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario Strikers Charged",
+   "aliases": [
+    "Mario Strikers 2",
+    "Mario Power Soccer",
+    "Mario Strikers Wii",
+    "Super Mario Strikers 2",
+    "Super Mario Strikers Charged",
+    "Mario Strikers Charged Football"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bowser's Fury",
+   "aliases": [
+    "Fury World",
+    "Fury Bowser"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kirby Air Ride",
+   "aliases": [
+    "Kirbys air ride"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pokémon Pinball: Ruby & Sapphire",
+   "aliases": [
+    "Pokémon Pinball 2"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario Party: The Top 100",
+   "aliases": [
+    "Mario Party Top 100",
+    "Mario Party 100 Minigame Collection"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "WarioWare Gold",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Kirby and the Rainbow Curse",
+   "aliases": [
+    "Kirby Wii U",
+    "Rainbow Curse",
+    "Touch! Kirby Super Rainbow",
+    "Kirby and the Rainbow Paintbrush"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kirby: Triple Deluxe",
+   "aliases": [
+    "Triple Deluxe",
+    "Hypernova Kirby",
+    "Kirby Fighters Z",
+    "Hoshi no Kirby Triple Deluxe"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wario Land: Super Mario Land 3",
+   "aliases": [
+    "WL1",
+    "SML3",
+    "Wario Land 1",
+    "Mario Land 3",
+    "Wario Land One",
+    "Super Wario Land",
+    "Super Mario Land 3",
+    "Super Wario Land 1"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wii Party",
+   "aliases": [
+    "We Party"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wave Race 64",
+   "aliases": [
+    "Wave race 2",
+    "Wave Race 64 Kawasaki Jetski"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Devil's Third",
+   "aliases": [
+    "Devil's 3rd"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Marvel Ultimate Alliance 3: The Black Order",
+   "aliases": [
+    "MUA3",
+    "Marvel UA 3",
+    "UA 3 Black Order",
+    "Ultimate Alliance 3",
+    "Marvel UA 3 Black Order",
+    "Marvel Ultimate Alliance 3"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Illusion of Gaia",
+   "aliases": [
+    "Gaia Gensouki",
+    "Illusion of Time",
+    "Illusions of Gaia",
+    "The Gaia Fantasy Chronicle"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pokémon Pokopia",
+   "aliases": [
+    "Pokopia"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fire Emblem: Genealogy of the Holy War",
+   "aliases": [
+    "FE4",
+    "Fire Emblem 4",
+    "Genealogy of the Holy War",
+    "Fire Emblem Genealogy of Holy War"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fire Emblem: Mystery of the Emblem",
+   "aliases": [
+    "Fe3",
+    "Fire Emblem 3",
+    "Mystery of the Emblem"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario Tennis",
+   "aliases": [
+    "Mario Tennis 64",
+    "Mario Tennis GB",
+    "Mario Tennis GBC"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Game & Wario",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Super Mario Advance 4: Super Mario Bros. 3",
+   "aliases": [
+    "Mario advance 4",
+    "Super Mario Advance 4"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Legend of Zelda: Tri Force Heroes",
+   "aliases": [
+    "Triforce Heroes",
+    "TLoZ Tri Force Heroes"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kirby Super Star Ultra",
+   "aliases": [
+    "Super Star Ultra",
+    "Kirby Ultra Super Star",
+    "Kirby Ultra Super Deluxe"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Star Fox: Assault",
+   "aliases": [
+    "Star Fox AX",
+    "Starfox asalt",
+    "Starfox Assalt",
+    "Assault star Fox"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wario Land: Shake It!",
+   "aliases": [
+    "WL5",
+    "Wario Wii",
+    "Shake King",
+    "Wario land 5",
+    "Wario Land 6",
+    "Wario Land Wii",
+    "Shake Dimension",
+    "Wario Land Five",
+    "Wario Land Shake",
+    "Wario Land Shaking",
+    "Wario Land Shake Dimension",
+    "Wario Land The Shake Dimension"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wii Sports Club",
+   "aliases": [
+    "Wiiスポーツ クラブ",
+    "Wii Sports U",
+    "Wii Sport Club"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario Kart Live: Home Circuit",
+   "aliases": [
+    "Mario Kart Live",
+    "Live Home Circuit",
+    "Mario Remote Control Cars"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kirby's Dream Buffet",
+   "aliases": [
+    "Dream Fork",
+    "Dream Buffet",
+    "Kirby Dream Buffet"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Star Wars: Shadows of the Empire",
+   "aliases": [
+    "Shadows of the Empire"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yoshi",
+   "aliases": [
+    "Yoshi's Egg",
+    "Mario & Yoshi",
+    "Yoshi no Tamago"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Alleyway",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Donkey Kong Land",
+   "aliases": [
+    "DKL",
+    "DK Land",
+    "DK Land 1",
+    "Donkey Kong GB",
+    "Donkey Kong Land 1",
+    "Donkey Kong Land I",
+    "Super Donkey Kong GB"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fire Emblem: Shadow Dragon",
+   "aliases": [
+    "FE11",
+    "Fire Emblem DS",
+    "Fire Emblem 11"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Advance Wars 2: Black Hole Rising",
+   "aliases": [
+    "Advance Wars 2",
+    "Black Hole Rising",
+    "Game Boy Wars Advance 2"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Super Punch-Out!!",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Super Mario Bros. Deluxe",
+   "aliases": [
+    "SMB Deluxe",
+    "Super Mario Deluxe",
+    "Super Mario Bros. DX",
+    "Super mario brothers dx",
+    "Super Mario Brothers Deluxe"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "1-2-Switch",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Rhythm Heaven",
+   "aliases": [
+    "Rhythm Paradise",
+    "Rhythm Heaven DS",
+    "Rhythm Tengoku Gold"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario Party 9",
+   "aliases": [
+    "Mario Party Nine"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario Golf: Super Rush",
+   "aliases": [
+    "Super Rush"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "WarioWare D.I.Y.",
+   "aliases": [
+    "Wario diy",
+    "WarioWare Myself",
+    "Made in WarioWare",
+    "WarioWare D.I.Y. Showcase"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rhythm Heaven Groove",
+   "aliases": [
+    "Rhythm Paradise Groove"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hotel Dusk: Room 215",
+   "aliases": [
+    "Wish Room",
+    "Hotel Dusk"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pokémon Channel",
+   "aliases": [
+    "Pokémon Channel ~Together with Pikachu!~"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "WarioWare: Twisted!",
+   "aliases": [
+    "Wareioware twisted!"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Blast Corps",
+   "aliases": [
+    "Blast Dozer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario Party 6",
+   "aliases": [
+    "MP6",
+    "Mario Party Six"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "WarioWare, Inc.: Mega Microgames!",
+   "aliases": [
+    "Wario Ware Inc",
+    "Mega Microgames",
+    "Warioware Inc. Mega Microgame$"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wario Land 4",
+   "aliases": [
+    "Wl4",
+    "Wario Land Four",
+    "Wario Land Advance"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario Golf: Toadstool Tour",
+   "aliases": [
+    "MGTT",
+    "Mario Golf 2",
+    "Toadstool Tour",
+    "Mario Golf Family Tour"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yo-kai Watch 2",
+   "aliases": [
+    "Youkai Watch 2"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario Party Advance",
+   "aliases": [
+    "Mario Party GBA",
+    "Mario Party Game Boy Advance"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "ASH: Archaic Sealed Heat",
+   "aliases": [
+    "Archaic Sealed Heat"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pokémon Puzzle League",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Legend of Zelda: Majora's Mask 3D",
+   "aliases": [
+    "Mm3d",
+    "Majora's Mask 3D",
+    "2015 Majora's Mask 3D"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Soma Bringer",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Pokémon Trading Card Game",
+   "aliases": [
+    "Pokémon TCG",
+    "Pokemon TCG GB",
+    "Pokémon Card GB",
+    "Pokémon Card GB2",
+    "Pokémon Trading Card",
+    "Pokemon Trading Card Game Game"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yoshi's Cookie",
+   "aliases": [
+    "Yossy Cookie",
+    "Yoshi no Cookie",
+    "Yoshi's Cookie Kuruppon Oven de Cookie"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A Boy and His Blob: Trouble on Blobolonia",
+   "aliases": [
+    "Trouble on Blobolonia",
+    "David Crane's A Boy and His Blob",
+    "A Boy and His Blob Retro Collection"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario Party Superstars",
+   "aliases": [
+    "Mario Party 12"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tetris 99",
+   "aliases": [
+    "Tetris Battle Royale"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pokémon Ranger",
+   "aliases": [
+    "Pokemon rangers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fire Emblem: The Binding Blade",
+   "aliases": [
+    "FE6",
+    "Fire Emblem 6",
+    "The Binding Blade",
+    "Fire Emblem Binding Blade"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lego City Undercover: The Chase Begins",
+   "aliases": [
+    "The Chase Begins",
+    "LCU The Chase Begins"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pokémon XD: Gale of Darkness",
+   "aliases": [
+    "Pokemon XD",
+    "Gale of Darkness",
+    "Pokemon XD Yami no Kaze Dark Lugia"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Star Fox Command",
+   "aliases": [
+    "Star fox DS",
+    "Star Fox Command Bosses"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario & Luigi: Brothership",
+   "aliases": [
+    "Brothership",
+    "Luigi Logic",
+    "Mario & Luigi 6"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Triangle Strategy",
+   "aliases": [
+    "Project Triangle Strategy"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "NES Open Tournament Golf",
+   "aliases": [
+    "Mario Open Golf",
+    "Golf U.S. Course",
+    "Golf Japan Course",
+    "Mario's Open Golf"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Game & Watch: Super Mario Bros.",
+   "aliases": [
+    "Game & Watch HXA-001",
+    "Super Mario Bros. 35th Anniversary Edition"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mario's Picross",
+   "aliases": [
+    "Picross 2",
+    "Mario Picross",
+    "Mario's Picross 2"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fire Emblem: Thracia 776",
+   "aliases": [
+    "Fe5",
+    "Thracia 776",
+    "Fire Emblem 5"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Chibi-Robo! Zip Lash",
+   "aliases": [
+    "Zip Lash",
+    "Chibi-Robo! 5"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Drill Dozer",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Code Name: S.T.E.A.M.",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Animal Crossing: Amiibo Festival",
+   "aliases": [
+    "ACAF",
+    "Amiibo Festival"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rhythm Tengoku",
+   "aliases": [
+    "Rhythm Heaven Silver"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rhythm Heaven Megamix",
+   "aliases": [
+    "Rhythm Sesang",
+    "Rhythm Paradise Megamix"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ogre Battle 64",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Kirby & the Amazing Mirror",
+   "aliases": [
+    "Amazing Mirror",
+    "Kirby & Amazing Mirror"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Star Fox 64 3D",
+   "aliases": [
+    "Star fox 3d",
+    "Star Fox 64 3DS"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kirby's Dream Course",
+   "aliases": [
+    "Dream Course"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pokémon Battle Revolution",
+   "aliases": [
+    "Battle Revolution",
+    "Pokemon Revolution",
+    "Pokémon Battle Wii"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Cadence of Hyrule",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Steel Diver",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Battalion Wars 2",
+   "aliases": [
+    "BWii",
+    "Battalion Wars Wii",
+    "Assault!! Famicom Wars VS"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pokémon Mystery Dungeon: Explorers of Sky",
+   "aliases": [
+    "Explorers of Sky"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tetris DS",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mario & Sonic at the Sochi 2014 Olympic Winter Games",
+   "aliases": [
+    "Mario & Sonic 2014",
+    "Mario & Sonic at the Sochi Winter Games"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario's Time Machine",
+   "aliases": [
+    "Mario's Time Machine Deluxe"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Popeye",
+   "aliases": [
+    "Popeye nes",
+    "1982 Popeye",
+    "Arcade Popeye"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wario's Woods",
+   "aliases": [
+    "Wario Woods",
+    "Wario's Wood"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Yoshi Touch & Go",
+   "aliases": [
+    "Yoshi's Touch & Go",
+    "Catch! Touch! Yoshi!"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "StarTropics",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "R.C. Pro-Am",
+   "aliases": [
+    "R.C. Pro-Am Racing",
+    "Championship Pro-Am"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pokémon Ranger: Shadows of Almia",
+   "aliases": [
+    "Almia",
+    "Pokémon Ranger 2",
+    "Shadows of Almia",
+    "Pokémon Ranger - Batonnage"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario Strikers: Battle League",
+   "aliases": [
+    "Battle League",
+    "Mario Strikers 3",
+    "Mario Strikers BL",
+    "Mario Strikers Battle League Football"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bomberman 64",
+   "aliases": [
+    "Baku Bomberman",
+    "Baku Bomberman 64",
+    "Explosive Bomberman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kirby Mass Attack",
+   "aliases": [
+    "Gather! Kirby",
+    "Atsumete Kirby"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Killer Instinct Gold",
+   "aliases": [
+    "Killer Instinct Gold Cuts"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Final Fantasy Crystal Chronicles: My Life as a King",
+   "aliases": [
+    "My Life as a King",
+    "Final Fantasy WiiWare"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Excitebike 64",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Donkey Kong 3",
+   "aliases": [
+    "DK3"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wario World",
+   "aliases": [
+    "Super Wario World"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "EarthBound 64",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Snake Rattle 'n' Roll",
+   "aliases": [
+    "Snake Rattle & Roll"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pokémon Quest",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "WarioWare: Get It Together!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Golf",
+   "aliases": [
+    "Golf nes",
+    "NES Golf",
+    "Famicom Golf"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Spirit Camera",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "F-Zero 99",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tetris Attack",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Kirby Battle Royale",
+   "aliases": [
+    "Kirby Battle Deluxe!"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "F-1 World Grand Prix",
+   "aliases": [
+    "F1 World Grand Prix 1999"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ever Oasis",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mario & Sonic at the Rio 2016 Olympic Games",
+   "aliases": [
+    "Mario & Sonic 2016"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Baseball",
+   "aliases": [
+    "Baseball nes",
+    "Vs. Baseball"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Yoshi's Safari",
+   "aliases": [
+    "Yoshi Safari",
+    "Yoshi's Road Hunting"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pokémon Conquest",
+   "aliases": [
+    "Pokemon + Nobunaga's Ambition"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wii Play: Motion",
+   "aliases": [
+    "Play Motion",
+    "Wii Remote Plus Variety"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Urban Champion",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "PokéPark Wii: Pikachu's Adventure",
+   "aliases": [
+    "Pokepark Wii"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario Sports Mix",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Bravely Default II",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Clubhouse Games: 51 Worldwide Classics",
+   "aliases": [
+    "51 ClubHouse",
+    "Clubhouse 51",
+    "Clubhouse Games 2",
+    "51 Worldwide Games",
+    "51 Clubhouse Games",
+    "51 Worldwide Classics",
+    "Worldwide Collection of 51 Games"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kirby's Dream Land 3",
+   "aliases": [
+    "KDL3",
+    "Kirby dream land 3"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ridge Racer 64",
+   "aliases": [
+    "RR64",
+    "Ridge Racer DS"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Donkey Kong Jr. Math",
+   "aliases": [
+    "Dk jr math",
+    "Donkey Kong Junior Math",
+    "Donkey Kong Jr. Math Lesson",
+    "Donkey Kong Jr, no Sansuu Asobi",
+    "Donkey Kong Junior no Sansū Asobi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Animal Crossing: Happy Home Designer",
+   "aliases": [
+    "HHD",
+    "ACHHD",
+    "Happy Home Designer",
+    "Animal Crossing HHD"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kirby: Squeak Squad",
+   "aliases": [
+    "Squeaks",
+    "Squeak Squad"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wario Land 3",
+   "aliases": [
+    "Wl3",
+    "WARIO LAND THREE"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Project Zero 2: Wii Edition",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Osu! Tatakae! Ouendan",
+   "aliases": [
+    "Ouendan 1",
+    "Osu! Tatakae! Ōendan",
+    "Ossu! Tatakae! Ouendan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cruis'n USA",
+   "aliases": [
+    "Cruisin usa",
+    "Crusing USA",
+    "Crusin' USA",
+    "Cruising USA"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario and Donkey Kong: Minis on the Move",
+   "aliases": [
+    "Minis on the Move"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pokémon Pinball",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Jump Super Stars",
+   "aliases": [
+    "Shonen Stars",
+    "Shonen Jump Superstars"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mickey's Speedway USA",
+   "aliases": [
+    "Mickey speedway usa"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Link's Crossbow Training",
+   "aliases": [
+    "Link's Bowgun Training",
+    "Zelda Crossbow Training"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Another Code: R – A Journey into Lost Memories",
+   "aliases": [
+    "Another Code 2",
+    "Another Code R",
+    "Another Code Wii"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Disaster: Day of Crisis",
+   "aliases": [
+    "D-DOC",
+    "Disaster"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dr. Luigi",
+   "aliases": [
+    "Dr. LUIGI & 細菌撲滅",
+    "Dr. Luigi & Bacterial Eradication"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario vs. Donkey Kong: Mini-Land Mayhem!",
+   "aliases": [
+    "Mini-Land Mayhem",
+    "Mario vs. Donkey Kong 4"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kirby's Dream Land 2",
+   "aliases": [
+    "KDL2",
+    "Kirby Dream Land 2",
+    "Kirby's Animal Friends"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hey You, Pikachu!",
+   "aliases": [
+    "Pikachu VRS",
+    "Pikachu Genki Dechu"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Excite Truck",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Monster Hunter Stories",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mario Super Sluggers",
+   "aliases": [
+    "Mario Baseball 2",
+    "Mario Baseball Wii",
+    "Super Mario Sluggers",
+    "Mario Baseball Stadium",
+    "Super Mario Stadium Baseball"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario Tennis Open",
+   "aliases": [
+    "Mario Tennis 3DS"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kirby: Canvas Curse",
+   "aliases": [
+    "Touch! Kirby",
+    "Canvas Curse"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Emio – The Smiling Man: Famicom Detective Club",
+   "aliases": [
+    "Emio",
+    "Smiling Man"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Xenoblade Chronicles 2: Torna – The Golden Country",
+   "aliases": [
+    "Torna The Golden Country"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wild Gunman",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "WarioWare: Snapped!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Pokémon Puzzle Challenge",
+   "aliases": [
+    "Pokemon de Panepon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Big Brain Academy: Brain vs. Brain",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rhythm Heaven Fever",
+   "aliases": [
+    "Rhythm Tengoku 3",
+    "Rhythm World Wii",
+    "Rhythm Heaven Wii",
+    "Minna no Rhythm Tengoku"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fire Emblem: New Mystery of the Emblem",
+   "aliases": [
+    "FE12",
+    "Fire Emblem 12"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sin & Punishment: Star Successor",
+   "aliases": [
+    "Sin & Punishment 2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario Superstar Baseball",
+   "aliases": [
+    "Mario Baseball",
+    "Super Mario Stadium Miracle Baseball"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario Hoops 3-on-3",
+   "aliases": [
+    "Mario Hoops",
+    "Mario 3 on 3",
+    "Mario Basketball",
+    "Mario Basket 3on3",
+    "Mario Slam Basketball",
+    "Mario Basketball 3 on 3"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hyrule Warriors: Age of Imprisonment",
+   "aliases": [
+    "Age of Imprisonment"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Daemon X Machina",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Battle Clash",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Nintendogs + Cats",
+   "aliases": [
+    "Nintendogs & Cats"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fire Emblem Gaiden",
+   "aliases": [
+    "Fire Emblem 2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "F-Zero: Maximum Velocity",
+   "aliases": [
+    "F-Zero MV",
+    "F-Zero for Gameboy Advance"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Stunt Race FX",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dr. Mario: Miracle Cure",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Battalion Wars",
+   "aliases": [
+    "Batallion wars",
+    "Assault!! Famicom Wars"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Flipnote Studio",
+   "aliases": [
+    "Flipnote",
+    "Flipnotes",
+    "Flipnote Hatena",
+    "Flipnote Studio 2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario vs. Donkey Kong 2: March of the Minis",
+   "aliases": [
+    "March of the Minis",
+    "Mario vs Donkey Kong 2",
+    "Mario vs. Donkey Kong DS"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tennis",
+   "aliases": [
+    "Vs. Tennis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario Golf",
+   "aliases": [
+    "Mario golf 64",
+    "Mario Golf GB",
+    "Nintendo Golf",
+    "Mario Golf GBC"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pilotwings Resort",
+   "aliases": [
+    "Pilotwings DS"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kururin Squash!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Wario Land II",
+   "aliases": [
+    "WL2",
+    "Wario Land Two",
+    "Wario Land 2 DX"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Freshly-Picked Tingle's Rosy Rupeeland",
+   "aliases": [
+    "Rupee Land",
+    "Tingle's Rosy Rupeeland",
+    "Mogitate Chinkuru no Barairo Rupeeland"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pokémon Dash",
+   "aliases": [
+    "Pokemon Racing"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "F-Zero: GP Legend",
+   "aliases": [
+    "F-zerogplegend.com"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario Clash",
+   "aliases": [
+    "Mario Smash"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario & Wario",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dance Dance Revolution: Mario Mix",
+   "aliases": [
+    "DDRMM",
+    "Mario DDR",
+    "DDR Mario",
+    "Mario Mix",
+    "DDR Mario Mix",
+    "DDR with Mario",
+    "Mario Mega Mix",
+    "Dancing Stage Mario Mix",
+    "Mario Dance Dance Revolution",
+    "Dance Dance Revolution with Mario"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kid Icarus: Of Myths and Monsters",
+   "aliases": [
+    "Kid Icarus 2",
+    "Kid Icarus OM&M"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pokémon Mystery Dungeon: Rescue Team DX",
+   "aliases": [
+    "Rescue team dx",
+    "Mystery dungeon dx",
+    "Rescue Team Deluxe",
+    "Mystery Dungeon Deluxe",
+    "Mystery dungeon remake",
+    "Mystery dungeon rescue team dx"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wii Party U",
+   "aliases": [
+    "Wii Party 2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Clu Clu Land",
+   "aliases": [
+    "Clu Clu Land D",
+    "Vs. Clu Clu Land",
+    "Clu Clu Land - Welcome to New Clu Clu Land"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2",
+   "aliases": [
+    "Ouendan 2",
+    "Osu tatakae ouendan 2",
+    "Osu! Tatake! Ouendan 2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario Pinball Land",
+   "aliases": [
+    "Super Mario Ball",
+    "Super Mario Pinball"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jump Ultimate Stars",
+   "aliases": [
+    "Jump Superstars 2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Donkey Kong: Barrel Blast",
+   "aliases": [
+    "Dkbb",
+    "Donkey Jet",
+    "Barrel Blast",
+    "DK Kongo Blast",
+    "DK Bongo Blast",
+    "Donkey Kong Jet",
+    "Donkey Kong Blast",
+    "Donkey Kong Jet Race",
+    "Donkey Kong Bongo Blast",
+    "Donkey Kong Barrel Jet Race"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "My Pokémon Ranch",
+   "aliases": [
+    "Pokémon Farm",
+    "Pokemon ranch",
+    "Pokemon Bokujou",
+    "Pokémon Bokujō Channel",
+    "Minna no Pokémon Bokujō",
+    "Everyone's Pokemon Ranch"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Perfect Dark",
+   "aliases": [
+    "Perfect Dark GBC"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dr. Mario World",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Wii Chess",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mario Tennis Fever",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Chibi-Robo!: Park Patrol",
+   "aliases": [
+    "Chibi Robo 2",
+    "Chibi Robo DS",
+    "Sakasete! Chibi-Robo!"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Final Fantasy I & II: Dawn of Souls",
+   "aliases": [
+    "Dawn of Souls",
+    "Final Fantasy 1-2",
+    "Final Fantasy I.II",
+    "Final Fantasy 1 & 2",
+    "Final Fantasy I & II",
+    "Final Fantasy Advance",
+    "Final Fantasy 2 Advance",
+    "Final Fantasy 1 Advance",
+    "Final Fantasy I Advance",
+    "Final Fantasy Dawn of Souls",
+    "Final Fantasy I & II Advance",
+    "Final Fantasy Origins Advance"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Mysterious Murasame Castle",
+   "aliases": [
+    "Nazo no Murasame-jo",
+    "Nazo no Murasame Shiro",
+    "Riddle of Murasame Castle",
+    "Mystery of Murasame Castle"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kirby's Block Ball",
+   "aliases": [
+    "Rerby's Block Ball",
+    "Kirby no Block Ball"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Art Academy",
+   "aliases": [
+    "Art Academy video game"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "BoxBoy!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "F-Zero Climax",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mario Golf: Advance Tour",
+   "aliases": [
+    "Advance Tour"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Endless Ocean",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Nintendo Switch 2 Welcome Tour",
+   "aliases": [
+    "Switch Welcome Tour",
+    "Switch 2 Welcome Tour",
+    "Nintendo Switch Welcome Tour"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario Tennis: Power Tour",
+   "aliases": [
+    "Mario Tennis GBA",
+    "Mario Tennis Advance"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dr. Mario Online Rx",
+   "aliases": [
+    "Dr Mario Rx",
+    "Dr mario online",
+    "Dr. Mario WiiWare",
+    "Dr. Mario & Germ Buster",
+    "Dr. Mario & Virus Buster",
+    "Dr. Mario & Saikin Bokumetsu",
+    "Dr Mario & Bacteria Extermination"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dragalia Lost",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Uniracers",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Radar Scope",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mario Sports Superstars",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "WarioWare: Move It!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mario Tennis: Ultra Smash",
+   "aliases": [
+    "MTUS",
+    "Ultra Smash"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Zangeki no Reginleiv",
+   "aliases": [
+    "Reginleiv",
+    "Blades of Reginleiv"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Yo-kai Watch 3",
+   "aliases": [
+    "Youkai Watch 3"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Planet Puzzle League",
+   "aliases": [
+    "Puzzle League DS",
+    "Planet Puzzle League DSi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Geist",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Wii Fit U",
+   "aliases": [
+    "Fit U",
+    "Fit Meter",
+    "Wii Fit Wii U"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Clubhouse Games",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Kirby's Avalanche",
+   "aliases": [
+    "Kirby avalanche",
+    "Kirby's Avalance",
+    "Kirby's Ghost Trap"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Killer Instinct 2",
+   "aliases": [
+    "Killer Instinct 2 Classic"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wave Race: Blue Storm",
+   "aliases": [
+    "Wave race 3",
+    "Wave Race BS"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Endless Ocean: Blue World",
+   "aliases": [
+    "Forever Blue 2",
+    "Endless Ocean 2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pokémon Ranger: Guardian Signs",
+   "aliases": [
+    "Pokémon Ranger 3"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Learn with Pokémon: Typing Adventure",
+   "aliases": [
+    "Battle & Get! Pokemon Typing DS"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pokémon Yellow",
+   "aliases": [
+    "Pokémon Yellow Special Pikachu Edition"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Drag x Drive",
+   "aliases": [
+    "Drag and Drive"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pinball",
+   "aliases": [
+    "Vs. Pinball",
+    "Pinball nes",
+    "NES Pinball",
+    "Nintendo Pinball"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pokémon Trozei!",
+   "aliases": [
+    "Trozei",
+    "Pokémon Link",
+    "Pokémon Toroze",
+    "Pokemon Torouze"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pokémon Shuffle",
+   "aliases": [
+    "Pokémon Shuffle Mobile"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario Golf: World Tour",
+   "aliases": [
+    "MGWT",
+    "Mario Golf 3DS"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario's Cement Factory",
+   "aliases": [
+    "Game & Watch Mario's Cement Factory"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wario: Master of Disguise",
+   "aliases": [
+    "Katio Wario",
+    "Kaitō Wario",
+    "Kaitou Wario",
+    "Kaitou Wario Seven",
+    "Mysterious Thief Wario",
+    "Wario Mysterious Thief"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Daigasso! Band Brothers",
+   "aliases": [
+    "Daigasso",
+    "Band Brothers",
+    "Daigassou! Band Brothers",
+    "Daigasso! Band Brothers P",
+    "Daigassou! Band Brothers P"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Etrian Odyssey",
+   "aliases": [
+    "Etrian Odyssey HD"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "1080° Avalanche",
+   "aliases": [
+    "1080º Avalanche",
+    "1080 Silverstorm",
+    "1080deg Avalanche",
+    "1080 Snowboarding 2",
+    "1080deg Silverstorm",
+    "Ten Eighty Avalanche",
+    "1080 degree avalanche"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Inazuma Eleven 2",
+   "aliases": [
+    "Inazuma Eleven Fire",
+    "Inazuma Eleven Blizzard",
+    "Inazuma Eleven Firestorm",
+    "Inazuma Eleven 2 Kyoui no Shinryakusha"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hey! Pikmin",
+   "aliases": [
+    "Pikmin 3DS"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Super Kirby Clash",
+   "aliases": [
+    "Super Kirby Hunters"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Yoshi and the Mysterious Book",
+   "aliases": [
+    "YatMB"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Brain Age: Concentration Training",
+   "aliases": [
+    "Demon Training",
+    "Devilish Brain Training"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pikmin Bloom",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pokémon Rumble",
+   "aliases": [
+    "Pokémon Scramble",
+    "Melee Pokemon Scramble"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kururin Paradise",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kirby Tilt 'n' Tumble",
+   "aliases": [
+    "Kirby Tilt & Tumble",
+    "Kirby's Tilt n Tumble",
+    "Kirby's Tilt & Tumble",
+    "Kirby Tilt 'n' Tumble 2",
+    "Kirby Tilt and Tumble 2",
+    "Kirby's Tilt 'n' Tumble 2",
+    "Kirby's Tilt and Tumble 2"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Galactic Pinball",
+   "aliases": [
+    "Space Pinball"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "F1 Race",
+   "aliases": [
+    "NES F-1 Race",
+    "1984 F-1 Race",
+    "Famicom Grand Prix - F1 Race"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Doshin the Giant",
+   "aliases": [
+    "Kyojin no Doshin 1",
+    "Doshin the giant 1"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Flipnote Studio 3D",
+   "aliases": [
+    "Flipnote Memo",
+    "Flipnote Gallery World",
+    "Flipnote Gallery Friends"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bayonetta Origins: Cereza and the Lost Demon",
+   "aliases": [
+    "Bayonetta Origins",
+    "Cereza and Lost Demon",
+    "Cereza and the Lost Demon"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Big Brain Academy: Wii Degree",
+   "aliases": [
+    "Big Brain Academy Wii",
+    "Big Brain Academy for Wii",
+    "Wii de Yawaraka Atama Juku"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hogan's Alley",
+   "aliases": [
+    "Hogan's Alley cameos"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Super Soccer",
+   "aliases": [
+    "Formation Soccer 2002",
+    "Super Formation Soccer"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mario vs. Donkey Kong: Minis March Again!",
+   "aliases": [
+    "Minis march again",
+    "Mario vs Donkey Kong 3"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Magical Vacation",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dr. Mario 64",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bomberman",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "3D Tetris",
+   "aliases": [
+    "Tetris 3-D"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Story of Seasons: Trio of Towns",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pictobits",
+   "aliases": [
+    "Pictopict"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "X",
+   "aliases": [
+    "X Tunnel",
+    "X Tunnel Scene"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ball",
+   "aliases": [
+    "Game & Watch Ball"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Baseball Stars",
+   "aliases": [
+    "Baseball Stars Color",
+    "Baseball Stars - Be a champ!"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pushmo",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pokémon Café ReMix",
+   "aliases": [
+    "Café Mix",
+    "Pokemon Cafe Mix"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mario vs. Donkey Kong: Tipping Stars",
+   "aliases": [
+    "Tipping Stars"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yoshi's Universal Gravitation",
+   "aliases": [
+    "Yoshi's Topsy Turvy"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "DK King of Swing",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pokémon Rumble Blast",
+   "aliases": [
+    "Pokémon Rumble 2",
+    "Super Pokémon Rumble",
+    "Super Pokemon Scramble"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Donkey Kong: Jungle Climber",
+   "aliases": [
+    "Jungle Climber",
+    "DK Jungle Climber"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pocket Monsters Stadium",
+   "aliases": [
+    "Pokemon stadium japan",
+    "Pocket Monster Stadium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Duskbloods",
+   "aliases": [
+    "Duskblood"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Polarium",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Teleroboxer",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lufia II: Rise of the Sinistrals",
+   "aliases": [
+    "Lufia 2"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Game Builder Garage",
+   "aliases": [
+    "Game Studio"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kirby's Pinball Land",
+   "aliases": [
+    "Kirby no Pinball"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Slalom",
+   "aliases": [
+    "Vs. Slalom",
+    "NES Slalom",
+    "1986 Slalom"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dr Kawashima's Brain Training for Nintendo Switch",
+   "aliases": [
+    "Brain Training Switch",
+    "Dr Kawashima's Brain Training Switch",
+    "Nintendo Switch Brain Training for Adults"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Last Window: The Secret of Cape West",
+   "aliases": [
+    "Last Window"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "PokéPark 2: Wonders Beyond",
+   "aliases": [
+    "PokéPark 2"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Magical Starsign",
+   "aliases": [
+    "Magical Vacation 2",
+    "Magical Starsign series"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Balloon Kid",
+   "aliases": [
+    "Balloon Fight GB"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ken Griffey Jr.'s Slugfest",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Star Wars",
+   "aliases": [
+    "Star Wars NES",
+    "NES Star Wars",
+    "1991 Star Wars",
+    "Game Boy Star Wars"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Detective Pikachu Returns",
+   "aliases": [
+    "DPR",
+    "Detective Pikachu 2"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Good Job!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tin Star",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Disney's Magical Mirror Starring Mickey Mouse",
+   "aliases": [
+    "Magical Mirror",
+    "Disney's Magical Mirror"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Solar Jetman",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "SimCity 64",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Another Code: Recollection",
+   "aliases": [
+    "ACR"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Metal Combat: Falcon's Revenge",
+   "aliases": [
+    "Metal Combat"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Electroplankton",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mach Rider",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Magnetica",
+   "aliases": [
+    "Megnetica",
+    "Magnetica Twist"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Donkey Kong Land III",
+   "aliases": [
+    "DKL3",
+    "DKLIII",
+    "DK Land 3"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Red Alarm",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Game & Watch Gallery 4",
+   "aliases": [
+    "Game Boy Gallery 4",
+    "Game & Watch Gallery Advance"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Picross DS",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cooking Guide: Can't Decide What to Eat?",
+   "aliases": [
+    "DS Cooking",
+    "Cooking guide",
+    "Cooking guide ds",
+    "Cooking Navigator",
+    "Personal Trainer Cooking"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Super Tennis",
+   "aliases": [
+    "Super Tennis World Circuit"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sushi Striker: The Way of Sushido",
+   "aliases": [
+    "SushiStriker"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pokémon Champions",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ice Hockey",
+   "aliases": [
+    "NES Ice Hockey",
+    "1988 Ice Hockey",
+    "Nintendo Ice Hockey"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Soccer",
+   "aliases": [
+    "NES Soccer",
+    "Soccer nes",
+    "VS. Soccer"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Game & Watch Gallery",
+   "aliases": [
+    "Game Boy Gallery 2",
+    "Game & Watch Gallery 1"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Devil World",
+   "aliases": [
+    "Demon World"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fire Emblem Shadows",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cobra Triangle",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kaeru no Tame ni Kane wa Naru",
+   "aliases": [
+    "Kaeru no Tameni Kane ha Naru"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bomberman Hero",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sheriff",
+   "aliases": [
+    "Sherifu"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Wave Race",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cubivore: Survival of the Fittest",
+   "aliases": [
+    "Cubivore"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Donkey Kong Land 2",
+   "aliases": [
+    "DKL2",
+    "DK Land 2"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pokémon Rumble U",
+   "aliases": [
+    "Rumble U",
+    "Pokemon Scramble U"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Vegas Stakes",
+   "aliases": [
+    "Las Vegas Dream"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Freakyforms: Your Creations, Alive!",
+   "aliases": [
+    "Freakyforms",
+    "Freakyforms Deluxe"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Wii Fit Plus",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Nintendo Puzzle Collection",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kirby's Star Stacker",
+   "aliases": [
+    "Star Stacker",
+    "Kirby star stacker",
+    "Kirby's Sparkling Kids",
+    "Kirby's Super Star Stacker"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sky Skipper",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "HarmoKnight",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Big Brain Academy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mole Mania",
+   "aliases": [
+    "Muddy Mole"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fossil Fighters: Champions",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tetris 2",
+   "aliases": [
+    "Tetris flash"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Excitebots: Trick Racing",
+   "aliases": [
+    "Excitebots"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Legendary Starfy",
+   "aliases": [
+    "The Legend of Starfy 5",
+    "The Legendary Starfy 5"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pac-Pix",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Picross 3D",
+   "aliases": [
+    "3D Picross",
+    "Rittai Picross",
+    "Solid Body Picross"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Everybody 1-2-Switch!",
+   "aliases": [
+    "Everybody's 1-2-Switch"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pocket Card Jockey",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Odama",
+   "aliases": [
+    "Yoot Saito's Odama"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fossil Fighters",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sutte Hakkun",
+   "aliases": [
+    "Hakkun",
+    "BS Sutte Hakkun"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kirby Fighters 2",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pokémon Battle Trozei",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Nintendo Badge Arcade",
+   "aliases": [
+    "Badge Arcade",
+    "Collectible Badge Centre",
+    "Collectible Badge Center"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Inazuma Eleven 3",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pokémon Friends",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Laser Clay Shooting System",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ripened Tingle's Balloon Trip of Love",
+   "aliases": [
+    "Tingle's Love Balloon Trip",
+    "Tingle's Balloon Trip of Love",
+    "Irozuki Tingle no Koi no Balloon Trip",
+    "Irozuki Tincle no Koi no Balloon Trip",
+    "Ripening Tingle's Balloon Trip of Love",
+    "Irodzuki Tincle no Koi no Balloon Trip",
+    "Irodzuki Tingle no Koi no Balloon Trip",
+    "Color Changing Tingle's Love Balloon Trip",
+    "Color Changing Tingle's Balloon Trip of Love"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pro Wrestling",
+   "aliases": [
+    "Pro Wrestling - Famicom Wrestling Association"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Winter Gold",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Star Fox Guard",
+   "aliases": [
+    "Project Guard"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Endless Ocean Luminous",
+   "aliases": [
+    "EOL",
+    "Endless Ocean 3",
+    "Forever Blue Luminous"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mini Mario & Friends: Amiibo Challenge",
+   "aliases": [
+    "Mini Mario & Friends"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Super R.C. Pro-Am",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Just Dance Wii",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Project Dream",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Custom Robo Arena",
+   "aliases": [
+    "Custom Robo 5",
+    "Custom Robo DS"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Puzzle & Dragons Z + Super Mario Bros. Edition",
+   "aliases": [
+    "Puzzle & Dragons Z",
+    "Puzzle & Dragons Super Mario Bros. Edition"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Super Scope 6",
+   "aliases": [
+    "Nintendo Scope 6"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Little Mermaid II: Pinball Frenzy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "WarioWare, Inc.: Mega Party Games!",
+   "aliases": [
+    "WarioWare, Inc. Mega Party Game$"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Shin Onigashima",
+   "aliases": [
+    "BS Shin Onigashima",
+    "Heisei Shin Onigashima"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dillon's Rolling Western",
+   "aliases": [
+    "Rolling Western",
+    "Dillion's Rolling Western"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gumshoe",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Fossil Fighters: Frontier",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Captain Rainbow",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Nintendo World Championships: NES Edition",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Densetsu no Starfy",
+   "aliases": [
+    "Legend of Starfy",
+    "Densetsu no Stafi",
+    "Densetsu no Stafy",
+    "Densetsu no Sutafī",
+    "Densetsu no Stafy 1"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Trade & Battle: Card Hero",
+   "aliases": [
+    "Card Hero Trading Battle",
+    "Card Hero Trading & Battle"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Animal Crossing Plaza",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Everybody Votes Channel",
+   "aliases": [
+    "Vote Channel",
+    "Everybody Votes"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Excitebike: World Rally",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Crashmo",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Face Raiders",
+   "aliases": [
+    "Face Ace"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Amiibo Tap: Nintendo's Greatest Bits",
+   "aliases": [
+    "Amiibo Tap",
+    "Amiibo Touch & Play",
+    "Nintendo's Greatest Bits"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Vertical Force",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bomberman 64: The Second Attack!",
+   "aliases": [
+    "Baku Bomberman 2",
+    "Bomberman 2nd attack",
+    "Explosive Bomberman 2"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Marvelous: Mōhitotsu no Takarajima",
+   "aliases": [
+    "BS Marvelous",
+    "BS Marvelous Camp Arnold",
+    "BS Marvelous Time Athetics",
+    "BS Marvelous Time Athletics",
+    "no Takarajima (マーヴェラス ～もうひとつの宝島～, lit. \""
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fluidity",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "A Kappa's Trail",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Giftpia",
+   "aliases": [
+    "Giftopia",
+    "Gifutopia"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Flash Focus: Vision Training in Minutes a Day",
+   "aliases": [
+    "Flash Focus",
+    "Sight Training"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Famicom Wars",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Manhole",
+   "aliases": [
+    "Game & Watch Manhole"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dr. Mario Express",
+   "aliases": [
+    "Chotto Dr. Mario",
+    "A Little Bit of... Dr. Mario"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jump Rope Challenge",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mario Kart 8 Deluxe",
+   "aliases": [
+    "MK8 D",
+    "8 Deluxe"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dynasty Warriors Advance",
+   "aliases": [
+    "Shin Sangokumusou Advance"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Zoda's Revenge: StarTropics II",
+   "aliases": [
+    "StarTropics 2",
+    "Zoda's Revenge"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Volleyball",
+   "aliases": [
+    "NES Volleyball",
+    "1986 Volleyball"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bye-Bye BoxBoy!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Time Twist: Rekishi no Katasumi de...",
+   "aliases": [
+    "Time Twist"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kobe Bryant in NBA Courtside",
+   "aliases": [
+    "NBA Courtside",
+    "Kobe Bryant's NBA Courtside"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nintendo Switch Sports Resort",
+   "aliases": [
+    "Switch sports resort"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Part Time UFO",
+   "aliases": [
+    "Hataraku UFO"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Itoi Shigesato no Bass Tsuri No. 1",
+   "aliases": [
+    "Shigesato Itoi's No. 1 Bass Fishing",
+    "BS Itoi Shigesato no Bass Tsuri No. 1",
+    "Itoi Shigesato no Bass Tsuri No. 1 Ketteihan!",
+    "Itoi Shigesato no Bass Tsuri No. 1 Ketteiban!"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Joy Mech Fight",
+   "aliases": [
+    "Joy Mecha Fight"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "True Swing Golf",
+   "aliases": [
+    "Touch Golf",
+    "True Swing Golf Express"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Style Savvy",
+   "aliases": [
+    "Style Saavy",
+    "Style Boutique"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pikmin Finder",
+   "aliases": [
+    "Find Pikmin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Just Dance Wii 2",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pushmo World",
+   "aliases": [
+    "Pullblox World"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Legend of Zelda: The Wind Waker HD",
+   "aliases": [
+    "Tact of Wind HD",
+    "2013 Wind Waker"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hamtaro: Ham-Hams Unite!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rusty's Real Deal Baseball",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tokyo Crash Mobs",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jam with the Band",
+   "aliases": [
+    "Band Brothers DX",
+    "Jam with the Band DX",
+    "Daigasso! Band Brothers DX"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pin Bot",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Picross 3D: Round 2",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Just Dance Wii U",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kirby's Blowout Blast",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Wii Karaoke U",
+   "aliases": [
+    "Wii Karaoke U by JOYSOUND",
+    "Karaoke JOYSOUND for Wii U"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Inazuma Eleven Strikers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kirby: Nightmare in Dream Land",
+   "aliases": [
+    "Nightmare in Dream Land"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nester's Funky Bowling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Major League Baseball Featuring Ken Griffey Jr.",
+   "aliases": [
+    "Ken Griffey Jr. Baseball",
+    "MLB Featuring Ken Griffey Jr."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yūyūki",
+   "aliases": [
+    "Yuuyuuki",
+    "Famicom Mukashibanashi Yūyūki"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bionic Commando: Elite Forces",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tetris DX",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fluidity: Spin Cycle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gyromite",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "James Bond 007",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Custom Robo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Donkey Konga",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Densetsu no Starfy 3",
+   "aliases": [
+    "Densetsu no Stafi 3",
+    "Densetsu no Stafy 3",
+    "Densetsu no Sutafī 3",
+    "The Legendary Starfy 3"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ken Griffey Jr.'s Winning Run",
+   "aliases": [
+    "Grand Slam! Ken Griffey Jr.'s Winning Run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "X-Scape",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Game & Watch Gallery 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Check Mii Out Channel",
+   "aliases": [
+    "Check Mii Out",
+    "Mii contest channel",
+    "Check Me Out Channel"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Legend of Zelda: Twilight Princess HD",
+   "aliases": [
+    "2016 Twilight Princess"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Style Savvy: Trendsetters",
+   "aliases": [
+    "New Style Boutique"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "UPIXO in Action: Mission in Snowdriftland",
+   "aliases": [
+    "UPIXO In Action",
+    "Mission in Snowdriftland"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tomato Adventure",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "MaBoShi: The Three Shape Arcade",
+   "aliases": [
+    "MaBoShi",
+    "Maboshi's Arcade"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Blue",
+   "aliases": [
+    "Pocket Monsters Blue"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Solar Striker",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hamtaro: Ham-Ham Heartbreak",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Glory of Heracles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kirby and the World Beyond",
+   "aliases": [
+    "KatWB",
+    "Kirby World Beyond"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Crosswords DS",
+   "aliases": [
+    "CrossworDS"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Legend of Zelda: Oracle of Ages",
+   "aliases": [
+    "Oracle of Ages"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Orbient",
+   "aliases": [
+    "Art Style Orbient"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mario's Super Picross",
+   "aliases": [
+    "Super Mario Picross",
+    "Mario no Super Picross"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Walk with me! Do you know your walking routine?",
+   "aliases": [
+    "Walk With Me!",
+    "Personal Trainer Walking"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Anticipation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alice in Wonderland",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "4 Nin Uchi Mahjong",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Red",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "F-1 World Grand Prix II",
+   "aliases": [
+    "World Grand Prix II",
+    "Formula One World Grand Prix II"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Master of Illusion",
+   "aliases": [
+    "Master of Illusions"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Warlocked",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Donkey Konga 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Style Savvy: Fashion Forward",
+   "aliases": [
+    "New Style Boutique 2"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Style Savvy: Styling Star",
+   "aliases": [
+    "New Style Boutique 3"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "To the Earth",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fire Blade",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Art Academy: Lessons for Everyone!",
+   "aliases": [
+    "New Art Academy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Metroid Ravenous",
+   "aliases": [
+    "Metroid 6"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Green",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "MapleStory DS",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bonsai Barber",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sing Party",
+   "aliases": [
+    "SiNG"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chick Chick Boom",
+   "aliases": [
+    "Chicken Battle! chick chick BOOM"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pocket Bomberman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Diddy Kong Racing DS",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Radar Mission",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Konami's Ping Pong",
+   "aliases": [
+    "Ping Pong",
+    "Smash Ping Pong",
+    "Konami's Table Tennis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pinocchio",
+   "aliases": [
+    "1996 Pinocchio",
+    "Disney's Pinocchio",
+    "1996 Disney's Pinocchio",
+    "The Adventures of Pinocchio"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "BoxBoxBoy!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dillon's Rolling Western: The Last Ranger",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Polarium Advance",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Game Boy Wars",
+   "aliases": [
+    "Game Boy Wars 3",
+    "Game Boy Wars 2",
+    "Game Boy Wars Turbo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mobile Golf",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Popeye no Eigo Asobi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arm Wrestling",
+   "aliases": [
+    "Arm wrestling arcade"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kirby's Return to Dream Land Deluxe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "FlingSmash",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "New Super Mario Bros. U Deluxe",
+   "aliases": [
+    "NSMBU Deluxe"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Quest for Camelot",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "TV no Tomo Channel",
+   "aliases": [
+    "TV Guide Channel",
+    "Television Friend Channel",
+    "TV no Tomo Channel G Guide for Wii",
+    "Television Friend Channel G-Guide for Wii"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stack-Up",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yakuman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Densetsu no Starfy 4",
+   "aliases": [
+    "Densetsu no Stafi 4",
+    "Densetsu no Stafy 4",
+    "Densetsu no Starfi 4",
+    "Densetsu no Stafy DS",
+    "Densetsu no Sutafī 4",
+    "The Legend of Starfy 4"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Custom Robo V2",
+   "aliases": [
+    "Custom Robo 2"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Barker Bill's Trick Shooting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "NBA Courtside 2 Featuring Kobe Bryant",
+   "aliases": [
+    "NBA Courtside 2"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "NES Play Action Football",
+   "aliases": [
+    "Play Action Football"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The New Tetris",
+   "aliases": [
+    "New Tetris, The"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémate",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mario Kart Arcade GP DX",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Space Fever",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "English Training: Have Fun Improving Your Skills!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Koro Koro Puzzle Happy Panechu!",
+   "aliases": [
+    "Happy Panechu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mah-Jong",
+   "aliases": [
+    "VS. Mahjong"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Box: Ruby and Sapphire",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hamtaro: Rainbow Rescue",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Knight Move",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Legend of Zelda: Oracle of Seasons",
+   "aliases": [
+    "Oracle of Seasons"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tank Troopers",
+   "aliases": [
+    "Tank Trooper"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Xenoblade Genesis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hello, Mario!",
+   "aliases": [
+    "Hello, Yoshi!",
+    "Hello, Luigi!",
+    "Hello, Peach!"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wing Island",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Donkey Konga 3: Tabe-houdai! Haru Mogitate 50 Kyoku",
+   "aliases": [
+    "Donkey Konga 3"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Stretchers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "All Night Nippon Super Mario Bros.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stretchmo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Disney Art Academy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Project Hacker: Kakusei",
+   "aliases": [
+    "Project Hacker"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "BS Fire Emblem",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "NCAA Basketball",
+   "aliases": [
+    "World League Basketball"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Densetsu no Starfy 2",
+   "aliases": [
+    "Densetsu no Stafi 2",
+    "Densetsu no Stafy 2",
+    "Densetsu no Sutafī 2",
+    "The Legend of Starfy 2"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "You, Me, and the Cubes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mystery Case Files: The Malgrave Incident",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Space Firebird",
+   "aliases": [
+    "Space Demon",
+    "Space Thunderbird"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pictonico!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Custom Robo GX",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Slide Adventure MAGKID",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Am a Teacher: Super Mario Sweater",
+   "aliases": [
+    "I Am a Teacher",
+    "Super Mario Sweater"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Super Famicom Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sakura Momoko no Ukiuki Carnival",
+   "aliases": [
+    "Ukiuki Carnival",
+    "Sakuchi Momoko no Ukiuki Cannibal"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Number Battle",
+   "aliases": [
+    "Number Battles",
+    "Sujin Taisen Number Battles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Legend of Zelda: Skyward Sword HD",
+   "aliases": [
+    "2021 Skyward Sword"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Famicom Tantei Club: Kieta Kōkeisha",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Famicom Grand Prix",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tingle's Balloon Fight DS",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Super Mario Maker for Nintendo 3DS",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jet Impulse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crayola Treasure Adventures",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Famicom Grand Prix II: 3D Hot Rally",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crosswords Plus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dance Aerobics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dedede's Drum Dash Deluxe",
+   "aliases": [
+    "Dedede's Drum Rush Z"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Napoleon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Photo Dojo",
+   "aliases": [
+    "Photo Fighter X"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mystery Case Files: MillionHeir",
+   "aliases": [
+    "MillionHeir"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aura-Aura Climber",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sudoku Gridmaster",
+   "aliases": [
+    "Sudoku Master"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Buddy Mission Bond",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gomoku Narabe Renju",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Battrio",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Waialae Country Club: True Golf Classics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Tetris",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Digidrive",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kousoku Card Battle: Card Hero",
+   "aliases": [
+    "Card Hero DS",
+    "Card Hero Speed Battle Custom",
+    "Highspeed Card Battle Card Hero",
+    "Lightspeed Card Battle Card Hero"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "VS. Super Mario Bros.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Starship Defense",
+   "aliases": [
+    "Starship Patrol",
+    "Star Ship Defender"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Paper Airplane Chase",
+   "aliases": [
+    "Paper Plane"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shaberu! DS Oryōri Navi",
+   "aliases": [
+    "DS Cooking Navi",
+    "Shaberu DS Oryouri Navi",
+    "Shaberu DS Cooking Navi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yakuman DS",
+   "aliases": [
+    "Wi-Fi Taiō Yakuman DS"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Famicom Detective Club Part II: Ushiro ni Tatsu Shōjo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Computer Othello",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "NHL Stanley Cup",
+   "aliases": [
+    "Stanley Cup"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kanji Sonomama Rakubiki Jiten DS",
+   "aliases": [
+    "Kanji Training DS",
+    "Kanji Sonomama Rakubiki Jiten",
+    "Kanji Sonomama DS Rakubiki Jiten"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mickey Mouse: Magic Wands!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kiki Trick",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hard-Hat Domo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arcade Classic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "NHK Kōhaku Quiz Gassen",
+   "aliases": [
+    "NHK Kohaku Quiz Kassen",
+    "NHK Red and White Quiz Battle"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "V.I.P. Casino: Blackjack",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Line Attack Heroes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "BS Tantei Club: Yuki ni Kieta Kako",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Metroid Prime Remastered",
+   "aliases": [
+    "MPR"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Guru Logi Champ",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zekkyō Senshi Sakeburein",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mario Party-e",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sennen Kazoku",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon FireRed",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Sapphire",
+   "aliases": [
+    "Pokémon Sapphire Version"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Ruby",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Luigi's Mansion 2 HD",
+   "aliases": [
+    "Luigi Mansion 2 HD"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Okaeri! Chibi-Robo! Happy Richie Ōsōji!",
+   "aliases": [
+    "Chibi-Robo! Clean Sweep"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon LeafGreen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wrecking Crew '98",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "BS F-Zero Grand Prix 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Silver",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Gold",
+   "aliases": [
+    "Pokémon Gold Version"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "StarCraft 64",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Super Smash Bros. for Nintendo 3DS",
+   "aliases": [
+    "Super Smash Brothers for Nintendo 3DS"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Short Order / Eggsplode!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Super Smash Bros. for Wii U",
+   "aliases": [
+    "Super Smash Brothers for Wii U"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Famicom Bunko: Hajimari no Mori",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Let's Go, Eevee!",
+   "aliases": [
+    "Let's Go Eevee"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Let's Go, Pikachu!",
+   "aliases": [
+    "Let's Go Pikachu!"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chōsōjū Mecha MG",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Domo-kun no Fushigi Terebi",
+   "aliases": [],
+   "rank": 7
+  }
+ ]
+}

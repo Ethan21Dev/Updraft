@@ -14,4 +14,10 @@ export interface Category {
   /** The prompt shown to the player, e.g. "Name a dinosaur". */
   prompt: string;
   answers: Answer[];
+  /**
+   * Things players type that don't answer the prompt but sit close to an
+   * answer (US cities and country names for "a city outside the US"). They
+   * never count, even as a typo of something else.
+   */
+  reject?: string[];
 }

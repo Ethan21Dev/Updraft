@@ -142,3 +142,67 @@ describe('AnswerMatcher', () => {
     }
   });
 });
+
+describe('more ways to write an answer', () => {
+  const m = new AnswerMatcher([
+    { name: 'Saint Petersburg', aliases: [], rank: 2 },
+    { name: 'Final Fantasy VII', aliases: [], rank: 3 },
+    { name: 'Beagle', aliases: [], rank: 1 },
+    { name: 'Black Eyed Peas', aliases: [], rank: 2 },
+    { name: 'Natal', aliases: [], rank: 5 },
+    { name: 'Malmö', aliases: [], rank: 5 },
+    { name: 'Mount Fuji', aliases: [], rank: 4 },
+  ]);
+  const name = (t: string) => m.match(t)?.answer.name;
+
+  it('reads short forms and Roman numerals one way', () => {
+    expect(normalize('St. Petersburg')).toBe(normalize('Saint Petersburg'));
+    expect(name('St Petersburg')).toBe('Saint Petersburg');
+    expect(name('Mt Fuji')).toBe('Mount Fuji');
+    expect(name('Final Fantasy 7')).toBe('Final Fantasy VII');
+  });
+
+  it('folds letters that accents alone miss', () => {
+    expect(name('Malmo')).toBe('Malmö');
+    expect(normalize('Straße')).toBe('strasse');
+  });
+
+  it('accepts the singular or plural', () => {
+    expect(name('Beagles')).toBe('Beagle');
+    expect(name('Black Eyed Pea')).toBe('Black Eyed Peas');
+  });
+
+  it('ignores a place added after the answer', () => {
+    expect(name('Natal, Brazil')).toBe('Natal');
+    expect(name('Natal in Brazil')).toBe('Natal');
+    expect(name('natal (brazil)')).toBe('Natal');
+  });
+
+  it('keeps a Roman numeral that is also a word intact', () => {
+    expect(normalize('Malcolm X')).toBe('malcolmx');
+    expect(normalize('I Love Lucy')).toBe('ilovelucy');
+  });
+});
+
+describe('rejected names', () => {
+  const m = new AnswerMatcher(
+    [
+      { name: 'Newport', aliases: [], rank: 2 },
+      { name: 'Boston', aliases: ['Boston, Lincolnshire'], rank: 5 },
+      { name: 'Franca', aliases: [], rank: 6 },
+    ],
+    ['New York', 'Boston', 'France'],
+  );
+
+  it('never count, even when an answer shares the name or is one typo away', () => {
+    expect(m.match('New York')).toBeNull();
+    expect(m.match('Boston')).toBeNull();
+    expect(m.match('Boston, USA')).toBeNull();
+    expect(m.match('France')).toBeNull();
+  });
+
+  it('leave the real answers alone', () => {
+    expect(m.match('Newport')?.answer.name).toBe('Newport');
+    expect(m.match('Franca')?.answer.name).toBe('Franca');
+  });
+});

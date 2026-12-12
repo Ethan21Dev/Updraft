@@ -71,6 +71,10 @@ class CategorySpec:
     # A candidate's short description must match `include` and not `exclude`.
     include: str = ""
     exclude: str = ""
+    # Dropped when the description's head (before "in" or "of") matches this and
+    # doesn't also say city or town: "Province of Nepal" goes, "City in
+    # Mombasa County" stays.
+    exclude_head: str = ""
     # Accept a candidate with no short description if its title matches this.
     blank_title: str = ""
     # Keep at most this many, the most viewed first.
@@ -95,6 +99,18 @@ class CategorySpec:
     skip_topics: bool = False
     # Extra aliases by answer name, for well-known short names redirects miss.
     extra_aliases: dict[str, list[str]] = field(default_factory=dict)
+    # Also take every place outside the US that Wikidata lists with at least this
+    # many people (0 = off), plus smaller places with many language articles.
+    # Answers with no article of their own (they redirect to a list), added by
+    # hand with a fixed rank and aliases.
+    extra_answers: dict[str, tuple[int, list[str]]] = field(default_factory=dict)
+    # Names that never count (sent to the game as "reject"), plus every country
+    # name when `reject_countries` is set, unless the country is also an answer.
+    reject: list[str] = field(default_factory=list)
+    reject_countries: bool = False
+    wikidata_min_population: int = 0
+    wikidata_famous_links: int = 40
+    wikidata_rank_at_most: int = 7000
 
 
 # Big, long-running shows that "Name a TV show" adds by hand.
@@ -120,6 +136,19 @@ DOGGY = (
     r"\bdogs?\b|hound|terrier|spaniel|retriever|sheepdog|mastiff|poodle|bulldog|spitz|pinscher|"
     r"schnauzer|\bsetter\b|\bpointer\b|collie|griffon|laika|husky|corgi|beagle|\bcur\b|shepherd"
 )
+
+# The 60 largest US cities, plus common short forms.
+US_CITIES = [
+    "New York", "New York City", "NYC", "Los Angeles", "LA", "Chicago", "Houston", "Phoenix", "Philadelphia",
+    "Philly", "San Antonio", "San Diego", "Dallas", "Jacksonville", "Austin", "Fort Worth", "San Jose", "Columbus",
+    "Charlotte", "Indianapolis", "San Francisco", "San Fran", "Seattle", "Denver", "Oklahoma City", "Nashville",
+    "Washington", "Washington DC", "DC", "El Paso", "Las Vegas", "Vegas", "Boston", "Detroit", "Portland",
+    "Louisville", "Memphis", "Baltimore", "Milwaukee", "Albuquerque", "Tucson", "Fresno", "Sacramento", "Mesa",
+    "Kansas City", "Atlanta", "Omaha", "Colorado Springs", "Raleigh", "Long Beach", "Virginia Beach", "Miami",
+    "Oakland", "Minneapolis", "Tulsa", "Bakersfield", "Wichita", "Arlington", "New Orleans", "Honolulu",
+    "Anchorage", "Orlando", "Salt Lake City", "Pittsburgh", "Cleveland", "Cincinnati", "St. Louis", "Tampa",
+    "Buffalo", "Hollywood", "Brooklyn", "Manhattan",
+]
 
 AFRICA = [
     "Algeria", "Angola", "Benin", "Botswana", "Burkina Faso", "Burundi", "Cape Verde",
@@ -199,7 +228,10 @@ CATEGORIES: list[CategorySpec] = [
         people=True,
         extra_aliases={
             "LeBron James": ["LeBron", "King James"],
-            "Michael Jordan": ["MJ"],
+            "Michael Jordan": ["MJ", "Jordan", "Air Jordan"],
+            "Allen Iverson": ["AI", "The Answer"],
+            "Damian Lillard": ["Dame", "Dame Time"],
+            "Zion Williamson": ["Zion"],
             "Kobe Bryant": ["Kobe"],
             "Shaquille O'Neal": ["Shaq"],
             "Giannis Antetokounmpo": ["Giannis", "Greek Freak"],
@@ -281,8 +313,10 @@ CATEGORIES: list[CategorySpec] = [
             "Cities in New Zealand",
         ],
         comma_name=True,
+        # Norway and Sweden title towns "Tromsø Municipality"; show "Tromsø".
+        alias_drop=r"\s+Municipality$",
         skip_titles=[
-            "Capital of Japan", "Capital of Wales", "City proper", "Grid plan", "Primate city", "Metropolis",
+            "Capital of Japan", "Şanlıurfa Province", "Capital of Wales", "City proper", "Grid plan", "Primate city", "Metropolis",
             "Ecumenopolis", "Satellite city", "Edge city", "Megacity", "Global city", "City-state",
         ],
         # Famous cities under a million people that aren't capitals.
@@ -293,13 +327,29 @@ CATEGORIES: list[CategorySpec] = [
             "Rotterdam", "Antwerp", "Bordeaux", "Cannes", "Dubrovnik", "Cusco", "Cartagena, Colombia",
             "Hiroshima", "Agra", "Jaipur", "Casablanca", "Acapulco", "Halifax, Nova Scotia",
             "Victoria, British Columbia", "Edmonton", "Oxford", "Cambridge", "Bath, Somerset",
+            "Macau", "Zermatt", "Hallstatt", "Positano", "Amalfi", "Banff, Alberta",
+            "Luang Prabang", "Chefchaouen", "Taormina", "Sintra", "Bled", "Rothenburg ob der Tauber", "Giethoorn",
+            "Portofino", "Mont-Saint-Michel", "Saint-Tropez", "Monaco", "Gstaad", "St. Moritz",
         ],
-        include=r"\bcity\b|\bcapital\b|municipality|metropolis|\btown\b|megacity",
+        include=r"\bcity\b|\bcapital\b|municipality|metropolis|\btown\b|megacity|\bcomm?une\b|\bsettlement\b|\bport\b",
         exclude=(
-            r"united states|\bUS\b|U\.S\.|\bisland country\b|^country\b|\bprovince\b|\bdistrict\b|\bcounty\b|"
-            r"neighbo|\bstate of\b|territory|^sovereign state|technology|metropolitan municipality"
+            r"united states|\bUS\b|U\.S\.|\bisland country\b|^country\b|^sovereign state|technology|"
+            r"^metropolitan municipality|diocese|\bparish\b|\bconstituency\b|\buniversity\b|\bairport\b|"
+            r"\bmaya site\b|archaeological"
         ),
-        limit=1600,
+        exclude_head=(
+            r"\bprovince\b|\bdistrict\b|\bcounty\b|\bregion\b|neighbo|\bstate\b|territory|\bward\b|"
+            r"\bcommunity\b|\bsuburb\b|\bquarter\b|\bborough\b|\bprefecture\b|\bgovernorate\b|\boblast\b"
+        ),
+        # Every place over 50,000 people (and smaller famous towns like Gramado
+        # or Paraty) from Wikidata, so players can name a city from anywhere.
+        wikidata_min_population=50_000,
+        # Players reach for these first; a namesake abroad (Boston, England) or a
+        # near-spelled city (Chicago, Chiclayo) mustn't turn them into a score.
+        reject=US_CITIES + ["USA", "United States", "America", "England", "Scotland", "Wales", "Northern Ireland",
+                            "UK", "Europe", "Asia", "Africa", "South America", "North America", "Oceania", "Antarctica"],
+        reject_countries=True,
+        limit=6000,
     ),
     CategorySpec(
         id="dog_breeds",
@@ -324,6 +374,24 @@ CATEGORIES: list[CategorySpec] = [
         ],
         # Popular crossbreeds the breed list leaves out.
         titles=["Labradoodle", "Goldendoodle", "Cockapoo", "Puggle", "Maltipoo"],
+        # Designer crossbreeds that only have a line on the crossbreeds list.
+        extra_answers={
+            "Maltipoo": (4, ["Maltipoodle", "Moodle"]),
+            "Bernedoodle": (4, ["Bernese Mountain Poo"]),
+            "Sheepadoodle": (5, ["Sheepdoodle"]),
+            "Aussiedoodle": (5, ["Aussiepoo"]),
+            "Pomsky": (4, []),
+            "Shih-poo": (5, ["Shihpoo", "Shoodle"]),
+            "Yorkipoo": (5, ["Yorkiepoo"]),
+            "Cavachon": (6, []),
+            "Cavapoo": (5, ["Cavoodle"]),
+            "Schnoodle": (6, []),
+            "Chiweenie": (6, []),
+            "Shorkie": (6, []),
+            "Pomapoo": (6, ["Pomepoo"]),
+            "Goldador": (6, []),
+            "Chorkie": (7, []),
+        },
         # Shown as "Pomeranian"; "Pomeranian dog" still counts.
         alias_drop=r"\s+dog$",
         extra_aliases={
@@ -335,6 +403,9 @@ CATEGORIES: list[CategorySpec] = [
             "Yorkshire Terrier": ["Yorkie"],
             "Shetland Sheepdog": ["Sheltie"],
             "German Shepherd": ["GSD", "Alsatian"],
+            "Golden Retriever": ["Golden"],
+            "Dachshund": ["Doxie", "Wiener dog", "Weiner dog", "Sausage dog", "Wiener"],
+            "Australian Shepherd": ["Aussie"],
         },
     ),
     CategorySpec(
@@ -431,14 +502,23 @@ CATEGORIES: list[CategorySpec] = [
             "Grammy Award for Best Contemporary Country Album",
             "Grammy Award for Best R&B Album",
             "List of Rock and Roll Hall of Fame inductees",
+            # Latin, K-pop, Afrobeats and streaming-era stars the US and UK lists miss.
+            "List of best-selling Latin music artists",
+            "Latin Grammy Award for Best New Artist",
+            "Latin Grammy Award for Album of the Year",
+            "Latin Grammy Award for Record of the Year",
+            "List of most-streamed artists on Spotify",
+            "Billboard Music Award for Top Latin Artist",
+            "MTV Video Music Award for Best New Artist",
         ],
+        titles=["Karol G", "Feid", "Peso Pluma", "Bad Bunny", "Rema (musician)", "Tyla (singer)", "Ado (singer)", "Kenshi Yonezu", "Lisa (rapper)", "Laufey (singer)", "Conan Gray", "Kali Uchis", "Bailey Zimmerman"],
         include=r"\bsinger\b|\brapper\b|\bvocalist\b|singer-songwriter|\bmusician\b",
         exclude=(
             r"\bband\b|\bgroup\b|\bduo\b|\btrio\b|"
             r"^(?!.*(singer|rapper|vocalist)).*\b(guitarist|drummer|bassist|pianist|keyboardist|violinist|"
             r"saxophonist|trumpeter|composer|conductor|DJ|producer|organist)\b"
         ),
-        limit=1800,
+        limit=2300,
         people=True,
     ),
     CategorySpec(
@@ -590,6 +670,80 @@ def query_all(params: dict[str, str]) -> list[dict]:
         cont = body["continue"]
 
 
+SPARQL_URL = "https://query.wikidata.org/sparql"
+
+
+def sparql(query: str, retries: int = 8) -> list[dict]:
+    """One Wikidata query, cached like the API calls and retried when busy."""
+    cache = _cache_path("sparql", query)
+    cached = _cache_get(cache)
+    if cached is not None:
+        return cached["rows"]
+    for attempt in range(retries):
+        req = urllib.request.Request(
+            SPARQL_URL,
+            data=urllib.parse.urlencode({"query": query}).encode(),
+            headers={"User-Agent": USER_AGENT, "Accept": "application/sparql-results+json"},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                rows = json.load(resp)["results"]["bindings"]
+        except (urllib.error.URLError, TimeoutError) as exc:
+            print(f"    Wikidata busy ({exc}); retrying", file=sys.stderr)
+            time.sleep(10 * (attempt + 1))
+            continue
+        _cache_put(cache, {"rows": rows})
+        return rows
+    raise RuntimeError("Wikidata kept refusing the query")
+
+
+def places_query(qid: str) -> str:
+    """Places in one country with 10,000 people or more and an English article."""
+    return (
+        "SELECT ?item ?art (MAX(?pop) AS ?p) ?links WHERE {"
+        f" ?item wdt:P17 wd:{qid} ; wdt:P1082 ?pop ; wikibase:sitelinks ?links . FILTER(?pop >= 10000)"
+        " ?art schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> ."
+        " } GROUP BY ?item ?art ?links"
+    )
+
+
+# Wikidata sitelink counts for places, used in place of a slow langlinks call
+# (a city's article can have hundreds of language links).
+SITELINKS: dict[str, int] = {}
+
+
+def country_names() -> list[str]:
+    """English names of the world's countries, from Wikidata."""
+    rows = sparql(
+        "SELECT DISTINCT ?l WHERE { ?c wdt:P31 wd:Q3624078 . "
+        "FILTER NOT EXISTS { ?c wdt:P31 wd:Q3024240 } ?c rdfs:label ?l . FILTER(lang(?l) = \"en\") }"
+    )
+    return sorted(b["l"]["value"] for b in rows)
+
+
+def wikidata_places(min_population: int, famous_links: int) -> list[str]:
+    """English article titles of places outside the US with at least
+    `min_population` people, or 10,000 people and `famous_links` sitelinks."""
+    countries = sparql(
+        "SELECT DISTINCT ?c WHERE { ?c wdt:P31 wd:Q3624078 . "
+        "FILTER NOT EXISTS { ?c wdt:P31 wd:Q3024240 } }"
+    )
+    qids = sorted(b["c"]["value"].rsplit("/", 1)[1] for b in countries)
+    titles: dict[str, None] = {}
+    for qid in qids:
+        if qid == "Q30":  # the prompt is "outside the US"
+            continue
+        rows = sparql(places_query(qid))
+        for b in rows:
+            pop, links = float(b["p"]["value"]), int(b["links"]["value"])
+            if pop >= min_population or links >= famous_links:
+                art = urllib.parse.unquote(b["art"]["value"].rsplit("/wiki/", 1)[1]).replace("_", " ")
+                titles[art] = None
+                SITELINKS[art] = links
+    print(f"    Wikidata: {len(titles)} places")
+    return list(titles)
+
+
 def candidates_from_sources(sources: list[str]) -> list[dict]:
     """Articles linked from the source pages, with short descriptions."""
     out: dict[str, dict] = {}
@@ -614,7 +768,7 @@ def candidates_from_sources(sources: list[str]) -> list[dict]:
     return list(out.values())
 
 
-def candidates_from_titles(titles: list[str]) -> list[dict]:
+def candidates_from_titles(titles: list[str], warn: bool = True) -> list[dict]:
     out: list[dict] = []
     for i in range(0, len(titles), 50):
         out.extend(
@@ -628,14 +782,39 @@ def candidates_from_titles(titles: list[str]) -> list[dict]:
             )
         )
     missing = [p["title"] for p in out if p.get("missing")]
-    if missing:
+    if missing and warn:
         print(f"    WARNING: no article for {missing}", file=sys.stderr)
     return [p for p in out if not p.get("missing")]
 
 
+_VIEWS_SEEN: dict[str, dict[str, int]] | None = None
+
+
+def cached_views() -> dict[str, dict[str, int]]:
+    """Daily views already in the cache, by title, whatever batch they came in.
+    Page views take about ten calls per 50 titles, so a changed candidate list
+    shouldn't mean fetching them all again."""
+    global _VIEWS_SEEN
+    if _VIEWS_SEEN is None:
+        _VIEWS_SEEN = {}
+        if not os.environ.get("UPDRAFT_FRESH"):
+            for path in (CACHE_DIR / "api").glob("*.json"):
+                body = json.loads(path.read_text(encoding="utf-8"))
+                for page in body.get("query", {}).get("pages", []):
+                    if isinstance(page.get("pageviews"), dict):
+                        _VIEWS_SEEN.setdefault(page["title"], {}).update(page["pageviews"])
+    return _VIEWS_SEEN
+
+
 def fetch_pageviews(titles: list[str]) -> dict[str, int]:
     """Total views over the last PAGEVIEW_DAYS days for each title."""
-    views: dict[str, int] = {}
+    seen = cached_views()
+    views = {
+        t: sum(v for v in seen[t].values() if isinstance(v, int))
+        for t in titles
+        if t in seen and len(seen[t]) >= PAGEVIEW_DAYS - 1
+    }
+    titles = [t for t in titles if t not in views]
     for i in range(0, len(titles), 50):
         pages = query_all({"titles": "|".join(titles[i : i + 50]), "prop": "pageviews", "pvipdays": str(PAGEVIEW_DAYS)})
         views.update(views_from_pages(pages))
@@ -644,7 +823,8 @@ def fetch_pageviews(titles: list[str]) -> dict[str, int]:
 
 def fetch_language_counts(titles: list[str]) -> dict[str, int]:
     """How many other language Wikipedias have an article on each title."""
-    counts: dict[str, int] = {}
+    counts: dict[str, int] = {t: SITELINKS[t] - 1 for t in titles if t in SITELINKS}
+    titles = [t for t in titles if t not in counts]
     for i in range(0, len(titles), 50):
         pages = query_all({"titles": "|".join(titles[i : i + 50]), "prop": "langlinks", "lllimit": "max"})
         for p in pages:
@@ -678,14 +858,21 @@ def fetch_redirects(titles: list[str]) -> dict[str, list[str]]:
 
 # ---------------------------------------------------------------- shaping
 
+ROMAN = {"ii": "2", "iii": "3", "iv": "4", "vi": "6", "vii": "7", "viii": "8", "ix": "9", "xi": "11", "xii": "12",
+         "xiii": "13", "xiv": "14", "xv": "15", "xvi": "16"}
+SHORT = {"st": "saint", "ste": "sainte", "mt": "mount", "ft": "fort", "dr": "doctor"}
+FOLD = {"ß": "ss", "æ": "ae", "œ": "oe", "ø": "o", "đ": "d", "ł": "l"}
+
+
 def key(text: str) -> str:
-    """Same idea as the game's normalize(): used here to spot duplicates."""
+    """Same as the game's normalize(): used here to spot duplicates."""
     s = unicodedata.normalize("NFKD", text)
-    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
-    s = s.replace("&", " and ").replace("'", "").replace("’", "")
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    s = "".join(FOLD.get(c.lower(), c) for c in s).lower()
+    s = s.replace("&", " and ").replace("'", "").replace("’", "").replace("`", "")
     s = re.sub(r"[^a-z0-9]+", " ", s).strip()
     s = re.sub(r"^the ", "", s)
-    return s.replace(" ", "")
+    return "".join(SHORT.get(w, ROMAN.get(w, w)) for w in s.split(" "))
 
 
 def clean_label(label: str) -> str:
@@ -725,7 +912,13 @@ def fits(page: dict, spec: CategorySpec) -> bool:
         return bool(spec.blank_title and re.search(spec.blank_title, page["title"], re.I))
     if not re.search(spec.include, f"{page['title']} — {desc}" if spec.match_title else desc, re.I):
         return False
-    return not (spec.exclude and re.search(spec.exclude, desc, re.I))
+    if spec.exclude and re.search(spec.exclude, desc, re.I):
+        return False
+    if spec.exclude_head:
+        head = re.split(r"\b(?:in|of|on)\b|,", desc, maxsplit=1)[0]
+        if re.search(spec.exclude_head, head, re.I) and not re.search(spec.include, head, re.I):
+            return False
+    return True
 
 
 # Redirects that point at a part of an article (a tour, a list, a relative)
@@ -929,15 +1122,26 @@ def restore_extra_aliases(rows: list[Row], extra: dict[str, list[str]]) -> None:
 def to_category_json(spec: CategorySpec, rows: list[Row]) -> dict:
     rows = sorted(rows, key=lambda r: (-r.score, r.name))
     ranks = assign_ranks(len(rows))
+    reject = list(spec.reject)
+    if spec.reject_countries:
+        answer_keys = {key(n) for r in rows for n in [r.name, *r.aliases]}
+        reject += [c for c in country_names() if key(c) not in answer_keys]
+    extra = {"reject": sorted(set(reject), key=str.lower)} if reject else {}
     return {
         "id": spec.id,
         "prompt": spec.prompt,
         "source": "English Wikipedia lists, page views (last 60 days) and language counts",
         "built": time.strftime("%Y-%m-%d"),
-        "answers": [
-            {"name": r.name, "aliases": r.aliases, "rank": rank}
-            for r, rank in zip(rows, ranks)
-        ],
+        "answers": sorted(
+            [{"name": r.name, "aliases": r.aliases, "rank": rank} for r, rank in zip(rows, ranks)]
+            + [
+                {"name": name, "aliases": aliases, "rank": rank}
+                for name, (rank, aliases) in spec.extra_answers.items()
+                if key(name) not in {key(r.name) for r in rows}
+            ],
+            key=lambda a: a["rank"],
+        ),
+        **extra,
     }
 
 
@@ -947,7 +1151,17 @@ def build(spec: CategorySpec) -> tuple[dict, list[dict]]:
     picked = [p for p in candidates_from_titles(spec.titles) if "disambiguation" not in (p.get("pageprops") or {})]
     seen = {p["title"] for p in picked}
     pages = [p for p in candidates_from_sources(spec.sources) if p["title"] not in seen]
+    listed = seen | {p["title"] for p in pages}
+    if spec.wikidata_min_population:
+        extra = [t for t in wikidata_places(spec.wikidata_min_population, spec.wikidata_famous_links) if t not in listed]
+        pages += [p for p in candidates_from_titles(extra, warn=False) if p["title"] not in listed]
     kept = picked + [p for p in pages if fits(p, spec)]
+    if spec.wikidata_min_population:
+        # Page views cost ten calls per 50 places, so only the places with the
+        # most language articles go on to be ranked.
+        only_wd = {p["title"] for p in kept if p["title"] not in listed and p["title"] in SITELINKS}
+        best = set(sorted(only_wd, key=lambda t: -SITELINKS[t])[: spec.wikidata_rank_at_most])
+        kept = [p for p in kept if p["title"] not in only_wd or p["title"] in best]
     pages = picked + pages
     print(f"[{spec.id}] {len(kept)} of {len(pages)} fit; fetching page views…")
     titles = [p["title"] for p in kept]

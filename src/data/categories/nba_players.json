@@ -2,7 +2,7 @@
  "id": "nba_players",
  "prompt": "Name an NBA player",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "answers": [
   {
    "name": "LeBron James",
@@ -29,6 +29,7 @@
    "name": "Michael Jordan",
    "aliases": [
     "MJ",
+    "Jordan",
     "Air Jordan",
     "Wizards MJ",
     "His Airness",
@@ -41,8 +42,7 @@
     "Michael J. Jordan",
     "His Royal Airness",
     "James R. Jordan, Jr.",
-    "Michael Jeffrey Jordan",
-    "Michael Jeffery Jordan"
+    "Michael Jeffrey Jordan"
    ],
    "rank": 1
   },
@@ -360,6 +360,8 @@
   {
    "name": "Allen Iverson",
    "aliases": [
+    "AI",
+    "The Answer",
     "More Iverson",
     "Alan Iverson",
     "Alen Iverson",
@@ -430,8 +432,9 @@
   {
    "name": "Damian Lillard",
    "aliases": [
-    "Farewell",
+    "Dame",
     "Dame Time",
+    "Farewell",
     "Dame Dolla",
     "Goat Spirit",
     "Dame Lillard",
@@ -756,7 +759,6 @@
     "Predrag Kinis",
     "Peđa Stojaković",
     "Peja Stoyakovic",
-    "Peda Stojakovic",
     "Peja Stojakevic",
     "Stojaković, Peja",
     "Pedja Stojakovic",
@@ -900,8 +902,6 @@
    "aliases": [
     "Dr j",
     "Dr Jay",
-    "Doctor J",
-    "Doctor Jay",
     "Julius Irving",
     "Erving, Julius",
     "Julius W. Erving",
@@ -1066,6 +1066,7 @@
    "name": "DeMar DeRozan",
    "aliases": [
     "DMDR",
+    "DM DR",
     "DeRozan",
     "Demar derozen",
     "DeMar DeRosan",
@@ -1219,6 +1220,7 @@
   {
    "name": "Zion Williamson",
    "aliases": [
+    "Zion",
     "Zion Williams",
     "Williamson, Zion",
     "Zion Lateef Williamson",
@@ -6270,15 +6272,12 @@
    "name": "Aleksandar Đorđević",
    "aliases": [
     "Saša Đorđević",
-    "Sasa Dordevic",
     "Sale Đorđević",
     "Sasha Đorđević",
     "Sasa Djordjevic",
     "Sale Djordjevic",
     "Sasha Djordjevic",
-    "Sasha Đjorđjević",
     "Aleksandar Ðordevic",
-    "Aleksandar Dordevic",
     "Aleksandar Djordjevic",
     "Aleksander Djordjevic",
     "Đorđević"
@@ -6438,9 +6437,8 @@
   {
    "name": "Dino Rađa",
    "aliases": [
-    "Dino Rada",
     "Dino Radja",
-    "Dino Rađja"
+    "Rađa"
    ],
    "rank": 4
   },
@@ -11484,7 +11482,6 @@
   {
    "name": "Tibor Pleiß",
    "aliases": [
-    "Tibor Pleiss",
     "Pleiß"
    ],
    "rank": 5

@@ -19,7 +19,7 @@ const COMMON: Record<CategoryId, Array<[typed: string, meant: string]>> = {
     ['One Direction', 'One Direction'], ['BTS', 'BTS'], ['Maroon 5', 'Maroon 5'], ['Linkin Park', 'Linkin Park'],
   ],
   nba_players: [
-    ['Lebron', 'LeBron James'], ['Michael Jordan', 'Michael Jordan'], ['Kobe', 'Kobe Bryant'],
+    ['Lebron', 'LeBron James'], ['Michael Jordan', 'Michael Jordan'], ['Jordan', 'Michael Jordan'], ['Zion', 'Zion Williamson'], ['Kobe', 'Kobe Bryant'],
     ['Steph Curry', 'Stephen Curry'], ['Shaq', "Shaquille O'Neal"], ['Kevin Durant', 'Kevin Durant'],
     ['Giannis', 'Giannis Antetokounmpo'], ['Wemby', 'Victor Wembanyama'], ['Larry Bird', 'Larry Bird'],
     ['Luka Doncic', 'Luka Dončić'],
@@ -33,11 +33,16 @@ const COMMON: Record<CategoryId, Array<[typed: string, meant: string]>> = {
   world_cities: [
     ['London', 'London'], ['Paris', 'Paris'], ['Tokyo', 'Tokyo'], ['Toronto', 'Toronto'], ['Sydney', 'Sydney'],
     ['Rome', 'Rome'], ['Dubai', 'Dubai'], ['Mexico City', 'Mexico City'], ['Bogota', 'Bogotá'], ['Rio', 'Rio de Janeiro'],
+    // Ethan's playtest: smaller cities, typed without accents or with the country.
+    ['Natal', 'Natal'], ['Florianopolis', 'Florianópolis'], ['Santos', 'Santos'], ['Sao Paulo', 'São Paulo'],
+    ['Gramado', 'Gramado'], ['Ouro Preto', 'Ouro Preto'], ['Natal, Brazil', 'Natal'], ['Curitiba Brazil', 'Curitiba'],
+    ['Malmo', 'Malmö'], ['Tromso', 'Tromsø'], ['Darwin', 'Darwin'], ['Mombasa', 'Mombasa'], ['Zermatt', 'Zermatt'],
+    ['St Petersburg', 'Saint Petersburg'],
   ],
   dog_breeds: [
     ['Lab', 'Labrador Retriever'], ['Golden Retriever', 'Golden Retriever'], ['Poodle', 'Poodle'],
     ['Husky', 'Husky'], ['Siberian Husky', 'Siberian Husky'], ['pug', 'Pug'], ['German Shepherd', 'German Shepherd'], ['Corgi', 'Pembroke Welsh Corgi'],
-    ['Chihuahua', 'Chihuahua'], ['Pitbull', 'Pit bull'], ['Beagle', 'Beagle'], ['Doberman', 'Dobermann'],
+    ['Chihuahua', 'Chihuahua'], ['Maltipoo', 'Maltipoo'], ['Bernedoodle', 'Bernedoodle'], ['wiener dog', 'Dachshund'], ['Beagles', 'Beagle'], ['Pitbull', 'Pit bull'], ['Beagle', 'Beagle'], ['Doberman', 'Dobermann'],
     ['Pomeranian', 'Pomeranian'], ['Dalmatian', 'Dalmatian'],
   ],
   movies_1990s: [
@@ -54,6 +59,7 @@ const COMMON: Record<CategoryId, Array<[typed: string, meant: string]>> = {
     ['Taylor Swift', 'Taylor Swift'], ['Beyonce', 'Beyoncé'], ['Adele', 'Adele'], ['Drake', 'Drake'],
     ['Rihanna', 'Rihanna'], ['Elvis', 'Elvis Presley'], ['Michael Jackson', 'Michael Jackson'],
     ['Ed Sheeran', 'Ed Sheeran'], ['Billie Eilish', 'Billie Eilish'], ['Bad Bunny', 'Bad Bunny'],
+    ['Karol G', 'Karol G'], ['Peso Pluma', 'Peso Pluma'], ['Shakira', 'Shakira'],
   ],
   dinosaurs: [
     ['T rex', 'Tyrannosaurus'], ['Trex', 'Tyrannosaurus'], ['Velociraptor', 'Velociraptor'], ['Triceratops', 'Triceratops'],
@@ -80,7 +86,7 @@ describe('common answers are accepted', () => {
 
   for (const id of Object.keys(COMMON) as CategoryId[]) {
     it(id, async () => {
-      const matcher = new AnswerMatcher((await loadCategory(id)).answers);
+      const matcher = AnswerMatcher.forCategory(await loadCategory(id));
       const wrong = COMMON[id]
         .map(([typed, meant]) => [typed, meant, matcher.match(typed)?.answer.name ?? 'nothing'])
         .filter(([, meant, got]) => got !== meant)
@@ -96,7 +102,7 @@ const WRONG: Record<CategoryId, string[]> = {
   bands: ['Taylor Swift', 'Elvis', 'Drake'],
   nba_players: ['Tom Brady', 'Messi', 'Babe Ruth'],
   tv_shows: ['Titanic', 'Star Wars', 'Netflix'],
-  world_cities: ['New York', 'Chicago', 'Boston', 'Miami', 'France', 'Europe'],
+  world_cities: ['New York', 'Chicago', 'Boston', 'Miami', 'France', 'Europe', 'Brazil', 'New York, USA', 'LA'],
   dog_breeds: ['Cat', 'Wolf', 'Fox', 'Hyena'],
   movies_1990s: ['Avatar', 'Inception', 'Frozen', 'Barbie', 'Friends'],
   video_games: ['Xbox', 'PlayStation', 'Chess', 'Steam'],
@@ -109,7 +115,7 @@ const WRONG: Record<CategoryId, string[]> = {
 describe('wrong answers are rejected', () => {
   for (const id of Object.keys(WRONG) as CategoryId[]) {
     it(id, async () => {
-      const matcher = new AnswerMatcher((await loadCategory(id)).answers);
+      const matcher = AnswerMatcher.forCategory(await loadCategory(id));
       const accepted = WRONG[id].filter((w) => matcher.match(w)).map((w) => `"${w}" -> ${matcher.match(w)!.answer.name}`);
       expect(accepted).toEqual([]);
     });

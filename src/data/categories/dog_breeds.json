@@ -2,7 +2,7 @@
  "id": "dog_breeds",
  "prompt": "Name a dog breed",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "answers": [
   {
    "name": "German Shepherd",
@@ -28,6 +28,11 @@
   {
    "name": "Dachshund",
    "aliases": [
+    "Doxie",
+    "Wiener dog",
+    "Weiner dog",
+    "Sausage dog",
+    "Wiener",
     "Doxen",
     "Doxin",
     "Daxon",
@@ -37,12 +42,7 @@
     "Dackle",
     "Dashund",
     "Teckels",
-    "Daschund",
-    "Dachsund",
-    "Dacshund",
-    "Dashound",
-    "Dashshund",
-    "Dachsound"
+    "Daschund"
    ],
    "rank": 1
   },
@@ -90,6 +90,7 @@
   {
    "name": "Golden Retriever",
    "aliases": [
+    "Golden",
     "Red Retriever",
     "Golden retriver",
     "Russian tracker",
@@ -433,10 +434,8 @@
    "name": "St. Bernard",
    "aliases": [
     "St brenards",
-    "Saint Bernard",
     "St Bernard dog",
     "Alpine Spaniel",
-    "Saint bernard dog",
     "Saint Bernard dogs"
    ],
    "rank": 1
@@ -444,6 +443,7 @@
   {
    "name": "Australian Shepherd",
    "aliases": [
+    "Aussie",
     "Australian shepard",
     "Austrailian Shepard",
     "Australian shephard",
@@ -724,7 +724,6 @@
     "Bloodhounds",
     "St. Hubert Hound",
     "St. Hubert's hound",
-    "Saint Hubert Hound",
     "Chien de Saint-Hubert"
    ],
    "rank": 2
@@ -1506,7 +1505,6 @@
    "aliases": [
     "Großspitz",
     "Kleinspitz",
-    "Grossspitz",
     "Mittelspitz",
     "Deutscher Spitz",
     "German Spitz Klein",
@@ -1646,7 +1644,6 @@
     "Greenland",
     "Grønlandshund",
     "Grünlandshund",
-    "Gronlandshund",
     "Esquimaux dog",
     "Gruenlandshund",
     "Greenland dogs",
@@ -2892,6 +2889,26 @@
    "rank": 4
   },
   {
+   "name": "Maltipoo",
+   "aliases": [
+    "Maltipoodle",
+    "Moodle"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bernedoodle",
+   "aliases": [
+    "Bernese Mountain Poo"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pomsky",
+   "aliases": [],
+   "rank": 4
+  },
+  {
    "name": "Polish Lowland Sheepdog",
    "aliases": [
     "Valee Sheepdog",
@@ -3470,7 +3487,6 @@
     "Berger Blanc Swiss",
     "Weiße Schäferhunde",
     "White Shepherd Dog",
-    "Weisse Schaferhunde",
     "White German Shepard",
     "Weisse Schaeferhunde",
     "White German Shepherd",
@@ -3855,7 +3871,6 @@
    "name": "Hanover Hound",
    "aliases": [
     "Schweißhund",
-    "Schweisshund",
     "Hanoverian Scenthound",
     "Hanoverian Schweisshund"
    ],
@@ -3947,6 +3962,35 @@
    "rank": 5
   },
   {
+   "name": "Sheepadoodle",
+   "aliases": [
+    "Sheepdoodle"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Aussiedoodle",
+   "aliases": [
+    "Aussiepoo"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Shih-poo",
+   "aliases": [
+    "Shihpoo",
+    "Shoodle"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Yorkipoo",
+   "aliases": [
+    "Yorkiepoo"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Chortai",
    "aliases": [
     "Chortaj",
@@ -4003,7 +4047,6 @@
    "aliases": [
     "Saint Miguel Cattle",
     "Azores Cattle Dog",
-    "St Miguel Cattle Dog",
     "São Miguel Cattle Dog",
     "Cao Fila de Sao Miguel",
     "Cão de Fila de São Miguel"
@@ -4896,8 +4939,7 @@
   {
    "name": "Braque Saint-Germain",
    "aliases": [
-    "St. Germain Pointer",
-    "Saint-Germain Pointer"
+    "St. Germain Pointer"
    ],
    "rank": 6
   },
@@ -4963,6 +5005,38 @@
     "Epagneul Pont-Audemer",
     "Epagneul de Pont-Audemer"
    ],
+   "rank": 6
+  },
+  {
+   "name": "Cavachon",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Schnoodle",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Chiweenie",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Shorkie",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pomapoo",
+   "aliases": [
+    "Pomepoo"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Goldador",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -5545,9 +5619,7 @@
   },
   {
    "name": "Saint-Usuge Spaniel",
-   "aliases": [
-    "St Usuge Spaniel"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -5875,6 +5947,11 @@
   },
   {
    "name": "Conformation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chorkie",
    "aliases": [],
    "rank": 7
   }

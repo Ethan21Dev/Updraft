@@ -1,21 +1,55 @@
 import type { Answer, Category } from './types';
 
+/** Standalone Roman numerals read as numbers, so "Final Fantasy 7" finds "Final Fantasy VII". */
+const ROMAN: Record<string, string> = {
+  ii: '2', iii: '3', iv: '4', vi: '6', vii: '7', viii: '8', ix: '9', xi: '11', xii: '12', xiii: '13',
+  xiv: '14', xv: '15', xvi: '16',
+};
+/** Short forms read as the full word: "St Petersburg", "Mt Fuji", "Dr. Dre". */
+const SHORT: Record<string, string> = { st: 'saint', ste: 'sainte', mt: 'mount', ft: 'fort', dr: 'doctor' };
+
 /**
  * Turn free text into a comparison key: lower case, accents removed,
- * "&" read as "and", a leading "the" dropped, and everything that isn't a
- * letter or digit removed (so "T-Rex", "t rex" and "TRex" all become "trex").
+ * "&" read as "and", a leading "the" dropped, short forms and Roman numerals
+ * spelled one way, and everything that isn't a letter or digit removed
+ * (so "T-Rex", "t rex" and "TRex" all become "trex").
  */
 export function normalize(text: string): string {
   let s = text
     .normalize('NFKD')
-    .replace(/[̀-ͯ]/g, '')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[ßæœøđł]/gi, (c) => ({ ß: 'ss', æ: 'ae', œ: 'oe', ø: 'o', đ: 'd', ł: 'l' })[c.toLowerCase()] ?? c)
     .toLowerCase()
     .replace(/&/g, ' and ')
-    .replace(/['’]/g, '')
+    .replace(/['’`]/g, '')
     .replace(/[^a-z0-9]+/g, ' ')
     .trim();
   s = s.replace(/^the /, '');
+  s = s
+    .split(' ')
+    .map((w) => SHORT[w] ?? ROMAN[w] ?? w)
+    .join(' ');
   return s.replace(/ /g, '');
+}
+
+/**
+ * Other ways to read a typed answer when it doesn't match as written: the
+ * singular or plural ("Beagles", "Black Eyed Pea"), and the part before a
+ * place or note ("Natal, Brazil", "Natal in Brazil", "Lyon (France)").
+ */
+export function variants(input: string): string[] {
+  const out: string[] = [];
+  const add = (text: string) => {
+    const key = normalize(text);
+    if (key && !out.includes(key)) out.push(key);
+  };
+  const base = normalize(input);
+  if (base.endsWith('es')) add(input.replace(/es\s*$/i, ''));
+  if (base.endsWith('s')) add(input.replace(/s\s*$/i, ''));
+  else add(`${input}s`);
+  const head = input.split(/,|\(|\s+-\s+|\s+in\s+|\s+from\s+/i)[0];
+  if (head.trim() && normalize(head) !== base) add(head);
+  return out.filter((k) => k !== base);
 }
 
 /**
@@ -86,8 +120,10 @@ export interface MatchResult {
 export class AnswerMatcher {
   private readonly exact = new Map<string, Answer>();
   private readonly keys: Array<{ key: string; answer: Answer; alias: boolean }> = [];
+  private readonly reject: Set<string>;
 
-  constructor(answers: readonly Answer[]) {
+  constructor(answers: readonly Answer[], reject: readonly string[] = []) {
+    this.reject = new Set(reject.map(normalize));
     for (const answer of answers) {
       [answer.name, ...answer.aliases].forEach((text, i) => {
         const key = normalize(text);
@@ -101,16 +137,21 @@ export class AnswerMatcher {
   }
 
   static forCategory(category: Category): AnswerMatcher {
-    return new AnswerMatcher(category.answers);
+    return new AnswerMatcher(category.answers, category.reject);
   }
 
   /** Returns the answer the text refers to, or null if it isn't recognized. */
   match(input: string): MatchResult | null {
     const key = normalize(input);
     if (!key) return null;
+    if (this.reject.has(key) || variants(input).some((v) => this.reject.has(v))) return null;
 
     const hit = this.exact.get(key);
     if (hit) return { answer: hit, exact: true, distance: 0 };
+    for (const alt of variants(input)) {
+      const other = this.exact.get(alt);
+      if (other) return { answer: other, exact: true, distance: 0 };
+    }
 
     if (key.length < 4) return null;
 

@@ -45,6 +45,10 @@ class Shaping(unittest.TestCase):
         self.assertEqual(bc.key("Beyoncé"), "beyonce")
         self.assertEqual(bc.key("Guns N' Roses"), "gunsnroses")
         self.assertEqual(bc.key("T-Rex"), "trex")
+        self.assertEqual(bc.key("St. Petersburg"), bc.key("Saint Petersburg"))
+        self.assertEqual(bc.key("Final Fantasy VII"), bc.key("Final Fantasy 7"))
+        self.assertEqual(bc.key("Tromsø"), "tromso")
+        self.assertEqual(bc.key("Malcolm X"), "malcolmx")
 
     def test_clean_label_drops_trailing_parenthetical(self):
         self.assertEqual(bc.clean_label("Nirvana (band)"), "Nirvana")
@@ -106,6 +110,15 @@ class Fits(unittest.TestCase):
         self.assertTrue(bc.fits(self.page("Beagle", "Breed of dog"), SPEC))
         self.assertFalse(bc.fits(self.page("Dog food", "Food for a dog"), SPEC))
         self.assertFalse(bc.fits(self.page("Germany", "Country in Europe"), SPEC))
+
+    def test_admin_areas_drop_but_cities_inside_them_stay(self):
+        cities = next(s for s in bc.CATEGORIES if s.id == "world_cities")
+        self.assertTrue(bc.fits(self.page("Mombasa", "City in Mombasa County, Kenya"), cities))
+        self.assertTrue(bc.fits(self.page("Cali", "District and city in Valle del Cauca, Colombia"), cities))
+        self.assertTrue(bc.fits(self.page("Darwin", "Capital city of Northern Territory, Australia"), cities))
+        self.assertFalse(bc.fits(self.page("Gandaki", "Province of Nepal"), cities))
+        self.assertFalse(bc.fits(self.page("Bandra", "Neighbourhood in Mumbai, India"), cities))
+        self.assertFalse(bc.fits(self.page("Austin", "City in Texas, United States"), cities))
 
     def test_blank_description_falls_back_to_title(self):
         self.assertTrue(bc.fits(self.page("Afghan Hound"), SPEC))
@@ -178,6 +191,14 @@ class Output(unittest.TestCase):
         self.assertEqual(data["answers"][-1]["name"], "Item 0")
         self.assertEqual(data["answers"][-1]["rank"], 7)
         self.assertEqual(data["prompt"], "Name a thing")
+
+    def test_hand_added_answers_slot_in_by_rank(self):
+        spec = bc.CategorySpec(id="x", prompt="Name a thing", extra_answers={"Extra": (2, ["Xtra"]), "Item 99": (7, [])})
+        rows = [bc.Row(f"Item {i}", [], f"I{i}", score=i) for i in range(100)]
+        answers = bc.to_category_json(spec, rows)["answers"]
+        self.assertEqual(len(answers), 101)  # "Item 99" is already there
+        self.assertEqual([a["rank"] for a in answers], sorted(a["rank"] for a in answers))
+        self.assertIn({"name": "Extra", "aliases": ["Xtra"], "rank": 2}, answers)
 
     def test_twelve_categories_with_unique_ids(self):
         ids = [c.id for c in bc.CATEGORIES]

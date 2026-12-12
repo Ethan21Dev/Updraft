@@ -2,7 +2,7 @@
  "id": "video_games",
  "prompt": "Name a video game",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "answers": [
   {
    "name": "Grand Theft Auto V",
@@ -38,7 +38,7 @@
    "name": "Grand Theft Auto VI",
    "aliases": [
     "GTA6",
-    "Grandtheftauto6",
+    "Grand Theft AutoVI",
     "Grand Theft Auto Six",
     "Grand Theft Auto VI leak",
     "Grand Theft Auto VI leaks",
@@ -47,11 +47,11 @@
     "Grand Theft Auto 6 reception",
     "2022 Grand Theft Auto VI leak",
     "Grand Theft Auto content leak",
-    "Grand Theft Auto VI reception",
     "Reception of Grand Theft Auto 6",
     "Grand Theft Auto VI content leak",
-    "Reception of Grand Theft Auto VI",
-    "2022 Grand Theft Auto content leak"
+    "2022 Grand Theft Auto content leak",
+    "Grand Theft Auto VI Launch Trailer",
+    "Grand Theft Auto 6 cultural impact"
    ],
    "rank": 1
   },
@@ -97,7 +97,6 @@
    "aliases": [
     "GTA4",
     "GTAIV",
-    "Grandtheftauto4",
     "Grand Theft Auto Four",
     "Grand Theft Auto IV controversy",
     "Promotion of Grand Theft Auto IV",
@@ -105,10 +104,8 @@
     "Criticism of Grand Theft Auto IV",
     "Grand Theft Auto 4 controversies",
     "Marketing for Grand Theft Auto IV",
-    "Grand Theft Auto IV controversies",
     "Development of Grand Theft Auto IV",
-    "Controversies surrounding Grand Theft Auto 4",
-    "Controversies surrounding Grand Theft Auto IV"
+    "Controversies surrounding Grand Theft Auto 4"
    ],
    "rank": 1
   },
@@ -151,7 +148,6 @@
     "GTA3",
     "GTAIII",
     "GTA IIV",
-    "Grand Theft Auto 3",
     "Grand theft auto three",
     "Grand Theft Auto III controversies",
     "Development of Grand Theft Auto III"
@@ -209,10 +205,8 @@
     "RDR2",
     "RDRII",
     "Red Dead 3",
-    "Red Dead III",
     "Red Dead Three",
     "Red Dead Revolver 3",
-    "Red Dead Redemption II",
     "Red dead redemption two"
    ],
    "rank": 1
@@ -290,7 +284,6 @@
     "COD4",
     "Cod4mw",
     "Call of Duty4",
-    "Call of Duty IV",
     "Modern Warfare 1",
     "Modern warfare reflex",
     "Call of duty 4 multiplayer"
@@ -301,8 +294,6 @@
    "name": "Grand Theft Auto 2",
    "aliases": [
     "GTA2",
-    "GTA II",
-    "Grand Theft Auto II",
     "Development of Grand Theft Auto 2"
    ],
    "rank": 1
@@ -341,11 +332,11 @@
     "Assassins Creed 5",
     "Assassin's Creed 6",
     "Assassin's Creed V",
-    "Assassin's Creed VI",
     "Assassin's Creed Jade",
     "Assassin's Creed series",
     "Assassin's Creed Infinity",
-    "Assassin's Creed Rebellion"
+    "Assassin's Creed Rebellion",
+    "Assassin's Creed The Ezio Collection"
    ],
    "rank": 1
   },
@@ -414,6 +405,18 @@
    "rank": 1
   },
   {
+   "name": "Pac-Man",
+   "aliases": [
+    "Pac-mn",
+    "PUCKMAN",
+    "Puc-Man",
+    "Pac dots",
+    "Pac-Manhattan",
+    "Pac Man Magnetic Maze"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Five Nights at Freddy's",
    "aliases": [
     "FNAF",
@@ -431,18 +434,6 @@
     "Five nights at freddys timeline",
     "Five Nights at Freddy's The Twisted Ones",
     "Cultural impact of Five Nights at Freddy's"
-   ],
-   "rank": 1
-  },
-  {
-   "name": "Pac-Man",
-   "aliases": [
-    "Pac-mn",
-    "PUCKMAN",
-    "Puc-Man",
-    "Pac dots",
-    "Pac-Manhattan",
-    "Pac Man Magnetic Maze"
    ],
    "rank": 1
   },
@@ -580,10 +571,8 @@
    "aliases": [
     "FF-7",
     "FFVII",
-    "ファイナルファンタジーVII",
     "Final fantasy seven",
     "Final fantasy 7 tech demo",
-    "Final Fantasy VII Tech demo",
     "Final Fantasy VII Snowboarding",
     "Final Fantasy VII International",
     "Final Fantasy VII technical demo",
@@ -617,7 +606,6 @@
    "name": "The Witcher 3: Wild Hunt",
    "aliases": [
     "Witcher 3",
-    "Witcher III",
     "Novigrad, The Free City",
     "The Free City of Novigrad"
    ],
@@ -675,7 +663,6 @@
    "aliases": [
     "RE4",
     "4 Resident Evil",
-    "Resident Evil IV",
     "Resident Evil Four",
     "Resident Evil 4 VR",
     "Resident Evil 4 Story",
@@ -790,7 +777,6 @@
     "HL2",
     "HλLF-LIFE2",
     "Half-live 2",
-    "Half-Life II",
     "Half-Life Two",
     "Half-Life 2 RTX",
     "Half-Life 2 leak",
@@ -867,10 +853,7 @@
     "TLOUP2",
     "Last of Us 2",
     "TLoU Part II",
-    "The Last of Us II",
-    "Last of us part 2",
-    "Last of Us Part 2 Remastered",
-    "The Last of Us Part II Remastered"
+    "Last of Us Part 2 Remastered"
    ],
    "rank": 1
   },
@@ -886,16 +869,14 @@
   {
    "name": "Hogwarts Legacy",
    "aliases": [
-    "Hogwarts Legacy 2",
-    "Hogwarts Legacy II"
+    "Hogwarts Legacy 2"
    ],
    "rank": 1
   },
   {
    "name": "Baldur's Gate 3",
    "aliases": [
-    "Bg3",
-    "Baldurs gate iii"
+    "Bg3"
    ],
    "rank": 1
   },
@@ -906,7 +887,6 @@
     "NFSMW 2005",
     "NFS Most Wanted",
     "Need for Speed 9",
-    "Need for Speed IX",
     "Need for speed most wanted 2005",
     "Need for Speed Most Wanted 5-1-0"
    ],
@@ -981,7 +961,6 @@
   {
    "name": "Silent Hill 2",
    "aliases": [
-    "Silent Hill II",
     "Silent hill mobile 2",
     "Silent Hill 2 Original Soundtracks"
    ],
@@ -992,7 +971,6 @@
    "aliases": [
     "GoWIV",
     "God of War 4",
-    "God of War IV",
     "God of War PS4",
     "God of War 2018"
    ],
@@ -1001,7 +979,6 @@
   {
    "name": "Resident Evil 2",
    "aliases": [
-    "Resident Evil II",
     "Resident Evil Two"
    ],
    "rank": 1
@@ -1020,18 +997,15 @@
     "COD9",
     "Cod bo2",
     "Black ops 2",
-    "Black Ops II",
     "Call of Duty 9",
     "COD Black Ops 2",
-    "COD Black Ops II",
     "Call of Duty Nine",
     "COD. Black opps II",
     "The future is black",
     "Black Ops 2 Zombies",
     "Black ops 2 weapons",
     "Call of Duty Iron Wolf",
-    "Call of Duty 9 Black Ops 2",
-    "Call of Duty 9 Black Ops II"
+    "Call of Duty 9 Black Ops 2"
    ],
    "rank": 1
   },
@@ -1049,29 +1023,7 @@
    "aliases": [
     "Tf2",
     "Meet the Team",
-    "TeamFortress II",
     "Team fortress two"
-   ],
-   "rank": 1
-  },
-  {
-   "name": "Kingdom Hearts",
-   "aliases": [
-    "Kingdom Key",
-    "Kingdom Heart",
-    "Kingdom of Hearts",
-    "Kingdom Hearts DS",
-    "Kingdom Hearts Manga",
-    "Kingdom Hearts Series",
-    "Money in Kingdom Hearts",
-    "World of Kingdom Hearts",
-    "Kingdom Hearts universe",
-    "Worlds of Kingdom Hearts",
-    "Kingdom Hearts cosmology",
-    "Universe of Kingdom Hearts",
-    "Kingdom Hearts Installment",
-    "Cosmology of Kingdom Hearts",
-    "Kingdom Hearts Missing-Link"
    ],
    "rank": 1
   },
@@ -1093,6 +1045,27 @@
     "Super Mario Bros 64",
     "Sūpā Mario Rokujūyon",
     "Super Mario 64 Glitch"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kingdom Hearts",
+   "aliases": [
+    "Kingdom Key",
+    "Kingdom Heart",
+    "Kingdom of Hearts",
+    "Kingdom Hearts DS",
+    "Kingdom Hearts Manga",
+    "Kingdom Hearts Series",
+    "Money in Kingdom Hearts",
+    "World of Kingdom Hearts",
+    "Kingdom Hearts universe",
+    "Worlds of Kingdom Hearts",
+    "Kingdom Hearts cosmology",
+    "Universe of Kingdom Hearts",
+    "Kingdom Hearts Installment",
+    "Cosmology of Kingdom Hearts",
+    "Kingdom Hearts Missing-Link"
    ],
    "rank": 1
   },
@@ -1141,7 +1114,6 @@
   {
    "name": "Dota 2",
    "aliases": [
-    "Dota II",
     "Dota Two",
     "Dota Plus",
     "Dota Reborn",
@@ -1217,8 +1189,7 @@
     "REVIII",
     "RE Village",
     "Resident Evil 8",
-    "Biohazard Village",
-    "Resident Evil VIII"
+    "Biohazard Village"
    ],
    "rank": 1
   },
@@ -1331,13 +1302,13 @@
     "TES Oblivion",
     "ES4 Oblivion",
     "TES 4 Oblivion",
-    "ES IV oblivion",
     "Elder Scrolls 4",
     "Elder scolls IV",
-    "TES IV Oblivion",
-    "Elder Scrolls IV",
     "Teso iv oblivion",
-    "Oblivion the game"
+    "Oblivion the game",
+    "Simplicia the Slow",
+    "Gamplay of Oblivion",
+    "The Oblivion Crisis"
    ],
    "rank": 1
   },
@@ -1347,7 +1318,6 @@
     "LTTP",
     "ALttP",
     "Zelda 3",
-    "Zelda III",
     "Zelda SNES",
     "SNES Zelda",
     "Zelda alttp",
@@ -1378,7 +1348,6 @@
    "aliases": [
     "Mgs1",
     "Metal Gear 3",
-    "Metal Gear III",
     "Metal Gear Solid 1",
     "Metal Gear Solid B.D",
     "Metal gear solid novel",
@@ -1528,16 +1497,13 @@
     "Need for Speed 8",
     "Need for Speed DS",
     "NFS Underground 2",
-    "Need for Speed VIII",
     "Need for Speed Underground Rivals"
    ],
    "rank": 1
   },
   {
    "name": "Max Payne 3",
-   "aliases": [
-    "Max payne III"
-   ],
+   "aliases": [],
    "rank": 1
   },
   {
@@ -1560,6 +1526,13 @@
    "rank": 1
   },
   {
+   "name": "Clair Obscur: Expedition 33",
+   "aliases": [
+    "Expedition 33"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Tom Clancy's Rainbow Six Siege",
    "aliases": [
     "R6 Siege",
@@ -1570,9 +1543,21 @@
    "rank": 2
   },
   {
-   "name": "Clair Obscur: Expedition 33",
+   "name": "Bloodborne",
    "aliases": [
-    "Expedition 33"
+    "Bloodborn",
+    "Bloodbourne",
+    "Bloodborne The Old Hunters Edition"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tekken",
+   "aliases": [
+    "Tekken series",
+    "Tekken Card Tournament",
+    "Tekken X Street Fighter",
+    "Tekken vs Street Fighter"
    ],
    "rank": 2
   },
@@ -1592,25 +1577,6 @@
     "FIFA Video Games Series",
     "EA Sports FC and FIFA Street",
     "FIFA (video game series) leagues"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Tekken",
-   "aliases": [
-    "Tekken series",
-    "Tekken Card Tournament",
-    "Tekken X Street Fighter",
-    "Tekken vs Street Fighter"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Bloodborne",
-   "aliases": [
-    "Bloodborn",
-    "Bloodbourne",
-    "Bloodborne The Old Hunters Edition"
    ],
    "rank": 2
   },
@@ -1672,11 +1638,9 @@
    "name": "The Elder Scrolls III: Morrowind",
    "aliases": [
     "TES3",
-    "TES III",
     "Morrowind",
     "Elder Scrolls 3",
     "Eldar scrolls 3",
-    "Elder Scrolls III",
     "Eldar scrolls Three",
     "Gameplay of Morrowind",
     "Creatures of Morrowind",
@@ -1722,16 +1686,6 @@
    "rank": 2
   },
   {
-   "name": "Chrono Trigger",
-   "aliases": [
-    "Crono Trigger",
-    "Chrono Trigger DS",
-    "BS Chrono Trigger",
-    "Chrono Trigger time periods"
-   ],
-   "rank": 2
-  },
-  {
    "name": "Call of Duty: Black Ops Cold War",
    "aliases": [
     "BO5",
@@ -1748,6 +1702,16 @@
     "COD Black Ops Cold War",
     "Call of Duty Black Ops 5",
     "Call of Duty Black Ops V"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Chrono Trigger",
+   "aliases": [
+    "Crono Trigger",
+    "Chrono Trigger DS",
+    "BS Chrono Trigger",
+    "Chrono Trigger time periods"
    ],
    "rank": 2
   },
@@ -1840,8 +1804,7 @@
     "Cod WWII",
     "Call of Duty 14",
     "Call of Duty WW2",
-    "Call of Duty World War 2",
-    "Call of Duty World War II"
+    "Call of Duty World War 2"
    ],
    "rank": 2
   },
@@ -1852,7 +1815,6 @@
     "Codaw",
     "Call of Duty 11",
     "Advance Warfare",
-    "Call of Duty XI",
     "Advanced Warfare",
     "COD Advance Warfare",
     "Call of Duty Eleven",
@@ -1881,9 +1843,9 @@
    "name": "Assassin's Creed IV: Black Flag",
    "aliases": [
     "ACIV",
+    "AC IV",
     "Ac black flag",
     "Assassins Creed 4",
-    "Assassins Creed IV",
     "Assassin's Creed Four",
     "Assassin's Creed Four Black Flag"
    ],
@@ -1921,7 +1883,6 @@
    "name": "Warcraft III: Reign of Chaos",
    "aliases": [
     "Warcraft3",
-    "WarCraft III",
     "Reign of Chaos",
     "Warcraft III World Editor"
    ],
@@ -1962,8 +1923,7 @@
   {
    "name": "Dragon Age: Inquisition",
    "aliases": [
-    "Dragon Age 3",
-    "Dragon Age III"
+    "Dragon Age 3"
    ],
    "rank": 2
   },
@@ -2039,12 +1999,23 @@
     "Final Fantasy 1",
     "Final Fantasy EZ",
     "Final Fantasy one",
+    "Final Fantasy I-II",
     "Final Fantasy game",
     "Final Fantasy I and II",
     "Final Fantasy Anniversary Edition",
     "Rereleases of Final Fantasy I and II",
     "Final Fantasy I and Final Fantasy II",
     "Final Fantasy II Anniversary Edition"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Resident Evil Requiem",
+   "aliases": [
+    "RE9",
+    "Resident Evil 9",
+    "Biohazard Requiem",
+    "Resident Evil 9 Requiem"
    ],
    "rank": 2
   },
@@ -2062,16 +2033,6 @@
     "The legend of zelda 2010",
     "Legend of Zelda Revolution",
     "The Legend of Zelda for Wii"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Resident Evil Requiem",
-   "aliases": [
-    "RE9",
-    "Resident Evil 9",
-    "Biohazard Requiem",
-    "Resident Evil 9 Requiem"
    ],
    "rank": 2
   },
@@ -2118,9 +2079,9 @@
     "Dragon warrior",
     "Doragon kuesuto",
     "Dragon Quest 12",
-    "Dragon Quest XII",
     "Dragon Quest I&II",
     "Dragon quest anime",
+    "Dragon Quest I + II",
     "Dragon Quest Rivals",
     "Dragon Quest classes",
     "Dragon Warrior 1 and 2",
@@ -2150,9 +2111,7 @@
   },
   {
    "name": "Mafia II",
-   "aliases": [
-    "Mafia 2"
-   ],
+   "aliases": [],
    "rank": 2
   },
   {
@@ -2200,12 +2159,9 @@
     "CoD12",
     "COD BO3",
     "Black Ops 3",
-    "Black Ops III",
     "Call of Duty 12",
     "Black Ops 3 Zombies",
-    "Call of Duty Black Ops 3",
-    "Call of Duty 12 Black Ops 3",
-    "Call of Duty 12 Black Ops III"
+    "Call of Duty 12 Black Ops 3"
    ],
    "rank": 2
   },
@@ -2229,7 +2185,6 @@
   {
    "name": "Portal 2",
    "aliases": [
-    "Portal II",
     "Portal Two",
     "The Final Hours of Portal 2"
    ],
@@ -2261,7 +2216,6 @@
     "HOI4",
     "HO14",
     "HOIIV",
-    "Hearts of Iron 4",
     "Heart of Iron IV"
    ],
    "rank": 2
@@ -2270,12 +2224,10 @@
    "name": "Final Fantasy VI",
    "aliases": [
     "Ff6",
-    "FinalFantasy 6",
     "Final fantasy 64",
     "Final Fantasy N64",
     "Final Fantasy SGI Demo",
     "Final fantasy 6 advance",
-    "Final fantasy vi advance",
     "Places in Final Fantasy VI",
     "Final Fantasy VI Pixel Remaster"
    ],
@@ -2359,13 +2311,11 @@
    "aliases": [
     "FF15",
     "FFXV",
-    "Final Fantasy 15",
+    "Finalfantasyxv",
     "Final Fantasy XV VR",
     "Final Fantasy vs. 13",
     "Final Fantasy Fifteen",
-    "Final Fantasy Vs. XIII",
     "Final Fantasy Versus 13",
-    "Final fantasy versus xiii",
     "Final fantasy XIII versus"
    ],
    "rank": 2
@@ -2379,8 +2329,7 @@
     "Super Mario 3",
     "Super Bros. 3",
     "Super Mario 3 Special",
-    "Super Mario Brothers 3",
-    "Super mario brothers III"
+    "Super Mario Brothers 3"
    ],
    "rank": 2
   },
@@ -2412,7 +2361,6 @@
   {
    "name": "Fallout 3",
    "aliases": [
-    "Fallout III",
     "Fallout three",
     "Fallout 3 info"
    ],
@@ -2433,7 +2381,6 @@
   {
    "name": "God of War III",
    "aliases": [
-    "God of war 3",
     "God of War lll",
     "God of War III Remastered"
    ],
@@ -2472,7 +2419,6 @@
    "aliases": [
     "RE3",
     "Resident evil 3",
-    "Resident Evil III",
     "Resident Evil Three",
     "Resident evil nemesis"
    ],
@@ -2512,7 +2458,6 @@
     "Ff12",
     "FFXII",
     "ファイナルファンタジーXII",
-    "Final fantasy 12",
     "Final Fantasy Xll",
     "Final Fantasy XII Day",
     "Final Fantasy XII the Zodiac Age"
@@ -2567,8 +2512,7 @@
   {
    "name": "God of War II",
    "aliases": [
-    "GOWII",
-    "God of war 2"
+    "GOWII"
    ],
    "rank": 2
   },
@@ -2576,9 +2520,7 @@
    "name": "Assassin's Creed II",
    "aliases": [
     "Assassin creed 2",
-    "Assasins creed 2",
-    "Assassins creed 2",
-    "Assassin creed II"
+    "Assasins creed 2"
    ],
    "rank": 2
   },
@@ -2607,11 +2549,9 @@
    "aliases": [
     "Ff8",
     "FFVIII",
-    "Final Fantasy 8",
     "Final Fantasy Eight",
     "Final Fantasy 8 Remastered",
     "World of Final Fantasy VIII",
-    "Final Fantasy VIII Remastered",
     "Final Fantasy VIII technical demo",
     "Final Fantasy VIII Guardian Forces"
    ],
@@ -2663,7 +2603,6 @@
    "aliases": [
     "Lozla",
     "Zelda 4",
-    "Zelda IV",
     "The Wind Fish",
     "Links awakening",
     "Legend of Zelda DX",
@@ -2685,7 +2624,6 @@
   {
    "name": "Mass Effect 2",
    "aliases": [
-    "Mass Effect II",
     "Mass Effect Two",
     "Plot of Mass Effect 2"
    ],
@@ -2711,19 +2649,19 @@
    "rank": 2
   },
   {
+   "name": "Apex Legends",
+   "aliases": [
+    "Apex Legend",
+    "Apex Legends Mobile"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Heavy Rain",
    "aliases": [
     "Rain",
     "Heaby rain",
     "Heavy Rain Edition Modifiée"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Apex Legends",
-   "aliases": [
-    "Apex Legend",
-    "Apex Legends Mobile"
    ],
    "rank": 2
   },
@@ -2775,8 +2713,7 @@
    "aliases": [
     "FF13",
     "Fxiii",
-    "FFXIII",
-    "Finalfantasy13"
+    "FFXIII"
    ],
    "rank": 2
   },
@@ -2788,7 +2725,6 @@
     "Mario Cart 8",
     "Kart 8 Deluxe",
     "Mario Kart 8 DX",
-    "Mario Kart VIII",
     "Mario Kart Wii U",
     "Mario Kart Eight",
     "Mario Kart Switch",
@@ -2807,15 +2743,15 @@
     "Mario USA",
     "Mario Bros 2",
     "Mario Madness",
-    "Super Mario II",
     "Super Mario USA",
     "Mario Brothers 2",
-    "Mario Brothers II",
     "BS Super Mario USA",
     "Super Mario Bros USA",
     "Super Mario Brothers 2",
     "Super Mario Bros 2 USA",
-    "Super Mario Brothers USA"
+    "Super Mario Brothers USA",
+    "Super Mario Advance series",
+    "Super mario bros 2 history"
    ],
    "rank": 2
   },
@@ -2852,7 +2788,6 @@
   {
    "name": "Mass Effect 3",
    "aliases": [
-    "Mass Effect III",
     "Mass Effect 3 ending",
     "Ending of Mass Effect 3",
     "Mass Effect 3 Controversy",
@@ -2893,7 +2828,6 @@
     "Snake vs. Monkey",
     "Metal Gear Solid 3",
     "Metal Gear Solid 3D",
-    "Metal Gear Solid III",
     "Operation Snake Eater",
     "Metal Gear Saga Vol.1",
     "Metal Gear Solid 3 Subsistence"
@@ -2904,7 +2838,6 @@
    "name": "Final Fantasy IX",
    "aliases": [
     "Ff9",
-    "Final Fantasy 9",
     "Final Fantasy IX story",
     "Locations of Final Fantasy IX"
    ],
@@ -2933,10 +2866,9 @@
    "name": "Final Fantasy IV",
    "aliases": [
     "FFIV",
-    "Final Fantasy 4",
+    "FF IV",
     "Final fantasy iiii",
-    "Final fantasy 4 advance",
-    "Final Fantasy IV Advance"
+    "Final fantasy 4 advance"
    ],
    "rank": 2
   },
@@ -2945,14 +2877,12 @@
    "aliases": [
     "TAoL",
     "Zelda 2",
-    "Zelda II",
     "Zelda Two",
     "Zelda AOL",
     "Link no Bouken",
     "Adventure of Link",
     "Legend of Zelda II",
-    "Adventures of Link",
-    "The Legend of Zelda 2"
+    "Adventures of Link"
    ],
    "rank": 2
   },
@@ -2972,11 +2902,9 @@
     "AOE2",
     "AGE2",
     "AoEII",
-    "Age of Empires 2",
     "Age of Empires Two",
     "Ages of Empires II",
     "Age of Empires 2 HD",
-    "Age of Empires II HD",
     "Age of Empires II Mobile",
     "Age of Empires II HD Edition",
     "Age of Empires II The Forgotten",
@@ -2994,7 +2922,6 @@
     "KCD2",
     "KCD3",
     "Kingdom Come 2",
-    "Kingdom Come Deliverance 2",
     "Untitled Kingdom Come game"
    ],
    "rank": 2
@@ -3046,7 +2973,6 @@
     "FF7 Remake",
     "FFVII Remake",
     "Remake Intergrade",
-    "Final Fantasy 7 remake",
     "Final Fantasy VII Remake Intergrade"
    ],
    "rank": 2
@@ -3082,14 +3008,6 @@
    "rank": 2
   },
   {
-   "name": "BioShock Infinite",
-   "aliases": [
-    "BioShock 3",
-    "BioShock Infinate"
-   ],
-   "rank": 2
-  },
-  {
    "name": "Mario Bros.",
    "aliases": [
     "Luigi bros",
@@ -3100,6 +3018,14 @@
     "Return of mario bros",
     "Kaettekita mario bros",
     "Punch Ball Mario Bros."
+   ],
+   "rank": 2
+  },
+  {
+   "name": "BioShock Infinite",
+   "aliases": [
+    "BioShock 3",
+    "BioShock Infinate"
    ],
    "rank": 2
   },
@@ -3140,7 +3066,6 @@
   {
    "name": "Halo 2",
    "aliases": [
-    "Halo II",
     "Halo two",
     "Halo 2 PC",
     "Halo 2 Vista",
@@ -3152,6 +3077,19 @@
     "Halo 2 for Windows Vista",
     "Halo 2 Multiplayer Map Pack",
     "Halo 2 multiplayer variants"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Halo 3",
+   "aliases": [
+    "Halo three",
+    "Halo 3 Beta",
+    "Halo 3 skulls",
+    "Halo 3 weapons",
+    "Halo 3 Epsilon",
+    "Halo 3 Legendary Edition",
+    "Halo 3 Legendary Map Pack"
    ],
    "rank": 2
   },
@@ -3168,26 +3106,11 @@
    "rank": 2
   },
   {
-   "name": "Halo 3",
-   "aliases": [
-    "Halo III",
-    "Halo three",
-    "Halo 3 Beta",
-    "Halo 3 skulls",
-    "Halo 3 weapons",
-    "Halo 3 Epsilon",
-    "Halo 3 Legendary Edition",
-    "Halo 3 Legendary Map Pack"
-   ],
-   "rank": 2
-  },
-  {
    "name": "Metal Gear Solid 2: Sons of Liberty",
    "aliases": [
     "MGS2",
     "Sons of Liberty",
     "Metal Gear Solid 2",
-    "Metal Gear Solid II",
     "Metal Gear Solid Two",
     "Metal Gear Solid Substance",
     "Metal Gear Solid 2 Substance",
@@ -3202,7 +3125,6 @@
     "Wolfenstine",
     "Wolfenstien",
     "Wolfenstein 3",
-    "Wolfenstein III",
     "Wolfenstein 2013",
     "Wolfenstein series"
    ],
@@ -3235,9 +3157,7 @@
     "BGII",
     "Baldurs Gate 2",
     "Shadows of Amn",
-    "Balders gate 2",
-    "Baldur's Gate II",
-    "Baldur's Gate 2 Shadows of Amn"
+    "Balders gate 2"
    ],
    "rank": 2
   },
@@ -3260,7 +3180,6 @@
   {
    "name": "Alan Wake 2",
    "aliases": [
-    "Alan Wake II",
     "Alan Wake Two"
    ],
    "rank": 2
@@ -3279,8 +3198,7 @@
    "aliases": [
     "NFS 7",
     "NFS Underground",
-    "Need for Speed 7",
-    "Need for Speed VII"
+    "Need for Speed 7"
    ],
    "rank": 2
   },
@@ -3299,23 +3217,21 @@
    "rank": 2
   },
   {
-   "name": "Metal Gear Solid 4: Guns of the Patriots",
-   "aliases": [
-    "MGS4",
-    "GOTP",
-    "MGS IV",
-    "Metal gear 4",
-    "Metal Gear Solid 4",
-    "Metal Gear Solid IV",
-    "Guns of the Patriots"
-   ],
-   "rank": 2
-  },
-  {
    "name": "Assassin's Creed Unity",
    "aliases": [
     "AC Unity",
     "Assassin's Creed 5 Unity"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Metal Gear Solid 4: Guns of the Patriots",
+   "aliases": [
+    "MGS4",
+    "GOTP",
+    "Metal gear 4",
+    "Metal Gear Solid 4",
+    "Guns of the Patriots"
    ],
    "rank": 2
   },
@@ -3402,7 +3318,6 @@
   {
    "name": "Battlefield 6",
    "aliases": [
-    "Battlefield VI",
     "Battlefield Six",
     "Battlefield RedSec",
     "Battlefield RedSex"
@@ -3431,15 +3346,12 @@
    "name": "Kingdom Hearts II",
    "aliases": [
     "KH2",
-    "KH II",
-    "Kingdom hearts 2",
     "Kindgom hearts 2",
     "Kingdom Hearts Two",
     "Kingdom Hearts II/Temp",
     "Kingdom Hearts II Bosses",
     "Kingdom hearts 2 final mix",
-    "Limits in Kingdom Hearts II",
-    "Kingdom Hearts II Final Mix"
+    "Limits in Kingdom Hearts II"
    ],
    "rank": 2
   },
@@ -3495,7 +3407,7 @@
   {
    "name": "Diablo II",
    "aliases": [
-    "Diablo2",
+    "DiabloII",
     "Diabolo 2",
     "Diablo 2 1.10 patch",
     "Diablo Battle Chest",
@@ -3570,7 +3482,6 @@
    "name": "Hitman 3",
    "aliases": [
     "Hitman 8",
-    "Hitman III",
     "HITMAN lll",
     "Hitman World of Assassination"
    ],
@@ -3612,7 +3523,6 @@
    "name": "Uncharted 2: Among Thieves",
    "aliases": [
     "Uncharted 2",
-    "Uncharted II",
     "Uncharted Two",
     "Uncharted Two Among Thieves"
    ],
@@ -3642,12 +3552,9 @@
   {
    "name": "Civilization VI",
    "aliases": [
-    "Civilization6",
     "Civilisation 6",
-    "Civilisation VI",
     "Civilization six",
-    "Sid Meier's Civilization 6",
-    "Sid Meiers Civilization VI"
+    "Sid Meier's Civilization 6"
    ],
    "rank": 3
   },
@@ -3680,6 +3587,17 @@
    "rank": 3
   },
   {
+   "name": "Street Fighter IV",
+   "aliases": [
+    "SFIV",
+    "SF 4",
+    "Street Fighter Four",
+    "Street Fighter IV Volt",
+    "Ultra Street Fighter 4"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Metal Gear Rising: Revengeance",
    "aliases": [
     "MGRR",
@@ -3687,19 +3605,6 @@
     "Metal Gear Rising",
     "Metal gear solid rising",
     "Metal gear solid revengeance"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Street Fighter IV",
-   "aliases": [
-    "SFIV",
-    "SF 4",
-    "Street fighter 4",
-    "Street Fighter Four",
-    "Street Fighter IV Volt",
-    "Ultra Street Fighter 4",
-    "Ultra Street Fighter IV"
    ],
    "rank": 3
   },
@@ -3806,6 +3711,14 @@
    "rank": 3
   },
   {
+   "name": "Doom 3",
+   "aliases": [
+    "Doom 3 BFG",
+    "Doom 3 BFG Edition"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Pokémon X and Y",
    "aliases": [
     "Pokemon y",
@@ -3824,21 +3737,10 @@
    "rank": 3
   },
   {
-   "name": "Doom 3",
-   "aliases": [
-    "Doom III",
-    "Doom 3 BFG",
-    "Doom III BFG",
-    "Doom 3 BFG Edition"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Kingdom Hearts III",
    "aliases": [
     "KH3",
     "KHIII",
-    "Kingdomhearts3",
     "Kingdom Shader",
     "Kingdom Hearts Three",
     "Kingdom Hearts III ReMind"
@@ -3893,7 +3795,6 @@
     "Duke Assault",
     "Duke Nukem 3",
     "Duke Nukem 64",
-    "Duke Nukem III",
     "Duke Nukem XBLA",
     "Duke Nukem Arcade",
     "Duke Nuclear Winter",
@@ -3934,9 +3835,7 @@
   {
    "name": "Final Fantasy XVI",
    "aliases": [
-    "FF16",
-    "FF XVI",
-    "Final Fantasy 16"
+    "FF16"
    ],
    "rank": 3
   },
@@ -3967,7 +3866,7 @@
   {
    "name": "Diablo III",
    "aliases": [
-    "Diablo3",
+    "Dialbo 3",
     "Diablo third",
     "Diablo iii beta",
     "Diablo auction house"
@@ -4024,7 +3923,6 @@
    "name": "Final Fantasy XI",
    "aliases": [
     "Ff11",
-    "Final Fantasy 11",
     "Final Fantasy XI Online",
     "Final Fantasy XI expansions",
     "Gameplay of Final Fantasy XI",
@@ -4035,7 +3933,6 @@
   {
    "name": "The Sims 2",
    "aliases": [
-    "Sims II",
     "TheSims2",
     "Sims Two",
     "The Soms 2",
@@ -4049,7 +3946,16 @@
     "Sims 2 Strangetown DS",
     "Sims 2 Apartment Life",
     "The Sims 2 Glamour Life",
-    "The Sims 2 PlayStation 2"
+    "The Sims 2 PlayStation 2",
+    "The Sims 2 Neighbourhoods"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gears of War 3",
+   "aliases": [
+    "Gears 3",
+    "Gear of war 3"
    ],
    "rank": 3
   },
@@ -4060,15 +3966,6 @@
     "Minish cap",
     "Zelda minish cap",
     "Zelda the Minish Cap"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Gears of War 3",
-   "aliases": [
-    "Gears 3",
-    "Gear of war 3",
-    "Gears of War III"
    ],
    "rank": 3
   },
@@ -4135,8 +4032,7 @@
   {
    "name": "The Witcher 2: Assassins of Kings",
    "aliases": [
-    "Witcher 2",
-    "The Witcher II"
+    "Witcher 2"
    ],
    "rank": 3
   },
@@ -4219,14 +4115,6 @@
    "rank": 3
   },
   {
-   "name": "Grim Fandango",
-   "aliases": [
-    "Dango",
-    "Grim Fandango Remastered"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Prince of Persia",
    "aliases": [],
    "rank": 3
@@ -4241,10 +4129,16 @@
    "rank": 3
   },
   {
-   "name": "Helldivers 2",
+   "name": "Grim Fandango",
    "aliases": [
-    "Helldivers II"
+    "Dango",
+    "Grim Fandango Remastered"
    ],
+   "rank": 3
+  },
+  {
+   "name": "Helldivers 2",
+   "aliases": [],
    "rank": 3
   },
   {
@@ -4301,14 +4195,6 @@
    "rank": 3
   },
   {
-   "name": "Tomb Raider: Legend",
-   "aliases": [
-    "Tomb Raider 7",
-    "Tomb Raider Legends"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Worms",
    "aliases": [
     "Wormsong",
@@ -4321,6 +4207,14 @@
     "Worms Across Worlds",
     "Worms computer games",
     "Worms & Reinforcements United"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tomb Raider: Legend",
+   "aliases": [
+    "Tomb Raider 7",
+    "Tomb Raider Legends"
    ],
    "rank": 3
   },
@@ -4382,7 +4276,6 @@
    "name": "Sonic Adventure 2",
    "aliases": [
     "Sonic 2 Battle",
-    "Sonic Adventure II",
     "Sonic Adventure 2 Battle",
     "Sonic Adventure 2 The Trial"
    ],
@@ -4401,21 +4294,30 @@
    "rank": 3
   },
   {
+   "name": "Final Fantasy III",
+   "aliases": [
+    "Final Fantasy 3j",
+    "Final Fantasy IIIj",
+    "Final fantasy 3 ds"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rust",
+   "aliases": [
+    "Rust 2",
+    "Rust game",
+    "Rust Mobile",
+    "Development of Rust"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Clash Royale",
    "aliases": [
     "CR",
     "Clash Royal",
     "Clash Royael"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Final Fantasy III",
-   "aliases": [
-    "FinalFantasy 3",
-    "Final Fantasy 3j",
-    "Final Fantasy IIIj",
-    "Final fantasy 3 ds"
    ],
    "rank": 3
   },
@@ -4439,20 +4341,9 @@
    "rank": 3
   },
   {
-   "name": "Rust",
-   "aliases": [
-    "Rust 2",
-    "Rust game",
-    "Rust Mobile",
-    "Development of Rust"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Warcraft II: Tides of Darkness",
    "aliases": [
     "WarCraft 2",
-    "WarCraft II",
     "Tides of Darknes",
     "Tides of Darkness"
    ],
@@ -4520,8 +4411,7 @@
   {
    "name": "Crusader Kings III",
    "aliases": [
-    "CKIII",
-    "Crusader Kings 3"
+    "CKIII"
    ],
    "rank": 3
   },
@@ -4535,7 +4425,6 @@
   {
    "name": "Star Wars Battlefront II",
    "aliases": [
-    "Star Wars Battlefront 2",
     "Star Wars Battlefront II EA"
    ],
    "rank": 3
@@ -4608,7 +4497,6 @@
   {
    "name": "Final Fantasy II",
    "aliases": [
-    "Final Fantasy 2",
     "Final Fantasy IIj"
    ],
    "rank": 3
@@ -4621,24 +4509,11 @@
    "rank": 3
   },
   {
-   "name": "Fallout 2",
-   "aliases": [
-    "Fallout II"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "The Outer Worlds",
-   "aliases": [],
-   "rank": 3
-  },
-  {
    "name": "Super Mario Galaxy 2",
    "aliases": [
     "Smg2",
     "Mario Galaxy 2",
     "Starship Mario",
-    "Super Mario Galaxy II",
     "Super Mario Galaxy Two",
     "Super Mario Galaxy 1.5",
     "Super Mario Galaxy More",
@@ -4649,11 +4524,20 @@
    "rank": 3
   },
   {
+   "name": "Fallout 2",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Outer Worlds",
+   "aliases": [],
+   "rank": 3
+  },
+  {
    "name": "Dragon Age: The Veilguard",
    "aliases": [
     "Veilguard",
     "Dragon Age 4",
-    "Dragon Age IV",
     "Dragon age dreadwolf",
     "Dragon age veilguard"
    ],
@@ -4667,7 +4551,6 @@
   {
    "name": "Dark Souls II",
    "aliases": [
-    "Dark Souls 2",
     "Dark Souls Two",
     "Criticism of Dark Souls II"
    ],
@@ -4730,7 +4613,6 @@
    "aliases": [
     "Gears 2",
     "Gaers of war 2",
-    "Gears of War II",
     "Gears Of War Two",
     "Gears of war 2 multiplayer and weapons"
    ],
@@ -4755,9 +4637,7 @@
     "Zork 1",
     "Zork 2",
     "Zork 3",
-    "Zork II",
     "Zorkmid",
-    "Zork III",
     "Zork trilogy",
     "Zork universe",
     "Guardians of Zork",
@@ -4770,7 +4650,6 @@
    "name": "The Sims 3",
    "aliases": [
     "TheSims3",
-    "Sims III",
     "The Sim 3",
     "Sims Three",
     "Sims 3 Stuff",
@@ -4795,7 +4674,6 @@
   {
    "name": "Dark Souls III",
    "aliases": [
-    "Dark Souls 3",
     "Dark Souls Three"
    ],
    "rank": 3
@@ -4866,7 +4744,6 @@
    "name": "Sonic the Hedgehog 3",
    "aliases": [
     "Sonic 3",
-    "Sonic III",
     "Sonic Three",
     "Third sonic game",
     "Sonic 3 & Knuckles",
@@ -4893,8 +4770,7 @@
     "Warcraft tft",
     "Frozen Throne",
     "Warcraft 3 tft",
-    "Warcraft 3 frozen throne",
-    "Warcraft 3 the Frozen Throne"
+    "Warcraft 3 frozen throne"
    ],
    "rank": 3
   },
@@ -4992,8 +4868,7 @@
   {
    "name": "Tomb Raider: The Angel of Darkness",
    "aliases": [
-    "Tomb Raider 6",
-    "Tomb Raider VI"
+    "Tomb Raider 6"
    ],
    "rank": 3
   },
@@ -5010,7 +4885,6 @@
    "name": "Super Metroid",
    "aliases": [
     "Metroid 3",
-    "Metroid III",
     "Super Metroid plot",
     "Development of Super Metroid"
    ],
@@ -5018,9 +4892,7 @@
   },
   {
    "name": "Titanfall 2",
-   "aliases": [
-    "Titanfall II"
-   ],
+   "aliases": [],
    "rank": 3
   },
   {
@@ -5052,7 +4924,6 @@
     "Ff14",
     "FFXIV",
     "FF XIV ARR",
-    "Final fantasy 14",
     "Final Fantasy XI 2",
     "Final Fantasy XIiii",
     "Final Fantasy XIV Online"
@@ -5074,7 +4945,6 @@
    "name": "Postal 2",
    "aliases": [
     "Postel 2",
-    "Postal II",
     "Postal 2 Redux",
     "Postal 2 Paradise Lost"
    ],
@@ -5085,7 +4955,6 @@
    "aliases": [
     "Ra2",
     "Red alert 2",
-    "Red Alert II",
     "Final Alert 2",
     "CNC Red Alert 2",
     "C&C Red Alert 2"
@@ -5153,7 +5022,6 @@
   {
    "name": "Dune II",
    "aliases": [
-    "Dune 2",
     "Dune RTS",
     "Dune Legacy"
    ],
@@ -5166,10 +5034,14 @@
     "NFSHP2",
     "Hot Pursuit 2",
     "Need for Speed 6",
-    "Need for Speed VI",
     "NFS Hot Pursuit 2",
     "Need for Speed GT"
    ],
+   "rank": 3
+  },
+  {
+   "name": "Valheim",
+   "aliases": [],
    "rank": 3
   },
   {
@@ -5177,11 +5049,6 @@
    "aliases": [
     "Gears 4"
    ],
-   "rank": 3
-  },
-  {
-   "name": "Valheim",
-   "aliases": [],
    "rank": 3
   },
   {
@@ -5258,22 +5125,6 @@
    "rank": 3
   },
   {
-   "name": "Pokémon Omega Ruby and Alpha Sapphire",
-   "aliases": [
-    "ORAS",
-    "Omegaruby",
-    "Alpha Ruby",
-    "Pokémon ORAS",
-    "Alphasapphire",
-    "Omega Sapphire",
-    "Pokemon OmegaRuby",
-    "Pokemon AlphaSapphire",
-    "Pokémon Delta Emerald",
-    "Omega Ruby and Alpha Sapphire"
-   ],
-   "rank": 3
-  },
-  {
    "name": "EverQuest",
    "aliases": [
     "EverQuest 1",
@@ -5319,15 +5170,18 @@
    "rank": 3
   },
   {
-   "name": "Battlefield 2",
+   "name": "Pokémon Omega Ruby and Alpha Sapphire",
    "aliases": [
-    "Battlefield Two",
-    "Battlefield 2 Demo",
-    "Battlefield 2 Vehicles",
-    "Battlefield 2 patch 1.2",
-    "Battlefield 2 Euro Force",
-    "Battlefield 2 Armored Fury",
-    "Battlefield 2 Special Forces"
+    "ORAS",
+    "Omegaruby",
+    "Alpha Ruby",
+    "Pokémon ORAS",
+    "Alphasapphire",
+    "Omega Sapphire",
+    "Pokemon OmegaRuby",
+    "Pokemon AlphaSapphire",
+    "Pokémon Delta Emerald",
+    "Omega Ruby and Alpha Sapphire"
    ],
    "rank": 3
   },
@@ -5339,6 +5193,19 @@
     "Beyond good and evil game",
     "Beyond Good and Evil video game",
     "Beyond Good & Evil 20th Anniversary Edition"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Battlefield 2",
+   "aliases": [
+    "Battlefield Two",
+    "Battlefield 2 Demo",
+    "Battlefield 2 Vehicles",
+    "Battlefield 2 patch 1.2",
+    "Battlefield 2 Euro Force",
+    "Battlefield 2 Armored Fury",
+    "Battlefield 2 Special Forces"
    ],
    "rank": 3
   },
@@ -5358,15 +5225,15 @@
    "rank": 3
   },
   {
-   "name": "The Forest",
-   "aliases": [],
-   "rank": 3
-  },
-  {
    "name": "Sea of Thieves",
    "aliases": [
     "Sea of Thieves Roleplaying Game"
    ],
+   "rank": 3
+  },
+  {
+   "name": "The Forest",
+   "aliases": [],
    "rank": 3
   },
   {
@@ -5400,8 +5267,6 @@
     "HMM3",
     "Heroes 3",
     "HOMM III",
-    "Heroes III",
-    "Heroes of Might and Magic 3",
     "Heroes III of Might and Magic",
     "Heroes of Might and Magic III Remake",
     "Heroes of Might and Magic III Complete",
@@ -5418,6 +5283,14 @@
     "Civilization five",
     "Civilization game engine",
     "Sid Meier's Civilization V"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mount & Blade II: Bannerlord",
+   "aliases": [
+    "Bannerlord",
+    "Mount & Blade 2"
    ],
    "rank": 3
   },
@@ -5446,15 +5319,6 @@
    "aliases": [
     "CoDM",
     "Cod mobile"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Mount & Blade II: Bannerlord",
-   "aliases": [
-    "Bannerlord",
-    "Mount & Blade 2",
-    "Mount & Blade II"
    ],
    "rank": 3
   },
@@ -5494,7 +5358,6 @@
   {
    "name": "Doom II",
    "aliases": [
-    "DOOM2",
     "Simpsons Doom",
     "Master Levels for Doom II"
    ],
@@ -5510,6 +5373,14 @@
    "rank": 3
   },
   {
+   "name": "Final Fantasy Tactics",
+   "aliases": [
+    "FF Tactics",
+    "Final Fantasy/Final Fantasy Tactics"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Metal Gear Solid: Peace Walker",
    "aliases": [
     "MGSPW",
@@ -5519,19 +5390,10 @@
    "rank": 3
   },
   {
-   "name": "Final Fantasy Tactics",
-   "aliases": [
-    "FF Tactics",
-    "Final Fantasy/Final Fantasy Tactics"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Final Fantasy VII Rebirth",
    "aliases": [
     "Ff7 rebirth",
     "FFVII Rebirth",
-    "Final Fantasy 7 Rebirth",
     "Final Fantasy VII Remake 2"
    ],
    "rank": 3
@@ -5583,27 +5445,6 @@
    "rank": 3
   },
   {
-   "name": "New Super Mario Bros. Wii",
-   "aliases": [
-    "Nsmbw",
-    "Smb wii",
-    "NSMBWii",
-    "Bros Wii",
-    "Mario Bros Wii",
-    "Propeller Mario",
-    "New スーパーマリオブラザーズ Wi",
-    "New Super Mario Wii",
-    "NSMB Wii Coin World",
-    "Super mario bros wii",
-    "New スーパーマリオブラザーズ Wii",
-    "Bros. Wii Coin World",
-    "Super Mario Brothers Wii",
-    "Nyū Sūpā Mario Burazāzu Wī",
-    "New Super Mario Brothers Wii"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Pokémon Black 2 and White 2",
    "aliases": [
     "B2W2",
@@ -5621,6 +5462,27 @@
     "Pokémon Dream Radar",
     "Black and White sequel",
     "Pokémon Black Version 2"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "New Super Mario Bros. Wii",
+   "aliases": [
+    "Nsmbw",
+    "Smb wii",
+    "NSMBWii",
+    "Bros Wii",
+    "Mario Bros Wii",
+    "Propeller Mario",
+    "New スーパーマリオブラザーズ Wi",
+    "New Super Mario Wii",
+    "NSMB Wii Coin World",
+    "Super mario bros wii",
+    "New スーパーマリオブラザーズ Wii",
+    "Bros. Wii Coin World",
+    "Super Mario Brothers Wii",
+    "Nyū Sūpā Mario Burazāzu Wī",
+    "New Super Mario Brothers Wii"
    ],
    "rank": 3
   },
@@ -5661,9 +5523,7 @@
    "name": "Quake III Arena",
    "aliases": [
     "Quake3",
-    "Quake III",
     "Quake 3 bots",
-    "Quake 3 Arena",
     "Quake 3 World",
     "Quake 3 Fortress",
     "Quake Arena Arcade",
@@ -5710,7 +5570,6 @@
    "aliases": [
     "TRTLR",
     "Tomb Raider 4",
-    "Tomb Raider IV",
     "The Last Revelation",
     "Tomb raider last revelation"
    ],
@@ -5742,7 +5601,6 @@
    "name": "Guild Wars 2",
    "aliases": [
     "Gw 2",
-    "Guild Wars II",
     "The Art of Guild Wars 2"
    ],
    "rank": 4
@@ -5781,14 +5639,11 @@
     "GH3",
     "GHIII",
     "G hero 3",
-    "G hero III",
     "Guitar Hero 3",
-    "Guitar Hero III",
     "Legends of rock",
     "Guitar hero three",
     "Lou Guitar Battle",
     "Guitar Hero Legends of Rock",
-    "Guitar Hero 3 Legends of Rock",
     "Guitar hero three legends of rock"
    ],
    "rank": 4
@@ -5813,7 +5668,6 @@
    "name": "Mortal Kombat II",
    "aliases": [
     "MKII",
-    "Mortal Kombat 2",
     "Home versions of Mortal Kombat II"
    ],
    "rank": 4
@@ -5866,18 +5720,7 @@
    "name": "Ark: Survival Evolved",
    "aliases": [
     "Ark 2",
-    "Ark II",
     "Survival Evolved"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Kingdom Hearts: Chain of Memories",
-   "aliases": [
-    "KHCOM",
-    "Chain of memories",
-    "Kingdom Hearts re-Chain of Memories",
-    "Kingdom hearts chain of memories manga"
    ],
    "rank": 4
   },
@@ -5894,7 +5737,6 @@
   {
    "name": "Fable II",
    "aliases": [
-    "Fable 2",
     "Fable 2 Sparrow",
     "Fable II heroes"
    ],
@@ -5923,6 +5765,16 @@
     "Halo 3 Recon",
     "Halo three odst",
     "Halo three recon"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kingdom Hearts: Chain of Memories",
+   "aliases": [
+    "KHCOM",
+    "Chain of memories",
+    "Kingdom Hearts re-Chain of Memories",
+    "Kingdom hearts chain of memories manga"
    ],
    "rank": 4
   },
@@ -5957,6 +5809,19 @@
    "rank": 4
   },
   {
+   "name": "Quake II",
+   "aliases": [
+    "Quake ctf",
+    "Quake 2 RTX",
+    "Quake II WoD",
+    "Action Quake",
+    "Quake II missions",
+    "Quake 2 Quad Damage",
+    "Quake ii capture the flag"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Psychonauts",
    "aliases": [
     "Psyconauts",
@@ -5964,21 +5829,6 @@
     "Psychonaugts",
     "Psychonaughts",
     "Psychonauts Vault Viewer!"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Quake II",
-   "aliases": [
-    "Quake2",
-    "Quake ctf",
-    "Quake 2 RTX",
-    "Quake II WoD",
-    "Action Quake",
-    "Quake II RTX",
-    "Quake II missions",
-    "Quake 2 Quad Damage",
-    "Quake ii capture the flag"
    ],
    "rank": 4
   },
@@ -6000,12 +5850,9 @@
   {
    "name": "Civilization IV",
    "aliases": [
-    "Civilization4",
     "Civilisation 4",
-    "Civilisation IV",
     "Civilization four",
-    "Sid Meier's Civilization 4",
-    "Sid Meier's Civilization IV"
+    "Sid Meier's Civilization 4"
    ],
    "rank": 4
   },
@@ -6046,16 +5893,6 @@
    "rank": 4
   },
   {
-   "name": "Halo 5: Guardians",
-   "aliases": [
-    "Halo5",
-    "Halo 5 forge",
-    "Halo Xbox One",
-    "Halo Guardians"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Tekken 2",
    "aliases": [
     "Tekken Two",
@@ -6088,6 +5925,16 @@
    "rank": 4
   },
   {
+   "name": "Halo 5: Guardians",
+   "aliases": [
+    "Halo5",
+    "Halo 5 forge",
+    "Halo Xbox One",
+    "Halo Guardians"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Super Smash Bros. for Nintendo 3DS and Wii U",
    "aliases": [
     "SSB4",
@@ -6109,17 +5956,7 @@
   },
   {
    "name": "Bayonetta 2",
-   "aliases": [
-    "Bayonetta II"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Crash Bandicoot: Warped",
-   "aliases": [
-    "Crash 3",
-    "Crash Bandicoot 3"
-   ],
+   "aliases": [],
    "rank": 4
   },
   {
@@ -6129,6 +5966,14 @@
     "Kings of Glory",
     "Honour of King",
     "Honour of Kings"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Crash Bandicoot: Warped",
+   "aliases": [
+    "Crash 3",
+    "Crash Bandicoot 3"
    ],
    "rank": 4
   },
@@ -6147,21 +5992,21 @@
    "rank": 4
   },
   {
-   "name": "Burnout Paradise",
-   "aliases": [
-    "Burnout 5",
-    "Burnout Racing Team",
-    "Burnout Paradise Remastered"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Nintendogs",
    "aliases": [
     "Nintendog",
     "Nintendo Dogs",
     "Nintendogs Wii",
     "Nintendogs dalmation and friends"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Burnout Paradise",
+   "aliases": [
+    "Burnout 5",
+    "Burnout Racing Team",
+    "Burnout Paradise Remastered"
    ],
    "rank": 4
   },
@@ -6199,21 +6044,21 @@
    "rank": 4
   },
   {
+   "name": "Star Fox 64",
+   "aliases": [
+    "SF64",
+    "Starfox 3",
+    "Star Fox 64 remake"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Sonic Unleashed",
    "aliases": [
     "Werewolf Sonic",
     "Sonic the Werehog",
     "Sonic World Adventure",
     "Sonic Night of the Werehog"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Star Fox 64",
-   "aliases": [
-    "SF64",
-    "Starfox 3",
-    "Star Fox 64 remake"
    ],
    "rank": 4
   },
@@ -6233,13 +6078,11 @@
    "aliases": [
     "AOE3",
     "AoEIII",
-    "Age of empires 3",
     "Age of Empired 3",
     "Ages of empire III",
     "Age of empires 3 demo",
     "Age of Empires 3 Complete Collection",
-    "Age of Empires III/Civilizations Chart",
-    "Age of Empires III Complete Collection"
+    "Age of Empires III/Civilizations Chart"
    ],
    "rank": 4
   },
@@ -6307,6 +6150,13 @@
    "rank": 4
   },
   {
+   "name": "Midnight Club 3: Dub Edition",
+   "aliases": [
+    "Midnight Club 3"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Ultima Online",
    "aliases": [
     "Ultima Online timeline",
@@ -6317,14 +6167,6 @@
     "Ultima Online Pacific Shard",
     "Ultima Online shard emulation",
     "Issues Faced by Ultima Online"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Midnight Club 3: Dub Edition",
-   "aliases": [
-    "Midnight Club 3",
-    "Midnight Club III"
    ],
    "rank": 4
   },
@@ -6346,17 +6188,6 @@
    "rank": 4
   },
   {
-   "name": "Kirby and the Forgotten Land",
-   "aliases": [
-    "KatFL",
-    "Car-Mouth Kirby",
-    "Kirby Discovery",
-    "The Forgotten Land",
-    "Kirby in the forgotten land"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Forza Horizon 4",
    "aliases": [
     "FH4"
@@ -6367,8 +6198,18 @@
    "name": "Need for Speed III: Hot Pursuit",
    "aliases": [
     "NFS3",
-    "Need for Speed 3",
-    "Need for Speed III"
+    "Need for Speed 3"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kirby and the Forgotten Land",
+   "aliases": [
+    "KatFL",
+    "Car-Mouth Kirby",
+    "Kirby Discovery",
+    "The Forgotten Land",
+    "Kirby in the forgotten land"
    ],
    "rank": 4
   },
@@ -6381,19 +6222,12 @@
    "rank": 4
   },
   {
-   "name": "Medal of Honor",
-   "aliases": [],
-   "rank": 4
-  },
-  {
    "name": "StarCraft II: Wings of Liberty",
    "aliases": [
     "Starcraft 2 wol",
     "Wings of Liberty",
     "StarCraft 2 Terrans",
-    "StarCraft II Terrans",
-    "StarCraft II Map Editor",
-    "Starcraft 2 Wings of Liberty"
+    "StarCraft II Map Editor"
    ],
    "rank": 4
   },
@@ -6401,8 +6235,20 @@
    "name": "System Shock 2",
    "aliases": [
     "System shock 3",
-    "System Shock II",
     "System Shock Infinite"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Medal of Honor",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Counter-Strike: Source",
+   "aliases": [
+    "CS S",
+    "CS Source"
    ],
    "rank": 4
   },
@@ -6412,14 +6258,6 @@
     "DK64",
     "Donkey Kong 64 DD",
     "Donkey Kong Country 64"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Counter-Strike: Source",
-   "aliases": [
-    "CS S",
-    "CS Source"
    ],
    "rank": 4
   },
@@ -6458,9 +6296,7 @@
   },
   {
    "name": "Arma 3",
-   "aliases": [
-    "ArmA III"
-   ],
+   "aliases": [],
    "rank": 4
   },
   {
@@ -6473,9 +6309,7 @@
   {
    "name": "Divinity: Original Sin II",
    "aliases": [
-    "Original sin 2",
-    "Original Sin II",
-    "Divinity Original Sin 2"
+    "Original sin 2"
    ],
    "rank": 4
   },
@@ -6483,8 +6317,7 @@
    "name": "Europa Universalis IV",
    "aliases": [
     "Eu4",
-    "EUIV",
-    "Europa Universalis 4"
+    "EUIV"
    ],
    "rank": 4
   },
@@ -6551,6 +6384,22 @@
    "rank": 4
   },
   {
+   "name": "Sonic & Knuckles",
+   "aliases": [
+    "Hyper Sonic",
+    "And Knuckles",
+    "Super Mecha Sonic",
+    "Fourth sonic game",
+    "Sonic and Knuckles & Sonic 1",
+    "Sonic and Knuckles & Sonic 2",
+    "Sonic the Hedgehog & Knuckles",
+    "Sonic & Knuckles Lock-On Technology",
+    "Sonic & Knuckles/Sonic the Hedgehog 3",
+    "Sonic the Hedgehog & Knuckles the Echidna"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Frostpunk",
    "aliases": [
     "Frostpunk 1"
@@ -6584,26 +6433,9 @@
    "rank": 4
   },
   {
-   "name": "Sonic & Knuckles",
-   "aliases": [
-    "Hyper Sonic",
-    "And Knuckles",
-    "Super Mecha Sonic",
-    "Fourth sonic game",
-    "Sonic and Knuckles & Sonic 1",
-    "Sonic and Knuckles & Sonic 2",
-    "Sonic the Hedgehog & Knuckles",
-    "Sonic & Knuckles Lock-On Technology",
-    "Sonic & Knuckles/Sonic the Hedgehog 3",
-    "Sonic the Hedgehog & Knuckles the Echidna"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Driver 3",
    "aliases": [
     "DRIV3R",
-    "Driver III",
     "Driver Gate"
    ],
    "rank": 4
@@ -6679,19 +6511,17 @@
    "rank": 4
   },
   {
-   "name": "Alone in the Dark",
+   "name": "Dragon Quest VIII",
    "aliases": [
-    "Alone in the Dark 1"
+    "DQVIII",
+    "Dragon warrior 8"
    ],
    "rank": 4
   },
   {
-   "name": "Dragon Quest VIII",
+   "name": "Alone in the Dark",
    "aliases": [
-    "DQVIII",
-    "Dragon Quest 8",
-    "Dragon warrior 8",
-    "Dragon Warrior VIII"
+    "Alone in the Dark 1"
    ],
    "rank": 4
   },
@@ -6720,10 +6550,29 @@
    "name": "Dragon Quest XI",
    "aliases": [
     "DQ11",
-    "Dragon Quest 11",
     "Dragon Warrior XI",
     "Dragon Quest XI S",
     "Dragon Quest XI Definitive Edition"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "New Super Mario Bros. U",
+   "aliases": [
+    "NSMBU",
+    "Bros U",
+    "Mario U",
+    "Super Acorn",
+    "Super Crown",
+    "Mario Bros. U",
+    "Super Mario Bros U",
+    "Super Mario Bros. Mii",
+    "New Super Mario Bros. 4",
+    "New Super Mario Bros. Mii",
+    "New Super Mario Brothers U",
+    "New Super Mario Bros Wii U",
+    "New Super Mario Bros U Deluxe",
+    "New Super Mario Bros. U + New Super Luigi U"
    ],
    "rank": 4
   },
@@ -6749,26 +6598,6 @@
    "rank": 4
   },
   {
-   "name": "New Super Mario Bros. U",
-   "aliases": [
-    "NSMBU",
-    "Bros U",
-    "Mario U",
-    "Super Acorn",
-    "Super Crown",
-    "Mario Bros. U",
-    "Super Mario Bros U",
-    "Super Mario Bros. Mii",
-    "New Super Mario Bros. 4",
-    "New Super Mario Bros. Mii",
-    "New Super Mario Brothers U",
-    "New Super Mario Bros Wii U",
-    "New Super Mario Bros U Deluxe",
-    "New Super Mario Bros. U + New Super Luigi U"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Metro",
    "aliases": [
     "Metro franchise",
@@ -6784,6 +6613,19 @@
    "rank": 4
   },
   {
+   "name": "Super Mario 3D Land",
+   "aliases": [
+    "SM3DL",
+    "3D Land",
+    "Mario 3DS",
+    "Mario 3D Land",
+    "Super Mario 3DS",
+    "Super Mario Bros 3DS",
+    "Super Mario Bros. 3D Land"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Super Mario All-Stars",
    "aliases": [
     "Mario All-Stars",
@@ -6795,19 +6637,6 @@
     "Super Mario All Stars Limited Edition",
     "Super Mario Collection Special Package",
     "Super Mario All-Stars/Super Mario World"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Super Mario 3D Land",
-   "aliases": [
-    "SM3DL",
-    "3D Land",
-    "Mario 3DS",
-    "Mario 3D Land",
-    "Super Mario 3DS",
-    "Super Mario Bros 3DS",
-    "Super Mario Bros. 3D Land"
    ],
    "rank": 4
   },
@@ -6869,6 +6698,15 @@
    "rank": 4
   },
   {
+   "name": "Secret of Mana",
+   "aliases": [
+    "Secret of Mana OST",
+    "Secret of Mana Remake",
+    "Secret of Mana Original Sound Track"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Legacy of Kain",
    "aliases": [],
    "rank": 4
@@ -6882,19 +6720,8 @@
    "rank": 4
   },
   {
-   "name": "Secret of Mana",
-   "aliases": [
-    "Secret of Mana OST",
-    "Secret of Mana Remake",
-    "Secret of Mana Original Sound Track"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Tomb Raider III",
-   "aliases": [
-    "Tomb Raider 3"
-   ],
+   "aliases": [],
    "rank": 4
   },
   {
@@ -6907,8 +6734,7 @@
   {
    "name": "Dishonored 2",
    "aliases": [
-    "Dishonoured 2",
-    "Dishonored II"
+    "Dishonoured 2"
    ],
    "rank": 4
   },
@@ -6940,17 +6766,13 @@
    "name": "Super Street Fighter II",
    "aliases": [
     "SSFII",
-    "Super Street Fighter 2",
-    "Super Street Fighter 2 - The New Challengers",
-    "Super Street Fighter II - The New Challengers"
+    "Super Street Fighter 2 - The New Challengers"
    ],
    "rank": 4
   },
   {
    "name": "Dragon's Dogma 2",
-   "aliases": [
-    "Dragon's Dogma II"
-   ],
+   "aliases": [],
    "rank": 4
   },
   {
@@ -7050,16 +6872,6 @@
    "rank": 4
   },
   {
-   "name": "Mortal Kombat 3",
-   "aliases": [
-    "MK3",
-    "Kombat Kode",
-    "Mortal Kombat III",
-    "Ultimate Kombat Kode"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Jak and Daxter: The Precursor Legacy",
    "aliases": [
     "Jak 1",
@@ -7071,10 +6883,18 @@
    "rank": 4
   },
   {
+   "name": "Mortal Kombat 3",
+   "aliases": [
+    "MK3",
+    "Kombat Kode",
+    "Ultimate Kombat Kode"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Luigi's Mansion 3",
    "aliases": [
     "Luigi Mansion 3",
-    "Luigi’s Mansion III",
     "Luigi’s Mansion Three"
    ],
    "rank": 4
@@ -7096,19 +6916,19 @@
    "rank": 4
   },
   {
-   "name": "Chrono Cross",
-   "aliases": [
-    "Chrono Cross plot",
-    "Chrono Cross Remastered"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Dirge of Cerberus: Final Fantasy VII",
    "aliases": [
     "Docffvii",
     "Dirge of Cerberus",
     "Final Fantasy VII DIRGE of CERBERUS"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Chrono Cross",
+   "aliases": [
+    "Chrono Cross plot",
+    "Chrono Cross Remastered"
    ],
    "rank": 4
   },
@@ -7212,10 +7032,17 @@
    "name": "Dr. Mario",
    "aliases": [
     "Dr. Wario",
-    "Doctor Mario",
     "BS Dr. Mario",
     "VS. Dr. Mario",
     "Dr. Mario & Puzzle League"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tomodachi Life: Living the Dream",
+   "aliases": [
+    "Tomodachi Life 2",
+    "Tomodachi Life switch"
    ],
    "rank": 4
   },
@@ -7228,14 +7055,6 @@
     "Burnout three",
     "Burnout takedown",
     "Burnout three takedown"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Tomodachi Life: Living the Dream",
-   "aliases": [
-    "Tomodachi Life 2",
-    "Tomodachi Life switch"
    ],
    "rank": 4
   },
@@ -7320,7 +7139,6 @@
   {
    "name": "Civilization II",
    "aliases": [
-    "Civilization 2",
     "Civilisation 2",
     "Civilization two",
     "Civilization II Gold",
@@ -7339,9 +7157,7 @@
   },
   {
    "name": "Bayonetta 3",
-   "aliases": [
-    "Bayonetta III"
-   ],
+   "aliases": [],
    "rank": 4
   },
   {
@@ -7379,6 +7195,14 @@
    "rank": 4
   },
   {
+   "name": "Metroid Fusion",
+   "aliases": [
+    "Metroid 4",
+    "Fusion Suit"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Mario Kart: Double Dash",
    "aliases": [
     "MKDD",
@@ -7391,15 +7215,6 @@
     "MK Double Dash!!",
     "Mario Kart Gamecube",
     "Mario Kart Double Dash Bonus Disc"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Metroid Fusion",
-   "aliases": [
-    "Metroid 4",
-    "Metroid IV",
-    "Fusion Suit"
    ],
    "rank": 4
   },
@@ -7436,8 +7251,14 @@
    "rank": 4
   },
   {
-   "name": "Satisfactory",
-   "aliases": [],
+   "name": "Hearts of Iron",
+   "aliases": [
+    "HoI",
+    "HOI1",
+    "HOII",
+    "Hearts of Iron I",
+    "Hearts of Iron 1"
+   ],
    "rank": 4
   },
   {
@@ -7451,14 +7272,16 @@
    "rank": 4
   },
   {
-   "name": "Hearts of Iron",
+   "name": "Tekken 4",
    "aliases": [
-    "HoI",
-    "HOI1",
-    "HOII",
-    "Hearts of Iron I",
-    "Hearts of Iron 1"
+    "Tekken Four",
+    "Tekken 4 Original Sound Tracks"
    ],
+   "rank": 4
+  },
+  {
+   "name": "Satisfactory",
+   "aliases": [],
    "rank": 4
   },
   {
@@ -7467,14 +7290,6 @@
     "Croc",
     "Croc 1",
     "Legend of the Gobbos"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Tekken 4",
-   "aliases": [
-    "Tekken Four",
-    "Tekken 4 Original Sound Tracks"
    ],
    "rank": 4
   },
@@ -7506,17 +7321,8 @@
    "name": "Dragon Quest III",
    "aliases": [
     "DQIII",
-    "Dragon Quest 3",
     "Dragon Warrior 3",
-    "Dragon Warrior III",
     "Dragon Quest III HD-2D Remake"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "The Legend of Zelda: Tri Force Heroes",
-   "aliases": [
-    "Triforce Heroes"
    ],
    "rank": 4
   },
@@ -7529,9 +7335,24 @@
    "rank": 4
   },
   {
+   "name": "The Legend of Zelda: Tri Force Heroes",
+   "aliases": [
+    "Triforce Heroes"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Golden Axe",
    "aliases": [
     "Golden Axe I"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "EA Sports FC 24",
+   "aliases": [
+    "FC24",
+    "Electronic Arts Sports Football Club 24"
    ],
    "rank": 4
   },
@@ -7563,16 +7384,19 @@
    "rank": 4
   },
   {
-   "name": "EA Sports FC 24",
-   "aliases": [
-    "FC24",
-    "Electronic Arts Sports Football Club 24"
-   ],
+   "name": "Machinarium",
+   "aliases": [],
    "rank": 4
   },
   {
-   "name": "Machinarium",
-   "aliases": [],
+   "name": "Dragon Quest VII",
+   "aliases": [
+    "DQVII",
+    "DQ VII",
+    "Dragon Warrior 7",
+    "Dragon Quest VII Reimagined",
+    "Dragon Quest VII Eden no Senshitachi"
+   ],
    "rank": 4
   },
   {
@@ -7580,18 +7404,6 @@
    "aliases": [
     "Pikmin 1",
     "New Play Control! Pikmin"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Dragon Quest VII",
-   "aliases": [
-    "DQVII",
-    "Dragon Quest 7",
-    "Dragon Warrior 7",
-    "Dragon Warrior VII",
-    "Dragon Quest VII Reimagined",
-    "Dragon Quest VII Eden no Senshitachi"
    ],
    "rank": 4
   },
@@ -7698,9 +7510,7 @@
   },
   {
    "name": "Midnight Club II",
-   "aliases": [
-    "Midnight Club 2"
-   ],
+   "aliases": [],
    "rank": 4
   },
   {
@@ -7741,11 +7551,6 @@
    "rank": 4
   },
   {
-   "name": "Fate/Grand Order",
-   "aliases": [],
-   "rank": 4
-  },
-  {
    "name": "Crash Bandicoot N. Sane Trilogy",
    "aliases": [
     "N Sane Trilogy",
@@ -7764,6 +7569,11 @@
     "Super Mario Party 2",
     "Mario Party Jamboree"
    ],
+   "rank": 4
+  },
+  {
+   "name": "Fate/Grand Order",
+   "aliases": [],
    "rank": 4
   },
   {
@@ -7798,7 +7608,6 @@
    "name": "Fez",
    "aliases": [
     "Fez 2",
-    "Fez II",
     "Fez game"
    ],
    "rank": 4
@@ -7826,15 +7635,6 @@
    "rank": 4
   },
   {
-   "name": "Big Rigs: Over the Road Racing",
-   "aliases": [
-    "BROTRR",
-    "Big Rigs",
-    "Over the Road Racing"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Pro Evolution Soccer 6",
    "aliases": [
     "PES6",
@@ -7845,26 +7645,20 @@
    "rank": 4
   },
   {
+   "name": "Big Rigs: Over the Road Racing",
+   "aliases": [
+    "BROTRR",
+    "Big Rigs",
+    "Over the Road Racing"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Soulcalibur II",
    "aliases": [
-    "Soulcalibur 2",
     "Soul Caliber 2",
-    "Soul Caliber II",
-    "Soulcalibur 2 HD Online",
-    "Soulcalibur II HD Online"
+    "Soulcalibur 2 HD Online"
    ],
-   "rank": 4
-  },
-  {
-   "name": "StarCraft II",
-   "aliases": [
-    "StarCraft2"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Elite",
-   "aliases": [],
    "rank": 4
   },
   {
@@ -7884,6 +7678,16 @@
    "rank": 4
   },
   {
+   "name": "StarCraft II",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Elite",
+   "aliases": [],
+   "rank": 4
+  },
+  {
    "name": "Mewgenics",
    "aliases": [],
    "rank": 4
@@ -7895,11 +7699,6 @@
     "Fate of Atlantis",
     "Indiana Jones and the Fate of Atlantis quotes"
    ],
-   "rank": 4
-  },
-  {
-   "name": "Dune: Awakening",
-   "aliases": [],
    "rank": 4
   },
   {
@@ -7916,6 +7715,11 @@
    "rank": 4
   },
   {
+   "name": "Dune: Awakening",
+   "aliases": [],
+   "rank": 4
+  },
+  {
    "name": "Halo Wars",
    "aliases": [
     "Halo RTS",
@@ -7928,9 +7732,7 @@
    "name": "Super Castlevania IV",
    "aliases": [
     "Castlevania 4",
-    "Castlevania IV",
-    "Super Castlevania",
-    "Super Castlevania 4"
+    "Super Castlevania"
    ],
    "rank": 4
   },
@@ -7998,13 +7800,6 @@
    "rank": 4
   },
   {
-   "name": "Horizon",
-   "aliases": [
-    "Horizon 2074"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Mario & Sonic at the Olympic Games",
    "aliases": [
     "Mario & Sonic 2008",
@@ -8016,6 +7811,13 @@
     "Sonic & Mario at the Olympic Games",
     "Mario vs Sonic at the Olympic Games",
     "Mario vs sonic at the olimpic winter games"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Horizon",
+   "aliases": [
+    "Horizon 2074"
    ],
    "rank": 4
   },
@@ -8102,6 +7904,16 @@
    "rank": 4
   },
   {
+   "name": "Marvel: Ultimate Alliance",
+   "aliases": [
+    "MUA1",
+    "Marvel alliance",
+    "Ultimate Alliance",
+    "Marvel ultimate Alliance 1+2"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Meccha Chameleon",
    "aliases": [
     "Mecha Chameleon",
@@ -8137,16 +7949,6 @@
    "rank": 4
   },
   {
-   "name": "Marvel: Ultimate Alliance",
-   "aliases": [
-    "MUA1",
-    "Marvel alliance",
-    "Ultimate Alliance",
-    "Marvel ultimate Alliance 1+2"
-   ],
-   "rank": 4
-  },
-  {
    "name": "To the Moon",
    "aliases": [
     "The Last Hour of an Epic TO THE MOON RPG"
@@ -8160,8 +7962,14 @@
   },
   {
    "name": "Quake 4",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Gravity Rush",
    "aliases": [
-    "Quake IV"
+    "Gravity Daze",
+    "Gravity Rush Remastered"
    ],
    "rank": 4
   },
@@ -8172,14 +7980,6 @@
     "Elden Ring Nightrein",
     "Eruden Ringu Naitorein",
     "Elden ring neightreign"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Gravity Rush",
-   "aliases": [
-    "Gravity Daze",
-    "Gravity Rush Remastered"
    ],
    "rank": 4
   },
@@ -8250,19 +8050,19 @@
    "rank": 5
   },
   {
-   "name": "The Legend of Zelda: Majora's Mask 3D",
-   "aliases": [
-    "Mm3d",
-    "Majora's Mask 3D"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Ratchet & Clank Future: Tools of Destruction",
    "aliases": [
     "Ratchet and clank 6",
     "Ratchet & Clank future",
     "Ratchet and clank tools of destruction"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Legend of Zelda: Majora's Mask 3D",
+   "aliases": [
+    "Mm3d",
+    "Majora's Mask 3D"
    ],
    "rank": 5
   },
@@ -8312,9 +8112,7 @@
    "name": "Star Wars Battlefront",
    "aliases": [
     "Battlefront 3",
-    "Battlefront III",
-    "Star Wars Battlefront 3",
-    "Starwars battlefront III"
+    "Star Wars Battlefront 3"
    ],
    "rank": 5
   },
@@ -8350,6 +8148,16 @@
    "rank": 5
   },
   {
+   "name": "Animal Crossing: Wild World",
+   "aliases": [
+    "ACww",
+    "Animal Crossing 2",
+    "Animal Crossing DS",
+    "Come to Animal Forest"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Donkey Kong Country: Tropical Freeze",
    "aliases": [
     "DKC5",
@@ -8364,16 +8172,6 @@
    "rank": 5
   },
   {
-   "name": "Animal Crossing: Wild World",
-   "aliases": [
-    "ACww",
-    "Animal Crossing 2",
-    "Animal Crossing DS",
-    "Come to Animal Forest"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Guitar Hero World Tour",
    "aliases": [
     "GHIV",
@@ -8382,7 +8180,6 @@
     "Bike Hero",
     "Guitar Hero 4",
     "GH World Tour",
-    "Guitar hero iv",
     "Guitar Hero IIII"
    ],
    "rank": 5
@@ -8431,7 +8228,6 @@
     "Super Mario 2D",
     "New Super Mario Bros 3",
     "New Super Mario Bros 3DS",
-    "New Super Mario Bros. II",
     "New Super Mario Bros. Two",
     "New Super Mario Brothers 2"
    ],
@@ -8447,17 +8243,17 @@
    "rank": 5
   },
   {
+   "name": "Ace Combat 2",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Fire Emblem Engage",
    "aliases": [
     "FE17",
     "Emblem Ring",
     "Fire Emblem 17"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Ace Combat 2",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -8476,6 +8272,16 @@
    "rank": 5
   },
   {
+   "name": "Metroid Prime 3: Corruption",
+   "aliases": [
+    "MP3C",
+    "Metroid prime 3",
+    "Metroid Corruption",
+    "Metroid Prime Corruption"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Super Mario 64 DS",
    "aliases": [
     "64 DS",
@@ -8490,16 +8296,6 @@
     "Mario Bros 64 for Nintendo DS",
     "Super Mario 64 for Nintendo DS",
     "Super Mario Bros 64 for Nintendo DS"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Metroid Prime 3: Corruption",
-   "aliases": [
-    "MP3C",
-    "Metroid prime 3",
-    "Metroid Corruption",
-    "Metroid Prime Corruption"
    ],
    "rank": 5
   },
@@ -8600,13 +8396,6 @@
    "rank": 5
   },
   {
-   "name": "Uncharted: The Nathan Drake Collection",
-   "aliases": [
-    "Nathan Drake Collection"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Captain Toad: Treasure Tracker",
    "aliases": [
     "Captain Toad",
@@ -8615,14 +8404,9 @@
    "rank": 5
   },
   {
-   "name": "Mario Kart Tour",
+   "name": "Uncharted: The Nathan Drake Collection",
    "aliases": [
-    "MK Tour",
-    "Kart Tour",
-    "Mario Kat iOS",
-    "Mario kart phone",
-    "Mario Kart Mobile",
-    "Mario Kart Android"
+    "Nathan Drake Collection"
    ],
    "rank": 5
   },
@@ -8673,6 +8457,18 @@
    "rank": 5
   },
   {
+   "name": "Mario Kart Tour",
+   "aliases": [
+    "MK Tour",
+    "Kart Tour",
+    "Mario Kat iOS",
+    "Mario kart phone",
+    "Mario Kart Mobile",
+    "Mario Kart Android"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Sakura Wars",
    "aliases": [
     "Sakura Taisen",
@@ -8696,11 +8492,6 @@
     "Havok Game Dynamics SDK",
     "Havok Technology Suites"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Ludo King",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -8751,7 +8542,6 @@
    "name": "Civilization III",
    "aliases": [
     "Civ III",
-    "Civilization 3",
     "Civilazation III",
     "Civilization three",
     "Sid Meier's Civilization III"
@@ -8759,11 +8549,8 @@
    "rank": 5
   },
   {
-   "name": "Kid Icarus",
-   "aliases": [
-    "Kid icarus wii",
-    "Kid Icarus for NES and Virtual Console"
-   ],
+   "name": "Ludo King",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -8778,11 +8565,29 @@
    "rank": 5
   },
   {
+   "name": "Kid Icarus",
+   "aliases": [
+    "Kid icarus wii",
+    "Kid Icarus for NES and Virtual Console"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Stronghold: Crusader",
    "aliases": [
     "Stronghold extreme",
     "Stornghold crusader",
     "Stronghold crusader extreme"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Need for Speed: High Stakes",
+   "aliases": [
+    "NFSHS",
+    "NFS High Stakes",
+    "Need for Speed 4",
+    "Need for Speed Road Challenge"
    ],
    "rank": 5
   },
@@ -8794,17 +8599,6 @@
   {
    "name": "InZOI",
    "aliases": [],
-   "rank": 5
-  },
-  {
-   "name": "Need for Speed: High Stakes",
-   "aliases": [
-    "NFSHS",
-    "NFS High Stakes",
-    "Need for Speed 4",
-    "Need for Speed IV",
-    "Need for Speed Road Challenge"
-   ],
    "rank": 5
   },
   {
@@ -8862,17 +8656,7 @@
    "name": "Metroid II: Return of Samus",
    "aliases": [
     "Metroid 2",
-    "Metroid II",
-    "Return of samus",
-    "Metroid 2 – Return of Samus"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Kirby Super Star",
-   "aliases": [
-    "Kirby DX",
-    "Kirby Fun Pack"
+    "Return of samus"
    ],
    "rank": 5
   },
@@ -8893,18 +8677,6 @@
    "rank": 5
   },
   {
-   "name": "Mortal Kombat vs. DC Universe",
-   "aliases": [
-    "Mortal kombat 8",
-    "MK vs DC Universe",
-    "Mortal Kombat VIII",
-    "Mortal Kombat vs DC",
-    "Mortal Kombat vs. DCU",
-    "Mortal Kombat versus DC Universe"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Driveclub",
    "aliases": [
     "Driveclub VR",
@@ -8913,10 +8685,20 @@
    "rank": 5
   },
   {
+   "name": "Mortal Kombat vs. DC Universe",
+   "aliases": [
+    "Mortal kombat 8",
+    "MK vs DC Universe",
+    "Mortal Kombat vs DC",
+    "Mortal Kombat vs. DCU",
+    "Mortal Kombat versus DC Universe"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Crusader Kings II",
    "aliases": [
-    "CKII",
-    "Crusader Kings 2"
+    "CKII"
    ],
    "rank": 5
   },
@@ -8943,9 +8725,7 @@
    "name": "Dragon Quest IV",
    "aliases": [
     "DQIV",
-    "Dragon Quest 4",
-    "Dragon Warrior 4",
-    "Dragon Warrior IV"
+    "Dragon Warrior 4"
    ],
    "rank": 5
   },
@@ -8956,9 +8736,12 @@
   },
   {
    "name": "Soulcalibur VI",
-   "aliases": [
-    "Soulcalibur 6"
-   ],
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Total War: Three Kingdoms",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -8969,23 +8752,18 @@
    "rank": 5
   },
   {
-   "name": "Total War: Three Kingdoms",
-   "aliases": [],
+   "name": "Donkey Kong Jr.",
+   "aliases": [
+    "Donkey Kong 2",
+    "Donkey Kong Junior",
+    "Saving Donkey Kong"
+   ],
    "rank": 5
   },
   {
    "name": "Altered Beast",
    "aliases": [
     "Alter Beast"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Donkey Kong Jr.",
-   "aliases": [
-    "Donkey Kong 2",
-    "Donkey Kong Junior",
-    "Saving Donkey Kong"
    ],
    "rank": 5
   },
@@ -9008,6 +8786,14 @@
    "rank": 5
   },
   {
+   "name": "Kirby Super Star",
+   "aliases": [
+    "Kirby DX",
+    "Kirby Fun Pack"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Command & Conquer: Tiberian Sun",
    "aliases": [
     "Tiberian Sun",
@@ -9015,6 +8801,15 @@
     "C&C Tiberian Sun",
     "CnC Tiberian Sun",
     "Command & Conquer 2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "MySims",
+   "aliases": [
+    "MySims 1",
+    "My Sims DS",
+    "MySims Cozy Bundle"
    ],
    "rank": 5
   },
@@ -9030,22 +8825,11 @@
    "rank": 5
   },
   {
-   "name": "MySims",
-   "aliases": [
-    "MySims 1",
-    "My Sims DS",
-    "MySims Cozy Bundle"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Dragon Quest IX",
    "aliases": [
     "Dq9",
-    "Dragon Quest 9",
     "Dragon Quest DS",
     "Dragon warrior 9",
-    "Dragon Warrior IX",
     "Dragon quest ix hoshizora no mamoribito"
    ],
    "rank": 5
@@ -9093,7 +8877,6 @@
   {
    "name": "Driver 2",
    "aliases": [
-    "Driver II",
     "Driver Two",
     "Driver 2 Advance"
    ],
@@ -9157,7 +8940,6 @@
    "name": "Street Fighter Alpha 2",
    "aliases": [
     "Street Fighter Zero 2",
-    "Street Fighter Alpha II",
     "Street Fighter Zero 2 Dash",
     "Street Fighter Zero 2 Alpha"
    ],
@@ -9171,18 +8953,6 @@
   {
    "name": "Ghosts 'n Goblins",
    "aliases": [],
-   "rank": 5
-  },
-  {
-   "name": "Mario Kart: Super Circuit",
-   "aliases": [
-    "MKSC",
-    "Mario Kart 3",
-    "Super Circuit",
-    "Mario Kart GBA",
-    "Mario Kart Advance",
-    "Super Mario Kart Advance"
-   ],
    "rank": 5
   },
   {
@@ -9204,13 +8974,6 @@
    "rank": 5
   },
   {
-   "name": "Tomodachi Life",
-   "aliases": [
-    "Tomodachi Life For Nintendo 3DS"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Dave the Diver",
    "aliases": [
     "Bancho the Chef",
@@ -9219,10 +8982,29 @@
    "rank": 5
   },
   {
+   "name": "Tomodachi Life",
+   "aliases": [
+    "Tomodachi Life For Nintendo 3DS"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Super Mario Run",
    "aliases": [
     "Mario Run",
     "Super Mario Bros. Run"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario Kart: Super Circuit",
+   "aliases": [
+    "MKSC",
+    "Mario Kart 3",
+    "Super Circuit",
+    "Mario Kart GBA",
+    "Mario Kart Advance",
+    "Super Mario Kart Advance"
    ],
    "rank": 5
   },
@@ -9288,19 +9070,18 @@
    "rank": 5
   },
   {
-   "name": "Battlefield Vietnam",
-   "aliases": [
-    "BF Vietnam"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Monkey Island 2: LeChuck's Revenge",
    "aliases": [
     "Monkey Island 2",
     "LeChuck's Revenge",
-    "Secret of Monkey Island 2",
-    "Secret of Monkey Island II"
+    "Secret of Monkey Island 2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Battlefield Vietnam",
+   "aliases": [
+    "BF Vietnam"
    ],
    "rank": 5
   },
@@ -9330,8 +9111,6 @@
     "Gh2",
     "GHII",
     "G hero 2",
-    "G hero ii",
-    "Guitar Hero 2",
     "Guitar hero two",
     "Guitar hero 2 for 360"
    ],
@@ -9526,11 +9305,10 @@
    "rank": 5
   },
   {
-   "name": "Kingdom Hearts HD 2.8 Final Chapter Prologue",
+   "name": "Mario Party 8",
    "aliases": [
-    "Kingdom Hearts 2.8",
-    "Kingdom Hearts χ Backcover",
-    "Kingdom Hearts HD II.8 Final Chapter Prologue"
+    "Mario Part 8",
+    "Mario Party Eight"
    ],
    "rank": 5
   },
@@ -9540,11 +9318,10 @@
    "rank": 5
   },
   {
-   "name": "Mario Party 8",
+   "name": "Kingdom Hearts HD 2.8 Final Chapter Prologue",
    "aliases": [
-    "Mario Part 8",
-    "Mario Party VIII",
-    "Mario Party Eight"
+    "Kingdom Hearts 2.8",
+    "Kingdom Hearts χ Backcover"
    ],
    "rank": 5
   },
@@ -9563,9 +9340,7 @@
   },
   {
    "name": "Dino Crisis 2",
-   "aliases": [
-    "Dino Crisis II"
-   ],
+   "aliases": [],
    "rank": 5
   },
   {
@@ -9603,9 +9378,10 @@
    "rank": 5
   },
   {
-   "name": "Valkyria Chronicles",
+   "name": "Sonic Advance",
    "aliases": [
-    "Valkyria Chronicles Remastered"
+    "Sonic Advance1",
+    "Sonic the Hedgehog Advance"
    ],
    "rank": 5
   },
@@ -9615,10 +9391,9 @@
    "rank": 5
   },
   {
-   "name": "Sonic Advance",
+   "name": "Valkyria Chronicles",
    "aliases": [
-    "Sonic Advance1",
-    "Sonic the Hedgehog Advance"
+    "Valkyria Chronicles Remastered"
    ],
    "rank": 5
   },
@@ -9637,6 +9412,13 @@
    "rank": 5
   },
   {
+   "name": "EA Sports FC 25",
+   "aliases": [
+    "FC25"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Kirby Star Allies",
    "aliases": [
     "Friend Star",
@@ -9647,15 +9429,15 @@
    "rank": 5
   },
   {
-   "name": "EA Sports FC 25",
-   "aliases": [
-    "FC25"
-   ],
+   "name": "No Rest for the Wicked",
+   "aliases": [],
    "rank": 5
   },
   {
-   "name": "No Rest for the Wicked",
-   "aliases": [],
+   "name": "Ni no Kuni: Wrath of the White Witch",
+   "aliases": [
+    "Wrath of the White Witch"
+   ],
    "rank": 5
   },
   {
@@ -9667,13 +9449,6 @@
    "name": "Spider-Man 2",
    "aliases": [
     "Spider-man 2 game"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Ni no Kuni: Wrath of the White Witch",
-   "aliases": [
-    "Wrath of the White Witch"
    ],
    "rank": 5
   },
@@ -9761,9 +9536,7 @@
   },
   {
    "name": "Splatoon 3",
-   "aliases": [
-    "Splatoon III"
-   ],
+   "aliases": [],
    "rank": 5
   },
   {
@@ -9773,6 +9546,31 @@
     "Skies of Arcadia HD",
     "Eternal Arcadia Legends",
     "Skies of Arcadia Legends"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Splatoon 2",
+   "aliases": [
+    "Spla2oon",
+    "Splatoon Two"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sonic and the Secret Rings",
+   "aliases": [
+    "SatSR",
+    "Sonic Wii",
+    "Secret Rings",
+    "Sonic Wildfire",
+    "Darkspine Sonic",
+    "Shahra the Genie",
+    "Darkspines Sonic",
+    "Seven Rings In Hand",
+    "Shahra the Ring Genie",
+    "Sharha the Ring Genie",
+    "Sonic and the Secret of the Rings"
    ],
    "rank": 5
   },
@@ -9793,32 +9591,6 @@
     "Gamescom 2020",
     "Gamescom 2019",
     "Gamescom Opening Night Live"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Splatoon 2",
-   "aliases": [
-    "Spla2oon",
-    "Splatoon II",
-    "Splatoon Two"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Sonic and the Secret Rings",
-   "aliases": [
-    "SatSR",
-    "Sonic Wii",
-    "Secret Rings",
-    "Sonic Wildfire",
-    "Darkspine Sonic",
-    "Shahra the Genie",
-    "Darkspines Sonic",
-    "Seven Rings In Hand",
-    "Shahra the Ring Genie",
-    "Sharha the Ring Genie",
-    "Sonic and the Secret of the Rings"
    ],
    "rank": 5
   },
@@ -9883,9 +9655,7 @@
     "LSW2",
     "LSWII",
     "Lego Star wars 2",
-    "LEGO Star Wars II",
-    "Lego Star Wars II Mobile",
-    "Lego Star wars 2 The original trilogy"
+    "Lego Star Wars II Mobile"
    ],
    "rank": 5
   },
@@ -9902,8 +9672,18 @@
   },
   {
    "name": "Jak 3",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "SimCity 3000",
    "aliases": [
-    "Jak III"
+    "SC3000",
+    "SimCity 3",
+    "SimCity for iPhone",
+    "SimCity World Edition",
+    "SimCity 3000 Unlimited",
+    "SimCity 3000 World Edition"
    ],
    "rank": 5
   },
@@ -9925,29 +9705,6 @@
    "rank": 5
   },
   {
-   "name": "SimCity 3000",
-   "aliases": [
-    "SC3000",
-    "SimCity 3",
-    "SimCity for iPhone",
-    "SimCity World Edition",
-    "SimCity 3000 Unlimited",
-    "SimCity 3000 World Edition"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Adventure Island",
-   "aliases": [
-    "Hudson Adventure Island",
-    "Hudson's Adventure Island",
-    "Adventure Island in the Pacific",
-    "Master Takahashi's Adventure Island",
-    "Adventure Island Quest by Takahashi Meijin"
-   ],
-   "rank": 5
-  },
-  {
    "name": "WWE SmackDown vs. Raw 2008",
    "aliases": [
     "SVR08",
@@ -9959,6 +9716,17 @@
     "Smackdown vs raw 2008",
     "WWE Smackdown Vs Raw 08",
     "WWE SmackDown vs. Raw 2008 Featuring ECW"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Adventure Island",
+   "aliases": [
+    "Hudson Adventure Island",
+    "Hudson's Adventure Island",
+    "Adventure Island in the Pacific",
+    "Master Takahashi's Adventure Island",
+    "Adventure Island Quest by Takahashi Meijin"
    ],
    "rank": 5
   },
@@ -9990,7 +9758,7 @@
   {
    "name": "Thief II",
    "aliases": [
-    "Thief 2"
+    "Theif 2"
    ],
    "rank": 5
   },
@@ -10011,16 +9779,16 @@
    "rank": 5
   },
   {
-   "name": "Crash Bash",
+   "name": "Mario Party 9",
    "aliases": [
-    "Crash Bandicoot Carnival"
+    "Mario Party Nine"
    ],
    "rank": 5
   },
   {
-   "name": "Mario Party 9",
+   "name": "Crash Bash",
    "aliases": [
-    "Mario Party Nine"
+    "Crash Bandicoot Carnival"
    ],
    "rank": 5
   },
@@ -10029,11 +9797,6 @@
    "aliases": [
     "Daytona USA Evolution"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Streets of Rage",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -10055,18 +9818,28 @@
   },
   {
    "name": "Streets of Rage 2",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Brain Age: Train Your Brain in Minutes a Day!",
    "aliases": [
-    "Streets of Rage II"
+    "Brainage",
+    "Brain Training for Adults",
+    "Dr. Kawashima’s Brain Training"
    ],
+   "rank": 5
+  },
+  {
+   "name": "Streets of Rage",
+   "aliases": [],
    "rank": 5
   },
   {
    "name": "Dragon Quest VI",
    "aliases": [
     "DQ6",
-    "Dragon Quest 6",
     "Dragon warrior 6",
-    "Dragon Warrior VI",
     "Dragon Quest VI Maboroshi no Daichi"
    ],
    "rank": 5
@@ -10083,17 +9856,7 @@
   {
    "name": "Warcraft III: Reforged",
    "aliases": [
-    "Warcraft 3 Reforged",
     "Warcraft 3 Refunded"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Brain Age: Train Your Brain in Minutes a Day!",
-   "aliases": [
-    "Brainage",
-    "Brain Training for Adults",
-    "Dr. Kawashima’s Brain Training"
    ],
    "rank": 5
   },
@@ -10124,15 +9887,7 @@
    "aliases": [
     "WCIII",
     "Wing Commander 3",
-    "Wing Commander III",
     "Heart of the tiger"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Hotline Miami 2: Wrong Number",
-   "aliases": [
-    "Hotline Miami 2"
    ],
    "rank": 5
   },
@@ -10144,10 +9899,16 @@
    "rank": 5
   },
   {
+   "name": "Hotline Miami 2: Wrong Number",
+   "aliases": [
+    "Hotline Miami 2"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Diablo II: Resurrected",
    "aliases": [
-    "D2 resurrected",
-    "Diablo 2 Resurrected"
+    "D2 resurrected"
    ],
    "rank": 5
   },
@@ -10157,16 +9918,16 @@
    "rank": 5
   },
   {
-   "name": "The Guy Game",
-   "aliases": [],
-   "rank": 5
-  },
-  {
    "name": "Dragon Ball Xenoverse 2",
    "aliases": [
     "Xenoverse 2",
     "Dragon Ball Xenoverse 2 Lite"
    ],
+   "rank": 5
+  },
+  {
+   "name": "The Guy Game",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -10191,13 +9952,6 @@
    "rank": 5
   },
   {
-   "name": "LittleBigPlanet 3",
-   "aliases": [
-    "LittleBigPlanet Three"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Operation Flashpoint: Cold War Crisis",
    "aliases": [
     "Cold War Crisis",
@@ -10206,9 +9960,9 @@
    "rank": 5
   },
   {
-   "name": "Sonic Rush",
+   "name": "LittleBigPlanet 3",
    "aliases": [
-    "Sonic DS"
+    "LittleBigPlanet Three"
    ],
    "rank": 5
   },
@@ -10220,15 +9974,15 @@
    "rank": 5
   },
   {
-   "name": "Super Princess Peach",
-   "aliases": [],
+   "name": "Sonic Rush",
+   "aliases": [
+    "Sonic DS"
+   ],
    "rank": 5
   },
   {
-   "name": "Mario Party 4",
-   "aliases": [
-    "Mario Party Four"
-   ],
+   "name": "Super Princess Peach",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -10239,16 +9993,16 @@
    "rank": 5
   },
   {
-   "name": "Ape Escape",
+   "name": "Ikaruga",
    "aliases": [
-    "Ape Escape 1"
+    "Ikaruga Appreciate"
    ],
    "rank": 5
   },
   {
-   "name": "Ikaruga",
+   "name": "Ape Escape",
    "aliases": [
-    "Ikaruga Appreciate"
+    "Ape Escape 1"
    ],
    "rank": 5
   },
@@ -10262,6 +10016,13 @@
     "Naruto Narutimate Hero 2",
     "Aoi Majuu Uzumaki Naruto",
     "Naruto Ultimate Ninja Heroes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario Party 4",
+   "aliases": [
+    "Mario Party Four"
    ],
    "rank": 5
   },
@@ -10327,13 +10088,6 @@
    "rank": 5
   },
   {
-   "name": "Killer Instinct",
-   "aliases": [
-    "Killer Instinct series"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Level",
    "aliases": [
     "Levels",
@@ -10346,6 +10100,13 @@
     "Level streaming",
     "Video game level",
     "Game Level Editors"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Killer Instinct",
+   "aliases": [
+    "Killer Instinct series"
    ],
    "rank": 5
   },
@@ -10382,14 +10143,6 @@
    "rank": 5
   },
   {
-   "name": "Street Fighter II Turbo",
-   "aliases": [
-    "Street fighter 2 turbo",
-    "Street Fighter II Dash Turbo"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Taiko no Tatsujin",
    "aliases": [
     "Taiko ds",
@@ -10416,18 +10169,15 @@
    "rank": 5
   },
   {
-   "name": "Umbrella Corps",
-   "aliases": [],
+   "name": "Street Fighter II Turbo",
+   "aliases": [
+    "Street Fighter II Dash Turbo"
+   ],
    "rank": 5
   },
   {
-   "name": "Yoshi's Woolly World",
-   "aliases": [
-    "YWW",
-    "Woolly World",
-    "Yoshi's Wooly World",
-    "Poochy & Yoshis Woolly World"
-   ],
+   "name": "Umbrella Corps",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -10454,22 +10204,6 @@
    "rank": 5
   },
   {
-   "name": "Star Wars Jedi Knight: Dark Forces II",
-   "aliases": [
-    "DF2",
-    "Jedi Knight",
-    "Dark forces",
-    "Dark forces 2",
-    "Dark Forces II"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Manor Lords",
-   "aliases": [],
-   "rank": 5
-  },
-  {
    "name": "Daxter",
    "aliases": [],
    "rank": 5
@@ -10482,6 +10216,21 @@
    "rank": 5
   },
   {
+   "name": "Star Wars Jedi Knight: Dark Forces II",
+   "aliases": [
+    "DF2",
+    "Jedi Knight",
+    "Dark forces",
+    "Dark forces 2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Manor Lords",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Mega Man 3",
    "aliases": [
     "Spark Man"
@@ -10489,9 +10238,12 @@
    "rank": 5
   },
   {
-   "name": "Tales from the Borderlands",
+   "name": "Yoshi's Woolly World",
    "aliases": [
-    "TFTB"
+    "YWW",
+    "Woolly World",
+    "Yoshi's Wooly World",
+    "Poochy & Yoshis Woolly World"
    ],
    "rank": 5
   },
@@ -10499,10 +10251,15 @@
    "name": "Dragon Quest II",
    "aliases": [
     "DQII",
-    "Dragon Quest 2",
     "Dragon Warrior 2",
-    "Dragon Warrior II",
     "Dragon Quest II Akuryo no Kamigami"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tales from the Borderlands",
+   "aliases": [
+    "TFTB"
    ],
    "rank": 5
   },
@@ -10519,27 +10276,17 @@
    "rank": 5
   },
   {
-   "name": "Blade Runner",
-   "aliases": [],
-   "rank": 5
-  },
-  {
    "name": "Wario Land 4",
    "aliases": [
     "Wl4",
-    "Wario Land IV",
     "Wario Land Four",
     "Wario Land Advance"
    ],
    "rank": 5
   },
   {
-   "name": "Fire Emblem Warriors: Three Hopes",
-   "aliases": [
-    "Three Hopes",
-    "Fire Emblem Warriors 2",
-    "Fire Emblem Musou Fūkasetsugetsu"
-   ],
+   "name": "Blade Runner",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -10552,6 +10299,15 @@
     "BS F-Zero 2 Grand Prix",
     "BS F-Zero Grand Prix 2",
     "BS F-Zero Grand Prix 1+2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fire Emblem Warriors: Three Hopes",
+   "aliases": [
+    "Three Hopes",
+    "Fire Emblem Warriors 2",
+    "Fire Emblem Musou Fūkasetsugetsu"
    ],
    "rank": 5
   },
@@ -10572,13 +10328,6 @@
     "FighterZ",
     "DB FighterZ",
     "Dragon Ball Fighters"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Mario Party 3",
-   "aliases": [
-    "Mario Party Three"
    ],
    "rank": 5
   },
@@ -10613,14 +10362,6 @@
    "rank": 5
   },
   {
-   "name": "James Bond 007: Agent Under Fire",
-   "aliases": [
-    "Agent under fire",
-    "James Bond 007 in Agent Under Fire"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Star Ocean: The Second Story",
    "aliases": [
     "Star ocean 2",
@@ -10629,9 +10370,24 @@
    "rank": 5
   },
   {
+   "name": "James Bond 007: Agent Under Fire",
+   "aliases": [
+    "Agent under fire",
+    "James Bond 007 in Agent Under Fire"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Dead Rising 3",
    "aliases": [
     "Dead Rising 3 Apocalypse Edition"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario Party 3",
+   "aliases": [
+    "Mario Party Three"
    ],
    "rank": 5
   },
@@ -10647,14 +10403,6 @@
    "rank": 5
   },
   {
-   "name": "Suikoden II",
-   "aliases": [
-    "Suikoden 2",
-    "Genso Suikoden II"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Kirby's Epic Yarn",
    "aliases": [
     "Yin-Yarn",
@@ -10666,17 +10414,17 @@
    "rank": 5
   },
   {
-   "name": "Kirby & the Amazing Mirror",
+   "name": "Suikoden II",
    "aliases": [
-    "Amazing Mirror",
-    "Kirby & Amazing Mirror"
+    "Genso Suikoden II"
    ],
    "rank": 5
   },
   {
-   "name": "Angry Birds 2",
+   "name": "Star Wars: Empire at War",
    "aliases": [
-    "Angry Birds Under Pigstruction"
+    "SWEAW",
+    "Empire at War"
    ],
    "rank": 5
   },
@@ -10697,14 +10445,6 @@
     "Mario + Rabbids Galaxy Battle",
     "Mario and Rabbids Sparks of Hope",
     "Mario Plus Rabbids Sparks of Hope"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Star Wars: Empire at War",
-   "aliases": [
-    "SWEAW",
-    "Empire at War"
    ],
    "rank": 5
   },
@@ -10735,10 +10475,10 @@
    "rank": 5
   },
   {
-   "name": "Tony Hawk's Underground",
+   "name": "Kirby & the Amazing Mirror",
    "aliases": [
-    "Tony Hawk Underground",
-    "Tony Hawk's Underground 1"
+    "Amazing Mirror",
+    "Kirby & Amazing Mirror"
    ],
    "rank": 5
   },
@@ -10764,16 +10504,17 @@
    "rank": 5
   },
   {
-   "name": "Pokémon Super Mystery Dungeon",
+   "name": "Tony Hawk's Underground",
    "aliases": [
-    "Super Mystery Dungeon"
+    "Tony Hawk Underground",
+    "Tony Hawk's Underground 1"
    ],
    "rank": 5
   },
   {
-   "name": "Mario vs. Donkey Kong",
+   "name": "Angry Birds 2",
    "aliases": [
-    "Donkey Kong Plus"
+    "Angry Birds Under Pigstruction"
    ],
    "rank": 5
   },
@@ -10781,8 +10522,14 @@
    "name": "Marble Madness",
    "aliases": [
     "Marble Madness 2",
-    "Marble Madness II",
     "Marble Madness Construction Set"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mario vs. Donkey Kong",
+   "aliases": [
+    "Donkey Kong Plus"
    ],
    "rank": 5
   },
@@ -10855,6 +10602,13 @@
    "rank": 5
   },
   {
+   "name": "Pokémon Super Mystery Dungeon",
+   "aliases": [
+    "Super Mystery Dungeon"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Star Wars Galaxies",
    "aliases": [
     "Star wars galexies"
@@ -10865,7 +10619,6 @@
    "name": "Ultima IV: Quest of the Avatar",
    "aliases": [
     "Ultima 4",
-    "Ultima IV",
     "Ultima IIII"
    ],
    "rank": 5
@@ -10895,9 +10648,15 @@
    "rank": 5
   },
   {
+   "name": "Star Wars: Rogue Squadron",
+   "aliases": [
+    "Rogue Squadron 3D"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Arma 2",
    "aliases": [
-    "ArmA II",
     "ARMA 2 special edition"
    ],
    "rank": 5
@@ -10913,13 +10672,6 @@
    "name": "Arena of Valor",
    "aliases": [
     "Realm of Valor"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Star Wars: Rogue Squadron",
-   "aliases": [
-    "Rogue Squadron 3D"
    ],
    "rank": 5
   },
@@ -10960,27 +10712,11 @@
    "rank": 5
   },
   {
-   "name": "Monster Hunter Generations",
-   "aliases": [
-    "Monster Hunter X",
-    "Monster Hunter XX",
-    "Monster Hunter Cross",
-    "Monster Hunter Double Cross",
-    "Monster Hunter Generations Ultimate"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Perfect Dark Zero",
    "aliases": [
     "Perfect Dark 0",
     "Perfect Dark Zero OST"
    ],
-   "rank": 5
-  },
-  {
-   "name": "The Simpsons: Road Rage",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -10991,6 +10727,11 @@
     "Metroid Prime DS",
     "Metriod Prime Hunters"
    ],
+   "rank": 5
+  },
+  {
+   "name": "The Simpsons: Road Rage",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -11009,6 +10750,11 @@
    "rank": 5
   },
   {
+   "name": "Battlezone",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Mario & Sonic at the Olympic Winter Games",
    "aliases": [
     "Mario & Sonic 2010",
@@ -11016,11 +10762,6 @@
     "Sonic at the Olympic Winter Games",
     "Mario & Sonic at the Winter Olympic Games"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Battlezone",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -11032,12 +10773,13 @@
    "rank": 5
   },
   {
-   "name": "Xevious",
+   "name": "Monster Hunter Generations",
    "aliases": [
-    "Xevios",
-    "Xeviour",
-    "Super Xevious",
-    "Xevious the avenger"
+    "Monster Hunter X",
+    "Monster Hunter XX",
+    "Monster Hunter Cross",
+    "Monster Hunter Double Cross",
+    "Monster Hunter Generations Ultimate"
    ],
    "rank": 5
   },
@@ -11068,13 +10810,12 @@
    "rank": 5
   },
   {
-   "name": "Ninja Gaiden II",
+   "name": "Xevious",
    "aliases": [
-    "NGII",
-    "Ninja Gaiden 2",
-    "Ninja Gaiden 2 Sigma",
-    "Ninja Gaiden Sigma II",
-    "Ninja Gaiden Sigma Plus 2"
+    "Xevios",
+    "Xeviour",
+    "Super Xevious",
+    "Xevious the avenger"
    ],
    "rank": 5
   },
@@ -11094,6 +10835,16 @@
    "rank": 5
   },
   {
+   "name": "Ninja Gaiden II",
+   "aliases": [
+    "NGII",
+    "Ninja Gaiden 2 Sigma",
+    "Ninja Gaiden Sigma II",
+    "Ninja Gaiden Sigma Plus 2"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Beat Saber",
    "aliases": [
     "Beat Games",
@@ -11105,13 +10856,6 @@
   {
    "name": "Her Story",
    "aliases": [],
-   "rank": 5
-  },
-  {
-   "name": "Star Wars: Shadows of the Empire",
-   "aliases": [
-    "Shadows of the Empire"
-   ],
    "rank": 5
   },
   {
@@ -11128,6 +10872,13 @@
     "Crystal chronicles",
     "Crystal Chronicles series",
     "Final Fantasy Crystal Chronicles series"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Star Wars: Shadows of the Empire",
+   "aliases": [
+    "Shadows of the Empire"
    ],
    "rank": 5
   },
@@ -11150,15 +10901,7 @@
     "Rainbow Six 6",
     "Rainbow 6 Vegas 2",
     "Rainbow Six Vegas 2",
-    "Rainbow Six Vegas II",
     "Tom Clancy's Rainbow Six 6"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Forza Motorsport 5",
-   "aliases": [
-    "Forza 5"
    ],
    "rank": 6
   },
@@ -11194,17 +10937,17 @@
    "rank": 6
   },
   {
-   "name": "MotorStorm",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Mario Tennis",
    "aliases": [
     "Mario Tennis 64",
     "Mario Tennis GB",
     "Mario Tennis GBC"
    ],
+   "rank": 6
+  },
+  {
+   "name": "MotorStorm",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -11215,17 +10958,23 @@
    "rank": 6
   },
   {
-   "name": "Pokémon Mystery Dungeon: Explorers of Sky",
+   "name": "Mario Party 7",
    "aliases": [
-    "Explorers of Sky"
+    "Mario Party Seven"
    ],
    "rank": 6
   },
   {
-   "name": "Mario Party 7",
+   "name": "Forza Motorsport 5",
    "aliases": [
-    "Mario Party VII",
-    "Mario Party Seven"
+    "Forza 5"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pokémon Mystery Dungeon: Explorers of Sky",
+   "aliases": [
+    "Explorers of Sky"
    ],
    "rank": 6
   },
@@ -11239,7 +10988,6 @@
    "aliases": [
     "Ultima 7",
     "Black Gate",
-    "Ultima vii",
     "The Dark Key",
     "The Fellowship",
     "The Black Sword",
@@ -11282,15 +11030,15 @@
    "rank": 6
   },
   {
+   "name": "DuckTales",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Wipeout 2097",
    "aliases": [
     "Wipeout XL"
    ],
-   "rank": 6
-  },
-  {
-   "name": "DuckTales",
-   "aliases": [],
    "rank": 6
   },
   {
@@ -11314,6 +11062,14 @@
    "rank": 6
   },
   {
+   "name": "Qix",
+   "aliases": [
+    "Super Qix",
+    "Qix II-Tournament"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Rhythm Heaven",
    "aliases": [
     "Rhythm World",
@@ -11324,25 +11080,13 @@
    "rank": 6
   },
   {
-   "name": "Qix",
-   "aliases": [
-    "Super Qix",
-    "Qix II-Tournament"
-   ],
+   "name": "Postal III",
+   "aliases": [],
    "rank": 6
   },
   {
    "name": "Parasite Eve II",
-   "aliases": [
-    "Parasite Eve 2"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Postal III",
-   "aliases": [
-    "Postal3"
-   ],
+   "aliases": [],
    "rank": 6
   },
   {
@@ -11367,6 +11111,11 @@
    "rank": 6
   },
   {
+   "name": "Just Dance 2",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "The Final Fantasy Legend",
    "aliases": [
     "Final Fantasy Legend I",
@@ -11375,21 +11124,16 @@
    "rank": 6
   },
   {
-   "name": "Just Dance 2",
-   "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "Commando",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Pac-Man World",
    "aliases": [
     "Pac-Man World 1",
     "Pac-Man World Repac"
    ],
+   "rank": 6
+  },
+  {
+   "name": "Commando",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -11404,14 +11148,6 @@
   {
    "name": "Twisted Metal 2",
    "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "Pokémon Mystery Dungeon: Gates to Infinity",
-   "aliases": [
-    "PMDGTI",
-    "Gates to Infinity"
-   ],
    "rank": 6
   },
   {
@@ -11451,17 +11187,6 @@
    "rank": 6
   },
   {
-   "name": "Wario Land II",
-   "aliases": [
-    "WL2",
-    "Warioland 2",
-    "Wario Land Two",
-    "Wario Land 2 DX",
-    "Wario Land II DX"
-   ],
-   "rank": 6
-  },
-  {
    "name": "WWE SmackDown! Shut Your Mouth",
    "aliases": [
     "SmackDown! Shut Your Mouth",
@@ -11470,8 +11195,20 @@
    "rank": 6
   },
   {
-   "name": "The Lion King",
-   "aliases": [],
+   "name": "Wario Land II",
+   "aliases": [
+    "WL2",
+    "Wario Land Two",
+    "Wario Land 2 DX"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pokémon Mystery Dungeon: Gates to Infinity",
+   "aliases": [
+    "PMDGTI",
+    "Gates to Infinity"
+   ],
    "rank": 6
   },
   {
@@ -11503,18 +11240,16 @@
    "rank": 6
   },
   {
+   "name": "The Lion King",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Arma",
    "aliases": [
     "Arma 4",
     "ARMA Reforger",
     "Arma Mobile Ops"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Dead Rising 4",
-   "aliases": [
-    "Dead Rising 5"
    ],
    "rank": 6
   },
@@ -11529,17 +11264,19 @@
    "rank": 6
   },
   {
+   "name": "Dead Rising 4",
+   "aliases": [
+    "Dead Rising 5"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Viewtiful Joe",
    "aliases": [
     "Viewtiful",
     "Veiwtiful Joe",
     "Viewtiful Joe Revival"
    ],
-   "rank": 6
-  },
-  {
-   "name": "Sonic Advance 2",
-   "aliases": [],
    "rank": 6
   },
   {
@@ -11550,11 +11287,6 @@
    "rank": 6
   },
   {
-   "name": "Tenchu: Stealth Assassins",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Gradius",
    "aliases": [
     "VS. Gradius"
@@ -11562,7 +11294,7 @@
    "rank": 6
   },
   {
-   "name": "Anno 2070",
+   "name": "Tenchu: Stealth Assassins",
    "aliases": [],
    "rank": 6
   },
@@ -11574,6 +11306,11 @@
     "Wii Warioware",
     "Wario Smooth Moves"
    ],
+   "rank": 6
+  },
+  {
+   "name": "Anno 2070",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -11602,6 +11339,11 @@
    "rank": 6
   },
   {
+   "name": "Sonic Advance 2",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Starbound",
    "aliases": [],
    "rank": 6
@@ -11610,7 +11352,6 @@
    "name": "Contra III: The Alien Wars",
    "aliases": [
     "Contra 3",
-    "Contra III",
     "Contra Spirits",
     "Contra Advance"
    ],
@@ -11622,12 +11363,11 @@
    "rank": 6
   },
   {
-   "name": "Mario Party 5",
+   "name": "Mortal Kombat Mythologies: Sub-Zero",
    "aliases": [
-    "Mario Party V",
-    "Mario Party Five",
-    "Mario Party Arcade",
-    "Super Mario Fushigi no Korokoro Party"
+    "MKMSZ",
+    "MK Mythologies",
+    "Mortal Kombat Mythologies"
    ],
    "rank": 6
   },
@@ -11640,11 +11380,12 @@
    "rank": 6
   },
   {
-   "name": "Mortal Kombat Mythologies: Sub-Zero",
+   "name": "Mario Party 5",
    "aliases": [
-    "MKMSZ",
-    "MK Mythologies",
-    "Mortal Kombat Mythologies"
+    "Mario Party V",
+    "Mario Party Five",
+    "Mario Party Arcade",
+    "Super Mario Fushigi no Korokoro Party"
    ],
    "rank": 6
   },
@@ -11674,18 +11415,20 @@
    "rank": 6
   },
   {
-   "name": "Star Ocean: Till the End of Time",
-   "aliases": [
-    "Tteot",
-    "Star Ocean 3",
-    "Star Ocean III"
-   ],
+   "name": "Caesar III",
+   "aliases": [],
    "rank": 6
   },
   {
-   "name": "Caesar III",
+   "name": "Magicka",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Star Ocean: Till the End of Time",
    "aliases": [
-    "Caesar 3"
+    "Tteot",
+    "Star Ocean 3"
    ],
    "rank": 6
   },
@@ -11712,8 +11455,11 @@
    "rank": 6
   },
   {
-   "name": "Magicka",
-   "aliases": [],
+   "name": "Kirby: Squeak Squad",
+   "aliases": [
+    "Squeaks",
+    "Squeak Squad"
+   ],
    "rank": 6
   },
   {
@@ -11729,18 +11475,17 @@
    "rank": 6
   },
   {
-   "name": "Kirby: Squeak Squad",
-   "aliases": [
-    "Squeaks",
-    "Squeak Squad"
-   ],
-   "rank": 6
-  },
-  {
    "name": "StarCraft II: Legacy of the Void",
    "aliases": [
     "LotV",
     "Legacy of the Void"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dead or Alive 4",
+   "aliases": [
+    "DOA4"
    ],
    "rank": 6
   },
@@ -11762,13 +11507,6 @@
     "Dragon Ball Z Sparking",
     "Budokai tenkaichi series",
     "Dragon Ball Z Raging Blast"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Dead or Alive 4",
-   "aliases": [
-    "DOA4"
    ],
    "rank": 6
   },
@@ -11809,6 +11547,15 @@
    "rank": 6
   },
   {
+   "name": "F-Zero X",
+   "aliases": [
+    "F-Zero 64",
+    "F-Zero Expansion Kit",
+    "F-Zero X Expansion Kit"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Sega Genesis Classics",
    "aliases": [
     "Sega Mega Drive Classics",
@@ -11827,29 +11574,12 @@
    "rank": 6
   },
   {
-   "name": "F-Zero X",
-   "aliases": [
-    "F-Zero 64",
-    "F-Zero Expansion Kit",
-    "F-Zero X Expansion Kit"
-   ],
-   "rank": 6
-  },
-  {
    "name": "The King of Fighters '94",
    "aliases": [
     "KOF94",
     "TKOF94",
     "The King of Fighters",
     "The King Of Fighters 94 Re Bout"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Monster Hunter 4",
-   "aliases": [
-    "Monster Hunter 4G",
-    "Monster Hunter 4 Ultimate"
    ],
    "rank": 6
   },
@@ -11874,9 +11604,10 @@
    "rank": 6
   },
   {
-   "name": "Mario Party 6",
+   "name": "Monster Hunter 4",
    "aliases": [
-    "Mario Party Six"
+    "Monster Hunter 4G",
+    "Monster Hunter 4 Ultimate"
    ],
    "rank": 6
   },
@@ -11899,18 +11630,16 @@
    "rank": 6
   },
   {
-   "name": "Mario & Sonic at the London 2012 Olympic Games",
+   "name": "Mario Party 6",
    "aliases": [
-    "Mario & Sonic 2012"
+    "Mario Party Six"
    ],
    "rank": 6
   },
   {
-   "name": "Carmen Sandiego",
+   "name": "Mario & Sonic at the London 2012 Olympic Games",
    "aliases": [
-    "Carmen Sandiego Products",
-    "Where in Hell Is Carmen Santiago?",
-    "Where on the Web Is Carmen Sandiego?"
+    "Mario & Sonic 2012"
    ],
    "rank": 6
   },
@@ -11942,6 +11671,15 @@
    "rank": 6
   },
   {
+   "name": "Carmen Sandiego",
+   "aliases": [
+    "Carmen Sandiego Products",
+    "Where in Hell Is Carmen Santiago?",
+    "Where on the Web Is Carmen Sandiego?"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Mario Paint",
    "aliases": [
     "BS Mario Paint",
@@ -11956,6 +11694,13 @@
     "Hypernova Kirby",
     "Kirby Fighters Z",
     "Hoshi no Kirby Triple Deluxe"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sonic Spinball",
+   "aliases": [
+    "Sonic the Hedgehog Spinball"
    ],
    "rank": 6
   },
@@ -11976,13 +11721,6 @@
   {
    "name": "Action 52",
    "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "Sonic Spinball",
-   "aliases": [
-    "Sonic the Hedgehog Spinball"
-   ],
    "rank": 6
   },
   {
@@ -12024,11 +11762,6 @@
    "rank": 6
   },
   {
-   "name": "Where in the World Is Carmen Sandiego?",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Pro Evolution Soccer 2",
    "aliases": [
     "PES 2",
@@ -12039,10 +11772,21 @@
    "rank": 6
   },
   {
+   "name": "Where in the World Is Carmen Sandiego?",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Phantasy Star IV",
    "aliases": [
-    "PS4",
-    "Phantasy Star 4"
+    "PS4"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Postal 4: No Regerts",
+   "aliases": [
+    "Postal 4"
    ],
    "rank": 6
   },
@@ -12055,18 +11799,9 @@
    "rank": 6
   },
   {
-   "name": "Postal 4: No Regerts",
-   "aliases": [
-    "Postal 4",
-    "Postal IV"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Wario Land 3",
    "aliases": [
     "Wl3",
-    "Wario Land III",
     "WARIO LAND THREE"
    ],
    "rank": 6
@@ -12091,15 +11826,15 @@
    "rank": 6
   },
   {
-   "name": "Pokémon Pinball",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Gunstar Heroes",
    "aliases": [
     "Gunstar Heros"
    ],
+   "rank": 6
+  },
+  {
+   "name": "Pokémon Pinball",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -12112,12 +11847,8 @@
    "rank": 6
   },
   {
-   "name": "Pro Evolution Soccer 4",
-   "aliases": [
-    "PES4",
-    "Pro Evo 4",
-    "World Soccer Winning Eleven 8 International"
-   ],
+   "name": "1-2-Switch",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -12128,8 +11859,12 @@
    "rank": 6
   },
   {
-   "name": "1-2-Switch",
-   "aliases": [],
+   "name": "Pro Evolution Soccer 4",
+   "aliases": [
+    "PES4",
+    "Pro Evo 4",
+    "World Soccer Winning Eleven 8 International"
+   ],
    "rank": 6
   },
   {
@@ -12165,8 +11900,7 @@
    "name": "StarCraft II: Heart of the Swarm",
    "aliases": [
     "Starcraft 2 hots",
-    "Heart of the Swarm",
-    "Starcraft 2 heart of the swarm"
+    "Heart of the Swarm"
    ],
    "rank": 6
   },
@@ -12279,11 +12013,6 @@
    "rank": 6
   },
   {
-   "name": "RV There Yet?",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Golden Sun: The Lost Age",
    "aliases": [
     "GSTLA",
@@ -12293,15 +12022,8 @@
    "rank": 6
   },
   {
-   "name": "Mario & Luigi: Paper Jam",
-   "aliases": [
-    "Paperjam",
-    "Paper Bowser",
-    "Paper jam bros",
-    "Mario & Luigi 5",
-    "Mario & Luigi meet Paper Mario",
-    "Mario & Luigi RPG Paper Mario Mix"
-   ],
+   "name": "RV There Yet?",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -12309,10 +12031,8 @@
    "aliases": [
     "Ssf4",
     "SSFIV",
-    "Super Street Fighter 4",
     "Super Street Fighter 4 3D",
-    "Super Street Fighter 4 3D Edition",
-    "Super Street Fighter IV 3D Edition"
+    "Super Street Fighter 4 3D Edition"
    ],
    "rank": 6
   },
@@ -12331,14 +12051,6 @@
    "aliases": [
     "Ring Fit",
     "Ring Fit Adventures"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Turok 2: Seeds of Evil",
-   "aliases": [
-    "Turok 2",
-    "Seeds of Evil"
    ],
    "rank": 6
   },
@@ -12382,6 +12094,26 @@
     "Dynasty Warriors 4 Hyper",
     "Dynasty Warriors 4 Empires",
     "Dynasty Warriors 4 Xtreme Legends"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mario & Luigi: Paper Jam",
+   "aliases": [
+    "Paperjam",
+    "Paper Bowser",
+    "Paper jam bros",
+    "Mario & Luigi 5",
+    "Mario & Luigi meet Paper Mario",
+    "Mario & Luigi RPG Paper Mario Mix"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Turok 2: Seeds of Evil",
+   "aliases": [
+    "Turok 2",
+    "Seeds of Evil"
    ],
    "rank": 6
   },
@@ -12434,6 +12166,20 @@
    "rank": 6
   },
   {
+   "name": "Mortal Kombat: Special Forces",
+   "aliases": [
+    "MKSF"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "WWE 2K20",
+   "aliases": [
+    "Reception of WWE 2K20"
+   ],
+   "rank": 6
+  },
+  {
    "name": "God of War video game collections",
    "aliases": [
     "God of War Saga",
@@ -12442,13 +12188,6 @@
     "God of war collections",
     "God of War Trilogy Remake",
     "God of War Collection Volume II"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Mortal Kombat: Special Forces",
-   "aliases": [
-    "MKSF"
    ],
    "rank": 6
   },
@@ -12467,13 +12206,6 @@
     "Super Mario Bros. DX",
     "Super mario brothers dx",
     "Super Mario Brothers Deluxe"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "WWE 2K20",
-   "aliases": [
-    "Reception of WWE 2K20"
    ],
    "rank": 6
   },
@@ -12517,18 +12249,18 @@
    "rank": 6
   },
   {
-   "name": "Zaxxon",
-   "aliases": [
-    "Super Zaxxon"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Sacred",
    "aliases": [
     "Sacred Gold",
     "Sacred Plus",
     "Sacred Underworld"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Zaxxon",
+   "aliases": [
+    "Super Zaxxon"
    ],
    "rank": 6
   },
@@ -12561,18 +12293,10 @@
    "rank": 6
   },
   {
-   "name": "Scooby-Doo! Night of 100 Frights",
-   "aliases": [
-    "Night of 100 Frights"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Ultima III: Exodus",
    "aliases": [
     "Exodus",
     "Ultima 3",
-    "Ultima III",
     "Ultima Exodus"
    ],
    "rank": 6
@@ -12580,6 +12304,13 @@
   {
    "name": "Grim Dawn",
    "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Scooby-Doo! Night of 100 Frights",
+   "aliases": [
+    "Night of 100 Frights"
+   ],
    "rank": 6
   },
   {
@@ -12624,16 +12355,6 @@
    "rank": 6
   },
   {
-   "name": "Mario Golf",
-   "aliases": [
-    "Mario golf 64",
-    "Mario Golf GB",
-    "Nintendo Golf",
-    "Mario Golf GBC"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Final Fantasy XII: Revenant Wings",
    "aliases": [
     "Revenant Wings"
@@ -12669,10 +12390,13 @@
     "Guitar Hero 80s Edition",
     "Guitar hero rocks the 80s",
     "Guitar Hero 2 Rocks the 80s",
-    "Guitar Hero II Rocks the 80s",
-    "Guitar Hero 2 Rocks the 80s Edition",
-    "Guitar Hero II Rocks the 80s Edition"
+    "Guitar Hero 2 Rocks the 80s Edition"
    ],
+   "rank": 6
+  },
+  {
+   "name": "WWE 2K22",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -12681,8 +12405,13 @@
    "rank": 6
   },
   {
-   "name": "WWE 2K22",
-   "aliases": [],
+   "name": "Mario Golf",
+   "aliases": [
+    "Mario golf 64",
+    "Mario Golf GB",
+    "Nintendo Golf",
+    "Mario Golf GBC"
+   ],
    "rank": 6
   },
   {
@@ -12719,8 +12448,7 @@
   {
    "name": "Rock Band 2",
    "aliases": [
-    "Rb2",
-    "Rock Band II"
+    "Rb2"
    ],
    "rank": 6
   },
@@ -12790,13 +12518,6 @@
    "rank": 6
   },
   {
-   "name": "Nintendogs + Cats",
-   "aliases": [
-    "Nintendogs & Cats"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Dynasty Warriors 5",
    "aliases": [
     "Dynasty Warriors 5 Special",
@@ -12806,25 +12527,15 @@
    "rank": 6
   },
   {
-   "name": "Star Wars Rogue Squadron II: Rogue Leader",
+   "name": "Z1 Battle Royale",
    "aliases": [
-    "Rogue Squadron 2",
-    "Rogue Squadron II",
-    "Star Wars Rogue Leader",
-    "Star Wars Rogue Squadron II"
+    "H1Z1 Battle Royale"
    ],
    "rank": 6
   },
   {
    "name": "Romancing SaGa 3",
    "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "Z1 Battle Royale",
-   "aliases": [
-    "H1Z1 Battle Royale"
-   ],
    "rank": 6
   },
   {
@@ -12846,8 +12557,7 @@
   {
    "name": "Star Control II",
    "aliases": [
-    "Starcon II",
-    "Star Control 2"
+    "Starcon 2"
    ],
    "rank": 6
   },
@@ -12860,14 +12570,6 @@
    "rank": 6
   },
   {
-   "name": "Tecmo Bowl",
-   "aliases": [
-    "Techno Bowl",
-    "Tecmo Bowl Bo Jackon"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Monster Hunter Freedom Unite",
    "aliases": [
     "Monster Hunter Portable 2nd G"
@@ -12876,15 +12578,35 @@
   },
   {
    "name": "MediEvil 2",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Nintendogs + Cats",
    "aliases": [
-    "MediEvil II"
+    "Nintendogs & Cats"
    ],
    "rank": 6
   },
   {
    "name": "Torchlight II",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Star Wars Rogue Squadron II: Rogue Leader",
    "aliases": [
-    "Torchlight 2"
+    "Rogue Squadron 2",
+    "Star Wars Rogue Leader",
+    "Star Wars Rogue Squadron II"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tecmo Bowl",
+   "aliases": [
+    "Techno Bowl",
+    "Tecmo Bowl Bo Jackon"
    ],
    "rank": 6
   },
@@ -12948,13 +12670,6 @@
    "rank": 6
   },
   {
-   "name": "Tennis",
-   "aliases": [
-    "Vs. Tennis"
-   ],
-   "rank": 6
-  },
-  {
    "name": "New Pokémon Snap",
    "aliases": [
     "Snap 2",
@@ -12964,6 +12679,13 @@
     "Pokemon Snap New",
     "Pokemon Snap sequel",
     "Pokemon Snap Switch"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tennis",
+   "aliases": [
+    "Vs. Tennis"
    ],
    "rank": 6
   },
@@ -12988,16 +12710,6 @@
    "rank": 6
   },
   {
-   "name": "Cruis'n USA",
-   "aliases": [
-    "Cruisin usa",
-    "Crusing USA",
-    "Crusin' USA",
-    "Cruising USA"
-   ],
-   "rank": 6
-  },
-  {
    "name": "FreeSpace 2",
    "aliases": [],
    "rank": 6
@@ -13014,15 +12726,15 @@
    "rank": 6
   },
   {
-   "name": "Colin McRae Rally",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Madden NFL 26",
    "aliases": [
     "Madden 26"
    ],
+   "rank": 6
+  },
+  {
+   "name": "Colin McRae Rally",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -13050,6 +12762,16 @@
    "rank": 6
   },
   {
+   "name": "Combat",
+   "aliases": [
+    "Combat 2",
+    "Combat Two",
+    "Atari Combat",
+    "Combat video game"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Fantasy Life",
    "aliases": [
     "Fantasy Life Link!",
@@ -13058,12 +12780,12 @@
    "rank": 6
   },
   {
-   "name": "Combat",
+   "name": "Cruis'n USA",
    "aliases": [
-    "Combat 2",
-    "Combat Two",
-    "Atari Combat",
-    "Combat video game"
+    "Cruisin usa",
+    "Crusing USA",
+    "Crusin' USA",
+    "Cruising USA"
    ],
    "rank": 6
   },
@@ -13150,20 +12872,20 @@
    "rank": 6
   },
   {
-   "name": "Quake Live",
-   "aliases": [
-    "Quake zero",
-    "Quake 3 Live"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Gran Turismo 5 Prologue",
    "aliases": [
     "GT5P",
     "GT5 Prologue",
     "Grand Turismo 5 Prologue",
     "Gran Turismo 5 Prologue Spec II"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Quake Live",
+   "aliases": [
+    "Quake zero",
+    "Quake 3 Live"
    ],
    "rank": 6
   },
@@ -13179,8 +12901,14 @@
   {
    "name": "MechWarrior 2: 31st Century Combat",
    "aliases": [
-    "Mechwarrior 2",
-    "MechWarrior II"
+    "Mechwarrior 2"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Snake",
+   "aliases": [
+    "Nokia Snake"
    ],
    "rank": 6
   },
@@ -13189,13 +12917,6 @@
    "aliases": [
     "Grand Turismo Concept",
     "Gran Turismo Concept 2002 Tokyo-Geneva"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Snake",
-   "aliases": [
-    "Nokia Snake"
    ],
    "rank": 6
   },
@@ -13327,7 +13048,6 @@
    "name": "Railroad Tycoon II",
    "aliases": [
     "RT2",
-    "Railroad Tycoon 2",
     "Railroad Tycoon II Gold Edition"
    ],
    "rank": 6
@@ -13338,9 +13058,28 @@
    "rank": 6
   },
   {
+   "name": "Nintendo e-Reader",
+   "aliases": [
+    "E-Reader card",
+    "E-Reader cards"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Rogue Warrior",
    "aliases": [
     "Rouge warrior"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Professor Layton and the Miracle Mask",
+   "aliases": [
+    "Professor Layton 5",
+    "The Mask of Miracle",
+    "Layton-kyōju to Kiseki no Kamen",
+    "Professor Layton and the Mask of Miracle",
+    "Professor Layton and the Mask of Miracles"
    ],
    "rank": 6
   },
@@ -13357,22 +13096,6 @@
    "rank": 6
   },
   {
-   "name": "Professor Layton and the Miracle Mask",
-   "aliases": [
-    "Professor Layton 5",
-    "The Mask of Miracle",
-    "Layton-kyōju to Kiseki no Kamen",
-    "Professor Layton and the Mask of Miracle",
-    "Professor Layton and the Mask of Miracles"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Jetpac",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Tony Hawk's Pro Skater 5",
    "aliases": [
     "THPS5",
@@ -13386,21 +13109,16 @@
    "rank": 6
   },
   {
+   "name": "Jetpac",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Zoo Tycoon",
    "aliases": [
     "Zoo Tycoon series",
     "Zoo Tycoon Friends",
     "Zoo Tycoon Franchise"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "NES Open Tournament Golf",
-   "aliases": [
-    "Mario Open Golf",
-    "Golf U.S. Course",
-    "Golf Japan Course",
-    "Mario's Open Golf"
    ],
    "rank": 6
   },
@@ -13433,6 +13151,16 @@
    "rank": 6
   },
   {
+   "name": "NES Open Tournament Golf",
+   "aliases": [
+    "Mario Open Golf",
+    "Golf U.S. Course",
+    "Golf Japan Course",
+    "Mario's Open Golf"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Unpacking",
    "aliases": [],
    "rank": 6
@@ -13440,33 +13168,13 @@
   {
    "name": "Cossacks II: Napoleonic Wars",
    "aliases": [
-    "Cossacks 2",
-    "Cossacks II"
+    "Cossacks 2"
    ],
    "rank": 6
   },
   {
    "name": "Owlboy",
    "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "Beatmania",
-   "aliases": [
-    "Beatmania 2nd Mix",
-    "Beatmania 3rd Mix",
-    "Beatmania 4th Mix",
-    "Beatmania 5th Mix",
-    "Beatmania Club Mix",
-    "Beatmania THE FINAL",
-    "Beatmania Core Remix",
-    "Beatmania Complete MIX",
-    "Beatmania Complete MIX 2",
-    "Beatmania feat. Dreams Come True",
-    "Beatmania 4th MIX ~the beat goes on~",
-    "Beatmania featuring Dreams Come True",
-    "Beatmania 6thMix The UK Underground Music"
-   ],
    "rank": 6
   },
   {
@@ -13485,6 +13193,25 @@
     "Mario Golf 2",
     "Toadstool Tour",
     "Mario Golf Family Tour"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Beatmania",
+   "aliases": [
+    "Beatmania 2nd Mix",
+    "Beatmania 3rd Mix",
+    "Beatmania 4th Mix",
+    "Beatmania 5th Mix",
+    "Beatmania Club Mix",
+    "Beatmania THE FINAL",
+    "Beatmania Core Remix",
+    "Beatmania Complete MIX",
+    "Beatmania Complete MIX 2",
+    "Beatmania feat. Dreams Come True",
+    "Beatmania 4th MIX ~the beat goes on~",
+    "Beatmania featuring Dreams Come True",
+    "Beatmania 6thMix The UK Underground Music"
    ],
    "rank": 6
   },
@@ -13512,9 +13239,7 @@
   },
   {
    "name": "Twisted Metal 4",
-   "aliases": [
-    "Twisted metal iv"
-   ],
+   "aliases": [],
    "rank": 6
   },
   {
@@ -13530,6 +13255,13 @@
    "rank": 6
   },
   {
+   "name": "Star Wars: TIE Fighter",
+   "aliases": [
+    "TIE Fighter"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Doko Demo Issyo",
    "aliases": [
     "Doko Itsu",
@@ -13540,17 +13272,9 @@
    "rank": 6
   },
   {
-   "name": "Star Wars: TIE Fighter",
-   "aliases": [
-    "TIE Fighter"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Rad Racer",
    "aliases": [
-    "Rad Racer 2",
-    "Rad Racer II"
+    "Rad Racer 2"
    ],
    "rank": 6
   },
@@ -13567,18 +13291,18 @@
    "rank": 6
   },
   {
-   "name": "Monster Hunter Freedom",
-   "aliases": [
-    "Monster Hunter Portable"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Pinball",
    "aliases": [
     "Vs. Pinball",
     "Pinball nes",
     "Nintendo Pinball"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Monster Hunter Freedom",
+   "aliases": [
+    "Monster Hunter Portable"
    ],
    "rank": 6
   },
@@ -13593,11 +13317,6 @@
    "rank": 6
   },
   {
-   "name": "WWF WrestleMania 2000",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Coral Island",
    "aliases": [
     "Coral Island game"
@@ -13605,11 +13324,8 @@
    "rank": 6
   },
   {
-   "name": "Lego City Undercover: The Chase Begins",
-   "aliases": [
-    "The Chase Begins",
-    "LCU The Chase Begins"
-   ],
+   "name": "WWF WrestleMania 2000",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -13625,6 +13341,14 @@
   {
    "name": "EA Sports College Football 26",
    "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lego City Undercover: The Chase Begins",
+   "aliases": [
+    "The Chase Begins",
+    "LCU The Chase Begins"
+   ],
    "rank": 6
   },
   {
@@ -13671,6 +13395,11 @@
    "rank": 6
   },
   {
+   "name": "The World Is Not Enough",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Professor Layton and the Last Specter",
    "aliases": [
     "Last Specter",
@@ -13683,11 +13412,6 @@
     "Professor Layton and the Specter's Call",
     "Professor Layton and the Specter's Flute"
    ],
-   "rank": 6
-  },
-  {
-   "name": "The World Is Not Enough",
-   "aliases": [],
    "rank": 6
   },
   {
@@ -13719,14 +13443,6 @@
    "rank": 6
   },
   {
-   "name": "Wii Play: Motion",
-   "aliases": [
-    "Play Motion",
-    "Wii Remote Plus Variety"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Guitar Hero: On Tour",
    "aliases": [
     "Ghot",
@@ -13739,6 +13455,14 @@
     "Guitar Hero On Tour series",
     "Guitar hero on tour decades",
     "Guitar hero on tour modern hits"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Wii Play: Motion",
+   "aliases": [
+    "Play Motion",
+    "Wii Remote Plus Variety"
    ],
    "rank": 6
   },
@@ -13769,16 +13493,23 @@
    "rank": 6
   },
   {
-   "name": "Syphon Filter 2",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Madden NFL 2004",
    "aliases": [
     "Madden 04",
     "Madden 2004",
     "Madden NFL 04"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Syphon Filter 2",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hogan's Alley",
+   "aliases": [
+    "Hogan's Alley cameos"
    ],
    "rank": 6
   },
@@ -13791,9 +13522,10 @@
    "rank": 6
   },
   {
-   "name": "Hogan's Alley",
+   "name": "Game Boy Advance Video",
    "aliases": [
-    "Hogan's Alley cameos"
+    "GBA Video",
+    "Game Boy Video"
    ],
    "rank": 6
   },
@@ -13810,30 +13542,13 @@
    "rank": 6
   },
   {
-   "name": "Game Boy Advance Video",
-   "aliases": [
-    "GBA Video",
-    "Game Boy Video"
-   ],
-   "rank": 6
-  },
-  {
    "name": "The Simpsons Wrestling",
    "aliases": [],
    "rank": 6
   },
   {
    "name": "Final Fight 2",
-   "aliases": [
-    "Final Fight II"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Twisted Metal III",
-   "aliases": [
-    "Twisted Metal 3"
-   ],
+   "aliases": [],
    "rank": 6
   },
   {
@@ -13841,6 +13556,11 @@
    "aliases": [
     "Box office bust"
    ],
+   "rank": 6
+  },
+  {
+   "name": "Twisted Metal III",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -13856,12 +13576,17 @@
    "rank": 6
   },
   {
+   "name": "Content Warning",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Mr Love: Queen's Choice",
    "aliases": [],
    "rank": 6
   },
   {
-   "name": "Content Warning",
+   "name": "DuckTales 2",
    "aliases": [],
    "rank": 6
   },
@@ -13871,10 +13596,8 @@
    "rank": 6
   },
   {
-   "name": "DuckTales 2",
-   "aliases": [
-    "DuckTales II"
-   ],
+   "name": "Lula 3D",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -13883,22 +13606,7 @@
    "rank": 6
   },
   {
-   "name": "Lula 3D",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "WWF War Zone",
-   "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "Alleyway",
-   "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "Dragon Ball Z: Budokai",
    "aliases": [],
    "rank": 6
   },
@@ -13910,10 +13618,13 @@
    "rank": 6
   },
   {
-   "name": "Mario Superstar Baseball",
-   "aliases": [
-    "Mario Baseball"
-   ],
+   "name": "Alleyway",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dragon Ball Z: Budokai",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -13932,13 +13643,6 @@
    "rank": 6
   },
   {
-   "name": "Spelunker",
-   "aliases": [
-    "Spelunker Collection"
-   ],
-   "rank": 6
-  },
-  {
    "name": "International Superstar Soccer 64",
    "aliases": [
     "ISS64",
@@ -13947,6 +13651,25 @@
     "Mundial Ronaldinho Soccer",
     "Mundial Ronaldinho Soccer 64"
    ],
+   "rank": 6
+  },
+  {
+   "name": "Spelunker",
+   "aliases": [
+    "Spelunker Collection"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mario Superstar Baseball",
+   "aliases": [
+    "Mario Baseball"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "TwinBee",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -13959,21 +13682,16 @@
    "rank": 6
   },
   {
-   "name": "TwinBee",
-   "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "Super Star Wars",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Style Savvy",
    "aliases": [
     "Style Saavy",
     "Style Boutique"
    ],
+   "rank": 6
+  },
+  {
+   "name": "Super Star Wars",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -14010,7 +13728,7 @@
     "NES Classics",
     "Famicom Mini Series"
    ],
-   "rank": 6
+   "rank": 7
   },
   {
    "name": "Mega Man: Dr. Wily's Revenge",
@@ -14033,6 +13751,13 @@
    "rank": 7
   },
   {
+   "name": "Takeshi's Challenge",
+   "aliases": [
+    "Takeshi Challenge"
+   ],
+   "rank": 7
+  },
+  {
    "name": "NES Remix",
    "aliases": [
     "NES Remix 2",
@@ -14040,24 +13765,6 @@
     "NES Remix Pack",
     "Ultimate NES Remix",
     "Famicom Remix 1 + 2"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Donkey Konga",
-   "aliases": [
-    "Donkey Conga",
-    "Donkey Konga 2",
-    "Donkey Konga 3",
-    "Donkey Konga 1",
-    "Donkey Konga series"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Takeshi's Challenge",
-   "aliases": [
-    "Takeshi Challenge"
    ],
    "rank": 7
   },
@@ -14085,6 +13792,17 @@
     "Pokémon Rumble 2",
     "Super Pokémon Rumble",
     "Super Pokemon Scramble"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Donkey Konga",
+   "aliases": [
+    "Donkey Conga",
+    "Donkey Konga 2",
+    "Donkey Konga 3",
+    "Donkey Konga 1",
+    "Donkey Konga series"
    ],
    "rank": 7
   },
@@ -14158,22 +13876,17 @@
    "rank": 7
   },
   {
-   "name": "Bomberman Hero",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Excitebike 64",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Magic: The Gathering Arena",
    "aliases": [
     "MTGA",
     "MTG Arena",
     "Magic Arena"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Excitebike 64",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -14199,17 +13912,14 @@
    "rank": 7
   },
   {
-   "name": "SOCOM II U.S. Navy SEALs",
-   "aliases": [
-    "Socom 2",
-    "Socom II"
-   ],
+   "name": "Bomberman Hero",
+   "aliases": [],
    "rank": 7
   },
   {
-   "name": "Puyo Puyo Tetris 2",
+   "name": "SOCOM II U.S. Navy SEALs",
    "aliases": [
-    "Puyo Puyo Tetris 2S"
+    "Socom 2"
    ],
    "rank": 7
   },
@@ -14217,6 +13927,13 @@
    "name": "Pokémon Pinball: Ruby & Sapphire",
    "aliases": [
     "Pokémon Pinball 2"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Puyo Puyo Tetris 2",
+   "aliases": [
+    "Puyo Puyo Tetris 2S"
    ],
    "rank": 7
   },
@@ -14253,17 +13970,7 @@
   {
    "name": "Dragon Warrior Monsters 2",
    "aliases": [
-    "Dragon Quest Monsters 2",
-    "Dragon Quest Monsters II",
-    "Dragon Warrior Monsters II"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Tempest 2000",
-   "aliases": [
-    "Tempest X",
-    "Tempest X3"
+    "Dragon Quest Monsters 2"
    ],
    "rank": 7
   },
@@ -14279,9 +13986,15 @@
    "name": "Donkey Kong Land 2",
    "aliases": [
     "DKL2",
-    "DK Land 2",
-    "DK Land II",
-    "Donkey kong land ii"
+    "DK Land 2"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tempest 2000",
+   "aliases": [
+    "Tempest X",
+    "Tempest X3"
    ],
    "rank": 7
   },
@@ -14303,10 +14016,8 @@
    "rank": 7
   },
   {
-   "name": "Wii Party U",
-   "aliases": [
-    "Wii Party 2"
-   ],
+   "name": "James Bond 007",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -14314,11 +14025,6 @@
    "aliases": [
     "Hydlide Special"
    ],
-   "rank": 7
-  },
-  {
-   "name": "James Bond 007",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -14332,6 +14038,13 @@
    "name": "Pac-Man Championship Edition",
    "aliases": [
     "Pac-Man CE"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wii Party U",
+   "aliases": [
+    "Wii Party 2"
    ],
    "rank": 7
   },
@@ -14371,16 +14084,23 @@
    "rank": 7
   },
   {
+   "name": "POD",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "NBA Street Vol. 2",
+   "aliases": [
+    "Nba street 2"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Soccer",
    "aliases": [
     "NES Soccer",
     "Soccer nes"
    ],
-   "rank": 7
-  },
-  {
-   "name": "POD",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -14393,13 +14113,6 @@
     "Kirby Tilt and Tumble 2",
     "Kirby's Tilt 'n' Tumble 2",
     "Kirby's Tilt and Tumble 2"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "NBA Street Vol. 2",
-   "aliases": [
-    "Nba street 2"
    ],
    "rank": 7
   },
@@ -14458,9 +14171,7 @@
    "name": "Donkey Kong Land III",
    "aliases": [
     "DKL3",
-    "DK Land 3",
-    "DK Land III",
-    "Donkey Kong Land 3"
+    "DK Land 3"
    ],
    "rank": 7
   },
@@ -14511,14 +14222,26 @@
    "rank": 7
   },
   {
+   "name": "Fight Night 2004",
+   "aliases": [
+    "EA Sports Fight Night 2004"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Final Fight Revenge",
    "aliases": [],
    "rank": 7
   },
   {
-   "name": "Fight Night 2004",
+   "name": "Windrose",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fester's Quest",
    "aliases": [
-    "EA Sports Fight Night 2004"
+    "Uncle Fester's Quest"
    ],
    "rank": 7
   },
@@ -14530,18 +14253,6 @@
     "The Magical Quest starring Mickey Mouse",
     "Disney's Magical Quest starring Mickey Mouse"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Fester's Quest",
-   "aliases": [
-    "Uncle Fester's Quest"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Windrose",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -14593,11 +14304,6 @@
    "rank": 7
   },
   {
-   "name": "Dragon Quest Monsters: Joker 2",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Snowboard Kids",
    "aliases": [
     "Snobow Kids",
@@ -14607,7 +14313,7 @@
    "rank": 7
   },
   {
-   "name": "Thief Simulator",
+   "name": "Dragon Quest Monsters: Joker 2",
    "aliases": [],
    "rank": 7
   },
@@ -14617,10 +14323,14 @@
    "rank": 7
   },
   {
+   "name": "Thief Simulator",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Final Fight: Streetwise",
    "aliases": [
-    "Final Fight 4",
-    "Final Fight IV"
+    "Final Fight 4"
    ],
    "rank": 7
   },
@@ -14632,6 +14342,13 @@
     "John Madden '93",
     "Madden NFL Champ. Edition",
     "John Madden Football 1993"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mission: Impossible",
+   "aliases": [
+    "Mission Impossible 2"
    ],
    "rank": 7
   },
@@ -14649,9 +14366,9 @@
    "rank": 7
   },
   {
-   "name": "Mission: Impossible",
+   "name": "Gardenscapes: New Acres",
    "aliases": [
-    "Mission Impossible 2"
+    "Gardenscapes"
    ],
    "rank": 7
   },
@@ -14663,13 +14380,6 @@
   {
    "name": "Super Bomberman 2",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Gardenscapes: New Acres",
-   "aliases": [
-    "Gardenscapes"
-   ],
    "rank": 7
   },
   {
@@ -14741,25 +14451,11 @@
    "rank": 7
   },
   {
-   "name": "Mickey Mousecapade",
-   "aliases": [
-    "Mousecapade",
-    "Mickey Mouse",
-    "Mickey Mousecapades"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Dr Kawashima's Brain Training for Nintendo Switch",
    "aliases": [
     "Brain Training Switch",
     "Dr Kawashima's Brain Training Switch"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Formula 1",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -14779,7 +14475,26 @@
    "rank": 7
   },
   {
+   "name": "Mickey Mousecapade",
+   "aliases": [
+    "Mousecapade",
+    "Mickey Mouse",
+    "Mickey Mousecapades"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Formula 1",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Rugrats: Search for Reptar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "SpyHunter",
    "aliases": [],
    "rank": 7
   },
@@ -14788,11 +14503,6 @@
    "aliases": [
     "Pro Wrestling - Famicom Wrestling Association"
    ],
-   "rank": 7
-  },
-  {
-   "name": "SpyHunter",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -14809,15 +14519,15 @@
    "rank": 7
   },
   {
+   "name": "Just Survive",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Alliance of Valiant Arms",
    "aliases": [
     "A.V.A"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Just Survive",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -14833,10 +14543,18 @@
    "rank": 7
   },
   {
+   "name": "Dead Trigger",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Caesar II",
-   "aliases": [
-    "Caesar 2"
-   ],
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Game About Digging a Hole",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -14857,17 +14575,7 @@
    "rank": 7
   },
   {
-   "name": "Dead Trigger",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "One Piece: Pirate Warriors 3",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "A Game About Digging a Hole",
    "aliases": [],
    "rank": 7
   },
@@ -14904,11 +14612,6 @@
    "rank": 7
   },
   {
-   "name": "Mega Man II",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Trials HD",
    "aliases": [],
    "rank": 7
@@ -14927,9 +14630,7 @@
   },
   {
    "name": "Grand Prix 2",
-   "aliases": [
-    "Grand Prix II"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -15035,9 +14736,9 @@
    "rank": 7
   },
   {
-   "name": "Stadium Events",
+   "name": "Tag Team Match: M.U.S.C.L.E.",
    "aliases": [
-    "Running Stadium"
+    "MUSCLE"
    ],
    "rank": 7
   },
@@ -15045,13 +14746,6 @@
    "name": "Gradius II",
    "aliases": [
     "Gradius II - Gofer no Yabou"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Tag Team Match: M.U.S.C.L.E.",
-   "aliases": [
-    "MUSCLE"
    ],
    "rank": 7
   },
@@ -15071,6 +14765,13 @@
    "rank": 7
   },
   {
+   "name": "Stadium Events",
+   "aliases": [
+    "Running Stadium"
+   ],
+   "rank": 7
+  },
+  {
    "name": "The Little Mermaid",
    "aliases": [],
    "rank": 7
@@ -15080,14 +14781,8 @@
    "aliases": [
     "Legacy of Goku",
     "Legacy of Goku 2",
-    "DBZ Legacy of Goku",
-    "The Legacy of Goku II"
+    "DBZ Legacy of Goku"
    ],
-   "rank": 7
-  },
-  {
-   "name": "F-1 World Grand Prix",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -15101,6 +14796,11 @@
   },
   {
    "name": "WCW Nitro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "F-1 World Grand Prix",
    "aliases": [],
    "rank": 7
   },
@@ -15128,14 +14828,6 @@
    "rank": 7
   },
   {
-   "name": "Pocket Monsters Stadium",
-   "aliases": [
-    "Pokemon stadium japan",
-    "Pocket Monster Stadium"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Shaq Fu: A Legend Reborn",
    "aliases": [],
    "rank": 7
@@ -15157,9 +14849,10 @@
    "rank": 7
   },
   {
-   "name": "Lords of the Realm II",
+   "name": "Pocket Monsters Stadium",
    "aliases": [
-    "Lords of the Realm 2"
+    "Pokemon stadium japan",
+    "Pocket Monster Stadium"
    ],
    "rank": 7
   },
@@ -15168,6 +14861,11 @@
    "aliases": [
     "Wii Ski"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Lords of the Realm II",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -15206,13 +14904,71 @@
    "rank": 7
   },
   {
+   "name": "Return to Zork",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ninja JaJaMaru-kun",
+   "aliases": [
+    "Ganso JaJaMaru-kun"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jet Moto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "MVP Baseball 2005",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Speedball 2: Brutal Deluxe",
+   "aliases": [
+    "Speedball 2",
+    "Speedball 2100"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Deer Hunter",
+   "aliases": [
+    "Deer Hunter 5",
+    "Deer Hunter 3",
+    "Deer Hunter 4",
+    "Deer Hunter 2005",
+    "Deer Hunter 2004",
+    "Deer Hunter 3 Gold",
+    "Deer Hunter Online",
+    "Deer Hunter Tournament"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Tiger-Heli",
    "aliases": [],
    "rank": 7
   },
   {
-   "name": "Return to Zork",
+   "name": "Devil Dice",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spectrobes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Carnival Games",
+   "aliases": [
+    "New Carnival Games",
+    "Carnival Funfair Games",
+    "New Carnival Funfair Games"
+   ],
    "rank": 7
   },
   {
@@ -15224,68 +14980,8 @@
    "rank": 7
   },
   {
-   "name": "MVP Baseball 2005",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Jet Moto",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Speedball 2: Brutal Deluxe",
-   "aliases": [
-    "Speedball 2",
-    "Speedball II",
-    "Speedball 2100"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ninja JaJaMaru-kun",
-   "aliases": [
-    "Ganso JaJaMaru-kun"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Deer Hunter",
-   "aliases": [
-    "Deer Hunter 5",
-    "Deer Hunter 3",
-    "Deer Hunter 4",
-    "Deer Hunter II",
-    "Deer Hunter 2005",
-    "Deer Hunter 2004",
-    "Deer Hunter 3 Gold",
-    "Deer Hunter Online",
-    "Deer Hunter Tournament"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Spectrobes",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Devil Dice",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Doraemon",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Carnival Games",
-   "aliases": [
-    "New Carnival Games",
-    "Carnival Funfair Games",
-    "New Carnival Funfair Games"
-   ],
    "rank": 7
   },
   {
@@ -15310,16 +15006,16 @@
    "rank": 7
   },
   {
+   "name": "Bases Loaded",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Yu-Gi-Oh! The Eternal Duelist Soul",
    "aliases": [
     "Eternal duelist soul",
     "Yu-Gi-Oh Eternal Duelist Soul"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Bases Loaded",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -15371,17 +15067,17 @@
    "rank": 7
   },
   {
-   "name": "Joe Montana Football",
+   "name": "Lords of the Realm",
    "aliases": [
-    "JMF 16",
-    "Joe Montana Football 16"
+    "Lord of the realms"
    ],
    "rank": 7
   },
   {
-   "name": "Lords of the Realm",
+   "name": "Joe Montana Football",
    "aliases": [
-    "Lord of the realms"
+    "JMF 16",
+    "Joe Montana Football 16"
    ],
    "rank": 7
   },
@@ -15403,16 +15099,16 @@
    "rank": 7
   },
   {
+   "name": "NBA Live 98",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Mega Man Battle Network 4",
    "aliases": [
     "MMBN4",
     "Battle network 4"
    ],
-   "rank": 7
-  },
-  {
-   "name": "NBA Live 98",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -15440,16 +15136,16 @@
    "rank": 7
   },
   {
-   "name": "Yu-Gi-Oh! Dark Duel Stories",
+   "name": "NBA Live 06",
    "aliases": [
-    "Dark Duel Stories"
+    "NBA Live 2006"
    ],
    "rank": 7
   },
   {
-   "name": "NBA Live 06",
+   "name": "Yu-Gi-Oh! Dark Duel Stories",
    "aliases": [
-    "NBA Live 2006"
+    "Dark Duel Stories"
    ],
    "rank": 7
   },
@@ -15486,19 +15182,19 @@
    "rank": 7
   },
   {
+   "name": "Pro Baseball: Family Stadium",
+   "aliases": [
+    "Pro Yakyū Family Stadium"
+   ],
+   "rank": 7
+  },
+  {
    "name": "NCAA Football 06",
    "aliases": [
     "NCAA 06 Football",
     "NCAA Football 2006",
     "College Football 2006",
     "NCAA Football series soundtracks"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Pro Baseball: Family Stadium",
-   "aliases": [
-    "Pro Yakyū Family Stadium"
    ],
    "rank": 7
   },
@@ -15516,9 +15212,7 @@
   },
   {
    "name": "Arc the Lad II",
-   "aliases": [
-    "Arc the Lad 2"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -15545,11 +15239,6 @@
    "rank": 7
   },
   {
-   "name": "Style Savvy: Fashion Forward",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Last Epoch",
    "aliases": [],
    "rank": 7
@@ -15563,6 +15252,11 @@
   },
   {
    "name": "Pac-Man Championship Edition DX",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Style Savvy: Fashion Forward",
    "aliases": [],
    "rank": 7
   },
@@ -15647,13 +15341,6 @@
    "rank": 7
   },
   {
-   "name": "Dragon Ball Z: Super Butōden 2",
-   "aliases": [
-    "Super Butoden 2"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Ninja Kid",
    "aliases": [],
    "rank": 7
@@ -15661,6 +15348,13 @@
   {
    "name": "Escape from Duckov",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dragon Ball Z: Super Butōden 2",
+   "aliases": [
+    "Super Butoden 2"
+   ],
    "rank": 7
   },
   {
@@ -15702,12 +15396,12 @@
    "rank": 7
   },
   {
-   "name": "Cool Boarders 2",
+   "name": "Jurassic Park",
    "aliases": [],
    "rank": 7
   },
   {
-   "name": "Jurassic Park",
+   "name": "Cool Boarders 2",
    "aliases": [],
    "rank": 7
   },
@@ -15719,13 +15413,6 @@
   {
    "name": "Ken Griffey Jr. Presents Major League Baseball",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Super Scope 6",
-   "aliases": [
-    "Nintendo Scope 6"
-   ],
    "rank": 7
   },
   {
@@ -15747,9 +15434,9 @@
    "rank": 7
   },
   {
-   "name": "Bratz: Rock Angelz",
+   "name": "Super Scope 6",
    "aliases": [
-    "Bratz rock anglez"
+    "Nintendo Scope 6"
    ],
    "rank": 7
   },
@@ -15761,11 +15448,6 @@
    "rank": 7
   },
   {
-   "name": "4 Nin Uchi Mahjong",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "White Cat Project",
    "aliases": [
     "Shironeko Project",
@@ -15773,6 +15455,18 @@
     "Shironeko Project Infinity",
     "Shironeko Project - Zero Chronicle"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Bratz: Rock Angelz",
+   "aliases": [
+    "Bratz rock anglez"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "4 Nin Uchi Mahjong",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -15813,7 +15507,6 @@
    "aliases": [
     "Derby Stallion P",
     "Derby Stallion 2",
-    "Derby Stallion II",
     "Derby Stallion 96",
     "Derby Stallion 98",
     "Derby Stallion 04",
@@ -15828,17 +15521,17 @@
    "rank": 7
   },
   {
+   "name": "Big Brain Academy: Brain vs. Brain",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Wonderbook",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Frogger's Adventures: Temple of the Frog",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Big Brain Academy: Brain vs. Brain",
    "aliases": [],
    "rank": 7
   },
@@ -15900,15 +15593,15 @@
    "rank": 7
   },
   {
-   "name": "Cassette 50",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Game & Watch Gallery 3",
    "aliases": [
     "Game Boy Gallery 3"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Cassette 50",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -16011,11 +15704,6 @@
    "rank": 7
   },
   {
-   "name": "Final Fantasy XV: A New Empire",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Mah-Jong",
    "aliases": [
     "VS. Mahjong"
@@ -16027,6 +15715,11 @@
    "aliases": [
     "NCAA Football 04"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Yakuman",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -16042,16 +15735,6 @@
    "rank": 7
   },
   {
-   "name": "Tamagotchi Connection: Corner Shop 2",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Yakuman",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Love and Berry: Dress Up and Dance!",
    "aliases": [
     "Love+Berry",
@@ -16061,11 +15744,21 @@
    "rank": 7
   },
   {
+   "name": "Tamagotchi Connection: Corner Shop 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Dance Dance Revolution 2ndMix",
    "aliases": [
     "2ndMix",
     "Dance Dance Revolution Best of Cool Dancers"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Final Fantasy XV: A New Empire",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -16175,10 +15868,13 @@
    "name": "Patrician II: Quest for Power",
    "aliases": [
     "Patrician 3",
-    "Patrician 2",
-    "Patrician II",
-    "Patrician III"
+    "Patrician 2"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Sultan's Game",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -16187,11 +15883,6 @@
     "Flash Focus",
     "Sight Training"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Sultan's Game",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -16457,9 +16148,7 @@
   },
   {
    "name": "Deer Hunter II: The Hunt Continues",
-   "aliases": [
-    "Deer Hunter 2"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {

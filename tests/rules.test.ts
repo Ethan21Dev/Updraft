@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { MAX_BONUS_MS, PROMPTS_PER_ROUND, PromptScore, Round, WRONG_BONUS_MS, pickPrompts } from '../src/ranking';
+import { MAX_BONUS_MS, PROMPTS_PER_ROUND, PromptDeck, PromptScore, Round, WRONG_BONUS_MS, pickPrompts } from '../src/ranking';
 import type { Category } from '../src/types';
 
 const tiny = (id: string): Category => ({
@@ -101,5 +101,30 @@ describe('pickPrompts', () => {
     const a = pickPrompts(ids, 7, rng);
     seed = 1;
     expect(pickPrompts(ids, 7, rng)).toEqual(a);
+  });
+});
+
+describe('PromptDeck', () => {
+  const ids = Array.from({ length: 60 }, (_, i) => `c${i}`);
+
+  it('never repeats a prompt until every one has come up', () => {
+    const deck = new PromptDeck(ids);
+    const seen: string[] = [];
+    for (let round = 0; round < 8; round++) seen.push(...deck.deal());
+    // 8 rounds of 7 is 56 prompts: all different.
+    expect(new Set(seen).size).toBe(56);
+  });
+
+  it('keeps each round free of repeats when the deck runs out mid-round', () => {
+    const deck = new PromptDeck(ids);
+    for (let round = 0; round < 40; round++) {
+      const hand = deck.deal();
+      expect(hand).toHaveLength(7);
+      expect(new Set(hand).size).toBe(7);
+    }
+  });
+
+  it('deals everything when there are fewer than 7 prompts', () => {
+    expect(new PromptDeck(['a', 'b']).deal().sort()).toEqual(['a', 'b']);
   });
 });

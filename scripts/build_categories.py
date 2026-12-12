@@ -47,7 +47,7 @@ API_URL = "https://en.wikipedia.org/w/api.php"
 PAGEVIEW_DAYS = 60
 # How much each signal counts in the score (they're compared as percentiles).
 VIEWS_WEIGHT = 0.6
-MIN_INTERVAL_S = 1.0
+MIN_INTERVAL_S = float(os.environ.get("UPDRAFT_INTERVAL", "1.0"))
 # Answers are cached on disk so a re-run while tuning filters is fast.
 # Set UPDRAFT_FRESH=1 to ignore the cache.
 CACHE_DIR = Path(__file__).resolve().parent / ".build-cache"
@@ -111,6 +111,25 @@ class CategorySpec:
     wikidata_min_population: int = 0
     wikidata_famous_links: int = 40
     wikidata_rank_at_most: int = 7000
+    # Or take the candidates from Wikidata: a SPARQL pattern that binds ?item
+    # (e.g. "?item wdt:P106 wd:Q2252262 ." for rappers). Items need an English
+    # article and at least `wd_min_links` sitelinks; the `wd_pool` with the most
+    # sitelinks go on to be ranked by page views.
+    wd_where: str = ""
+    wd_min_links: int = 3
+    wd_pool: int = 2500
+    # Page views over this many days.
+    pageview_days: int = 60
+    # How fame is measured alongside language count: "views" (recent page
+    # views) or "length" (the English article's length). Page views come back
+    # a few titles per call, so the long Wikidata lists use article length,
+    # which takes 50 titles a call: a well-known topic has a long article.
+    fame: str = "views"
+    # Wikidata lists are long, so only this share of answers, the best known,
+    # get their Wikipedia redirects as aliases (the rest keep Wikidata's).
+    redirect_share: float = 1.0
+    # A pattern cut from a name to make a short alias: "Mount Everest" -> "Everest".
+    short_form: str = ""
 
 
 # Big, long-running shows that "Name a TV show" adds by hand.
@@ -589,6 +608,171 @@ CATEGORIES: list[CategorySpec] = [
 ]
 
 
+def decade(start: int) -> str:
+    """Films first released in the ten years from `start` (an earlier premiere rules a film out)."""
+    lo, hi = f'"{start}-01-01T00:00:00Z"^^xsd:dateTime', f'"{start + 10}-01-01T00:00:00Z"^^xsd:dateTime'
+    return (
+        f"VALUES ?fc {{ wd:Q11424 wd:Q24869 wd:Q29168811 wd:Q202866 wd:Q20650540 }} ?item wdt:P31 ?fc ; wdt:P577 ?d . FILTER(?d >= {lo} && ?d < {hi}) "
+        f"FILTER NOT EXISTS {{ ?item wdt:P577 ?d2 FILTER(?d2 < {lo}) }}"
+    )
+
+
+def wd(id: str, prompt: str, where: str, **kw) -> CategorySpec:
+    """A category built from Wikidata, ranked by article length and sitelinks."""
+    kw.setdefault("fame", "length")
+    kw.setdefault("redirect_share", 0.5)
+    kw.setdefault("limit", 2000)
+    return CategorySpec(id=id, prompt=prompt, wd_where=where, **kw)
+
+
+# Famous cities elsewhere that share a name with a small US town: "Paris"
+# shouldn't score as Paris, Texas.
+WORLD_NAMESAKES = [
+    "London", "Paris", "Rome", "Berlin", "Moscow", "Dublin", "Athens", "Toronto", "Vancouver", "Montreal",
+    "Mexico City", "Madrid", "Lisbon", "Amsterdam", "Vienna", "Prague", "Warsaw", "Stockholm", "Oslo",
+    "Copenhagen", "Tokyo", "Beijing", "Shanghai", "Sydney", "Melbourne", "Cairo", "Delhi", "Mumbai",
+    "Manchester", "Liverpool", "Edinburgh", "Glasgow", "Belfast", "Florence", "Venice", "Naples", "Milan",
+    "Barcelona", "Lima", "Havana", "Santiago", "Buenos Aires", "Rio de Janeiro", "Jerusalem", "Bethlehem",
+    "Nazareth", "Moscow", "Odessa", "Troy", "Sparta", "Carthage", "Alexandria", "Lebanon", "Toledo",
+    "Valencia", "Verona", "Geneva", "Hamburg", "Frankfurt", "Munich", "Hanover", "Birmingham", "York",
+    "Cambridge", "Oxford", "Bristol", "Plymouth", "Halifax", "Victoria", "Kingston", "Belgrade", "Smyrna",
+]
+
+WD_CATEGORIES: list[CategorySpec] = [
+    # Sports
+    wd("nfl_players", "Name an NFL player",
+       "?item wdt:P106 wd:Q19204627 ; wdt:P54 ?team . ?team wdt:P118 wd:Q1215884 .",
+       wd_pool=4000, limit=2500, people=True,
+       extra_aliases={"Tom Brady": ["TB12", "Brady"], "Patrick Mahomes": ["Mahomes"], "Jerry Rice": ["Rice"]}),
+    wd("mlb_players", "Name an MLB player", "?item wdt:P1825 ?bref .",
+       wd_pool=3500, limit=2500, people=True,
+       extra_aliases={"Babe Ruth": ["Babe", "The Bambino"], "Shohei Ohtani": ["Ohtani", "Shohei"]}),
+    wd("nhl_players", "Name an NHL player", "?item wdt:P106 wd:Q11774891 ; wdt:P118 wd:Q1215892 .",
+       wd_pool=3500, limit=2500, people=True,
+       extra_aliases={"Wayne Gretzky": ["The Great One", "Gretzky"], "Sidney Crosby": ["Sid the Kid"]}),
+    wd("soccer_players", "Name a soccer player", "?item wdt:P106 wd:Q937857 .",
+       wd_min_links=30, wd_pool=3000, limit=2500, people=True,
+       extra_aliases={"Cristiano Ronaldo": ["CR7", "Ronaldo"], "Lionel Messi": ["Messi", "Leo Messi"],
+                      "Ronaldo (Brazilian footballer)": ["R9"], "Pelé": ["Pele"], "Neymar": ["Neymar Jr"]}),
+    wd("tennis_players", "Name a tennis player", "?item wdt:P106 wd:Q10833314 .",
+       wd_min_links=8, wd_pool=2500, people=True),
+    wd("boxers", "Name a boxer", "?item wdt:P106 wd:Q11338576 .", wd_min_links=6, wd_pool=2500, people=True,
+       extra_aliases={"Muhammad Ali": ["Cassius Clay", "Ali"], "Mike Tyson": ["Iron Mike", "Tyson"]}),
+    wd("wrestlers", "Name a pro wrestler", "?item wdt:P106 wd:Q13474373 .", wd_pool=3300, people=True,
+       extra_aliases={"Dwayne Johnson": ["The Rock"], "Steve Austin": ["Stone Cold", "Stone Cold Steve Austin"]}),
+    wd("f1_drivers", "Name a Formula 1 driver", "?item wdt:P106 wd:Q10841764 .", wd_pool=1200, min_answers=500,
+       people=True, extra_aliases={"Lewis Hamilton": ["Hamilton"], "Max Verstappen": ["Verstappen", "Max"]}),
+    wd("sports", "Name a sport", "{ ?item wdt:P31 wd:Q31629 } UNION { ?item wdt:P31 wd:Q349 }",
+       wd_pool=1500, strict_aliases=True, redirect_share=1.0,
+       extra_aliases={"Association football": ["Soccer", "Football"], "American football": ["Football"]}),
+    wd("soccer_clubs", "Name a soccer club", "VALUES ?c { wd:Q476028 wd:Q103229495 } ?item wdt:P31 ?c .", wd_min_links=15, wd_pool=2500,
+       extra_aliases={"FC Barcelona": ["Barcelona", "Barca"], "Manchester United F.C.": ["Man United", "Man Utd"],
+                      "Real Madrid CF": ["Real Madrid"], "Manchester City F.C.": ["Man City"]},
+       titles=['Chelsea F.C.', 'Arsenal F.C.', 'Tottenham Hotspur F.C.', 'Manchester City F.C.', 'Paris Saint-Germain FC', 'AC Milan', 'Inter Milan', 'Borussia Dortmund', 'Ajax (football club)', 'LA Galaxy', 'Inter Miami CF', 'Celtic F.C.', 'Rangers F.C.']),
+    # Music and screen
+    wd("rappers", "Name a rapper", "?item wdt:P106 wd:Q2252262 .", wd_pool=3500, people=True),
+    wd("comedians", "Name a comedian", "VALUES ?job { wd:Q245068 wd:Q18545066 } ?item wdt:P106 ?job .", wd_pool=3500, people=True,
+       include=r"comedian|comic|humou?rist|comedy|satirist"),
+    wd("movie_stars", "Name a movie star", "VALUES ?job { wd:Q10800557 wd:Q33999 } ?item wdt:P106 ?job .", wd_min_links=40, wd_pool=3000,
+       people=True, include=r"\b(actor|actress)\b"),
+    wd("film_directors", "Name a film director", "?item wdt:P106 wd:Q2526255 .", wd_min_links=15, wd_pool=3000,
+       people=True),
+    wd("youtubers", "Name a YouTuber", "?item wdt:P106 wd:Q17125263 .", wd_pool=1600, min_answers=500,
+       people=True, extra_aliases={"MrBeast": ["Mr Beast", "Jimmy Donaldson"], "PewDiePie": ["Pewds"]}),
+    wd("songs", "Name a song", "VALUES ?c { wd:Q7366 wd:Q134556 } { ?item wdt:P31 ?c } UNION { ?item wdt:P31 wd:Q105543609 ; wdt:P7937 ?c }", wd_pool=4000,
+       titles=["Despacito", "Old Town Road", "Uptown Funk", "Blinding Lights", "Happy (Pharrell Williams song)", "Macarena (Los del Río song)", "Baby Shark"],
+       limit=2500, strict_aliases=True),
+    wd("albums", "Name an album", "?item wdt:P31 wd:Q482994 .", wd_pool=3000, strict_aliases=True),
+    wd("movies_1980s", "Name a movie from the 1980s", decade(1980), wd_pool=3000, strict_aliases=True),
+    wd("movies_2000s", "Name a movie from the 2000s", decade(2000), wd_pool=3000, strict_aliases=True),
+    wd("movies_2010s", "Name a movie from the 2010s", decade(2010), wd_pool=3000, strict_aliases=True),
+    wd("animated_movies", "Name an animated movie",
+       "{ VALUES ?c { wd:Q202866 wd:Q29168811 wd:Q20650540 } ?item wdt:P31 ?c } UNION { ?item wdt:P31 wd:Q11424 ; wdt:P136 wd:Q202866 }",
+       wd_pool=2500, strict_aliases=True),
+    wd("horror_movies", "Name a horror movie", "?item wdt:P31 wd:Q11424 ; wdt:P136 wd:Q200092 .", wd_pool=3000,
+       strict_aliases=True),
+    wd("anime", "Name an anime", "VALUES ?c { wd:Q63952888 wd:Q1107 } ?item wdt:P31 ?c .", wd_pool=1500,
+       min_answers=500, strict_aliases=True),
+    wd("cartoons", "Name a cartoon", "?item wdt:P31 wd:Q117467246 .", wd_pool=2500, strict_aliases=True),
+    wd("superheroes", "Name a superhero", "{ ?item wdt:P31 wd:Q188784 } UNION { ?item wdt:P106 wd:Q188784 }",
+       wd_pool=800, min_answers=300, strict_aliases=True, redirect_share=1.0,
+       titles=['Captain America', 'Deadpool', 'Hulk', 'Thor (Marvel Comics)', 'Ant-Man', 'Doctor Strange', 'Silver Surfer', 'Groot', 'Star-Lord', 'Nightwing', 'Supergirl', 'Catwoman', 'Human Torch', 'Mister Fantastic', 'Invisible Woman', 'Green Lantern', 'Hawkeye (Clint Barton)', 'Black Widow (Natasha Romanoff)', 'Captain Marvel (Carol Danvers)', 'Cyclops (Marvel Comics)', 'Venom (character)', 'Flash (DC Comics character)', 'Cyborg (DC Comics)', 'Beast Boy', 'Raven (DC Comics)', 'Starfire (DC Comics)', 'Ms. Marvel (Kamala Khan)', 'Moon Knight', 'Blade (character)', 'Punisher']),
+    wd("nintendo_games", "Name a Nintendo game", "?item wdt:P31 wd:Q7889 ; wdt:P123 wd:Q8093 .", wd_pool=1000,
+       min_answers=400, strict_aliases=True, redirect_share=1.0),
+    wd("board_games", "Name a board game", "?item wdt:P31/wdt:P279? wd:Q131436 .", wd_pool=900, min_answers=300,
+       strict_aliases=True, redirect_share=1.0,
+       titles=['Scrabble', 'Monopoly (game)', 'Battleship (game)', 'Connect Four', 'Trivial Pursuit', 'Pictionary', 'Sorry! (game)', 'Trouble (board game)', 'Snakes and ladders', 'Backgammon', 'Mouse Trap (board game)', 'Guess Who?', 'Stratego', 'Ticket to Ride (board game)', 'Pandemic (board game)', 'Carcassonne (board game)', 'The Game of Life', 'Mancala', 'Go (game)']),
+    # Arts and ideas
+    wd("authors", "Name a famous author",
+       "VALUES ?job { wd:Q6625963 wd:Q49757 wd:Q214917 } ?item wdt:P106 ?job .", wd_min_links=25, wd_pool=3000,
+       people=True, include=r"\b(writer|novelist|poet|playwright|author|dramatist|essayist|storyteller|satirist)s?\b"),
+    wd("painters", "Name a painter", "?item wdt:P106 wd:Q1028181 .", wd_min_links=15, wd_pool=3000, people=True,
+       include=r"paint|artist|illustrator|printmaker|muralist|draughts|sculpt|engraver|watercolo"),
+    wd("books", "Name a famous book", "?item wdt:P31 wd:Q7725634 .", wd_min_links=8, wd_pool=3000,
+       strict_aliases=True, extra_aliases={"Nineteen Eighty-Four": ["1984"], "Harry Potter and the Philosopher's Stone": ["Harry Potter and the Sorcerer's Stone"]}),
+    wd("paintings", "Name a famous painting", "?item wdt:P31 wd:Q3305213 .", wd_min_links=6, wd_pool=2000,
+       strict_aliases=True,
+       titles=['The Last Supper (Leonardo)', 'The Scream', 'Water Lilies (Monet series)', 'Sunflowers (Van Gogh series)', 'The Birth of Venus', 'American Gothic', 'Nighthawks (Hopper)', 'The Persistence of Memory', 'The Night Watch', 'The Kiss (Klimt)', "Whistler's Mother"]),
+    wd("gods", "Name a god or goddess", "?item wdt:P31/wdt:P279* wd:Q178885 .", wd_pool=3000,
+       extra_aliases={"Zeus": ["Jupiter"]}),
+    wd("wars", "Name a war", "?item wdt:P31/wdt:P279? wd:Q198 .", wd_pool=1500, min_answers=500,
+       extra_aliases={"World War II": ["WW2", "WWII", "Second World War"], "World War I": ["WW1", "WWI", "First World War", "Great War"]}),
+    wd("instruments", "Name a musical instrument", "?item wdt:P279+ wd:Q34379 .", wd_pool=2200,
+       include=r".", blank_title=r".",
+       exclude=r"\b(software|effects?|technique|process|company|manufacturer|loudspeaker|sensor|seismometer|transducer|microphone|pickup|amplifier|toy)\b",
+       skip_titles=["Loudspeaker", "Geophone", "Rattleback", "Throat microphone", "Neigh", "Octave effect", "P-90", "Soundbar",
+                    "Adaptive hypermedia", "Gun salute", "Bass-baritone", "Klon Centaur", "Video synthesizer"],
+       strict_aliases=True, redirect_share=1.0),
+    wd("programming_languages", "Name a programming language", "?item wdt:P31/wdt:P279? wd:Q9143 .", wd_pool=900,
+       titles=["C++", "Python (programming language)", "Swift (programming language)", "Kotlin (programming language)", "TypeScript", "Lua (programming language)", "Scratch (programming language)", "SQL", "C (programming language)"],
+       min_answers=300, redirect_share=1.0, extra_aliases={"JavaScript": ["JS"], "C++": ["cpp", "C plus plus"]}),
+    # Nature and places
+    wd("birds", "Name a bird", "?item wdt:P171+ wd:Q5113 .", wd_min_links=20, wd_pool=3000, limit=2500,
+       titles=['Penguin', 'Owl', 'Eagle', 'Hawk', 'Parrot', 'Hummingbird', 'Flamingo', 'Ostrich', 'Pelican', 'Crow', 'Duck', 'Goose', 'Swan', 'Pigeon', 'Turkey (bird)', 'Peafowl', 'Woodpecker', 'Robin', 'Cardinal (bird)', 'Toucan', 'Vulture', 'Kiwi (bird)']),
+    wd("mammals", "Name a mammal", "?item wdt:P171+ wd:Q7377 .", wd_min_links=20, wd_pool=3000, limit=2500,
+       titles=['Kangaroo', 'Elephant', 'Whale', 'Dolphin', 'Deer', 'Monkey', 'Rhinoceros', 'Squirrel', 'Rabbit', 'Mouse', 'Rat', 'Horse', 'Dog', 'Cat', 'Cattle', 'Pig', 'Sheep', 'Goat', 'Zebra', 'Hippopotamus', 'Koala', 'Sloth', 'Otter', 'Seal', 'Walrus', 'Bat', 'Hedgehog', 'Platypus', 'Raccoon', 'Skunk', 'Llama', 'Hyena', 'Gorilla', 'Chimpanzee']),
+    wd("horse_breeds", "Name a horse breed", "?item wdt:P31 wd:Q1160573 .", wd_pool=500, min_answers=300,
+       redirect_share=1.0, short_form=r"\s+(horse|pony)$"),
+    wd("rivers", "Name a river", "?item wdt:P31 wd:Q4022 .", wd_min_links=10, wd_pool=2500,
+       short_form=r"^River\s+|\s+River$", comma_name=True),
+    wd("mountains", "Name a mountain", "?item wdt:P31 wd:Q8502 .", wd_min_links=10, wd_pool=2500,
+       short_form=r"^(Mount|Mt\.?|Monte|Mont)\s+", comma_name=True),
+    wd("islands", "Name an island", "VALUES ?c { wd:Q23442 wd:Q112099 } ?item wdt:P31 ?c .", wd_min_links=10, wd_pool=2500,
+       short_form=r"\s+Island$|^Isle of\s+", comma_name=True,
+       titles=['Sicily', 'Tasmania', 'Manhattan', 'Sardinia', 'Corsica', 'Hawaii (island)', 'Maui', 'Oahu', 'Puerto Rico', 'Iceland', 'Great Britain', 'Cuba', 'Jamaica', 'Sri Lanka', 'Taiwan', 'Java', 'Sumatra', 'Honshu', 'Hokkaido']),
+    wd("volcanoes", "Name a volcano", "?item wdt:P31/wdt:P279* wd:Q8072 .", wd_pool=1300,
+       short_form=r"^(Mount|Mt\.?)\s+|\s+Volcano$", comma_name=True,
+       titles=['Krakatoa', 'Mount Vesuvius', 'Mount St. Helens', 'Mount Fuji', 'Eyjafjallajökull', 'Mount Pinatubo']),
+    wd("us_cities", "Name a US city",
+       "{ ?item wdt:P31 wd:Q1093829 } UNION { ?item wdt:P31/wdt:P279 wd:Q1093829 }",
+       wd_pool=4000, limit=2500, comma_name=True, reject=WORLD_NAMESAKES,
+       extra_aliases={"New York City": ["NYC", "New York"], "Los Angeles": ["LA"], "Washington, D.C.": ["DC", "Washington DC"],
+                      "Las Vegas": ["Vegas"], "Philadelphia": ["Philly"], "San Francisco": ["San Fran", "SF"]},
+       titles=['Chicago', 'Los Angeles', 'Phoenix, Arizona', 'San Diego', 'San Antonio', 'Austin, Texas', 'Denver', 'Miami', 'Las Vegas', 'Nashville, Tennessee', 'Portland, Oregon', 'Honolulu', 'Anchorage, Alaska', 'Orlando, Florida', 'Memphis, Tennessee']),
+    wd("countries", "Name a country", "?item wdt:P31 wd:Q3624078 . FILTER NOT EXISTS { ?item wdt:P31 wd:Q3024240 }",
+       wd_pool=250, min_answers=180, redirect_share=1.0,
+       extra_aliases={"United States": ["USA", "US", "America", "United States of America"],
+                      "United Kingdom": ["UK", "Britain", "Great Britain"], "Democratic Republic of the Congo": ["DRC", "DR Congo"],
+                      "Republic of the Congo": ["Congo"], "Ivory Coast": ["Cote d'Ivoire"], "Eswatini": ["Swaziland"],
+                      "Czech Republic": ["Czechia"], "Myanmar": ["Burma"], "North Korea": ["DPRK"], "South Korea": ["Korea"],
+                      "Netherlands": ["Holland"], "United Arab Emirates": ["UAE"], "Vatican City": ["Vatican"]}),
+    # Food and things
+    wd("cheeses", "Name a cheese", "{ ?item wdt:P279+ wd:Q10943 } UNION { ?item wdt:P31/wdt:P279* wd:Q10943 }",
+       wd_pool=700, min_answers=300, redirect_share=1.0, short_form=r"\s+cheese$"),
+    wd("restaurant_chains", "Name a restaurant chain", "VALUES ?c { wd:Q18509232 wd:Q18534542 wd:Q18654742 wd:Q76212517 } ?item wdt:P31 ?c .",
+       wd_pool=800, min_answers=150, redirect_share=1.0,
+       extra_aliases={"McDonald's": ["McDonalds", "Mickey D's"], "Kentucky Fried Chicken": ["KFC"]}),
+    wd("chemical_elements", "Name a chemical element", "?item wdt:P31 wd:Q11344 ; wdt:P1086 ?z . FILTER(?z <= 118)",
+       wd_min_links=1, wd_pool=200, min_answers=110, redirect_share=1.0),
+    wd("car_brands", "Name a car brand", "?item wdt:P31 wd:Q786820 .", wd_pool=1700, redirect_share=1.0,
+       short_form=r"\s+(Motor Company|Motor Corporation|Motors|Automobiles|Cars|Motor Co\.|AG|S\.p\.A\.|Group)$",
+       extra_aliases={"Mercedes-Benz": ["Mercedes", "Benz"], "Volkswagen": ["VW"], "Chevrolet": ["Chevy"],
+                      "Bayerische Motoren Werke": ["BMW"]},
+       titles=['Mercedes-Benz', 'Tesla, Inc.', 'Rivian', 'Lucid Motors', 'Polestar']),
+]
+
+CATEGORIES += WD_CATEGORIES
+
 # ---------------------------------------------------------------- HTTP
 
 _last_request = 0.0
@@ -744,6 +928,51 @@ def wikidata_places(min_population: int, famous_links: int) -> list[str]:
     return list(titles)
 
 
+# English aliases and labels from Wikidata, by article title.
+WD_ALIASES: dict[str, list[str]] = {}
+
+
+def wikidata_items(spec: CategorySpec) -> list[dict]:
+    """Candidate pages for a Wikidata-backed category, most sitelinks first,
+    with Wikidata's English description standing in for the short description."""
+    rows = sparql(
+        "SELECT DISTINCT ?item ?art ?links WHERE { "
+        f"{spec.wd_where} ?item wikibase:sitelinks ?links . FILTER(?links >= {spec.wd_min_links}) "
+        "?art schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . "
+        f"}} ORDER BY DESC(?links) LIMIT {spec.wd_pool}"
+    )
+    items: dict[str, tuple[str, int]] = {}
+    for b in rows:
+        qid = b["item"]["value"].rsplit("/", 1)[1]
+        title = urllib.parse.unquote(b["art"]["value"].rsplit("/wiki/", 1)[1]).replace("_", " ")
+        items.setdefault(qid, (title, int(b["links"]["value"])))
+    info: dict[str, tuple[str, list[str]]] = {}
+    qids = sorted(items)
+    for i in range(0, len(qids), 200):
+        batch = " ".join(f"wd:{q}" for q in qids[i : i + 200])
+        for b in sparql(
+            "SELECT ?item ?label ?desc (GROUP_CONCAT(DISTINCT ?alt; separator=\"|||\") AS ?alts) WHERE { "
+            f"VALUES ?item {{ {batch} }} "
+            "OPTIONAL { ?item rdfs:label ?label FILTER(lang(?label) = \"en\") } "
+            "OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc) = \"en\") } "
+            "OPTIONAL { ?item skos:altLabel ?alt FILTER(lang(?alt) = \"en\") } "
+            "} GROUP BY ?item ?label ?desc"
+        ):
+            qid = b["item"]["value"].rsplit("/", 1)[1]
+            alts = [a for a in b.get("alts", {}).get("value", "").split("|||") if a]
+            if "label" in b:
+                alts.insert(0, b["label"]["value"])
+            info[qid] = (b.get("desc", {}).get("value", ""), alts)
+    pages = []
+    for qid, (title, links) in items.items():
+        desc, alts = info.get(qid, ("", []))
+        SITELINKS[title] = links
+        WD_ALIASES[title] = alts
+        pages.append({"title": title, "pageprops": {"wikibase-shortdesc": desc} if desc else {}})
+    print(f"    Wikidata: {len(pages)} items")
+    return pages
+
+
 def candidates_from_sources(sources: list[str]) -> list[dict]:
     """Articles linked from the source pages, with short descriptions."""
     out: dict[str, dict] = {}
@@ -806,18 +1035,25 @@ def cached_views() -> dict[str, dict[str, int]]:
     return _VIEWS_SEEN
 
 
-def fetch_pageviews(titles: list[str]) -> dict[str, int]:
-    """Total views over the last PAGEVIEW_DAYS days for each title."""
+def recent_total(days_views: dict[str, int | None], days: int) -> int:
+    """Views over the latest `days` days of a title's daily counts."""
+    latest = sorted(days_views)[-days:]
+    return sum(v for d in latest if isinstance(v := days_views[d], int))
+
+
+def fetch_pageviews(titles: list[str], days: int = PAGEVIEW_DAYS) -> dict[str, int]:
+    """Total views over the last `days` days for each title."""
     seen = cached_views()
-    views = {
-        t: sum(v for v in seen[t].values() if isinstance(v, int))
-        for t in titles
-        if t in seen and len(seen[t]) >= PAGEVIEW_DAYS - 1
-    }
+    views = {t: recent_total(seen[t], days) for t in titles if t in seen and len(seen[t]) >= days - 1}
     titles = [t for t in titles if t not in views]
     for i in range(0, len(titles), 50):
-        pages = query_all({"titles": "|".join(titles[i : i + 50]), "prop": "pageviews", "pvipdays": str(PAGEVIEW_DAYS)})
-        views.update(views_from_pages(pages))
+        pages = query_all({"titles": "|".join(titles[i : i + 50]), "prop": "pageviews", "pvipdays": str(days)})
+        for p in pages:
+            if isinstance(p.get("pageviews"), dict):
+                views[p["title"]] = recent_total(p["pageviews"], days)
+            else:
+                views[p["title"]] = 0
+        print(f"    page views: {min(i + 50, len(titles))}/{len(titles)}", end="\r", flush=True)
     return views
 
 
@@ -830,6 +1066,15 @@ def fetch_language_counts(titles: list[str]) -> dict[str, int]:
         for p in pages:
             counts[p["title"]] = len(p.get("langlinks", []))
     return counts
+
+
+def fetch_lengths(titles: list[str]) -> dict[str, int]:
+    """Length in bytes of each English article."""
+    out: dict[str, int] = {}
+    for i in range(0, len(titles), 50):
+        for p in query_all({"titles": "|".join(titles[i : i + 50]), "prop": "info"}):
+            out[p["title"]] = int(p.get("length") or 0)
+    return out
 
 
 def views_from_pages(pages: list[dict]) -> dict[str, int]:
@@ -869,7 +1114,7 @@ def key(text: str) -> str:
     s = unicodedata.normalize("NFKD", text)
     s = "".join(c for c in s if not unicodedata.combining(c))
     s = "".join(FOLD.get(c.lower(), c) for c in s).lower()
-    s = s.replace("&", " and ").replace("'", "").replace("’", "").replace("`", "")
+    s = s.replace("&", " and ").replace("+", " plus ").replace("#", " sharp ").replace("'", "").replace("’", "").replace("`", "")
     s = re.sub(r"[^a-z0-9]+", " ", s).strip()
     s = re.sub(r"^the ", "", s)
     return "".join(SHORT.get(w, ROMAN.get(w, w)) for w in s.split(" "))
@@ -933,7 +1178,13 @@ JUNK_ALIAS = re.compile(
 )
 
 
+# Crude redirects (mocking nicknames) never become accepted answers.
+CRUDE = re.compile(r"\b(cocks?|fuck\w*|shit\w*|dicks?|pussy|cunt|bitch\w*|whore|slut|retard\w*|nigg\w*|fags?|faggot|rape|penis|porn\w*|ass)\b", re.I)
+
+
 def good_alias(alias: str, name: str) -> bool:
+    if CRUDE.search(alias) and not CRUDE.search(name):
+        return False
     k = key(alias)
     if len(k) < 2 or k == key(name):
         return False
@@ -1112,7 +1363,8 @@ def restore_extra_aliases(rows: list[Row], extra: dict[str, list[str]]) -> None:
     for r in rows:
         for a in reversed(extra.get(r.name, [])):
             k = key(a)
-            if k in names or not good_alias(a, r.name):
+            # Hand-picked, so no alias filter beyond a clash: "1984" may stand alone.
+            if k in names or len(k) < 2 or k == key(r.name):
                 continue
             for other in rows:
                 other.aliases = [x for x in other.aliases if key(x) != k]
@@ -1152,6 +1404,9 @@ def build(spec: CategorySpec) -> tuple[dict, list[dict]]:
     seen = {p["title"] for p in picked}
     pages = [p for p in candidates_from_sources(spec.sources) if p["title"] not in seen]
     listed = seen | {p["title"] for p in pages}
+    if spec.wd_where:
+        pages += [p for p in wikidata_items(spec) if p["title"] not in listed]
+        listed |= {p["title"] for p in pages}
     if spec.wikidata_min_population:
         extra = [t for t in wikidata_places(spec.wikidata_min_population, spec.wikidata_famous_links) if t not in listed]
         pages += [p for p in candidates_from_titles(extra, warn=False) if p["title"] not in listed]
@@ -1163,22 +1418,31 @@ def build(spec: CategorySpec) -> tuple[dict, list[dict]]:
         best = set(sorted(only_wd, key=lambda t: -SITELINKS[t])[: spec.wikidata_rank_at_most])
         kept = [p for p in kept if p["title"] not in only_wd or p["title"] in best]
     pages = picked + pages
-    print(f"[{spec.id}] {len(kept)} of {len(pages)} fit; fetching page views…")
     titles = [p["title"] for p in kept]
-    views = fetch_pageviews(titles)
+    if spec.fame == "length":
+        print(f"[{spec.id}] {len(kept)} of {len(pages)} fit; fetching article lengths…")
+        views = fetch_lengths(titles)
+    else:
+        print(f"[{spec.id}] {len(kept)} of {len(pages)} fit; fetching page views…")
+        views = fetch_pageviews(titles, spec.pageview_days)
     print(f"[{spec.id}] counting other-language articles…")
     languages = fetch_language_counts(titles)
     scores = fame_scores(titles, views, languages)
     rows = make_rows([(t, scores[t]) for t in titles], spec.limit, spec.comma_name, spec.alias_drop)
     print(f"[{spec.id}] keeping {len(rows)}; fetching redirects…")
-    redirects = fetch_redirects([r.title for r in rows])
+    with_redirects = rows[: max(1, round(len(rows) * spec.redirect_share))]
+    redirects = fetch_redirects([r.title for r in with_redirects])
     for r in rows:
         preferred = list(spec.extra_aliases.get(r.name, []))
+        if spec.short_form:
+            short = re.sub(spec.short_form, "", r.name).strip()
+            if short and short != r.name:
+                preferred.append(short)
         if spec.alias_drop:
             preferred.append(re.sub(spec.alias_drop, "", r.name, flags=re.I).strip())
         if clean_label(r.title) != r.name:
             preferred.append(clean_label(r.title))
-        set_aliases(r, redirects.get(r.title, []), preferred, spec.strict_aliases)
+        set_aliases(r, redirects.get(r.title, []) + WD_ALIASES.get(r.title, []), preferred, spec.strict_aliases)
     finish_aliases(rows, spec.people)
     restore_extra_aliases(rows, spec.extra_aliases)
     data = to_category_json(spec, rows)
@@ -1190,7 +1454,9 @@ def build(spec: CategorySpec) -> tuple[dict, list[dict]]:
 
 def main(argv: list[str]) -> int:
     wanted = set(argv)
-    specs = [s for s in CATEGORIES if not wanted or s.id in wanted]
+    by_id = {s.id: s for s in CATEGORIES}
+    # In the order given, so two runs can work through a list from both ends.
+    specs = [by_id[i] for i in dict.fromkeys(argv) if i in by_id] if wanted else list(CATEGORIES)
     if wanted - {s.id for s in specs}:
         print(f"unknown category: {', '.join(sorted(wanted - {s.id for s in specs}))}", file=sys.stderr)
         return 2

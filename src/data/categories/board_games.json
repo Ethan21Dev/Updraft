@@ -1,0 +1,3722 @@
+{
+ "id": "board_games",
+ "prompt": "Name a board game",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-12",
+ "answers": [
+  {
+   "name": "Chess",
+   "aliases": [
+    "Chesss",
+    "Cheess",
+    "Chess game",
+    "Orthochess",
+    "Play chess",
+    "Chess match",
+    "Chess games",
+    "Chess career",
+    "Chess Revers",
+    "Western chess",
+    "Game of chess",
+    "European chess",
+    "Orthodox chess",
+    "Chess board game",
+    "Chess psychology"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Go",
+   "aliases": [
+    "Igo",
+    "Kgs go",
+    "Go game",
+    "Go intro",
+    "Go stone",
+    "Game of go",
+    "Go boardgame",
+    "Chinese go the board game"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Monopoly",
+   "aliases": [
+    "Dogopoly",
+    "Monopoly/game",
+    "Monopoly money",
+    "Monopoly board",
+    "Monopoly rules",
+    "Monopoly London",
+    "Monopoly tokens",
+    "Express Monopoly",
+    "Monopoly the game",
+    "Nintendo Monopoly",
+    "Monopoly Millions",
+    "SpongeBob Monopoly",
+    "Monopoly Here & Now",
+    "Monopoly board game",
+    "Monopoly board design"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mahjong",
+   "aliases": [
+    "Mahjog",
+    "Majong",
+    "Májiong",
+    "Majongg",
+    "Majhong",
+    "Mahjongg",
+    "Mahjjong",
+    "Mahjoong",
+    "Mah-Zhong",
+    "Mah johngg",
+    "Mahjong game",
+    "Mahjong table",
+    "Mahjong Taikai",
+    "Mahjong Master",
+    "Computer Mahjong"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Scrabble",
+   "aliases": [
+    "Scrable",
+    "Scrabbble",
+    "Scrabble DS",
+    "Scrabble board",
+    "Maven scrabble",
+    "Scrabble puzzle",
+    "Scrabble by Mattel",
+    "Scrabble video games",
+    "Scrabble 2007 Edition"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Backgammon",
+   "aliases": [
+    "Backgamon",
+    "Nackgammon",
+    "Blackgammon",
+    "Backgammon player",
+    "Russian Backgammon",
+    "Rules of backgammon",
+    "Backgammon software",
+    "Computer backgammon"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Xiangqi",
+   "aliases": [
+    "Xiànqí",
+    "Xiongqi",
+    "Xianqui",
+    "Xiangchi"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Checkers",
+   "aliases": [
+    "Rule of checkers",
+    "Straight checkers",
+    "Checkers computer",
+    "Computer checkers",
+    "Anglo-American checkers"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ticket to Ride",
+   "aliases": [
+    "TTR",
+    "Ticket to Ride game",
+    "Ticket to Ride Europe"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Catan",
+   "aliases": [
+    "Catan 360",
+    "Catan Live",
+    "Catan Universe",
+    "Catan Settlers",
+    "Star Trek Catan",
+    "Settles of Catan",
+    "Settlers of catan",
+    "Siedler von Catan",
+    "Die Siedler von Catan",
+    "Games/Die Siedler von Catan",
+    "Variations of Settlers of Catan"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Carcassonne",
+   "aliases": [
+    "Carcasson",
+    "Carcassone",
+    "Carcossonne",
+    "Carcassonne board game"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Risk",
+   "aliases": [
+    "Risk game",
+    "Risk clone",
+    "Risk Europe"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Stratego",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Cluedo",
+   "aliases": [
+    "Clue",
+    "Clue DVD",
+    "Cluedo FX",
+    "Cluedo SFX",
+    "Super Cluedo",
+    "Cluedo Mysteries",
+    "Cluedo Card Game",
+    "Cluedo Master Detective"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Pandemic",
+   "aliases": [
+    "Pandemic Legacy"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Diplomacy",
+   "aliases": [
+    "Diplomacy game",
+    "Internet Diplomacy",
+    "Diplomacy the game"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Tafl games",
+   "aliases": [
+    "Tafl",
+    "Tafl game",
+    "hnefatafl games"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Tic-tac-toe",
+   "aliases": [
+    "Ticktacktoe",
+    "Tit-tat-toe",
+    "Tick-tac-toe",
+    "Tick tat toe",
+    "Star Tic Tac Toe",
+    "Tic-tac-toe board",
+    "Tic-Tac-Tic-Tac-Toe",
+    "Advanced tic tac toe"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Reversi",
+   "aliases": [
+    "Reversi/Othello"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Hex",
+   "aliases": [
+    "Games/Hex",
+    "Game of Hex"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Wingspan",
+   "aliases": [
+    "Finspan"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Axis & Allies",
+   "aliases": [
+    "Axis & Allies 1941",
+    "Advanced axis and allies",
+    "Axis & Allies board game",
+    "Axis & Allies board games",
+    "Axis & allies board game series"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Trivial Pursuit",
+   "aliases": [
+    "Trivia Pursuit",
+    "Trivial pursuits",
+    "Trivial Pursuit Turbo"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Gomoku",
+   "aliases": [
+    "Omok",
+    "Gomoko",
+    "Gomoku Narabe",
+    "Standard gomoku",
+    "Free-style gomoku"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Three-dimensional chess",
+   "aliases": [
+    "3D chess",
+    "Tri-D Chess",
+    "Star Trek chess",
+    "Raumschach Chess",
+    "Star Trek 3D chess",
+    "Tri-Dimensional Chess",
+    "Star Trek Tri-D Chess",
+    "Star Trek Tri-Dimensional Chess"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Hexagonal chess",
+   "aliases": [
+    "Hex chess",
+    "Hexagon chess",
+    "Glinski's hex chess",
+    "Brusky's hexagonal chess",
+    "Glinski's hexagonal chess",
+    "McCooey's hexagonal chess",
+    "Shafran's hexagonal chess",
+    "De Vasa's hexagonal chess"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Snakes and ladders",
+   "aliases": [
+    "Chutes & Ladders",
+    "Shoots and ladders"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Blood Bowl",
+   "aliases": [
+    "Teams in Blood Bowl"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Twilight Struggle",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Royal Game of Ur",
+   "aliases": [
+    "Ur Game",
+    "Game of Ur",
+    "Game of 20 Squares",
+    "Game of Twenty Squares"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "HeroQuest",
+   "aliases": [
+    "HeroQuest Contents"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mastermind",
+   "aliases": [
+    "Mastermind game",
+    "Word Mastermind"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Peg solitaire",
+   "aliases": [
+    "Solitaire",
+    "Marble Solitaire",
+    "Sailor’s Solitaire"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Correspondence chess",
+   "aliases": [
+    "Corr. chess",
+    "Postal chess",
+    "Chess by mail",
+    "Correspondence database",
+    "correspondence chess game",
+    "Correspondence chess server"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nine men's morris",
+   "aliases": [
+    "9 Mens Morris",
+    "3 Mens Morris",
+    "6 Mens Morris",
+    "Lasker morris",
+    "Six Mens Morris",
+    "Nine Man Morris",
+    "Ten men's morris",
+    "Three Mens Morris"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mancala",
+   "aliases": [
+    "Mankala",
+    "Mancala game"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Arkham Horror",
+   "aliases": [
+    "Kingsport Horror"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "7 Wonders",
+   "aliases": [
+    "Seven Wonders"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Game of the Goose",
+   "aliases": [
+    "Goose game",
+    "Royal Game of Goose",
+    "Royal Game of the Goose"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Talisman",
+   "aliases": [
+    "Talisman Dragon",
+    "Talisman board game",
+    "Talisman Expansion Set",
+    "Talisman Dungeon of Doom"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Quoridor",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Ludo",
+   "aliases": [
+    "Ludosport"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Trictrac",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Chaturanga",
+   "aliases": [
+    "Chaturang",
+    "Caturanga",
+    "Shaturanga"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Senet",
+   "aliases": [
+    "Senat"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Puerto Rico",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Abalone",
+   "aliases": [
+    "Abalone game"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Illuminati",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Tantrix",
+   "aliases": [
+    "Tantrix Match"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Connect Four",
+   "aliases": [
+    "Connect4"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Scythe",
+   "aliases": [
+    "My Little Scythe"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Terraforming Mars",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Rummikub",
+   "aliases": [
+    "Rumikub",
+    "Rummykub",
+    "Rummykubs"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pachisi",
+   "aliases": [
+    "Pachis",
+    "Pachesi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pente",
+   "aliases": [
+    "Keryo Pente"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Battleship",
+   "aliases": [
+    "Battleships",
+    "Battleship game",
+    "Battleships game",
+    "You sunk my battleship",
+    "You sank my battleship"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ludus latrunculorum",
+   "aliases": [
+    "Latrunculorum"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Crokinole",
+   "aliases": [
+    "Croquinole",
+    "Crokinole powder"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Advanced Squad Leader",
+   "aliases": [
+    "ASL",
+    "Virtual Advanced Squad Leader"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Space Hulk",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Gloomhaven",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Codenames",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Twilight Imperium",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Twister",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Game of Life",
+   "aliases": [
+    "Life",
+    "Super Jinsei Game",
+    "Super Jinsei Game 2",
+    "Super Jinsei Game 3",
+    "Hasbros Game of Life",
+    "The Game of Life Jr.",
+    "The Checkered Game of Life"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Guess Who?",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "English draughts",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Power Grid",
+   "aliases": [
+    "Power grid game"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kalah",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Okey",
+   "aliases": [
+    "Okey 101"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mexican Train",
+   "aliases": [
+    "Mexican train dominoes"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Blokus",
+   "aliases": [
+    "Blokus Duo",
+    "Blokus Trigon"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Trax",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Yunnori",
+   "aliases": [
+    "Yutnori"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Subbuteo",
+   "aliases": [
+    "Subuteo",
+    "Subbuteo World Cup"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "A Game of Thrones",
+   "aliases": [
+    "Game of Thrones"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Android: Netrunner",
+   "aliases": [
+    "Android LCG"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Chinese checkers",
+   "aliases": [
+    "Chinese chequers",
+    "Swedish checkers",
+    "Chinese checkerboard"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Scotland Yard",
+   "aliases": [
+    "Scotland Yard board game"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "RoboRally",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Memoir '44",
+   "aliases": [
+    "Mémoire 44"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Witcher Adventure Game",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Alhambra",
+   "aliases": [
+    "Alhambra board game"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Agricola",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Afrikan tähti",
+   "aliases": [
+    "Afrikan taehti"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Halma",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Tables game",
+   "aliases": [
+    "Tables",
+    "Tables board",
+    "Tables games"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Triominoes",
+   "aliases": [
+    "Triominos"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hounds and jackals",
+   "aliases": [
+    "Dogs and Jackals",
+    "Game of Hounds and Jackals"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Descent: Journeys in the Dark",
+   "aliases": [
+    "Descent"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dune",
+   "aliases": [
+    "Dune board game"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bao",
+   "aliases": [
+    "Bawo",
+    "Bao Kiarabu",
+    "bao la kiswahili"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Civilization",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Three-player chess",
+   "aliases": [
+    "three-man",
+    "three-handed",
+    "3-player chess",
+    "3-handed chess",
+    "Three-way chess",
+    "Three Handed Chess",
+    "Three person chess"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "DVONN",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Zombicide",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Renju",
+   "aliases": [
+    "Renju opening rules"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fidchell",
+   "aliases": [
+    "Fidhcheall",
+    "Fithcheall"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "International draughts",
+   "aliases": [
+    "Polish draughts",
+    "International checkers"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Flames of War",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Luzhanqi",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Oware",
+   "aliases": [
+    "Owari",
+    "Ohwaree"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Cosmic Encounter",
+   "aliases": [
+    "Cosmic Pig",
+    "Cosmic Encounter Online"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Domino",
+   "aliases": [
+    "Card Dominoes"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rithmomachia",
+   "aliases": [
+    "Rithmomachy",
+    "Rythmomachy",
+    "Rythmomachia",
+    "Rhythmomachy",
+    "Rhythmomachia",
+    "Arithmomachia"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Business chess",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Jungle",
+   "aliases": [
+    "Jungle Game",
+    "Jungle Chess"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dorfromantik: The Board Game",
+   "aliases": [
+    "Dorfromantik"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Southeast Asian mancala",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Mensch ärgere Dich nicht",
+   "aliases": [
+    "Mensch aergere dich nicht"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "18XX",
+   "aliases": [
+    "18XX games",
+    "18XX Conventions"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Root",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Squad Leader",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Tak",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Small World",
+   "aliases": [
+    "Small World Realms"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Thurn and Taxis",
+   "aliases": [
+    "Thurn und Taxis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mage Knight",
+   "aliases": [
+    "Mage Knight 2.0"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Patolli",
+   "aliases": [
+    "Pattoli"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Junta",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Terra Mystica",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Caylus",
+   "aliases": [
+    "Caylus Magna Carta"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Car Wars",
+   "aliases": [
+    "Boat Wars",
+    "The Car Wars Compendium",
+    "Car Wars Expansion Set 6",
+    "Car Wars Expansion Kit 10"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Zombies!!!",
+   "aliases": [
+    "Zombies! Board Game"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jacquet",
+   "aliases": [
+    "Jacquet de Versailles"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Heroscape",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "GIPF",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Landlord's Game",
+   "aliases": [
+    "Landlord Game"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "King of Tokyo",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Campaign for North Africa",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Splendor",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Acquire",
+   "aliases": [
+    "Aquire",
+    "Adquire",
+    "NetAcquire"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hare and Tortoise",
+   "aliases": [
+    "Hare and Hedgehog"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Djambi",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Kolejka",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Imperial",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Khanhoo",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Warhammer Quest",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Atmosfear",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Daldøs",
+   "aliases": [
+    "Daldøsa"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Star Wars: X-Wing Miniatures Game",
+   "aliases": [
+    "X-Wing Miniatures",
+    "A Shadow Across the Galaxy X-Wing Wave X"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mouse Trap",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Sherlock Holmes: Consulting Detective",
+   "aliases": [
+    "SHCD",
+    "Sherlock Holmes",
+    "Consulting Detective",
+    "Gumshoe, the Hardboiled Detective in the 30s"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Colt Express",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Banqi",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Dungeon!",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Game of the Generals",
+   "aliases": [
+    "Games of the general"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kingdom Builder",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Formula D",
+   "aliases": [
+    "Formula de",
+    "Formula dé mini"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kōnane",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Tsuro",
+   "aliases": [
+    "Tsuro of the Seas"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sorry!",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Gunjin Shōgi",
+   "aliases": [
+    "Kogun Shogi",
+    "March Shōgi",
+    "Marching Shōgi",
+    "Military Shogi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pictionary",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Everdell",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Fox games",
+   "aliases": [
+    "Fox & Geese",
+    "Fox & Hounds"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Chaupar",
+   "aliases": [
+    "Chaupur",
+    "Chaupars"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Neuroshima Hex!",
+   "aliases": [
+    "Neuroshima Hex! 3.0"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Epic",
+   "aliases": [
+    "Epic 40k",
+    "Epic 40000"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Great Western Trail",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Mehen",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Machi Koro",
+   "aliases": [
+    "Mati Koro"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "3D tic-tac-toe",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "El Grande",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Star Wars Miniatures",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Castles of Burgundy",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Britannia",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "World in Flames",
+   "aliases": [
+    "WiF"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Chowka bhara",
+   "aliases": [
+    "Chauka Bara"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "PÜNCT",
+   "aliases": [
+    "Puenct"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Betrayal at House on the Hill",
+   "aliases": [
+    "BAHOTH",
+    "Betrayal at the House on the Hill"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Enchanted Forest",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Shadows over Camelot",
+   "aliases": [
+    "Schatten über Camelot",
+    "Schatten ueber Camelot"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mansions of Madness",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Operation",
+   "aliases": [
+    "Operation game",
+    "Operation Brain Surgery"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bul",
+   "aliases": [
+    "Buul"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shengguan Tu",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Battle Masters",
+   "aliases": [
+    "Masters of War"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Railway Rivals",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Hordes",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Adugo",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Cranium",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Turkish draughts",
+   "aliases": [
+    "Turkish Checkers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "GIPF Project",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Mansion of Happiness",
+   "aliases": [
+    "Mansion of Happiness, The"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Space Crusade",
+   "aliases": [
+    "Advanced Space Crusade"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Parqués",
+   "aliases": [
+    "Cyber parques"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Surakarta",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Sequence",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Game of the Amazons",
+   "aliases": [
+    "Amazons",
+    "Game of Amazons"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dōbutsu shōgi",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Russian draughts",
+   "aliases": [
+    "Russian shashki",
+    "Russian checkers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Doom: The Boardgame",
+   "aliases": [
+    "Doom"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fanorona",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "TZAAR",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Scattergories",
+   "aliases": [
+    "Scategories",
+    "Scatagories",
+    "Scattegories",
+    "Scatergories",
+    "Scatargories",
+    "Super Scattergories"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tock",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Dune: Imperium",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Through the Ages: A Story of Civilization",
+   "aliases": [
+    "TTA",
+    "Through the Ages"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Mad Magazine Game",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Lasca",
+   "aliases": [
+    "Laska"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "YINSH",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "13 Dead End Drive",
+   "aliases": [
+    "1313 Dead End Drive"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Trench Crusade",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "TAMSK",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Galaxy Trucker",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Blood Rage",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "ZÈRTZ",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Mind",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Teeko",
+   "aliases": [
+    "Advanced teeko"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ingenious",
+   "aliases": [
+    "Simply ingenious"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Havannah",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Tabula",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Pallanguzhi",
+   "aliases": [
+    "Pallankuli",
+    "Pallanguli",
+    "Pallankuzhi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Domineering",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Alquerque",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Dragon Dice",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Dobble",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Parcheesi",
+   "aliases": [
+    "Parchisi",
+    "Parchesi",
+    "Parchese",
+    "Parcheesy",
+    "parcheesi set"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Star Wars Customizable Card Game",
+   "aliases": [
+    "SWCCG",
+    "Star Wars CCG",
+    "Star Wars Collectible Card Game",
+    "Star Wars Customizeable Card Game"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Middle-earth Collectible Card Game",
+   "aliases": [
+    "MECCG",
+    "Middle-earth CCG"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "American Pool Checkers",
+   "aliases": [
+    "Pool Checkers",
+    "pool draughts"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Alea evangelii",
+   "aliases": [
+    "Alea Evangelii game"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Connect6",
+   "aliases": [
+    "Connect Six"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bagh-chal",
+   "aliases": [
+    "Bagchal",
+    "Bagha-Chall"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Spirit Island",
+   "aliases": [
+    "Horizons of Spirit Island"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Crew",
+   "aliases": [
+    "Die Crew"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "BattleLore",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Warzone",
+   "aliases": [
+    "Warzone game"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Escape from Colditz",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Shove ha'penny",
+   "aliases": [
+    "Shove-groat",
+    "Shove halfpenny"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Civilization: The Card Game",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Tactics",
+   "aliases": [
+    "Tactics I",
+    "Tactics II"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Unlock!",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Zooloretto",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "StarCraft: The Board Game",
+   "aliases": [
+    "Starcraft",
+    "Starcraft board game"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Aeroplane chess",
+   "aliases": [
+    "Airplane chess"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Labyrinth",
+   "aliases": [
+    "3-D Labyrinth",
+    "Master Labyrinth",
+    "Junior Labyrinth",
+    "Secret Labyrinth",
+    "Amazing labyrinth",
+    "Labyrinth Card Game",
+    "THE aMAZEing LABYRINTH",
+    "Labyrinth Treasure Hunt",
+    "Lord of the Rings Labyrinth"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Anti-Monopoly",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Pass the Pigs",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Bagatelle",
+   "aliases": [
+    "Bagatelles",
+    "Corinthian Bagatelle"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Agon",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Lord of the Rings",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Ark Nova",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Castle Risk",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "PanzerBlitz",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Egg dance",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Good & Bad Ghosts",
+   "aliases": [
+    "Ghosts"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "MicroMacro: Crime City",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Dameo",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Dablot Prejjesne",
+   "aliases": [
+    "Dablo"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Can't Stop",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Wallenstein",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Shatar",
+   "aliases": [
+    "Hiashatar"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "German Solo",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Verquere",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Bezzerwizzer",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Push Puppet",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Quacks of Quedlinburg",
+   "aliases": [
+    "Die Quacksalber von Quedlinburg"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Brass",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Shadow Hunters",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Salta",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Village",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Seega",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Phutball",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Pong Hau K'i",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Resistance",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Caverna",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Quarto",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sho",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Thunderstone",
+   "aliases": [
+    "Thunderstone Advance"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mechs vs. Minions",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Evo",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Cartagena",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sushi Go!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Patchwork",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Take It Easy",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Just One",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Word chain",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ricochet Robots",
+   "aliases": [
+    "Ricochet Robot"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wyrmspan",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Escape from Atlantis",
+   "aliases": [
+    "Atlantis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Candy Land",
+   "aliases": [
+    "Candy Castle",
+    "Candy land Game",
+    "Candy Cane Forest"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Taboo",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Viticulture",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Pig",
+   "aliases": [
+    "Pig dice game"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pasang",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Earth",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Wooden Ships and Iron Men",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Endeavor: Deep Sea",
+   "aliases": [
+    "Endeavour Deep Sea"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Café International",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Black Path Game",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Cascadia",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Omweso",
+   "aliases": [
+    "Mweso"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Conquest of the Empire",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Parchís",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tigris and Euphrates",
+   "aliases": [
+    "Euphrat und Tigris"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Forbidden Island",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Auf Achse",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mordheim",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "TransAmerica",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mage Knight Board Game",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Coloretto",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Eclipse",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Elfenland",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Istanbul",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tikal",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Frisian draughts",
+   "aliases": [
+    "Frisian-rules draughts"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Camel Up",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Manhattan",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Arcs",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Classic BattleTech",
+   "aliases": [
+    "BattleTech"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Black Box",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Hare games",
+   "aliases": [
+    "Hare and Hounds"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cathedral",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Terrace",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Niagara",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Takenoko",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Hotel",
+   "aliases": [
+    "Hotels"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ra",
+   "aliases": [
+    "Razzia",
+    "Reiner Knizia's Ra"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Avatar: The Last Airbender Trading Card Game",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sky Team",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mississippi Queen",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Alias",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Daybreak",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Hungry Hungry Hippos",
+   "aliases": [
+    "Hungry Hippo",
+    "Hungry Hippos",
+    "Hungry Hungry Hippo"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hecatomb",
+   "aliases": [
+    "Hecatomb CCG"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lost Worlds",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Space Alert",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mū tōrere",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Pay Day",
+   "aliases": [
+    "Pay Day board game"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hoity Toity",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Titan",
+   "aliases": [
+    "Titan game",
+    "The Law of Titan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Balderdash",
+   "aliases": [
+    "Baulderdash",
+    "Beyond Balderdash"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ludus duodecim scriptorum",
+   "aliases": [
+    "Duodecim scripta",
+    "Ludus XII scripta"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Australia",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Gorkamorka",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Acey-deucey",
+   "aliases": [
+    "Acey ducey",
+    "Acey Deucy"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "San Juan",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Le Havre",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dungeonquest",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "War of the Ring",
+   "aliases": [
+    "War of the Ring Board Game",
+    "War of the Ring Collector's Edition"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "1776",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mysterium",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Suffragetto",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Loopin' Louie",
+   "aliases": [
+    "Looping Louie"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Focus",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Marrakech",
+   "aliases": [
+    "Marrakesh"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mangala",
+   "aliases": [
+    "Al-manqala"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bashni",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "1830: The Game of Railroads and Robber Barons",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Barbarossa",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Anagrams",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Europa Universalis",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "So Long Sucker",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Pentago",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Supremacy",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Fearsome Floors",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Shogun",
+   "aliases": [
+    "Shogun (game)"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kensington",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Modern Art",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Brax",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Amun-Re",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Santorini",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Feudal",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Stone Age",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Five Tribes",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Careers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Metro",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Concept",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Die Macher",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Star Wars: Rebellion",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Crocodile Dentist",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Breakthrough",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "A House Divided",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Machiavelli",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Creature That Ate Sheboygan",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Isle of Skye: From Chieftain to King",
+   "aliases": [
+    "Isle of Skye"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kamisado",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Avalon Hill's Advanced Civilization",
+   "aliases": [
+    "Avalon Hill Advanced Civilization"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Trouble",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Torres",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Saint Petersburg",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Wavelength",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Yoté",
+   "aliases": [
+    "Yota"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Villa Paletti",
+   "aliases": [
+    "Palazzo Paletti"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Man O' War",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Top Secret Spies",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Imhotep",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kings & Things",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cheskers",
+   "aliases": [
+    "Chesskers"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Aquarius",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Yomi",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Living Forest",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dead of Winter: A Cross Roads Game",
+   "aliases": [
+    "Dead of Winter"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Rumis",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Demonworld",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Liar's Dice",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Warcraft: The Board Game",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Canadian checkers",
+   "aliases": [
+    "Canadian draughts"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cartographers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Battle Dome",
+   "aliases": [
+    "American Battle Dome"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Diamant",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "World of Warcraft: The Board Game",
+   "aliases": [
+    "World of Warcraft",
+    "World of Warcraft Board Game"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jolly Darkie Target Game",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Princes of Florence",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Asalto",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lost Ruins of Arnak",
+   "aliases": [
+    "Arnak"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ubongo",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "L'Attaque",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Fresco",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Caesar",
+   "aliases": [
+    "Caesar at Alesia"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Brazilian draughts",
+   "aliases": [
+    "Brazilian checkers"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "EinStein würfelt nicht!",
+   "aliases": [
+    "EinStein wuerfelt nicht",
+    "EinStein does not play dice"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pirate's Cove",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "What the Heck?",
+   "aliases": [
+    "Beat the Buzzard"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Samurai",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Java",
+   "aliases": [
+    "Java board game"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Plakoto",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Guardians",
+   "aliases": [
+    "Guardians CCG"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Apples to Apples",
+   "aliases": [
+    "Apples to Apples Jr."
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ashtapada",
+   "aliases": [
+    "Dasapada"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Keltis",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hnefatafl",
+   "aliases": [
+    "hnaftafl"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Las Vegas",
+   "aliases": [
+    "Vegas"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chapayev",
+   "aliases": [
+    "Chapaev"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ali Guli Mane",
+   "aliases": [
+    "Chenne Mane"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alkkagi",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Das Bohnenspiel",
+   "aliases": [
+    "Bohnenspiel"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Score four",
+   "aliases": [
+    "Connect Four Advanced"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nemesis",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Railways of the World",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Neutron",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jeu des petits chevaux",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Republic of Rome",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Heat: Pedal to the Metal",
+   "aliases": [
+    "Heat"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Layli Goobalay",
+   "aliases": [
+    "Layli Goobaly"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kremlin",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Malefiz",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Empires in Arms",
+   "aliases": [
+    "Empire in Arms the Napoleonic Wars"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Upwords",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kharbaga",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Legend of the Burning Sands",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mare Nostrum",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Merchant of Venus",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bauernroulette",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mice and Mystics",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hoo Hey How",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Captain Sonar",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ba-awa",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Quacks & Co.: Quedlinburg Dash",
+   "aliases": [
+    "Mit Quacks & Co nach Quedlinburg"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Eldritch Horror",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Taj Mahal",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Italian draughts",
+   "aliases": [
+    "Italian Checkers"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "K2",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ringo",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pank-a-Squith",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lamlameta",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Isolation",
+   "aliases": [
+    "Isola"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Commands & Colors: Ancients",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Navia Dratp",
+   "aliases": [
+    "Navia drapt"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tabletop football",
+   "aliases": [
+    "Football",
+    "Tabletop soccer",
+    "Table football games",
+    "Tabletop soccer games",
+    "Tabletop football games"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Werewords",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cry Havoc",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tanzanian draughts",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Attack!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Liberian Queah",
+   "aliases": [
+    "Queah"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Awithlaknannai Mosona",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Robinson Crusoe: Adventures on the Cursed Island",
+   "aliases": [
+    "Robinson Crusoe"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Struggle for Rome",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Primordial Soup",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Um Reifenbreite",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dungeon Twister",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Czech draughts",
+   "aliases": [
+    "Czechoslovakia draughts"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tobit",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mombasa",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Fireball Island",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hawalis",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dungeoneer",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Polarity",
+   "aliases": [
+    "Polarity game"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Key Largo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ô ăn quan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bagh bandi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Komikan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Patrol chess",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Breakthru",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mexica",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shax",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Battlecars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Adji-boto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Onitama",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Here I Stand",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Löwenherz",
+   "aliases": [
+    "Loewenherz"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Battlestar Galactica: The Board Game",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Battle Sheep",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dayakattai",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Age of Steam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Broom Service",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "San Marco",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "No Thanks!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Karuba",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Owela",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blue Moon City",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crossings",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dara",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Clans",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pictures",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gul bara",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ashte kashte",
+   "aliases": [
+    "Ashta-kashte"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Medina",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Voyages of Marco Polo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Abilene",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Around the World in 80 Days",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Advanced Civilization",
+   "aliases": [
+    "Advanced Civilization board game"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vinci",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Colosseum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Through the Desert",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Louis XIV",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Trireme",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Medici",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kimble",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Four-field kono",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hey, That's My Fish!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chromino",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Thai checkers",
+   "aliases": [
+    "Thai droughts"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Telestrations",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Castle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kolowis Awithlaknannai",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "LYNGK",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Inkognito",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Andada",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "En Gehé",
+   "aliases": [
+    "N'gehé",
+    "Engehei",
+    "'n gehén"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dash-guti",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pylos",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dala",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Krur",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Isolo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pueblo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Candamir: The First Settlers",
+   "aliases": [
+    "Candamir"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Food Chain Magnate",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Speculation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Russian Railroads",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Manila",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Diaballik",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Igisoro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Katro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fields of Action",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Entdecker",
+   "aliases": [
+    "Die Neuen Entdecker"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Drunter und Drüber",
+   "aliases": [
+    "Drunter und Drueber"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "La-Trel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tiger game",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pixel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ugolki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Peralikatuma",
+   "aliases": [
+    "Perali Kotuwa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jeson Mor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kisolo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hansa Teutonica",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yspahan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cleopatra and the Society of Architects",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Battles of Westeros",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ünee tugalluulakh",
+   "aliases": [
+    "Unee tugaluulax",
+    "Unee tugaluulakh"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Magic Labyrinth",
+   "aliases": [
+    "Das magische Labyrinth"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vai Lung Thlan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Clobber",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chopat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Coppit",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Indigo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eson xorgol",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Epic Armageddon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ssangnyuk",
+   "aliases": [
+    "Ssangryuk"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Entdecker: Exploring New Horizons",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "High jump",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Kids of Catan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Falling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dorn",
+   "aliases": [
+    "Dorn boardgame"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pack & Stack",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Downfall",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dragons of Kir",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Capitol",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Giganten",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ayoayo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dao",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Prophecy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Carat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Five-field kono",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aw-li On-nam Ot-tjin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tavla",
+   "aliases": [
+    "Tavli"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Balloon Cup",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pass the Bomb",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jambo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Escape from the Hidden Castle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ponte del Diavolo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Boomtown",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A la carte",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Clank!: A Deck-Building Adventure",
+   "aliases": [
+    "Clank!"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "For Sale",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Imperial 2030",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alemungula",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lego Heroica",
+   "aliases": [],
+   "rank": 7
+  }
+ ]
+}

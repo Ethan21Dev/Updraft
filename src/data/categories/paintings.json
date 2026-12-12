@@ -1,0 +1,11154 @@
+{
+ "id": "paintings",
+ "prompt": "Name a famous painting",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-12",
+ "answers": [
+  {
+   "name": "Mona Lisa",
+   "aliases": [
+    "Monaliza",
+    "Monna Lisa",
+    "La Mona Lisa",
+    "Lisa Giacondo",
+    "Mona Lisa theft"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Salvator Mundi",
+   "aliases": [
+    "Salvador Mundi",
+    "Salvator Mundi Leonardo",
+    "Salvator Mundi Leonardo da Vinci"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Las Meninas",
+   "aliases": [
+    "Meninas",
+    "Las Meninas Diego Velazquez"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Guernica",
+   "aliases": [
+    "Guernica painting",
+    "Picasso's Guernica",
+    "Pablo Picasso's Guernica"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Garden of Earthly Delights",
+   "aliases": [
+    "The Garden of Earthy Delights"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Raft of the Medusa",
+   "aliases": [
+    "Raft of Medusa",
+    "The Raft of the Medusa Théodore Géricault"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Starry Night",
+   "aliases": [
+    "Starry Night Vincent van Gogh",
+    "Starry Night by Vincent van Gogh"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Scream",
+   "aliases": [
+    "Scream, The",
+    "Munch Scream",
+    "Scream of Nature"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Last Supper",
+   "aliases": [
+    "The Last Supper by Da Vinci"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ghent Altarpiece",
+   "aliases": [
+    "Altarpiece of Ghent"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Netherlandish Proverbs",
+   "aliases": [
+    "Dutch proverbs",
+    "Flemish Proverbs"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Les Demoiselles d'Avignon",
+   "aliases": [
+    "Demoiselles d'Avignon",
+    "Le Demoiselles D'Avignon"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Third of May 1808",
+   "aliases": [
+    "Third of May",
+    "3Rd of May 1808",
+    "The Third of May 1808 in Madrid",
+    "El tres de mayo de 1808 en Madrid",
+    "The Executions of the Third of May"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Birth of Venus",
+   "aliases": [
+    "Venus",
+    "Botticelli's Venus",
+    "La Naissance de Vénus",
+    "The Birth of Venus Sandro Botticelli"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Arnolfini Portrait",
+   "aliases": [
+    "Arnolfini Wedding",
+    "Arnolfini.marriage",
+    "Arnolfini Betrothal",
+    "Arnolofini Portrait",
+    "The Wedding of Arnolfini",
+    "Wedding Portrait of 1434",
+    "Arnolfini Double Portrait",
+    "Arnolfini Wedding Portrait",
+    "Betrothal Of The Arnolfini",
+    "Giovonni Arnolfini and His Bride",
+    "Giovanni Arnolfini and His Bride",
+    "Portret van Giovanni Arnolfini en Zijn",
+    "Portrait of Giovanni Arnolfini and his Wife",
+    "Portret van Giovanni Arnolfini en Zijn Vrouw"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Portrait of Adele Bloch-Bauer I",
+   "aliases": [
+    "Adele Bloch-Bauer I",
+    "Adele Bloch-Bauer portrait",
+    "Painting of Adele Bloch-Bauer"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "L'Origine du monde",
+   "aliases": [
+    "Origine du monde",
+    "L'Origin du monde",
+    "L'origine de la monde"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Night Watch",
+   "aliases": [
+    "The Young Banning",
+    "The Company of Captain Franz Banning-Cocq",
+    "The Company of Captain Frans Banning-Cocq"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Lady with an Ermine",
+   "aliases": [
+    "Lady with Ermine",
+    "Cecilia Gallerani with an Ermine",
+    "Lady with an Ermine Leonardo da Vinci",
+    "Lady with an Ermine by Leonardo da Vinci"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ivan the Terrible and His Son Ivan",
+   "aliases": [
+    "Ivan the Terrible Killing His Son"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Le Déjeuner sur l'herbe",
+   "aliases": [
+    "Le Dejeuner Sur",
+    "Dejeuner sur lherb",
+    "Dejeuner sur l'Herbe"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Milkmaid",
+   "aliases": [
+    "Yellow Milkmaid",
+    "The Yellow Kitchen Maid"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Olympia",
+   "aliases": [
+    "Olympia with Laure",
+    "Edouard Manet's Olympia"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Liberty Leading the People",
+   "aliases": [
+    "Freedom at the Barricades",
+    "Liberty guiding the people",
+    "Liberty defending the people",
+    "Liberty Leading the People, 28 July 1830"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Rokeby Venus",
+   "aliases": [
+    "Toilet of Venus",
+    "La Venus del espejo",
+    "Venus at her Mirror"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Ambassadors",
+   "aliases": [
+    "The two ambassadors",
+    "The French Ambassadors",
+    "The Ambassadors by Holbein"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Water Lilies",
+   "aliases": [
+    "Water Lillie",
+    "Water Lillies",
+    "Monet Water Lilies",
+    "The Water Lily Pond",
+    "Monet's 'Water Lilies'"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Girl with a Pearl Earring",
+   "aliases": [
+    "Girl with the pearl earring",
+    "A Girl with a Pearl Earring",
+    "Girl with a Pearl Earring Johannes Vermeer",
+    "Girl with a Pearl Earring by Johannes Vermeer"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Campbell's Soup Cans",
+   "aliases": [
+    "32 Cans of Soup",
+    "Campbells Soup Can",
+    "Warhol Campbell's Soup",
+    "32 Campbell's Soup Cans",
+    "Warhol Campbell's Soup Cans"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Portrait of a Musician",
+   "aliases": [
+    "Portrait of a Man with a Sheet of Music",
+    "Portrait of a Musician Leonardo da Vinci"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nighthawks",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Primavera",
+   "aliases": [
+    "La Primavera",
+    "Primavera Botticelli"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Virgin of Vladimir",
+   "aliases": [
+    "Vladimir icon",
+    "Vladimir Virgin",
+    "Vladimir Madonna",
+    "Virgin of Vyshhorod",
+    "Our Lady of Vladimir",
+    "Theotokos of Vladimir",
+    "Vyshhorod Virgin Mary",
+    "Vladimir Mother of God",
+    "Holy Theotokos of Vyshhorod and Vladimir"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Parable of the Blind",
+   "aliases": [
+    "The Parable about blind",
+    "The Blind Leading the Blind",
+    "The Parable of the Blind Leading the Blind"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Death of Marat",
+   "aliases": [
+    "Marat assassine",
+    "La Mort de Marat",
+    "Marat assassinated",
+    "The murder of Marat",
+    "Marat in the bathtub"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Sunflowers",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "American Gothic",
+   "aliases": [
+    "American Gothic Grant Wood",
+    "American Gothic by Grant Wood"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "A Sunday Afternoon on the Island of La Grande Jatte",
+   "aliases": [
+    "Sunday in the Park",
+    "Seurat. La Grande Jatte.",
+    "A Sunday on La Grande Jatte",
+    "Sunday Afternoon on La Grande Jatte",
+    "A Sunday On The Island Of La Grande Jatte"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Impression, Sunrise",
+   "aliases": [
+    "Impression Sunset",
+    "Sunrise Impression",
+    "Impressionist Sunrise",
+    "Impression soleil levant"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Wedding at Cana",
+   "aliases": [
+    "The Marriage at Cana",
+    "Marriage Feast at Cana"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "An Experiment on a Bird in the Air Pump",
+   "aliases": [
+    "An Experiment on a Bird in an Air Pump"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Sistine Madonna",
+   "aliases": [
+    "Madonna Sistine",
+    "Sixtinian Madonna",
+    "Madonna di San Sisto",
+    "La Madonna di San Sisto"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Art of Painting",
+   "aliases": [
+    "Allegory of Art"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Barque of Dante",
+   "aliases": [
+    "Le Barque De Dante",
+    "Dit Aussi Dante Et Virgile"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Battle of Alexander at Issus",
+   "aliases": [
+    "The Battle of Issus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Wanderer Above the Sea of Fog",
+   "aliases": [
+    "Sea of Fog",
+    "Wanderer above the Mist",
+    "Wanderer über dem Nebelmeer",
+    "Der Wanderer über dem Nebelmeer",
+    "Wanderer above the Sea of Clouds"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Reply of the Zaporozhian Cossacks",
+   "aliases": [
+    "Zaporozhian Cossacks",
+    "Reply of the Zaporizhian Cossacks",
+    "The answer of the Dniepr cossacks",
+    "Cossacks of Saporog Are Drafting a Manifesto",
+    "Reply of the Zaporozhian Cossacks Ilya Repin"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Transfiguration",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Portrait of Madame X",
+   "aliases": [
+    "Madame X",
+    "Madame Gautreau",
+    "Madame Pierre Gautreau",
+    "Madame Pierre Guatreau",
+    "Portrait of Madame ***",
+    "Portrait of Madame Gautreau"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Madonna in the Church",
+   "aliases": [
+    "Virgin in the Church"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Doni Tondo",
+   "aliases": [
+    "Tondo Doni",
+    "Doni Madonna"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Burial of the Count of Orgaz",
+   "aliases": [
+    "Burial of Count Orgaz",
+    "El Entierro Del Conde De Orgaz"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "View of Delft",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Whistler's Mother",
+   "aliases": [
+    "Artists Mother",
+    "Portrait of Whistler's Mother"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Barge Haulers on the Volga",
+   "aliases": [
+    "Burlaks on the Volga"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Paris Street; Rainy Day",
+   "aliases": [
+    "Rue de Paris",
+    "Paris in the rain",
+    "Rainy Day in Paris",
+    "Paris Rainy Street",
+    "Rainy street Paris",
+    "Rainy street in Paris",
+    "Rue de Paris, temps de pluie",
+    "Paris Street – Rainy Weather",
+    "Paris Street In Rainy Weather"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Rain, Steam and Speed – The Great Western Railway",
+   "aliases": [
+    "Rain Steam and Speed"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Descent from the Cross",
+   "aliases": [
+    "The Escorial Deposition",
+    "Descent of Christ from the Cross"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Black Square",
+   "aliases": [
+    "Black Suprematic Square"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Battle of Anghiari",
+   "aliases": [
+    "The Battle of Anghiari 1505",
+    "The Battle of Anghiari Leonardo",
+    "The Battle of Anghiari Leonardo da Vinci"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Venus and Mars",
+   "aliases": [
+    "Mars and Venus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ophelia",
+   "aliases": [
+    "The Death of Ophelia"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Portrait of a Lady",
+   "aliases": [
+    "Portrait of a Woman c. 1460"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Virgin and Child with Canon van der Paele",
+   "aliases": [
+    "Van der paele madonna",
+    "Madonna with Canon van der Paele",
+    "Madonna with Canon Joris van der Paele"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Elevation of the Cross",
+   "aliases": [
+    "Raising of the Cross"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Goldfinch",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Judith Slaying Holofernes",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Landscape with the Fall of Icarus",
+   "aliases": [
+    "The fall of icarus",
+    "Landscape with the Fall of Ikarus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "At Eternity's Gate",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "La Bella Principessa",
+   "aliases": [
+    "So-called Bella Principessa"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Storm on the Sea of Galilee",
+   "aliases": [
+    "Christ in the Storm on the Sea of Galilee",
+    "Christ in the Storm on the Lake of Galilee"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Turkish Bath",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Death of Socrates",
+   "aliases": [
+    "La Morte De Socrates",
+    "The Death of Socrates Jacques-Louis David"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Assumption of the Virgin",
+   "aliases": [
+    "Assumption",
+    "Frari Assumption",
+    "Assumption of the Virgin Mary"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Beaune Altarpiece",
+   "aliases": [
+    "Last Judgment Altarpiece"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Beauty Revealed",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Oath of the Horatii",
+   "aliases": [
+    "Jacques-Louis David's Oath Of The Horatii"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Diana and Actaeon",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Magpie",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Surrender of Breda",
+   "aliases": [
+    "La rendición de Breda",
+    "The Surrender of Breda Diego Velázquez"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Bathers at Asnières",
+   "aliases": [
+    "Bathing at Asnières",
+    "Bathers in Asnières",
+    "Baignade à Asnières",
+    "Baigneurs a Asnieres",
+    "Une Baignade, Asnieres",
+    "La baignade à Asnières",
+    "Une baignade à Asnières"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nude Descending a Staircase, No. 2",
+   "aliases": [
+    "Nude Descending a Staircase",
+    "Nude descending the staircase",
+    "Nude Descending a Staircase #2",
+    "Nude Descending a Staircase Number Two"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "They Did Not Expect Him",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+   "aliases": [
+    "Anatomy Lesson of Doctor Tulp",
+    "Anatomy Lecture of Dr. Nicolaes Tulp",
+    "The Anatomy Lesson of Dr. Nicolas Tulp"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Irises",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Saturn Devouring His Son",
+   "aliases": [
+    "Saturn Eating His Child",
+    "Cronus Devouring His Son",
+    "Saturn Eats His Children",
+    "Saturn Devouring His Sons",
+    "Saturn Devouring His Children",
+    "Saturn Devouring One of His Sons",
+    "Saturn Devouring One of His Children"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Stone Breakers",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Adoration of the Magi",
+   "aliases": [
+    "Adoration of the Magi of 1476",
+    "Adoration of the Magi of 1475"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mr and Mrs Andrews",
+   "aliases": [
+    "Robert Andrews"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Fighting Temeraire",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Lise with a Parasol",
+   "aliases": [
+    "Lise",
+    "Lise with an umbrella"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Parsonage Garden at Nuenen",
+   "aliases": [
+    "Spring Garden",
+    "Parsonage Garden at Nuenen, The",
+    "Parsonage Garden at Nuenen in Spring"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Washington Crossing the Delaware",
+   "aliases": [
+    "Washington Crosses the Delaware",
+    "George Washington Crossing the Delaware"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "A Burial at Ornans",
+   "aliases": [
+    "Burial at Ornans",
+    "Funeral At Ornans",
+    "A Funeral At Ornans",
+    "Un enterrement à Ornans"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Massacre at Chios",
+   "aliases": [
+    "Scenes from the Massacres of Chios"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Night Café",
+   "aliases": [
+    "Le café de nuit",
+    "Night Café at Arles"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Girl Reading a Letter at an Open Window",
+   "aliases": [
+    "Lady reading at an open window"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Sacred and Profane Love",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Nightmare",
+   "aliases": [
+    "Fuseli's The Nightmare"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Conversion on the Way to Damascus",
+   "aliases": [
+    "Conversion on the Road to Damascus",
+    "Conversion of St. Paul on the Way to Damascus"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Saint Luke Drawing the Virgin",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Blue Boy",
+   "aliases": [
+    "The Blue Boy Thomas Gainsborough",
+    "The Blue Boy by Thomas Gainsborough"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Potato Eaters",
+   "aliases": [
+    "The Potato Eaters Vincent van Gogh"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Portrait of a Young Girl",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Kiss",
+   "aliases": [
+    "The Kiss Gustav Klimt",
+    "Gustav Klimt’s The Kiss"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "La Fornarina",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Last Day of Pompeii",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Virgin and Child with Saint Anne",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "The Entombment of Christ",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Luncheon of the Boating Party",
+   "aliases": [
+    "The Boating Party Lunch"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mérode Altarpiece",
+   "aliases": [
+    "M'rode Altarpiece"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Triumph of Death",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Spirit of the Dead Watching",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Astronomer",
+   "aliases": [
+    "The Astrologer"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Sea of Ice",
+   "aliases": [
+    "The Polar Sea",
+    "The Wreck of Hope"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Musicians",
+   "aliases": [
+    "I Musici",
+    "Young Musicians"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Venus of Urbino",
+   "aliases": [
+    "Reclining Venus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Flagellation of Christ",
+   "aliases": [
+    "The Flagellation",
+    "The Flagellation by Piero della Francesca"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Bellelli Family",
+   "aliases": [
+    "Bellelli",
+    "Portrait of the Bellelli Family"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sleeping Venus",
+   "aliases": [
+    "Dresden Venus",
+    "Sleeping Venus Giorgione and Titian"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Persistence of Memory",
+   "aliases": [
+    "The Soft Watches",
+    "The Melting Watches",
+    "Persistance of Memory",
+    "The Peristence of Memory",
+    "La Persistencia de Memoria",
+    "The Persistence of Memory Salvador Dalí"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Swimming Hole",
+   "aliases": [
+    "Swimming",
+    "The Old Swimming Hole"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dresden Triptych",
+   "aliases": [
+    "Marian triptych",
+    "Dresden Marienaltar"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Witches' Sabbath",
+   "aliases": [
+    "The Great He-Goat or Witches Sabbath"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bacchus and Ariadne",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Children's Games",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Christ Carrying the Cross",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "September Morn",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Balcony",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Stańczyk",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Café Terrace at Night",
+   "aliases": [
+    "The Cafe Terrace",
+    "Terrace of a Café at Night",
+    "The Cafe Terrace on the Place du Forum"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Lamentation of Christ",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Weeping Woman",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Swing",
+   "aliases": [
+    "The Happy Accidents of the Swing"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Feast in the House of Levi",
+   "aliases": [
+    "Cena a Casa di Levi",
+    "Christ in the House of Levi"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Hope",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Constitution of 3 May 1791",
+   "aliases": [
+    "May 3 Constitution",
+    "Constitution of the 3 May",
+    "Constitution of May 3, 1791",
+    "Constitution of 3 May 1791 painting",
+    "Constitution of 3 May 1791 Jan Matejko"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "A Bar at the Folies-Bergère",
+   "aliases": [
+    "Bar aux Folies-Bergère",
+    "A Bar At Folies-Bergere",
+    "Bar at the Folies-Bergere",
+    "Le Bar aux Folies-Bergère",
+    "Un bar aux Folies Bergère",
+    "Un Bar aux Folies-Bergères",
+    "A Bar at the Folies-Bergères",
+    "A Bar at the Folies-Bergère Édouard Manet",
+    "A Bar at the Folies-Bergère by Édouard Manet"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Crucifixion of Saint Peter",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Women of Algiers",
+   "aliases": [
+    "Women of Algiers in their Apartment",
+    "Women of Algiers in Their Apartments"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Feast of the Gods",
+   "aliases": [
+    "Feast of Gods"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Intervention of the Sabine Women",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Where Do We Come From? What Are We? Where Are We Going?",
+   "aliases": [
+    "Where Do We Come From"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Death and the Miser",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Monk by the Sea",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Mary, Untier of Knots",
+   "aliases": [
+    "Mary Undoer of Knots",
+    "Our Lady Undoer of Knots"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Battle of Grunwald",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Boy with a Basket of Fruit",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Three Philosophers",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Colossus",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Annunciation",
+   "aliases": [
+    "Washington Annunciation"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Geographer",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Hay Wain",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Flaming June",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Magdalen Reading",
+   "aliases": [
+    "Magdalene Reading"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pope Paul III and His Grandsons",
+   "aliases": [
+    "Paul III with Nephews",
+    "Pope Paul III with his Grandsons",
+    "Portrait of Pope Paul III and His Grandsons",
+    "Portrait of Pope Paul III with his Grandsons"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Madonna della Seggiola",
+   "aliases": [
+    "Madonna della sedia",
+    "Madonna della Seida",
+    "Madonna of the Chair"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Allegory of Faith",
+   "aliases": [
+    "Allegory of the Faith",
+    "Allegory of the Catholic Faith"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Léal Souvenir",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Death of the Virgin",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Wedding Dance",
+   "aliases": [
+    "Village Dance"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Fight Between Carnival and Lent",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Symphony in White, No. 1: The White Girl",
+   "aliases": [
+    "Symphony In White No. 1",
+    "Symphony in White Number 1"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Portrait of Monsieur Bertin",
+   "aliases": [
+    "Monsieur Bertin",
+    "Portrait de Monsieur Bertin"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bacchus",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Slave Ship",
+   "aliases": [
+    "Slavers Throwing Overboard the Dead"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Crucifixion and Last Judgement diptych",
+   "aliases": [
+    "Crucifixion and Last Judgment diptych"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Child's Bath",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Portrait of Eleanor of Toledo",
+   "aliases": [
+    "Portrait of Eleonora di Toledo",
+    "Portrait of eleonora of toledo",
+    "Eleanor of Toledo with her son Giovanni"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Triptych of the Temptation of St. Anthony",
+   "aliases": [
+    "Triptych of Temptations of St. Anthony"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "La maja desnuda",
+   "aliases": [
+    "Nude Maja",
+    "Naked Maja",
+    "Maja Desnuda"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Calling of Saint Matthew",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "After the Deluge",
+   "aliases": [
+    "The Sun",
+    "The Forty-First Day"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "La Scapigliata",
+   "aliases": [
+    "Scapiliata",
+    "Scapigliata",
+    "La Scapiliata"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Seven Deadly Sins and the Four Last Things",
+   "aliases": [
+    "Seven Deadly Sins"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Portrait of a Man",
+   "aliases": [
+    "Man in a Red Turban",
+    "Man with a Red Turban",
+    "Portrait of a Man in a Turban",
+    "Portrait of a Man in a Red Turban"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Vertumnus",
+   "aliases": [
+    "Rudolf II as Vertumnus",
+    "Rudolf II of Habsburg as Vertumnus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Medusa",
+   "aliases": [
+    "Medusa 1597"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Embarkation for Cythera",
+   "aliases": [
+    "Pilgrimage to Cythera",
+    "Embarkation to Cythera",
+    "Embarkation from Cythera",
+    "Embarkation for Cytherea"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Declaration of Independence",
+   "aliases": [
+    "Trumbull's Declaration of Independence"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Coronation of Napoleon",
+   "aliases": [
+    "Le Sacre de Napoléon"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Diana and Her Companions",
+   "aliases": [
+    "Diana and her Nymphs"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bathsheba at Her Bath",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Portinari Altarpiece",
+   "aliases": [
+    "Portinari Tryptych",
+    "Portinari Triptych"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Grande Odalisque",
+   "aliases": [
+    "Une Odalisque",
+    "Grand Odalisque",
+    "La Grande Odalisque",
+    "The Great Odalisque"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Belshazzar's Feast",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Guitar Player",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Benois Madonna",
+   "aliases": [
+    "Madonna Benois",
+    "Madonna and Child with Flowers"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Beheading of Saint John the Baptist",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Freedom of Speech",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Wheatfield with Crows",
+   "aliases": [
+    "Van Gogh crows"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Heart of the Andes",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Madonna Litta",
+   "aliases": [
+    "Litta Madonna"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Aristotle with a Bust of Homer",
+   "aliases": [
+    "Aristotle contemplating a bust of Homer",
+    "Aristotle Contemplating the Bust of Homer"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Garçon à la pipe",
+   "aliases": [
+    "Boy with pipe",
+    "Boy with a Pipe",
+    "Garçon à la pipe Pablo Picasso",
+    "Garçon à la pipe by Pablo Picasso"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Rooks Have Returned",
+   "aliases": [
+    "The Rooks Have Come Back"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pietà",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "View of Toledo",
+   "aliases": [
+    "Vista de Toledo",
+    "Toledo in a Storm"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Our Lady of the Gate of Dawn",
+   "aliases": [
+    "Our Lady of Ostra Brama",
+    "Our Lady, Gate of the Dawn"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Hunters in the Snow",
+   "aliases": [
+    "Return of the Hunters"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Models",
+   "aliases": [
+    "The Three Models"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Wilton Diptych",
+   "aliases": [
+    "Wilton Master"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Fourth Estate",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Self-Portrait",
+   "aliases": [
+    "Self-Portrait at 28",
+    "Self-Portrait in a Wig",
+    "Self-Portrait with Fur-Trimmed Robe"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Madonna of Chancellor Rolin",
+   "aliases": [
+    "Rolin Madonna",
+    "Madonna with Nicolas Rolin",
+    "Virgin of Chancellor Rolin",
+    "Madonna of Chancellor Rollin",
+    "Virgin with Chancellor Rolin",
+    "Madonna with Chancellor Rolin",
+    "Virgin with the Chancellor Rolin",
+    "Madonna with the Chancellor Rolin",
+    "Madonna of Chancellor Nicolas Rolin",
+    "Virgin with Child and Chancellor Rolin"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Saint Jerome in the Wilderness",
+   "aliases": [
+    "Saint Jerome in the Wilderness Leonardo"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pastoral Concert",
+   "aliases": [
+    "Concert Champêtre",
+    "Le Concert champêtre"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Portrait of Wally",
+   "aliases": [
+    "Portrait of Wally Neuzil"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tahitian Women on the Beach",
+   "aliases": [
+    "Two Women of Tahiti"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "A Philosopher Lecturing on the Orrery",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Fall of the Rebel Angels",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Tribuna of the Uffizi",
+   "aliases": [
+    "The ´Tribuna´ in the Uffizi in Florence"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Candaules, King of Lydia, Shews his Wife by Stealth to Gyges, One of his Ministers, as She Goes to Bed",
+   "aliases": [
+    "Candaules",
+    "Imprudence of Candaules"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Portrait of Juan de Pareja",
+   "aliases": [
+    "Juan de Pareja"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Portrait of a Young Man",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Deposition",
+   "aliases": [
+    "Borghese Deposition"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Merry Drinker",
+   "aliases": [
+    "The Jolly Toper",
+    "The Jolly Drinker",
+    "De vrolijke drinker"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "When Will You Marry?",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Massacre of the Innocents",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Baptism of Christ",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Execution of Lady Jane Grey",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Portrait of Innocent X",
+   "aliases": [
+    "Portrait of Pope Innocent X",
+    "Portrait of Innocent X Diego Velázquez"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Ugly Duchess",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Marilyn Diptych",
+   "aliases": [
+    "Marilyn Diptyque"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Walk on the Beach",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Annunciation, with Saint Emidius",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Freedom of Worship",
+   "aliases": [
+    "Freedom to Worship"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Equestrian Portrait of Charles V",
+   "aliases": [
+    "Charles V at Mühlberg"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Pallas and the Centaur",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "San Zaccaria Altarpiece",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Starry Night Over the Rhône",
+   "aliases": [
+    "Starry Night on the Rhône",
+    "Starry Night Over the Rhone Vincent Van Gogh"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Fortune Teller",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Charles IV of Spain and His Family",
+   "aliases": [
+    "Family of Charles IV",
+    "Charles IV & his family"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Meeting",
+   "aliases": [
+    "The Greeting",
+    "The Meeting, or Bonjour Monsieur Courbet"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Madonna of the Magnificat",
+   "aliases": [
+    "Magnificat Madonna",
+    "Madonna del Magnificat"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Angelus",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Portrait of Père Tanguy",
+   "aliases": [
+    "Portrait of Père Tanguy, final version",
+    "Portrait of Père Tanguy Vincent van Gogh"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Dog",
+   "aliases": [
+    "Half-Buried Dog"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Officer and Laughing Girl",
+   "aliases": [
+    "Officer and a Laughing Girl",
+    "Officer with a Laughing Girl"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Memory of the Garden at Etten",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Judith Beheading Holofernes",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Gleaners",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Mystical Nativity",
+   "aliases": [
+    "Mystic Nativity"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Farm",
+   "aliases": [
+    "The Farm Miro"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Two Men Contemplating the Moon",
+   "aliases": [
+    "Man and Woman Contemplating the Moon"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Judith I",
+   "aliases": [
+    "Judith and the Head of Holofernes"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Origin of the Milky Way",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Stolen Kiss",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Triumph of Bacchus",
+   "aliases": [
+    "The Drunks",
+    "The Drinkers",
+    "The Feast of Bacchus"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Feast of the Rosary",
+   "aliases": [
+    "Feast of Rose Garlands",
+    "feast of the rose garlands"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dance at Bougival",
+   "aliases": [
+    "Bal à Bougival",
+    "Dance Bougival",
+    "Danse Bougival",
+    "Renoir Bougival",
+    "Danse a Bougival"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Waterseller of Seville",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Dawn of Love",
+   "aliases": [
+    "Venus Now Wakes, and Wakens Love"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Calumny of Apelles",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Venus, Cupid, Folly and Time",
+   "aliases": [
+    "A Triumph of Venus",
+    "Allegory of Venus and Cupid",
+    "Allegory with Cupid and Venus",
+    "An Allegory of Venus and Cupid",
+    "An Allegory with Venus and Cupid"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Gassed",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Sirens and Ulysses",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Prussian Homage",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Bal du moulin de la Galette",
+   "aliases": [
+    "Au Moulin de la Galette",
+    "Bal au moulin de la Galette",
+    "Dance at Le Moulin de la Galette",
+    "Dance at the Moulin de la Galette",
+    "Bal au moulin de la Galette, Montmartre",
+    "Bal du moulin de la Galette, Montmartre"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Christ Crucified",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Napoleon I on His Imperial Throne",
+   "aliases": [
+    "Napoleon on his Imperial Throne"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Honeysuckle Bower",
+   "aliases": [
+    "Huneysuckle Bower"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Susanna and the Elders",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Freedom from Want",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Christ Among the Doctors",
+   "aliases": [
+    "Christ Disputing with the Doctors"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Treachery of Images",
+   "aliases": [
+    "Treason of Images",
+    "Treachery Of Image",
+    "Treachary of Images",
+    "The Perfidy of Images",
+    "La trahison des images",
+    "The Betrayal of Images"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Madonna of Loreto",
+   "aliases": [
+    "Madonna of the Veil"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ginevra de' Benci",
+   "aliases": [
+    "Ginevra Benci",
+    "'Ginevra de’ Benci' Portrait",
+    "Portrait of Ginevra de' Benci"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Saint John the Baptist",
+   "aliases": [
+    "John the Baptist"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Rejtan",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "The Skating Minister",
+   "aliases": [
+    "Skating on Duddingston Loch"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Gross Clinic",
+   "aliases": [
+    "The Clinic of Dr. Gross"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Cross in the Mountains",
+   "aliases": [
+    "The Tetschen Altar"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Painter's Studio",
+   "aliases": [
+    "Artist's Studio"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Les Grandes Baigneuses",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Gabrielle d'Estrées et une de ses sœurs",
+   "aliases": [
+    "Gabrielle d'Estrees et une de ses sours",
+    "Gabrielle d'Estrées and one of her sisters"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Le Chahut",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Flaying of Marsyas",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Bonaparte Crossing the Alps",
+   "aliases": [
+    "Napoleon Crossing the Alps"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "A Nude Woman Doing Her Hair Before a Mirror",
+   "aliases": [
+    "Woman in Front of a Mirror"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Conspiracy of Claudius Civilis",
+   "aliases": [
+    "The Conspiracy of Julius Civilis",
+    "The Conspiracy of Gaius Julius Civilis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Roses of Heliogabalus",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Woman Holding a Balance",
+   "aliases": [
+    "Woman Weighing Gold",
+    "Woman with a Balance",
+    "Woman Testing a Balance",
+    "A Woman Holding a Balance"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Watson and the Shark",
+   "aliases": [
+    "Brook Watson And The Shark"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dull Gret",
+   "aliases": [
+    "Dulle Griet"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of Madame Récamier",
+   "aliases": [
+    "Récamier sofa"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Saint Praxedis",
+   "aliases": [
+    "Saint Praxidis"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Yellow House",
+   "aliases": [
+    "Vincent's House"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Two Fridas",
+   "aliases": [
+    "Las dos Fridas",
+    "The Two Fridas Frida Kahlo",
+    "The Two Fridas by Frida Kahlo"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Saint Jerome Writing",
+   "aliases": [
+    "Saint Jerome Writing (Valletta)",
+    "Saint Jerome Writing (Caravaggio), Valletta"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Salome",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Cardsharps",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "La Japonaise",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "L'Absinthe",
+   "aliases": [
+    "Glass of Absinthe"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Princesse de Broglie",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Isleworth Mona Lisa",
+   "aliases": [
+    "Second Mona Lisa"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Death of Sardanapalus",
+   "aliases": [
+    "The Death of Sardanapol",
+    "The Death of Sardanapolus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Proserpine",
+   "aliases": [
+    "Proserpina"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bonaparte Visiting the Plague Victims of Jaffa",
+   "aliases": [
+    "Bonaparte visitant les pestiférés de Jaffa",
+    "Napoleon Visiting the Plague Victims of Jaffa"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Diana and Callisto",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Horse Fair",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Incredulity of Saint Thomas",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Woman with a Pearl Necklace",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "La Loge",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Peasant Wedding",
+   "aliases": [
+    "Peasant Wedding Feast"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Massacre in Korea",
+   "aliases": [
+    "Massacre in Korea Pablo Picasso"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ansidei Madonna",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Amor Vincit Omnia",
+   "aliases": [
+    "Amor Victorious"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Abduction of Europa",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Penitent Magdalene",
+   "aliases": [
+    "Repentant Madalene"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of Baldassare Castiglione",
+   "aliases": [
+    "Portrait of Balthasar Castiglione",
+    "Portrait of Baldassarre Castiglione"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Census at Bethlehem",
+   "aliases": [
+    "The People's Census at Bethlehem"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "La Belle Ferronnière",
+   "aliases": [
+    "La Bele Feroniere",
+    "La Belle Feroniere",
+    "La Bele Ferroniere",
+    "La belle Ferronière"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Miraflores Altarpiece",
+   "aliases": [
+    "Mary Altarpiece",
+    "Miraflores Triptych",
+    "Altarpiece of the Virgin"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Cleopatra and Caesar",
+   "aliases": [
+    "Cléopâtre et César",
+    "Cleopatra Before Caesar"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Who put Bella in the wych elm?",
+   "aliases": [
+    "Bella in the Wych Elm",
+    "Who put Bella in the Witch Elm?",
+    "Who put Bella down the Wych Elm?",
+    "Who put bella in the wych elm tree"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Tempest",
+   "aliases": [
+    "La Tempesta"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Automat",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Cornfield",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Truth Coming Out of Her Well",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Old Guitarist",
+   "aliases": [
+    "Guitarist"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Lady of Shalott",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Agostina Segatori Sitting in the Café du Tambourin",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Madonna of the Pinks",
+   "aliases": [
+    "Madonna dei Garofani",
+    "Madonna with the Pink",
+    "The Virgin of the Pinks"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Return of the Prodigal Son",
+   "aliases": [
+    "Prodigal son"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hylas and the Nymphs",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Les raboteurs de parquet",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Daughters of Edward Darley Boit",
+   "aliases": [
+    "The Boit Children",
+    "Edward Darley Boit"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Phryne Before the Areopagus",
+   "aliases": [
+    "Phryne devant l'Areopage",
+    "Phryne Revealed before the Areopagus",
+    "Gerome’s Phryne before the Areopagus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ploughing in the Nivernais",
+   "aliases": [
+    "Labourage nivernais",
+    "Ploughing in Nevers",
+    "Oxen ploughing in Nevers"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Apollo in the Forge of Vulcan",
+   "aliases": [
+    "Apolo in the Forge of Vulcan",
+    "Apollo at the Forge of Vulcan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Rape of Europa",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Garvagh Madonna",
+   "aliases": [
+    "Aldobrandini-Garvagh Madonna",
+    "The Madonna and Child with the Infant Baptist"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Morning in a Pine Forest",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "San Zeno Altarpiece",
+   "aliases": [
+    "San Zero Altarpiece",
+    "Altarpiece of San Zero"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Magdalene with the Smoking Flame",
+   "aliases": [
+    "Magdalen with the Smoking Flame"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sunset at Montmajour",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Procession to Calvary",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of the Artist's Mother",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Procuress",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Marriage of the Virgin",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Music in the Tuileries",
+   "aliases": [
+    "Music in the Tuileries Gardens"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Oedipus and the Sphinx",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Bathers",
+   "aliases": [
+    "Big Bathers",
+    "Large Bathers",
+    "The Great bathers"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of an Artist",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Slave Market",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Triumph of Cleopatra",
+   "aliases": [
+    "The Arrival of Cleopatra in Cilicia"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "San Marco Altarpiece",
+   "aliases": [
+    "Pala of San Marco"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Martyrdom of Saint Matthew",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Music Lesson",
+   "aliases": [
+    "Lady at the Virginal with a Gentleman",
+    "Lady at the Virginals with a Gentleman"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Berthe Morisot with a Bouquet of Violets",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "David with the Head of Goliath",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Saint Jerome in His Study",
+   "aliases": [
+    "St. Jerome in His Studium"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Source",
+   "aliases": [
+    "La Source",
+    "La Source Fountain"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of Elisabeth Lederer",
+   "aliases": [
+    "Elisabeth Lederer",
+    "Bildnis Elisabeth Lederer",
+    "Portrait of Elizabeth Lederer",
+    "Bildnis Elisabeth Bachofen-Echt",
+    "Portrait of Elisabeth Bachofen-Echt"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Adoration of the Kings",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Entombment",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Wheat Sifters",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Women in the Garden",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Laughing Cavalier",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Bridal Procession on the Hardangerfjord",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Dora Maar au Chat",
+   "aliases": [
+    "Dora maar with cat",
+    "Dora Maar au Chat Pablo Picasso",
+    "Dora Maar au Chat by Pablo Picasso"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Awakening Conscience",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Freedom from Fear",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of an Unknown Woman",
+   "aliases": [
+    "An Unknown Lady"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "San Giobbe Altarpiece",
+   "aliases": [
+    "Pala di San Giobbe",
+    "Madonna of St. Giobbe"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "La belle jardinière",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Madonna del Cardellino",
+   "aliases": [
+    "Madonna of the Goldfinch",
+    "Madonna With The Goldfinch"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Madame Georges Charpentier and Her Children",
+   "aliases": [
+    "Madame Charpentier and Her Children"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Woman with a Hat",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Scapegoat",
+   "aliases": [
+    "The Scapegoat William Holman Hunt",
+    "The Scapegoat by William Holman Hunt"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "A Young Girl Reading",
+   "aliases": [
+    "Girl Reading"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "A Quiet Monastery",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Self-Portrait as the Allegory of Painting",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Tarquin and Lucretia",
+   "aliases": [
+    "Tarquin and Lucrezia"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Death of General Wolfe",
+   "aliases": [
+    "The Death of Wolfe"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of Andrea Doria as Neptune",
+   "aliases": [
+    "Andrea Doria as Neptune",
+    "Andrea Doria in the Guise of Neptune",
+    "Ritratto di Andrea Doria come Nettuno",
+    "Portrait of Andrea Doria as God of Sea",
+    "Ritratto di Andrea Doria in veste di Nettuno"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of Giovanna Tornabuoni",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Lady Lilith",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Vädersolstavlan",
+   "aliases": [
+    "Vaedersolstavlan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Girl with Peaches",
+   "aliases": [
+    "Girl With The Peaches"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mond Crucifixion",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Samson and Delilah",
+   "aliases": [
+    "Samson Asleep in Delilah's Lap"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Madonna of the Pomegranate",
+   "aliases": [
+    "Madonna della Melagrana"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nocturne in Black and Gold – The Falling Rocket",
+   "aliases": [
+    "The Falling Rocket",
+    "Nocturne in black and gold"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Santa Trinita Maestà",
+   "aliases": [
+    "Maestà",
+    "S. Trinita Madonna",
+    "Meastà of Santa Trinita",
+    "Maestà of Santa Trinita",
+    "Santa Trinita Maestà, Santa Trinita Madonna"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Red Square",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Laocoön",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Le bonheur de vivre",
+   "aliases": [
+    "La Bonheur De Vivre"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "St John Altarpiece",
+   "aliases": [
+    "St. John’s Altarpiece"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Las Hilanderas",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Christ in the House of His Parents",
+   "aliases": [
+    "The Carpenter Shop",
+    "Christ in the Home of His Parents"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Philosopher in Meditation",
+   "aliases": [
+    "Philosopher with an Open Book"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Problem We All Live With",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Mariana",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Girl with a Red Hat",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Diptych of Federico da Montefeltro and Battista Sforza",
+   "aliases": [
+    "The Duke and Duchess of Urbino"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Hermit Saints",
+   "aliases": [
+    "The Hermit Saint",
+    "The Hermit Saints Triptych"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nativity",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Pollice Verso",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Madonna and Child with Saint Anne",
+   "aliases": [
+    "Madonna dei Palafrenieri"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Alchemist Discovering Phosphorus",
+   "aliases": [
+    "Alchemist",
+    "The Alchymist",
+    "The Alchymist Discovering Phosphorus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Wounded Angel",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Vincent van Gogh Painting Sunflowers",
+   "aliases": [
+    "The Painter of Sunflowers",
+    "Portrait of Vincent van Gogh"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Light of the World",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Love Letter",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Lady with a Fan",
+   "aliases": [
+    "Lady with Fan",
+    "Woman With a Fan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tree Roots",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Christina's World",
+   "aliases": [
+    "Christina Olson"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bonaparte Before the Sphinx",
+   "aliases": [
+    "Bonaparte devant le Sphinx",
+    "Napoleon Before the Sphinx"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dido building Carthage",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Last of England",
+   "aliases": [
+    "The Last Sight of England"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Young Woman Powdering Herself",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Adoration of the Shepherds",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Concert",
+   "aliases": [
+    "The concert painting"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Disrobing of Christ",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Alba Madonna",
+   "aliases": [
+    "Madonna Alba"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Little Street",
+   "aliases": [
+    "View of the Houses In Delft"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "La Mousmé",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Abbey in the Oakwood",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Emperor Napoleon in His Study at the Tuileries",
+   "aliases": [
+    "Napoleon in His Study",
+    "The Emperor Napoleon in His Study",
+    "Napoleon in his cabinet de travail",
+    "Napoleon in His Study at the Tuileries"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Interior",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of Isabella d'Este",
+   "aliases": [
+    "Isabella in Black"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Love Is in the Bin",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Magpie on the Gallows",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of Winston Churchill",
+   "aliases": [
+    "Sutherland's Portrait of Winston Churchill"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "A Young Woman Seated at the Virginals",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Saint Mark Preaching in Alexandria",
+   "aliases": [
+    "Sermon of St. Mark in Alexandria",
+    "Bellini's St Mark Preaching in Alexandria",
+    "The Preaching of Saint Mark in Alexandria"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nativity with Saint Francis and Saint Lawrence",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Ognissanti Madonna",
+   "aliases": [
+    "Madonna in Maest"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Syndics of the Drapers' Guild",
+   "aliases": [
+    "The Staalmeesters",
+    "The Sampling Officials",
+    "The Syndics of the Clothmaker's Guild",
+    "Sampling Officials of the Drapers' Guild"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Sin",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "La Bella",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Nu couché",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Bride Stripped Bare by Her Bachelors, Even",
+   "aliases": [
+    "The Green Box",
+    "The Large Glass",
+    "The Box of 1914",
+    "Bride Stripped Bare by Her Bachelors"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Harvesters",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Blue Rider",
+   "aliases": [
+    "The Blue Horseman"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Bacchanal of the Andrians",
+   "aliases": [
+    "The Andrians"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of Madame Moitessier",
+   "aliases": [
+    "Madame Moitessier"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Our Lady of the Rosary",
+   "aliases": [
+    "Virgin and Child with a Rosary"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Conestabile Madonna",
+   "aliases": [
+    "Connestabile Madonna"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Little Girl in a Blue Armchair",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Whistlejacket",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Romeo and Juliet: the Tomb Scene",
+   "aliases": [
+    "Romeo and Juliet"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of a Man with a Blue Chaperon",
+   "aliases": [
+    "Man with Ring",
+    "Man in a Blue Cap"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Lady Agnew of Lochnaw",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Lictors Bring to Brutus the Bodies of His Sons",
+   "aliases": [
+    "Brutus and his Dead Sons"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Ballet Class",
+   "aliases": [
+    "The Dance Class"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Game of Chess",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Rest on the Flight into Egypt",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "La Vie",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Le Sommeil",
+   "aliases": [
+    "La Sommeil"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Study of a Young Woman",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Sermon of Piotr Skarga",
+   "aliases": [
+    "Skarga's Sermon",
+    "Sermon of Skarga"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Lady Writing a Letter with her Maid",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Miracle of the Slave",
+   "aliases": [
+    "Miracle of Saint Mark",
+    "Saint Mark Rescuing a Slave",
+    "The Miracle of St. Mark Freeing the Slave"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "A Man with a Quilted Sleeve",
+   "aliases": [
+    "Man with a Blue Sleeve"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "No. 5, 1948",
+   "aliases": [
+    "Number 5, 1948"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Ecstasy of Saint Cecilia",
+   "aliases": [
+    "Ecstasis of St. Cecilia",
+    "Saint Cecilia Altarpiece"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Hanging of the Sigismund Bell",
+   "aliases": [
+    "Sigismund Bell",
+    "King Sigismund's Bell",
+    "Consecration of King Sigismund's Bell"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Opening of the Fifth Seal",
+   "aliases": [
+    "The vision of Saint John",
+    "Fifth Seal of the Apocalypse"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of Mariana of Austria",
+   "aliases": [
+    "Queen Mariana of Austria"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Esther Before Ahasuerus",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Tribute Money",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Evening Bells",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Umbrellas",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Miss La La at the Cirque Fernando",
+   "aliases": [
+    "Miss LaLa en el Cirque Fernando"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Beloved",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Portrait of Leo X",
+   "aliases": [
+    "Portrait of Pope Leo X",
+    "Pope Leo X with his cousins",
+    "Portrait of Leo X with two cardinals"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mary Magdalene",
+   "aliases": [
+    "Conversion of the Magdalene",
+    "The Penitent Mary Magdalene"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Self-Portrait with Two Circles",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Young Sick Bacchus",
+   "aliases": [
+    "Ill bacchus",
+    "Sick bacchus",
+    "Self-Portrait as Bacchus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Saint Francis in Ecstasy",
+   "aliases": [
+    "St. Francis in the Desert"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pesaro Madonna",
+   "aliases": [
+    "Pala Pesaro",
+    "Pesaro Altarpiece",
+    "Madonna di Ca' Pesaro"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Son of Man",
+   "aliases": [
+    "Man in Bowler Hat"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Anxiety",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Danaë",
+   "aliases": [
+    "Vandalism of Rembrandt painting Danaë"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Braque Triptych",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Annunciation with Saint Margaret and Saint Ansanus",
+   "aliases": [
+    "St. Ansanus Altarpiece",
+    "Annunciation and two Saints",
+    "Annunciation with Sts. Margaret and Ansanus",
+    "Annunciation with Saints Maxima and Ansanus",
+    "Annunciation with St. Margaret and St. Ansano"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Birth of the Milky Way",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Body of the Dead Christ in the Tomb",
+   "aliases": [
+    "Holbein's dead christ"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Stages of Life",
+   "aliases": [
+    "Life stages"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Leda and the Swan",
+   "aliases": [
+    "Leda and the Swan Leonardo",
+    "Leda and the Swan Leonardo da Vinci"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Woman with a Parasol – Madame Monet and Her Son",
+   "aliases": [
+    "Woman with a Parasol"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "In the Conservatory",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Madonna with the Long Neck",
+   "aliases": [
+    "Madonna With Long Neck",
+    "Madonna Dal Collo Lungo",
+    "Madonna Dal Collo Longo",
+    "Madonna del Cullo Longo",
+    "Madonna Del Collo Lungo",
+    "Madonna of the Long Neck",
+    "La Madonna del Collo Lungo",
+    "Madonna and Child with Angels and St. Jerome"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Christ in the Desert",
+   "aliases": [
+    "Christ in the Wilderness"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Luncheon in the Studio",
+   "aliases": [
+    "The Luncheon"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Woman Reading a Letter",
+   "aliases": [
+    "Woman in Blue Reading a Letter"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "March",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Scene at the Signing of the Constitution of the United States",
+   "aliases": [
+    "Signing of the Constitution"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Railway",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Self-Portrait with Bandaged Ear",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Boy Bitten by a Lizard",
+   "aliases": [
+    "Historiography of Boy Bitten by a Lizard"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mountain Landscape with Rainbow",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Spoliarium",
+   "aliases": [
+    "Spolarium"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Saint Catherine of Alexandria",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Vladimirka",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Martha and Mary Magdalene",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Carnation, Lily, Lily, Rose",
+   "aliases": [
+    "Carnation, Lily, Lily and Rose"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Winter Landscape with a Bird Trap",
+   "aliases": [
+    "The Bird Trap",
+    "Winter Landscape with Skaters and a Bird-trap"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Equestrian Portrait of Count Stanislas Potocki",
+   "aliases": [
+    "Portrait of count Stanislas Potocki",
+    "Portrait of Stanislaw Kostka Potocki"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A Goldsmith in His Shop",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Girl with a Flute",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of Maria Portinari",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Gardener",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Christ in the House of Martha and Mary",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Snow Storm: Steam-Boat off a Harbour's Mouth",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Love and Psyche",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Road with Cypress and Star",
+   "aliases": [
+    "Country Road in Provence by Night"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Astronomer Copernicus, or Conversations with God",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Self-Portrait with Palette",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Saint Columba Altarpiece",
+   "aliases": [
+    "Columba Triptych"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of Louis XIV",
+   "aliases": [
+    "Louis XIV",
+    "Louis XIV, King of France",
+    "Louis XIV in Coronation Robes"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Madonna and Child",
+   "aliases": [
+    "The Uffizi Madonna"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ia Orana Maria",
+   "aliases": [
+    "Ave Maria"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Agnus Dei",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Suicide of Saul",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Allegory of Prudence",
+   "aliases": [
+    "An Allegory of Prudence"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "La Promenade",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Polish Rider",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Religious Procession in Kursk Governorate",
+   "aliases": [
+    "Kursk bölgesi paskalyası",
+    "Crucession in Kursk Province",
+    "Krestny Khod in Kursk Gubernia",
+    "Religious Procession in Kursk Province",
+    "Easter Procession in the Region of Kursk",
+    "A Religious Procession in Kursk Gubernia",
+    "Easter Procession in the District of Kursk",
+    "Religious Procession in the Kursk Governorate"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Skull of a Skeleton with Burning Cigarette",
+   "aliases": [
+    "Skull with a Burning Cigarette"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ruby Loftus Screwing a Breech-ring",
+   "aliases": [
+    "Ruby Loftus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hip, Hip, Hurrah!",
+   "aliases": [
+    "Hip, Hip, Hurra!",
+    "Hip, Hip, Hooray!",
+    "Hip, Hip, Hurrah! Artists’ Party, Skagen",
+    "Hip, Hip, Hooray! Artists’ Party, Skagen"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Tortoise Trainer",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Ancient of Days",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Supper at Emmaus",
+   "aliases": [
+    "Supper at Emmaus (London)",
+    "Supper at Emmaus (Caravaggio), London"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mars Being Disarmed by Venus",
+   "aliases": [
+    "Mars Disarmed by Venus and the Graces"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Crucifixion",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Great Masturbator",
+   "aliases": [
+    "The Great Masturbator 1929",
+    "Face of the Great Masturbator",
+    "The Great Masturbator Salvador Dali",
+    "The Great Masturbator by Salvador Dali"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Madonna della Vittoria",
+   "aliases": [
+    "Madonna of Victory"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dwelling in the Fuchun Mountains",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Saint Michael Vanquishing Satan",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Venus with a Mirror",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Self-Portrait with Dr Arrieta",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Church at Auvers",
+   "aliases": [
+    "De kerk in Auvers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Icebergs",
+   "aliases": [
+    "The Iceberg"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Greece on the Ruins of Missolonghi",
+   "aliases": [
+    "Greece Among the Ruins of Missolonghi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Immaculate Conception",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The World Before the Flood",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Snow Storm: Hannibal and his Army Crossing the Alps",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Seven Sacraments Altarpiece",
+   "aliases": [
+    "Seven Sacraments"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Self-Portrait as a Lute Player",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Ecce Homo",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Magic Circle",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Absinthe Drinker",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of a Carthusian",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Le Rêve",
+   "aliases": [
+    "Le Rêve Picasso"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fatata te Miti",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Isabella",
+   "aliases": [
+    "Lorenzo and Isabella"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Judith and Her Maidservant",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Torment of Saint Anthony",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Rucellai Madonna",
+   "aliases": [
+    "Rucellai Maestà",
+    "Madonna with Child enthroned and six Angels"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Three Graces",
+   "aliases": [
+    "Les Trois Grâces"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Parade de cirque",
+   "aliases": [
+    "The Parade",
+    "The Circus Parade"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Vision After the Sermon",
+   "aliases": [
+    "Vision of the Sermon",
+    "Vision après le Sermon"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Seven Works of Mercy",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Madonna del Prato",
+   "aliases": [
+    "Madonna of the meadow",
+    "Madonna del Belvedere"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Beata Beatrix",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "La Nymphe surprise",
+   "aliases": [
+    "Nymph Surprised"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Le Désespéré",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of a Man with a Medal of Cosimo the Elder",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Sleeping Gypsy",
+   "aliases": [
+    "Sleeping Gipsy"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Madonna of Foligno",
+   "aliases": [
+    "Foligno Madonna",
+    "Madonna di Foligno"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Werl Triptych",
+   "aliases": [
+    "Werl Altarpiece",
+    "Triptych of Heinrich von Werl"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Boyaryna Morozova",
+   "aliases": [
+    "Boyarina Morozova"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Apotheosis of Homer",
+   "aliases": [
+    "Homer Deified"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sala delle Asse",
+   "aliases": [
+    "Sala delle Asse Leonardo da Vinci"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of Irène Cahen d'Anvers",
+   "aliases": [
+    "La Petite Irène",
+    "Mlle Irene Cahen d'Anvers",
+    "Portrait of Mademoiselle Irene Cahen d'Anvers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "One Hundred Horses",
+   "aliases": [
+    "A Hundred Steeds"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Still Life with Old Shoe",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Het Pelsken",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "General Johnson Saving a Wounded French Officer from the Tomahawk of a North American Indian",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Fifer",
+   "aliases": [
+    "The Player Fife",
+    "Boy with the Fife"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Symphony in White, No. 2: The Little White Girl",
+   "aliases": [
+    "The Little White Girl",
+    "Symphony in White No. 2"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Land of Cockaigne",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of Sebastián de Morra",
+   "aliases": [
+    "Sebastián de Morra"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Laura",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Christ Falling on the Way to Calvary",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Three Studies of Lucian Freud",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Battle of Trafalgar",
+   "aliases": [
+    "The Battle of Trafalgar, 21 October 1805"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Washington Family",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Wrestlers",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Green Stripe",
+   "aliases": [
+    "The Green Line"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Balaam and the Ass",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Lacemaker",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Hands Resist Him",
+   "aliases": [
+    "Resistance at the Threshold"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Graham Children",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Bélizaire and the Frey Children",
+   "aliases": [
+    "Frey children and Belizaire",
+    "Four children in a Louisiana landscape"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Windmill at Wijk bij Duurstede",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Durán Madonna",
+   "aliases": [
+    "Madonna in Red"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of Antoine and Marie-Anne Lavoisier",
+   "aliases": [
+    "Lavoisier and His Wife",
+    "Portrait of M. and Mme Lavoisier",
+    "Portrait of Monsieur Lavoisier and his Wife"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lucca Madonna",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Bharat Mata",
+   "aliases": [
+    "Banga Mata"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Last Judgment",
+   "aliases": [
+    "Last Judgement"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Man Proposes, God Disposes",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Valpinçon Bather",
+   "aliases": [
+    "The Bather"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Family of Darius Before Alexander",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Broken Column",
+   "aliases": [
+    "The Broken Column Frida Kahlo"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jacob Blessing the Sons of Joseph",
+   "aliases": [
+    "Jacob Blessing the Children of Joseph",
+    "Jacob Jacob blessing Ephraim and Manasse"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Tower of Blue Horses",
+   "aliases": [
+    "Tower of the Blue Horses"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Garden at Sainte-Adresse",
+   "aliases": [
+    "Jardin à Sainte-Adresse"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tiger in a Tropical Storm",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Ship of Fools",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "View of Paris from Vincent's Room in the Rue Lepic",
+   "aliases": [
+    "View from Theo’s apartment"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Chocolate Girl",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "A Cotton Office in New Orleans",
+   "aliases": [
+    "Cotton Office in New Orleans",
+    "The New Orleans Cotton Exchange",
+    "The Cotton Exchange in New Orleans",
+    "The Cotton Exchange at New Orleans"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Cupid Complaining to Venus",
+   "aliases": [
+    "Venus and Cupid, the Honey Thief"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Self-Portrait with Thorn Necklace and Hummingbird",
+   "aliases": [
+    "Self-Portrait with Necklace of Thorns"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Manuel Osorio Manrique de Zúñiga",
+   "aliases": [
+    "Don Manuel Osorio de Zuniga"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Death of Actaeon",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Circus",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Peter the Great Interrogating the Tsarevich Alexei Petrovich at Peterhof",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of a Young Woman with a Unicorn",
+   "aliases": [
+    "Lady with a unicorn",
+    "Woman with a unicorn",
+    "Young Woman with Unicorn",
+    "Portrait of a Lady with a Unicorn"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "La maja vestida",
+   "aliases": [
+    "Maja vestida",
+    "The Clothed Maja"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bazille's Studio",
+   "aliases": [
+    "Studio in Rue de La Condamine"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Brera Madonna",
+   "aliases": [
+    "Pala di Brera",
+    "Brera Altarpiece"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Moscow Courtyard",
+   "aliases": [
+    "Moscow Courtyard, Polenov"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Angelus Novus",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Poppy Flowers",
+   "aliases": [
+    "Vase and Flowers",
+    "Vase with Flowers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Perseus and Andromeda",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Adoration of the Magi in the Snow",
+   "aliases": [
+    "Adoration of the Kings in the Snow",
+    "Adoration of the Magi in a Winter Landscape"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Second of May 1808",
+   "aliases": [
+    "Second of May",
+    "Charge of the Mamelukes",
+    "El Dos De Mayo En 1808 En Madrid",
+    "El dos de mayo de 1808 en Madrid"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Over Eternal Peace",
+   "aliases": [
+    "Over Eternal Quiet"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Mocking of Christ",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Two Sisters",
+   "aliases": [
+    "“Two Sisters on the Terrace”"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Milkmaid of Bordeaux",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Wounded Deer",
+   "aliases": [
+    "The Little Deer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Madonna of the Book",
+   "aliases": [
+    "Madonna del Libro"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Peasant Dance",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "A Meat Stall with the Holy Family Giving Alms",
+   "aliases": [
+    "The Butcher’s Stall",
+    "Butcher's Stall with the Flight into Egypt"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Black Brunswicker",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Lake",
+   "aliases": [
+    "Lake. Russia"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Proposition",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Conjurer",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Golden Autumn",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Gallant Conversation",
+   "aliases": [
+    "The Parental Admonition",
+    "The Paternal Admonition"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Basket of Fruit",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Girl in White",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Nude, Green Leaves and Bust",
+   "aliases": [
+    "Nude with Sculptor’s Turntable"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Wine Glass",
+   "aliases": [
+    "The Glass of Wine"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Houses at Auvers",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Apotheosis of War",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Garden of Death",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Farmhouse in Provence",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of a Young Woman",
+   "aliases": [
+    "Idealized Portrait of a Lady",
+    "Idealised Portrait of a Lady",
+    "Portrait of a Young Woman of Frankfurt"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Jewish Bride",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Hikone screen",
+   "aliases": [
+    "Hikone byōbu",
+    "Hikone biobu"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Malle Babbe",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Salisbury Cathedral from the Bishop's Grounds",
+   "aliases": [
+    "Salisbury Cathedral from the Bishop's Garden"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Girl Interrupted at Her Music",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Small Cowper Madonna",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "View and Plan of Toledo",
+   "aliases": [
+    "Vista y plano de Toledo"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Luxe, Calme et Volupté",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Woman at a Window",
+   "aliases": [
+    "Woman by a Window"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jupiter and Io",
+   "aliases": [
+    "Io and Zeus"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A Studio at Les Batignolles",
+   "aliases": [
+    "Un atelier aux Batignolles"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Rocky Mountains, Lander's Peak",
+   "aliases": [
+    "Lander's Peak"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Prisoners' Round",
+   "aliases": [
+    "Prisoners Exercising"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Regulus",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Landscape with Snow",
+   "aliases": [
+    "Landscape in the snow"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Peacemakers",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Agony in the Garden",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Altarpiece of the Holy Sacrament",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "San Giorgio Maggiore at Dusk",
+   "aliases": [
+    "Dusk in Venice",
+    "San Giorgio Maggiore by Twilight"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Leonidas at Thermopylae",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Migration of the Serbs",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Separation of Light from Darkness",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Hope I",
+   "aliases": [
+    "Hope 1"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Madonna of the Rosary",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Appearance of Christ Before the People",
+   "aliases": [
+    "Apparition of the Messiah"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Christ and the Woman Taken in Adultery",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Jewish Cemetery",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Cymon and Iphigenia",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Witches' Flight",
+   "aliases": [
+    "Witches in flight",
+    "Witches in the Air"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Christ of Saint John of the Cross",
+   "aliases": [
+    "The Christ"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Babylonian Marriage Market",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Le pigeon aux petits pois",
+   "aliases": [
+    "The Pigeon with the Peas"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of Simonetta Vespucci",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Combat: Woman Pleading for the Vanquished",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Immaculate Conception of Los Venerables",
+   "aliases": [
+    "Murillo's Immaculate Conception",
+    "The Immaculate Conception of Soult",
+    "The Immaculate Conception of the Venerables"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Beggars",
+   "aliases": [
+    "The Cripples"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Death and Life",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Pierrot",
+   "aliases": [
+    "Pierrot, formerly known as Gilles"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Nobleman with his Hand on his Chest",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Phaedra",
+   "aliases": [
+    "Phèdre"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Chalk Cliffs on Rügen",
+   "aliases": [
+    "Kreidefelsen auf Rügen",
+    "Chalk Cliffs at Ruegen"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Germania",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Boating",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Fountain of Youth",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Plum Brandy",
+   "aliases": [
+    "The Plum"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of Comtesse d'Haussonville",
+   "aliases": [
+    "Comtesse d'Haussonville"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Puberty",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of Doge Leonardo Loredan",
+   "aliases": [
+    "Doge Leonardo Loredan",
+    "Portrait of Leonardo Loredan",
+    "Portrait of the Doge Leonardo Loredan"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lady Seated at a Virginal",
+   "aliases": [
+    "Young Woman Seated at a Virginal",
+    "A Young Woman seated at a Virginal"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Red Vineyard",
+   "aliases": [
+    "Red Vineyard at Arles",
+    "Red Vineyard near Aries",
+    "The Red Vineyards near Aries"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of Margaret van Eyck",
+   "aliases": [
+    "Margaret van Eyck",
+    "Portrait of Margareta van Eyck"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Consequences of War",
+   "aliases": [
+    "Horrors of War",
+    "Allegory Showing the Effects of War"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of Henry VIII",
+   "aliases": [
+    "Holbein's portrait of Henry VIII"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Vale of Rest",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Place de la Concorde",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Oxbow",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Artist in his Studio",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Van Gogh's Chair",
+   "aliases": [
+    "The Yellow Chair",
+    "Vincent's Chair with His Pipe"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Tub",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Evening",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of Adele Bloch-Bauer II",
+   "aliases": [
+    "Adele Bloch-Bauer II",
+    "Adele Bloch-Bauer II Gustav Klimt"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Duel After the Masquerade",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Saint Eulalia",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Diana Bathing",
+   "aliases": [
+    "Diana leaving her Bath"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Love and Pain",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of Suzanne Bloch",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Woman with a Mirror",
+   "aliases": [
+    "Woman at the Mirror",
+    "Woman at her toilet",
+    "Portrait of a Woman at her Toilet"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A Girl Asleep",
+   "aliases": [
+    "Girl Asleep",
+    "A Maid Asleep",
+    "A Woman Asleep",
+    "A Woman Asleep at Table"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Misanthrope",
+   "aliases": [
+    "The Misanthropist"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Night-Shining White",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of the Artist Holding a Thistle",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Three Ages of Woman",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "La Parisienne",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Woman with a Pearl Necklace in a Loge",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Echo and Narcissus",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Max Schmitt in a Single Scull",
+   "aliases": [
+    "Champion Single Sculls"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Boy in the Red Vest",
+   "aliases": [
+    "Boy in the Red Waistcoat"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A Polish Nobleman",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Daniel in the Lions' Den",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Truth, Time and History",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Deposition of Christ",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Ninth Wave",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Cambrai Madonna",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Venus and Musician",
+   "aliases": [
+    "Holkham Venus",
+    "Venus and Music",
+    "Venus with an Organist",
+    "Venus with a Lute-player",
+    "Venus with an Organ-player",
+    "Venus with the Organ Player"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Soft Construction with Boiled Beans",
+   "aliases": [
+    "Soft construction with beans"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Rape of Ganymede",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Christ Crowned with Thorns",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Joseph's Tunic",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Work",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Nymphs and Satyr",
+   "aliases": [
+    "Nymphs and Saytr"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Self-Portrait with a Sunflower",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Madonna of the Rose Bower",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Evening; Red Tree",
+   "aliases": [
+    "The Red Tree"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Spanish Wedding",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Ahasuerus and Haman at the Feast of Esther",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Spanish Singer",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "White on White",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Canigiani Holy Family",
+   "aliases": [
+    "Canigiani Madonna"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lady Standing at a Virginal",
+   "aliases": [
+    "A Young Woman Standing at a Virginal"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Portrait of a Young Man holding a Roundel",
+   "aliases": [
+    "Young Man Holding a Roundel",
+    "Portrait of a Young Man holding a Medallion"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Scenes from the Passion of Christ",
+   "aliases": [
+    "The Passion of Christ",
+    "Scenes of the Passion of Christ"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Marie Antoinette and Her Children",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Severan Tondo",
+   "aliases": [
+    "Severus Tondo"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Saint Francis of Assisi in Ecstasy",
+   "aliases": [
+    "Ecstacy of saint francis"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Gypsy Girl",
+   "aliases": [
+    "Gipsy Girl",
+    "The Gypsy Girl - Malle Babbe"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Midvinterblot",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Moonlit Night on the Dnieper",
+   "aliases": [
+    "Moonlit Night on the Dnipro"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Saint Paul",
+   "aliases": [
+    "Sant Paul"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "L'Amour et Psyché, enfants",
+   "aliases": [
+    "Amor and Psyche, children",
+    "Cupid and Psyche as Children"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A Bigger Splash",
+   "aliases": [
+    "Bigger Splash"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Saint Sebastian",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Empress Eugénie Surrounded by her Ladies in Waiting",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Sadko",
+   "aliases": [
+    "Sadko v Podvodnom tsarstve",
+    "Sadko in the Underwater Kingdom",
+    "Sadko in the Underwater Tsardom"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "L'Enseigne de Gersaint",
+   "aliases": [
+    "Shop-sign of Gersaint"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Stoning of Saint Stephen",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Sacrament of the Last Supper",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Nana",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Three Ages of Man",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Ladies Waldegrave",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Denial of Saint Peter",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dream Caused by the Flight of a Bee Around a Pomegranate a Second Before Awakening",
+   "aliases": [
+    "Sting Caused by the Flight of a Bee",
+    "Dream Caused by the Flight of a Bee"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "An Old Man and his Grandson",
+   "aliases": [
+    "Portrait of an old man",
+    "Old Man with a Young Boy",
+    "Grandfather and Grandchild"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "La Grenouillère",
+   "aliases": [
+    "Bain a la Grenouillere"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Madonna of the Dry Tree",
+   "aliases": [
+    "Confraternity of Our Lady of the Dry Tree"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lucan portrait of Leonardo da Vinci",
+   "aliases": [
+    "Lucan portrait"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Good Shepherd",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Indian Widow",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Yellow Christ",
+   "aliases": [
+    "Christ Jaune",
+    "Le Christ jaune",
+    "The Yellow Christ Paul Gauguin",
+    "The Yellow Christ by Paul Gauguin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mademoiselle Caroline Rivière",
+   "aliases": [
+    "Portrait Of Madame Riviere"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lilith",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Feast of Saint Nicholas",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Girl in a Picture Frame",
+   "aliases": [
+    "Girl in a Hat",
+    "The Girl in the Picture Frame"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Young Ladies Beside the Seine",
+   "aliases": [
+    "Demoiselles on the Bank of the Seine"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Vision of a Knight",
+   "aliases": [
+    "The Dream of a Knight",
+    "An Allegory - Vision of a Knight"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Madhouse",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "White House at Night",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Portrait of Jacob de Gheyn III",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Goethe in the Roman Campagna",
+   "aliases": [
+    "Portrait of Goethe in the Roman Campagna"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Napoleon on the Battlefield of Eylau",
+   "aliases": [
+    "Napoléon on the Battlefield of Eylou"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "A Lady Writing a Letter",
+   "aliases": [
+    "A Lady Writing"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Young Beggar",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Death of Hyacinthos",
+   "aliases": [
+    "The Death of Hyacinth",
+    "The Death of Hyancinth",
+    "The Death of Hyancinthos"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Woman with a Water Jug",
+   "aliases": [
+    "Young Woman with a Water Pitcher"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Elder Sister",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Frenzy of Exultations",
+   "aliases": [
+    "Frenzy"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Portrait of Christina of Denmark",
+   "aliases": [
+    "Christina of Denmark, Duchess of Milan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Self-Portrait as a Female Martyr",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Shadow of Death",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Pardo Venus",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Venus Verticordia",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Fallen Angel",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Cup of Tea",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Wine of Saint Martin's Day",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Family of the Infante Don Luis",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Heller Altarpiece",
+   "aliases": [
+    "Heller altar"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mistress and Maid",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Argenteuil",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Titan's Goblet",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Stonemason's Yard",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "View from the Artist's Window",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "In a Roman Osteria",
+   "aliases": [
+    "Fra et romersk osteria"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Girls at the Piano",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Charles I in Three Positions",
+   "aliases": [
+    "Triple portrait of Charles I"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Architect's Dream",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Slaughtered Ox",
+   "aliases": [
+    "A Slaughtered Ox"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Story of Lucretia",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Allegory of Inclination",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Evening on Karl Johan",
+   "aliases": [
+    "Evening on Karl Johan Street"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Death of Procris",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Nocturne: Blue and Gold – Old Battersea Bridge",
+   "aliases": [
+    "Old Battersea Bridge"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Oddi Altarpiece",
+   "aliases": [
+    "Oddi altar"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "After the Bath, Woman Drying Herself",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Portrait of a Princess",
+   "aliases": [
+    "Portrait of Princess"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Crucifixion Triptych",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Autumn Leaves",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Flight into Egypt",
+   "aliases": [
+    "The flight to Egypt"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Inquisition Tribunal",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Meagre Company",
+   "aliases": [
+    "Magere Compagnie"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Virgin Annunciate",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Dream",
+   "aliases": [
+    "Yadwigha's Dream"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "New York Movie",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Fortitude",
+   "aliases": [
+    "Fortitude Sandro Botticelli"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Frédéric Bazille at his Easel",
+   "aliases": [
+    "Portrait of Frédéric Bazille Painting"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Narcissus",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Jewess with Oranges",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "La Schiavona",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Boating Party",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Madonna di Loreto",
+   "aliases": [
+    "The Madonna of the pilgrims"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Still Life: Vase with Pink Roses",
+   "aliases": [
+    "Vase with Pink Roses"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Portrait of Francesco d'Este",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Toilette of Esther",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Martyrdom of Saint Ursula",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Bolt",
+   "aliases": [
+    "The Lock"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Madonna della Loggia",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Circe Invidiosa",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Bath of Psyche",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Les Alyscamps",
+   "aliases": [
+    "L'allée des Alyscamps"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "At the Moulin Rouge",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Dessert: Harmony in Red",
+   "aliases": [
+    "The Red Room",
+    "Harmony in Red"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Races at Longchamp",
+   "aliases": [
+    "Racing at Longchamp",
+    "The Races of Longchamp",
+    "Les Courses à Longchamp"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Green Wheat Field with Cypress",
+   "aliases": [
+    "Green Wheat"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Beach at Scheveningen in Stormy Weather",
+   "aliases": [
+    "Seascape at Scheveningen",
+    "View of the Sea at Scheveningen"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Darmstadt Madonna",
+   "aliases": [
+    "Meyer Madonna",
+    "Madonna of Jakob Meyer zum Hasen"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Saint Barbara",
+   "aliases": [
+    "Saint Barbara of Nicodemia"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jupiter, Neptune and Pluto",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Autumn Rhythm",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Miniature Self-Portrait",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Jael and Sisera",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Self-Portrait with a Friend",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Nativity at Night",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Abaporu",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Resurrection of Christ",
+   "aliases": [
+    "Kinnaird Resurrection",
+    "Resurrection Kinnaird"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Day Dream",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Summer Evening on Skagen's Southern Beach",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Courtyard of a House in Delft",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Garden of Love",
+   "aliases": [
+    "The Garden of Love Rubens",
+    "The Garden of Love Peter Paul Rubens",
+    "The Garden of Love by Peter Paul Rubens"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Man with a Glove",
+   "aliases": [
+    "Man with the Glove",
+    "Portrait of a Man with Glove"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "In Summer",
+   "aliases": [
+    "In the Summer"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Young Man with a Skull",
+   "aliases": [
+    "Young Man holding a Skull",
+    "Portrait of a young man with a skull"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Inspiration of Saint Matthew",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Inger on the Beach",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ecce Ancilla Domini!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "A Negress",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Salisbury Cathedral from the Meadows",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Irises screen",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Princess from the Land of Porcelain",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "A Sprig of Asparagus",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Jacopo Pesaro being presented by Pope Alexander VI to Saint Peter",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Temptation of St. Anthony",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Portrait of Emperor Maximilian I",
+   "aliases": [
+    "Emperor Maximilian I",
+    "Portrait of Maximilian I",
+    "Maximilian I, Holy Roman Emperor",
+    "Portrait of Maximilian I, Holy Roman Emperor"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Charles I with M. de St Antoine",
+   "aliases": [
+    "Charles I with Seignior de St Antoine",
+    "Charles I with Seigneur de St Antoine",
+    "Charles I (1600-1649) with M. de St Antoine"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jupiter and Thetis",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Fountain of Life",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Summer Evening at Skagen. The Artist's Wife and Dog by the Shore",
+   "aliases": [
+    "Summer Evening at Skagen",
+    "The Artist's Wife and Dog by the Shore"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Belisarius Begging for Alms",
+   "aliases": [
+    "Belisarius begging alms"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Flora",
+   "aliases": [
+    "Saskia as Flora"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Young Bull",
+   "aliases": [
+    "The Bull"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Snake Charmer",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Le Pont de l'Europe",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "St. Augustine in His Study",
+   "aliases": [
+    "Vision of St Augustine",
+    "St. Augustine in His Studio"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Regatta at Sainte-Adresse",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Monna Rosa",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Conversion of Paul",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "La Leocadia",
+   "aliases": [
+    "Leocadia"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Surrender of Lord Cornwallis",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Scène d'été",
+   "aliases": [
+    "Summer scene"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Madonna with the Blue Diadem",
+   "aliases": [
+    "Madonna of the Blue Diadem"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Just Judges",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Artist's Garden at Giverny",
+   "aliases": [
+    "Le Jardin de l'artiste à Giverny"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Peasant and the Nest Robber",
+   "aliases": [
+    "The Peasant and the Birdnester"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Prometheus Bound",
+   "aliases": [
+    "Prometheus in Chains"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Philip IV in Brown and Silver",
+   "aliases": [
+    "Philip IV of Spain in Brown and Silver"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Circe Offering the Cup to Ulysses",
+   "aliases": [
+    "Circe Offering the Cup to Odysseus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The City Rises",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Librarian",
+   "aliases": [
+    "The Librarian Giuseppe Arcimboldo"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Order of Release, 1746",
+   "aliases": [
+    "The Order of Release"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Springtime",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Basket of Apples",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Old Musician",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Family of Philip V",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Chess Players",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Self-Portrait as Zeuxis Laughing",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Fight with Cudgels",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Female Nude",
+   "aliases": [
+    "Nude woman, Anna"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Violante",
+   "aliases": [
+    "Portrait of Violante Negretti"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Victory Boogie Woogie",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Four Continents",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Blue Nude",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Fairy Feller's Master-Stroke",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Our English Coasts",
+   "aliases": [
+    "Our English Coasts, 1852"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Saint George",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Fishermen at Sea",
+   "aliases": [
+    "Cholmeley Sea Piece"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hope II",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Banquet of Cleopatra",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Gypsy Madonna",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Monforte Altarpiece",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Homme au bain",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Girl with the Wine Glass",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Gloomy Day",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Millinery Shop",
+   "aliases": [
+    "The Millinery Shop by Edgar Degas"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Ray",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Baronci Altarpiece",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Threatened Swan",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dante and Virgil",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Blind Girl",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "A Dance to the Music of Time",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Old Woman Frying Eggs",
+   "aliases": [
+    "Old Woman Cooking Eggs",
+    "Old Woman Cooking Eggs Diego Velázquez"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Le Suicidé",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Execution of Marshal Ney",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Castelfranco Madonna",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Woman with a Lute",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Adoration of the Golden Calf",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Chandos portrait",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dance in the Country",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "King Cophetua and the Beggar Maid",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mademoiselle V. in the Costume of an Espada",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Young Man at His Window",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Boy Peeling Fruit",
+   "aliases": [
+    "Boy paring fruit"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Saint Peter and Saint Paul",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Monarch of the Glen",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Lady Godiva",
+   "aliases": [
+    "Godiva"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Black Duchess",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Summer's Day",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Pearl and the Wave",
+   "aliases": [
+    "The Wave and the Pearl"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Noli me tangere",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Andromeda Chained to the Rocks",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rideau, Cruchon et Compotier",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Shepherdess",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Garden of Eden with the Fall of Man",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Battle of the Kearsarge and the Alabama",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Pink and Blue",
+   "aliases": [
+    "Alice and Elisabeth Cahen d’Anvers"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Madonnina",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Madonna of the Harpies",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Death of Leonardo da Vinci",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Green Christ",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "David and Goliath",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Manchester Madonna",
+   "aliases": [
+    "The Madonna and Child with St John and Angels"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "A Huguenot, on St. Bartholomew's Day",
+   "aliases": [
+    "A Huguenot"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Portrait of Pablo de Valladolid",
+   "aliases": [
+    "Pablo de Valladolid"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cleopatra Testing Poisons on Condemned Prisoners",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Orphan Girl at the Cemetery",
+   "aliases": [
+    "Young Orphan Girl in the Cemetery"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ustyug Annunciation",
+   "aliases": [
+    "Annunciation of Ustyug"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Il Paradiso",
+   "aliases": [
+    "Paradise"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "A Couple",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Landscape with the Flight into Egypt",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Portrait of Luca Pacioli",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Illness of Antiochus",
+   "aliases": [
+    "Antiochus and Stratonice"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Dead Man",
+   "aliases": [
+    "The Dead Toreador"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nude Sitting on a Divan",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Beguiling of Merlin",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Willem van Heythuysen Posing with a Sword",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Three Musicians",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Diptych of Maarten van Nieuwenhove",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Oyster Eater",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Venus Anadyomene",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Dancing Class",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Rape of the Daughters of Leucippus",
+   "aliases": [
+    "The Rape of the Daughters of Leuccipus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Portrait of Sir Thomas More",
+   "aliases": [
+    "Sir Thomas More"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Demon Seated",
+   "aliases": [
+    "Demon Sitting"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Venus, Adonis and Cupid",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Leda Atomica",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Cutting the Stone",
+   "aliases": [
+    "The Cure of Folly",
+    "The Stone Operation",
+    "The Extraction of the Stone Madness"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Athenaeum Portrait",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Venus and Cupid",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Atropos",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Seilern Triptych",
+   "aliases": [
+    "Triptych with the Entombment of Christ"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Portrait of Cardinal Niccolò Albergati",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Tennis Court Oath",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Les Orangers",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Femme nue couchée",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Charles I at the Hunt",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "At the Dressing-Table",
+   "aliases": [
+    "At the Dressing-Table. Self-Portrait"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bulb Fields",
+   "aliases": [
+    "Tulip fields"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Agnew Clinic",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Golconda",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Science and Charity",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Madonna of the Carnation",
+   "aliases": [
+    "Madonna with Vase",
+    "Madonna of the Carnation Leonardo da Vinci"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Brunette Odalisque",
+   "aliases": [
+    "Brown Odalisque"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Hireling Shepherd",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Jacques and Berthe Lipchitz",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Self-Portrait in a Convex Mirror",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Vision of Saint Jerome",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Lake with Dead Trees",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Isabella and the Pot of Basil",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Street Singer",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Frederick the Great Playing the Flute at Sanssouci",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Man Writing a Letter",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rain",
+   "aliases": [
+    "Wheat Field in the Rain"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dance in the City",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Captive King",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Young Ladies of the Village",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Self-Portrait as Saint Catherine of Alexandria",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "A Pilgrimage to San Isidro",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Portrait of Doña Isabel de Porcel",
+   "aliases": [
+    "Doña Isabel de Porcel"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Third-Class Carriage",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Peace Concluded",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "I Saw the Figure 5 in Gold",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Saint George and the Dragon",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Captive",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Christ's Entry Into Brussels in 1889",
+   "aliases": [
+    "The Entry of Christ into Brussels in 1889"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "New York City",
+   "aliases": [
+    "New York City I"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Black Circle",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Death of Young Bara",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Venus and Adonis",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Vienna Diptych",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Prince Balthasar Charles with a Dwarf",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Venus with Mercury and Cupid",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Juno and Argus",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dante's Dream",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Self-Portrait in a Straw Hat",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Niccolini-Cowper Madonna",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Hungry Lion Throws Itself on the Antelope",
+   "aliases": [
+    "The Hungry Lion"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Worship of Venus",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Woman with a Parrot",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Crying Boy",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Portrait of Bindo Altoviti",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Jacob's Dream",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Raising of Lazarus",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Girlhood of Mary Virgin",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Portrait of Jacopo Strada",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Death of Caesar",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Veronica Veronese",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Spring",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Odalisque with Slave",
+   "aliases": [
+    "Odalisque à l'esclave"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Madonna at the Fountain",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Virgin of the Navigators",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Return of Judith to Bethulia",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Cimabue's Celebrated Madonna",
+   "aliases": [
+    "Cimabue's Madonna Carried in Procession"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "In the Arbour",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Bonaparte at the Pont d'Arcole",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Portrait of a Cardinal",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "White Crucifixion",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Hay Harvest",
+   "aliases": [
+    "the Haying"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wivenhoe Park",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Card Sharp with the Ace of Diamonds",
+   "aliases": [
+    "The Cheat with the Ace of Diamonds"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Martyrdom of the Ten Thousand",
+   "aliases": [
+    "Martyrdom of the Ten Thousand Christians"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Perseus Freeing Andromeda",
+   "aliases": [
+    "Perseus Frees Andromeda",
+    "Perseus Rescuing Andromeda",
+    "Andromeda Freed by Perseus"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Adoration of the Trinity",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Harlequin's Carnival",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Landscape with a Carriage and a Train",
+   "aliases": [
+    "Landscape at Auvers after Rain",
+    "Landscape with Carriage and Train"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Vision of Saint Eustace",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Elephant Celebes",
+   "aliases": [
+    "Celebes"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Thatched Cottages and Houses",
+   "aliases": [
+    "Cottages",
+    "Thatched Cottages"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "View from Stalheim",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Countess of Chinchon",
+   "aliases": [
+    "Condesa de Chinchon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Burning Giraffe",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Death of Seneca",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Burial of the Sardine",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Finding of the Body of Saint Mark",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Moses Defends Jethro's Daughters",
+   "aliases": [
+    "Moses defends the daughter of Jethro",
+    "Moses Defending the Daughters of Jethro"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Prodigal Son in the Brothel",
+   "aliases": [
+    "The Prodigal Son in the Tavern",
+    "Self portrait as the prodigal son"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Asmodea",
+   "aliases": [
+    "Fantastic Vision (Asmodea)"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Judgement of Cambyses",
+   "aliases": [
+    "Justice of Cambyses"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Parisian Women in Algerian Costume",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Red Studio",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Gabrielle Cot",
+   "aliases": [
+    "Portrait of Gabrielle Cot"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Broadway Boogie Woogie",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Return of the Herd",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "A Philosopher by Lamplight",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Portrait of Cosimo I de' Medici",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dynamism of a Cyclist",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Infanta Margarita Teresa in a Pink Dress",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Adam and Eve",
+   "aliases": [
+    "Temptation of Adam",
+    "The Temptation of Adam and Eve"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Still Life with Straw Hat",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Self-Portrait with the Yellow Christ",
+   "aliases": [
+    "Portrait de l'artiste au Christ jaune",
+    "Portrait of the Artist with the Yellow Christ"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Saint Mark's Body Brought to Venice",
+   "aliases": [
+    "The Removal of the Body of Saint Mark",
+    "Translation of the Body of Saint Mark",
+    "The Abduction of the Body of Saint Mark"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tobias and the Angel",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Nocturne: Blue and Silver – Chelsea",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Dance of Life",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Self-portrait without beard",
+   "aliases": [
+    "Self-portrait without beard Vincent van Gogh"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Madonna and Child Enthroned with Saints",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Les Arènes",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Winter Landscape with Skaters",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Lonely Tree",
+   "aliases": [
+    "Solitary Tree"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Hippopotamus and Crocodile Hunt",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Parasol",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Wayfarer",
+   "aliases": [
+    "The Pedlar"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Infanta Margarita Teresa in a Blue Dress",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Self-Portrait at the Age of 34",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Valle Romita Polyptych",
+   "aliases": [
+    "Polittico di Valle Romita"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sleeping Cupid",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bubbles",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Martyrdom of Saint Philip",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "View of the Garden of the Villa Medici",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Shōrin-zu byōbu",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Earthstopper",
+   "aliases": [
+    "Earthstopper on the Banks of the Derwent"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Moses Breaking the Tablets of the Law",
+   "aliases": [
+    "Moses Smashing the Tablets of the Law"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Our Lady of the Don",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Blinding of Samson",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Doctor Rey",
+   "aliases": [
+    "Portrait of Doctor Felix Rey"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Parable of the Sower",
+   "aliases": [
+    "Landscape with the parable of the sower"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Mill",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Elisabetta Gonzaga",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Erasistratus Discovering the Cause of Antiochus' Disease",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Magdalena Ventura with Her Husband and Son",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "House by the Railroad",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Christ Surrounded by Singing and Music-making Angels",
+   "aliases": [
+    "Christ Surrounded by Musician Angels",
+    "Christ with singing and music-making Angels"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Solly Madonna",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Woman in Blue",
+   "aliases": [
+    "Portrait of a Lady in Blue"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Vue de toits",
+   "aliases": [
+    "Toits de Paris"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Judith",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Metamorphosis of Narcissus",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Early Sunday Morning",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Conversion of Mary Magdalene",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Lament for Icarus",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Two Venetian Ladies",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Beach in Pourville",
+   "aliases": [
+    "Beach in Pourville by Claude Monet"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Self-Portrait with Julie",
+   "aliases": [
+    "Self-Portrait with Her Daughter, Julie"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Bravo",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Saint Michael",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of a Courtesan",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Farms near Auvers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "My Wife's Lovers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Submission of Prince Dipo Negoro to General De Kock",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Judith and Holofernes",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Coronation of the Virgin",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Maiden",
+   "aliases": [
+    "The Virgin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Virgin and Child with an Angel",
+   "aliases": [
+    "Madonna and Child with an Angel"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Le Grand Canal",
+   "aliases": [
+    "The Grand Canal",
+    "Grand Canal, Venice"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mardi Gras",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ganymede Abducted by the Eagle",
+   "aliases": [
+    "Abduction of Ganymede"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Roger Freeing Angelica",
+   "aliases": [
+    "Ruggiero Freeing Angelica",
+    "Ruggiero Rescuing Angelica"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nero's Torches",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Landscape with Charon Crossing the Styx",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Miracle of the Relic of the Cross at the Ponte di Rialto",
+   "aliases": [
+    "The Healing of the Madman"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Christian Martyrs' Last Prayer",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Light and Colour (Goethe's Theory) – The Morning after the Deluge – Moses Writing the Book of Genesis",
+   "aliases": [
+    "Light and Colour"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Gregor Baci",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "La Toilette",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Burial of Saint Lucy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The First Mourning",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Girl Arranging Her Hair",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Slave Market in Ancient Rome",
+   "aliases": [
+    "Slave Market in Rome"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Joseph the Carpenter",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Two Monkeys",
+   "aliases": [
+    "Two Chained Monkeys"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ince Hall Madonna",
+   "aliases": [
+    "Madonna of Melbourne",
+    "Madonna with the Child Reading"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Dying Dandy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Killing a Deer",
+   "aliases": [
+    "The kill of deer",
+    "A Deer Hunt – The Kill"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Averoldi Polyptych",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Anatomy Lesson of Dr. Deijman",
+   "aliases": [
+    "The anatomy lesson of Dr. Joan Deijman"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of a Kleptomaniac",
+   "aliases": [
+    "Portrait of an Insane Person"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Maffeo Barberini",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Self-Portrait with a Black Dog",
+   "aliases": [
+    "Selfportrait with black dog"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Saint Martin and the Beggar",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dante and Beatrice",
+   "aliases": [
+    "Dante meets Beatrice at Ponte Santa Trinita"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Marriage Portrait of Isaac Massa and Beatrix van der Laen",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Self-Portrait with Death Playing the Fiddle",
+   "aliases": [
+    "Self-portrait with fiddling Death"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Venus and Amor",
+   "aliases": [
+    "Venus with Cupid"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Naval Battle in the Gulf of Naples",
+   "aliases": [
+    "The Harbor at Naples",
+    "View of the Bay of Naples"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Women Gladiators",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Two Tahitian Women",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dormition of the Virgin",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Signing of Peace in the Hall of Mirrors",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Lunch",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Pink Dress",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Matchmaker",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Equestrian Portrait of Prince Balthasar Charles",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cestello Annunciation",
+   "aliases": [
+    "Annunciation of the Virgin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Water Bearer",
+   "aliases": [
+    "The Water Carrier"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Burial of Atala",
+   "aliases": [
+    "Atala au tombeau",
+    "The Entombment of Atala"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Woman III",
+   "aliases": [
+    "Woman III Willem de Kooning",
+    "Woman III by Willem de Kooning"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Lute Player",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Family Reunion",
+   "aliases": [
+    "Réunion de famille"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Love Potion",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Madame de Senonnes",
+   "aliases": [
+    "Madame de Senonnes",
+    "Portrait de Madame de Senonnes"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Still Life with Profile of Laval",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Madonna with the Fish",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Venus with a Satyr and Two Cupids",
+   "aliases": [
+    "Venus with a Satyr and Cupids"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Clubfoot",
+   "aliases": [
+    "The Club-Footed Boy"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Aha Oe Feii?",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Woman in the Garden",
+   "aliases": [
+    "Jeanne-Marguerite Lecadre in the Garden"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bocca Baciata",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Fernando Niño de Guevara",
+   "aliases": [
+    "Cardinal Fernando Niño de Guevara"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of the Marchioness of Santa Cruz",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Vision to the Youth Bartholomew",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Madonna with Beardless Saint Joseph",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Head of Christ",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Still Life with Cheeses, Almonds and Pretzels",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Judith at the Banquet of Holofernes",
+   "aliases": [
+    "Sophonisba taking the Poisoned Cup"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nevermore",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dolbadarn Castle",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Favourites of the Emperor Honorius",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Face of War",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Wyndham Sisters: Lady Elcho, Mrs. Adeane, and Mrs. Tennant",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Miravan Breaking Open the Tomb of his Ancestors",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "After Dinner at Ornans",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Golden Stairs",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Reading",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "La velata",
+   "aliases": [
+    "La donna velata"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Street Enters the House",
+   "aliases": [
+    "The Road Enters Into the House"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Madonna of the Rose",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hercules and the Hydra",
+   "aliases": [
+    "Hercules Clubs the Hydra"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "La donna gravida",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "A Bundle of Asparagus",
+   "aliases": [
+    "Bunch of Asparagus"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Domine, quo vadis?",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Music",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Première rêverie",
+   "aliases": [
+    "First reverie"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Concert of Angels",
+   "aliases": [
+    "The Concert of the Angels"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Road from Sèvres",
+   "aliases": [
+    "The road from Sèvres to Paris"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dawn",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Gas",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Arles: View from the Wheat Fields",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Man with the Golden Helmet",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Crab on its Back",
+   "aliases": [
+    "A Crab on its Back",
+    "Crustacean, lying on its back"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sunrise with Sea Monsters",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Finding of the Saviour in the Temple",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of the Vendramin Family",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mr and Mrs William Hallett",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Salome with the Head of John the Baptist",
+   "aliases": [
+    "Salome receives the Head of John the Baptist"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Emile Zola",
+   "aliases": [
+    "Emile Zola"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Beaneater",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Lucrezia Panciatichi",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ulysses and the Sirens",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Anguish",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Madonna del Granduca",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Self-Portrait with Dishevelled Hair",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Alice",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Holy Family with Angels",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Testament and Death of Moses",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Distribution of the Eagle Standards",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Allegory of Virtue and Vice",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Return of Spring",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Woman in the Waves",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cairn in Snow",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mary Magdalen in Ecstasy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Suprematist Composition",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Blind Man's Bluff",
+   "aliases": [
+    "the blindman´s buff"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Two Crabs",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Self-Portrait as the Apostle Paul",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Death of Chatterton",
+   "aliases": [
+    "Chatterton"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Christ Before the High Priest",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jason and Medea",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Age of Innocence",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Holy Allegory",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Boy Carrying a Sword",
+   "aliases": [
+    "Boy with a Sword"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Great Last Judgement",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Boys Playing Soldiers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Destruction of Sodom and Gomorrah",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Allegory of Intemperance",
+   "aliases": [
+    "An Allegory of Intemperance",
+    "Allegory of Gluttony and Lust"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Susanna Lunden",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sad Inheritance!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bladelin Altarpiece",
+   "aliases": [
+    "Bladelin Triptych",
+    "Middelburg Altarpiece"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Cock Fight",
+   "aliases": [
+    "Young Greeks Attending a Cock Fight"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pont Boieldieu in Rouen, Rainy Weather",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of a Woman",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Fall of Man",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Self-Portrait in a Hat",
+   "aliases": [
+    "Self-portrait with hat"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Antea",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Blue Horse I",
+   "aliases": [
+    "Blue Horse 1"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tahitian Woman with a Flower",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "God Speed",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mars and Venus Surprised by Vulcan",
+   "aliases": [
+    "Venus, Mars, and Vulcan",
+    "Venus and Mars Surprised by Vulcan"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of a Violinist",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sunlight in the Blue Room",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Farmers' Lunch",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Marie Antoinette with a Rose",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Blue Room",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Young Shepherdess",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Maddalena Doni",
+   "aliases": [
+    "Portrait of Maddalena Strozzi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Femme aux Bras Croisés",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Study of a Nude",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Roses",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Café-Concert",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The 1821 Derby at Epsom",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Crowning with Thorns",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ukrainian Night",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bonaparte, First Consul",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Jester Don John of Austria",
+   "aliases": [
+    "The Jester Named Don John of Austria"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Saint Matthew and the Angel",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pasteur's portrait by Edelfelt",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Fall of the Titans",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Avarice",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Fall of the Damned",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Open Window",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Yvonne and Christine Lerolle at the Piano",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Not to Be Reproduced",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "View of Arles, Flowering Orchards",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Homage to Delacroix",
+   "aliases": [
+    "Hommage to Delacroix"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Bohemian",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Entry of the Crusaders in Constantinople",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Doña Antonia de Ipeñarrieta y Galdós and Her Son Don Luis",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Money Changer and His Wife",
+   "aliases": [
+    "The Moneylender and his Wife"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Turkish Slave",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jealousy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jerusalem",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Marchesa Brigida Spinola-Doria",
+   "aliases": [
+    "Portrait of Marchesa Brigida Spinola-Doria"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "In the garden door. The artist's wife",
+   "aliases": [
+    "At the French Windows. The Artist's Wife"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Almond Blossoms",
+   "aliases": [
+    "Almond Blossom"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Young Mother",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lamentation over the Dead Christ",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Disintegration of the Persistence of Memory",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Hanged Man's House",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Rye",
+   "aliases": [
+    "Rye Fields"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "La Danse",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Frédéric Chopin and George Sand",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Woman with a Parrot at a Window",
+   "aliases": [
+    "A Woman Feeding a Parrot, with a Page"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Saturn",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Poppy Field near Argenteuil",
+   "aliases": [
+    "Poppy Field in Argenteuil",
+    "Wild Poppies Near Argenteuil",
+    "The Poppy Field near Argenteuil Claude Monet"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Daughters of Revolution",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Anger of Achilles",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Lovers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Haller Madonna",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Pope Paul III",
+   "aliases": [
+    "Portrait of Pope Paul III without cap"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dancing Fairies",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Stone Bridge",
+   "aliases": [
+    "Landscape with a Stone Bridge"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Girl with Chrysanthemums",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lady in a Fur Wrap",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Golden Cock and Hen",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mnemosyne",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Descent from Mount Sinai",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "En L'An 2000",
+   "aliases": [
+    "In the Year 2000",
+    "En L'An 2000 Jean-Marc Côté"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "View of the Village",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Charles V with a Dog",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Cradle",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Woman Taken in Adultery",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Christ at the Column",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sunset",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Étant donnés",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Congregation Leaving the Reformed Church in Nuenen",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Wounded Man",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Battle of Orsha",
+   "aliases": [
+    "Battle of Orsha on September 8, 1514"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Charles V",
+   "aliases": [
+    "Portrait of Charles V seated"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Madonna of the Rabbit",
+   "aliases": [
+    "Virgin with the Rabbit"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Jan de Leeuw",
+   "aliases": [
+    "Portrait of the Goldsmith Jan de Leeuw"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Overture to Tannhäuser",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Orléans Madonna",
+   "aliases": [
+    "Madonna d'Orleans"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lilac Bush",
+   "aliases": [
+    "Lilacs"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Les Oréades",
+   "aliases": [
+    "The Oreads"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Boy Blowing Bubbles",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Return of the Dove to the Ark",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Fiesole Altarpiece",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Composition VII",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Martyrdom of Saint Sebastian",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Scholar at the Lectern",
+   "aliases": [
+    "Scholar at his desk"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Romulus and Remus",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "A View of Delft",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bathsheba",
+   "aliases": [
+    "Bathsheba Bathing"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Self-Portrait at the Age of 63",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Woman Reading",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Winter at the Sognefjord",
+   "aliases": [
+    "Vinter ved Sognefjorden",
+    "Menhir in Sognefjord in Winter"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Broken Eggs",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Tree of Crows",
+   "aliases": [
+    "Raven Tree",
+    "Coast of the Baltic Sea"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Allegory of Vice",
+   "aliases": [
+    "Allegory of Vices"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Girl at Sewing Machine",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "A Meadow in the Mountains: Le Mas de Saint-Paul",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Duke and Duchess of Osuna and their Children",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cart with Black Ox",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Tailor",
+   "aliases": [
+    "Portrait of a Tailor"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cupid and Psyche",
+   "aliases": [
+    "Amor and Psyche"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Madonna and Child with the Book",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lord John Stuart and His Brother, Lord Bernard Stuart",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Alof de Wignacourt and his Page",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cypresses",
+   "aliases": [
+    "Cypressen"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Giovanni di Nicolao Arnolfini",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Arearea",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Polyptych of the Misericordia",
+   "aliases": [
+    "Misericordia Altarpiece",
+    "Madonna of the Misericordia"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "April Love",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mont Sainte-Victoire seen from Bellevue",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pala delle Convertite",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Visitation",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Embarkation of the Queen of Sheba",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Jurist",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Virgil reading The Aeneid before Augustus, Livia and Octavia",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Casting the Net",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Judith with the Head of Holofernes",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "A Woman Peeling Apples",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bardi Madonna",
+   "aliases": [
+    "Madonna Bardi",
+    "Madonna and Child with both Saints John"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Alzano Madonna",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sleep and His Half-Brother Death",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Elephants",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lady Cockburn and Her Three Eldest Sons",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dead Eagle Owl",
+   "aliases": [
+    "The Eagle Owl"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "I and the Village",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Saint Jerome in Meditation",
+   "aliases": [
+    "Saint Jerome penitent"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Swan Princess",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Siesta",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Hallucinogenic Toreador",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Creation of the Sun, Moon, and Plants",
+   "aliases": [
+    "The Creation of the Sun, Moon and Planets"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Evening in Ukraine",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Subsiding of the Waters of the Deluge",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Studio on Rue Furstenberg",
+   "aliases": [
+    "Studio in the Rue de Furstenberg"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Andromache Mourning Hector",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cupid Untying the Zone of Venus",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Shoes",
+   "aliases": [
+    "A Pair of Shoes"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of a Venetian Woman",
+   "aliases": [
+    "Portrait of a young Venetian woman"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Rabbit",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Young Women in Black",
+   "aliases": [
+    "Two girls in black",
+    "Young Girls in Black"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Needlewoman",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Annunciation of Cortona",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Ambassadors of Agamemnon in the tent of Achilles",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mars Resting",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Parnassus",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Swans Reflecting Elephants",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "By the Seashore",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Young Knight in a Landscape",
+   "aliases": [
+    "Portrait of a Knight"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Wheat Field with a Lark",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Paradiesgärtlein",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Small Holy Family",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Advent and Triumph of Christ",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Pope Pius VII",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mont Sainte-Victoire with Large Pine",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Rescue",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Port of Boulogne by Moonlight",
+   "aliases": [
+    "Clair de lune sur le port de Boulogne"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Equestrian Portrait of the Count-Duke of Olivares",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Summer Evening at Skagen Beach – The Artist and his Wife",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jeremiah Lamenting the Destruction of Jerusalem",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Auf Weiss II",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Procession in St. Mark's Square",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Myself, Portrait-Landscape",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Morning of the Streltsy Execution",
+   "aliases": [
+    "Morning of the Execution of the Streltsy"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Pietro Bembo",
+   "aliases": [
+    "Young manÂ´s portrait"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tempi Madonna",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Bacchante",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Baptism of the Eunuch",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Alone in the World",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Defence of Cádiz Against the English",
+   "aliases": [
+    "The Defence of Cadiz",
+    "The Defense of Cadiz",
+    "The Defense of Cadiz Against the English"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Large Plane Trees",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Tommaso Inghirami",
+   "aliases": [
+    "Portrait of Tommaso Inghirami, called Fedra"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "La Circassienne au Bain",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Portrait of Diego de Covarrubias",
+   "aliases": [
+    "Portrait of Diego de Covarrubias y Leiva"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Girl in White in the Woods",
+   "aliases": [
+    "Girl in a Wood"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Love's Messenger",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Proudhon and His Children",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Children Eating Grapes and a Melon",
+   "aliases": [
+    "Grape and Melon Eaters",
+    "Beggar Boys Eating Grapes and Melon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Camille",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Abraham de Potter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Madonna in Glory with Seraphim",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "El Soplón",
+   "aliases": [
+    "Soplón"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Maria Trip",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Agnolo Doni",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Corpse of Christ",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Haymaking in the Auvergne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lucretia and her Husband Lucius Tarquinius Collatinus",
+   "aliases": [
+    "Lucretia and her Husband"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ceremonial Sitting of the State Council on 7 May 1901 Marking the Centenary of its Foundation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shepherdess with her Flock",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Clarissa Strozzi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "In the Water",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Jan Six",
+   "aliases": [
+    "Portrait of Jan Six aged 36"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Hieronymus Holzschuher",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Polish Hamlet. Portrait of Aleksander Wielopolski",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Snow at Argenteuil",
+   "aliases": [
+    "Snow Scene at Argenteuil"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hercules Fighting the Nemean Lion",
+   "aliases": [
+    "Hercules and the Nemean Lion",
+    "Hercules fighting Nemean lion",
+    "Hercules fighting with the Nemean lion"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Loves of Paris and Helen",
+   "aliases": [
+    "Paris and Helen",
+    "The Love of Helen and Paris"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "A Young Artist (Ditlev Blunck) Examining a Sketch in a Mirror",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Midsummer Night near Vejle Fjord",
+   "aliases": [
+    "Skt. Hans Aften ved Vejle Fjord"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Choice of Hercules",
+   "aliases": [
+    "Hercules at the Crossroads"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Sacrifice of Isaac",
+   "aliases": [
+    "Abraham's Sacrifice"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Diana Bathing with her Nymphs with Actaeon and Callisto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Prince Balthasar Charles as a Hunter",
+   "aliases": [
+    "Prince Baltasar Carlos in Hunting Dress"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Saint Erasmus and Saint Maurice",
+   "aliases": [
+    "Meeting of St Erasm and St Maurice"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "A Lane near Arles",
+   "aliases": [
+    "Allee near Arles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Arcadia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Masked Ball at the Opera House",
+   "aliases": [
+    "Masked Ball at the Opera"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pool in a Harem",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Presentation at the Temple",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Lady with the Veil",
+   "aliases": [
+    "The Lady with a Fan, The Artist's Wife"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Brig \"Mercury\" Attacked by Two Turkish Ships",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "La Mariée",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Two Old Ones Eating Soup",
+   "aliases": [
+    "Two Old Men Eating Soup"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "A Mayor of Delft and his Daughter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "House in Provence",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Peasant Woman Against a Background of Wheat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ezekiel's Vision",
+   "aliases": [
+    "Vision of Ezekiel"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Philip II in Armour",
+   "aliases": [
+    "Portrait of Philip II in Armour"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Regatta at Argenteuil",
+   "aliases": [
+    "Régates à Argenteuil"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Pope Paul V",
+   "aliases": [
+    "Portrait of Pope Paul V Borghese"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pietà of Villeneuve-lès-Avignon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Medici Madonna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Abandoned Doll",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Sigismondo Pandolfo Malatesta",
+   "aliases": [
+    "Sigismondo Pandolfo Malatesta"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of a Halberdier",
+   "aliases": [
+    "Portrait of a Halberdier, Francesco Guardi?"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "St. John the Evangelist on Patmos",
+   "aliases": [
+    "St. John  on Patmos"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Georgiana, Duchess of Devonshire",
+   "aliases": [
+    "Georgiana, Duchess of Devonshire"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Red Cavalry Riding",
+   "aliases": [
+    "Red Cavalry"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Discovery of America by Christopher Columbus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Doña Joanna the Mad",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Santa Lucia de' Magnoli Altarpiece",
+   "aliases": [
+    "St. Lucy Altarpiece"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Sorceress",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of a Woman Inspired by Lucretia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Fray Hortensio Félix Paravacino",
+   "aliases": [
+    "Fray Hortensio Félix Paravicino"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Conversion of Saint Paul",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Night",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A View through Three of the North-Western Arches of the Third Storey of the Coliseum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wheatfield Under Thunderclouds",
+   "aliases": [
+    "Wheat field under a stormy sky"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Seated Nude",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mother and Children",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gather Ye Rosebuds While Ye May",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Mermaids",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Still-Life with Partridge and Gauntlets",
+   "aliases": [
+    "Still-Life with Partridge and Iron Gloves"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Apollo and Daphnis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Grands Boulevards",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Battle of the Amazons",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Ages and Death",
+   "aliases": [
+    "The Three Ages of Woman and Death"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Baudouin de Lannoy",
+   "aliases": [
+    "Baudouin de Lannoy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Titus as a Monk",
+   "aliases": [
+    "Rembrandts zoon Titus in monniksdracht",
+    "Rembrandt’s Son Titus in a Monk’s Habit"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Le Pont-Neuf",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Young Man with an Apple",
+   "aliases": [
+    "Portrait of a Young Man with an Apple"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pink Roses",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Battle of the Milvian Bridge",
+   "aliases": [
+    "Battle at Pont Milvius."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Concert in the Egg",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Sermon of Saint John the Baptist",
+   "aliases": [
+    "The Preaching of St John the Baptist"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Saint Francis in Prayer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Woman Bathing in a Stream",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lady in Blue",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Jorge Manuel Theotocópuli",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Still Life with Lemons, Oranges and a Rose",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Christ as the Suffering Redeemer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Birth of the Virgin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Knifegrinder",
+   "aliases": [
+    "The Knife Grinder or Principle of Glittering"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Roman Widow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Marsilio Cassotti and His Bride Faustina",
+   "aliases": [
+    "Marsilio Cassotti and His Bride Faustina"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Beauty",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Composition with Red, Blue and Yellow",
+   "aliases": [
+    "Composition 2",
+    "Composition II in Red, Blue, and Yellow",
+    "Composition II with Red, Blue, and Yellow"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Terranuova Madonna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Calvary",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Kitchen Maid",
+   "aliases": [
+    "Young Girl at the Window"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "La Perla",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Young Woman at a Window",
+   "aliases": [
+    "Girl at the Window",
+    "Young Woman at a Window by Salvador Dalí"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Two Women at a Window",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vanity",
+   "aliases": [
+    "Vanitas"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Venus Consoling Love",
+   "aliases": [
+    "The Bath of Venus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Arrival of Marie de Medici at Marseille",
+   "aliases": [
+    "The Disembarkation at Marseilles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Fall of Phaeton",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pandora",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sappho and Alcaeus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Doña Antonia Zárate",
+   "aliases": [
+    "Portrait of the Actress Antonia Zarate"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bella and Hanna. The Eldest Daughters of M. L. Nathanson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Antonio de Covarrubias",
+   "aliases": [
+    "Portrait of Antonio Covarrubias"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Seine at Port-Marly, Piles of Sand",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "David and Jonathan",
+   "aliases": [
+    "Separation of David and Jonathan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Contarini Madonna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Giuliano de' Medici",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Allegory of the Dutch Defeat of the Spanish Fleet in Gibraltar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Black Cross",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Boreas",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Watzmann",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Christmas in the Brothel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Shop Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Long Engagement",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Prospect of Derby",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dusk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Kingfisher",
+   "aliases": [
+    "Kingfisher by the Waterside"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Jester Don Diego de Acedo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Diotallevi Madonna",
+   "aliases": [
+    "Madonna Diotallevi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Adoration of the Name of God",
+   "aliases": [
+    "The Glory"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stuppach Madonna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Landscape Near Figueras",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Town",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Procurator Jacopo Soranzo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Madonna of the Caves",
+   "aliases": [
+    "Madonna of the Quarry"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Black Woman with Child",
+   "aliases": [
+    "American woman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Newton",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Prince Philip Prospero",
+   "aliases": [
+    "Portrait of Prince Philip Prospero"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Madame Auguste Cuoq",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Mysteries of the Horizon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Martyrdom of Saint Maurice",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Regatta at Molesey near Hampton Court",
+   "aliases": [
+    "The Regatta at Molesey"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ludovic Lepic and His Daughters",
+   "aliases": [
+    "Count Lepic and His Daughters"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Eleonora Gonzaga della Rovere",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gray Tree",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Boys Drawing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Victory O Lord!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Woman with a Child in a Pantry",
+   "aliases": [
+    "Woman with a Child in a Pantry"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "At the Moulin Rouge, The Dance",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Triumph of the Virtues",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hercules Separates Mounts Calpe and Abylla",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mystic Marriage of Saint Catherine",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moonrise by the Sea",
+   "aliases": [
+    "Moonrise over the Sea"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Infanta Maria Theresa of Spain",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Artist's Mother Ane Hedvig Brøndum in the Red Room",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Vision of Saint Bernard",
+   "aliases": [
+    "Apparition of the Virgin to St Bernard"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Giulio Clovio",
+   "aliases": [
+    "Portrait of Giulio Clovia"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Nut Gatherers",
+   "aliases": [
+    "The Hazelnuts"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aldobrandini Madonna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Virgin of Charity",
+   "aliases": [
+    "The Madonna of Charity"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Madame Manet at the Piano",
+   "aliases": [
+    "Suzanne Manet Playing the Piano"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Venus and Cupid with a Satyr",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Holy Family of Francis I",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Autumn",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lola de Valence",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Madame de Pompadour",
+   "aliases": [
+    "Madame de Pompadour"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Boating on the River Epte",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Death of Adonis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Volterra Deposition",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Girl with a Watering Can",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Naked Young Woman in Front of a Mirror",
+   "aliases": [
+    "Naked Young Woman in Front of the Mirror"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Cardinal Alessandro Farnese",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Magdalene with Two Flames",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Minerva Fighting Mars",
+   "aliases": [
+    "The Combat Of Mars And Minerva",
+    "The Fight Between Mars and Minerva"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Medea",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ulysses Deriding Polyphemus",
+   "aliases": [
+    "Ulysses deriding Polyphemus - Homer's Odyssey"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Resurrection",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Attack",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Vision of Fiammetta",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Storm at Sea",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jewish Wedding in Morocco",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Greek Madonna",
+   "aliases": [
+    "Madonna with the Child"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Madonna of the Quail",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chez le Père Lathuille",
+   "aliases": [
+    "At the Père Lathuille Restaurant"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of a Man with a Roman Medal",
+   "aliases": [
+    "Man with a Roman coin",
+    "Portrait of Bernardo Bembo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "A Group of Danish Artists in Rome",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Judgement of Solomon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Madonna of the Rose Garden",
+   "aliases": [
+    "Madonna in the Rose Garden"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Flower Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Broken Vessel",
+   "aliases": [
+    "The broken pitcher"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chez Tortoni",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Valley with Ploughman Seen from Above",
+   "aliases": [
+    "Landscape with House and Ploughman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Christ on the Cross",
+   "aliases": [
+    "Crucifixion of Christ"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Madonna di Senigallia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A View of Het Steen in the Early Morning",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Minerva Protecting Peace from Mars",
+   "aliases": [
+    "Peace and War",
+    "Minerva Protects Pax from Mars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Virgin and Child with Two Angels",
+   "aliases": [
+    "Madonna and Child and Two Angels"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Perugino",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of a Young Man with a Lamp",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Le Travail interrompu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Around the Piano",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Great Bath at Bursa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Drunkenness of Noah",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mother Anthony's Tavern",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saint Christopher Carrying the Christ Child",
+   "aliases": [
+    "Saint Christopher"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "A Cart on the Snowy Road at Honfleur",
+   "aliases": [
+    "El carro. Camino bajo la nieve en Honfleur"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Colonna Madonna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Holy Family with a Little Bird",
+   "aliases": [
+    "The Holy Family with a Bird"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Red Cape",
+   "aliases": [
+    "The Red Kerchief"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Madonna of the Swallow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Four Philosophers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Annunciation Triptych",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sappho and Phaon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Story of Virginia",
+   "aliases": [
+    "Storie di Virginia"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Madonna and Child with Cherubs",
+   "aliases": [
+    "The Virgin and the Child with Angels"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Martyrdom of Four Saints",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "La Blouse Roumaine",
+   "aliases": [
+    "La blouse paysanne",
+    "The Romanian Blouse",
+    "La Blouse paysanne roumaine, fond rouge"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of the Artist's Family",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Apollo and Daphne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Union of Earth and Water",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "St. John the Baptist in the Wilderness",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Presentation of the Virgin at the Temple",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "La Blanchisseuse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Transfiguration of Christ",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Francesco delle Opere",
+   "aliases": [
+    "Francesco delle Opere"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Madonna of Humility",
+   "aliases": [
+    "Madonna dell'Umiltà",
+    "The Virgin of Humility"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Ferdinand Guillemardet",
+   "aliases": [
+    "Ferdinand Guillemardet"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Goose Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Santa Maria in Porto Altarpiece",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Tiger Hunt",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hay Harvest at Éragny",
+   "aliases": [
+    "Fenaison à Éragny"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Bewitched Man",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Crystal Ball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Caricature Portrait of Tulla Larsen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Fable",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cleopatra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saint Francis in Meditation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Italia und Germania",
+   "aliases": [
+    "Italia and Germania"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Bridge at Narni",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saint Margaret of Antioch",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Tree of Life, Stoclet Frieze",
+   "aliases": [
+    "The Tree of Life"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Martinengo Pietà",
+   "aliases": [
+    "Pieta Martinengo",
+    "Pietà Donà dalle Rose"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Blossoming Chestnut Branches",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Self-Portrait. Between the Clock and the Bed.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Siren",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Lorenzo Cybo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Boy on the Rocks",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Isabella of Portugal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crucifixion with a Donor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Consulting the Oracle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Old Woman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "El Juicio de Paris",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Monsieur and Madame Manet",
+   "aliases": [
+    "Portrait of Monsieur and Madame Auguste Manet"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Allegory of the Battle of Lepanto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Venus, Mars and Cupid",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Madonna and Child with St Francis",
+   "aliases": [
+    "Madonna with St. Francis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Alfonso d'Avalos with a Page",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Prayer in the Mosque",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "St. Jerome at Prayer",
+   "aliases": [
+    "Saint Jerome in Prayer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lemminkäinen's Mother",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Melancholia",
+   "aliases": [
+    "Melancholy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stetind in Fog",
+   "aliases": [
+    "Stetind i tåke",
+    "Mount Stetind in Fog"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Boy with a Dog",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Madonna of Divine Love",
+   "aliases": [
+    "Madonna del Divino Amore"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Madonna and Child with St Peter Martyr and a Donor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cows in the Meadow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "San Sebastiano Madonna",
+   "aliases": [
+    "Madonna of Saint Sebastian",
+    "The Madonna and Saint Sebastian"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "A Woman Reading",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Claude Monet Painting in his Studio",
+   "aliases": [
+    "Monet on his boat",
+    "Claude Monet painting in his studio boat"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Congress of Paris",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Cardinal Ludovico Trevisan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saint Elizabeth of Portugal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Basket of Bread",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cupid Making His Bow",
+   "aliases": [
+    "Cupid as a bow carver",
+    "Cupid mending his Bow"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Saint Louis of Toulouse Crowning His Brother Robert of Anjou",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Seine at Asnières",
+   "aliases": [
+    "Landscape. Seine at Asnieres"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Madonna of the Candelabra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Madonna of the Small Trees",
+   "aliases": [
+    "Madonna degli Alberetti"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "La Belle Angèle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saint George in the Forest",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Death of Julius Caesar",
+   "aliases": [
+    "Caesar interfectus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Madonna of the Red Cherubim",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Christ Blessing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Madonna with Sleeping Child",
+   "aliases": [
+    "Madonna and sleeping child"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Saul and David",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Jakob Fugger",
+   "aliases": [
+    "Portrait of Jakob Fugger the Rich",
+    "Portrait of Jakob Fugger the Wealthy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Seaside at Palavas",
+   "aliases": [
+    "The Beach at Palavas"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Bartolomeo Panciatichi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shepherds Find Zenobia on the Banks of the Araxes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Madonna of the Baldacchino",
+   "aliases": [
+    "Baldachin Madonna"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Holy Trinity",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saint Cecilia",
+   "aliases": [
+    "Saint Cecilia as a Lute Player"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lamentation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Esterhazy Madonna",
+   "aliases": [
+    "Madonna Esterhazy",
+    "Madonna and Child with the Infant Saint John"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lucretia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Francisco Lezcano",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "History Painting",
+   "aliases": [
+    "History Painting with self-portrait"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Temptation of St. Thomas",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Bridge at Villeneuve-la-Garenne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Beach at Sainte-Adresse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Composition VI",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Market Cart",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Midnight Ride of Paul Revere",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Port of Greifswald",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Looking Down Yosemite Valley, California",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Motra Tone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saint Francis Embracing Christ on the Cross",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Road at Saint-Remy with Female Figure",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Madonna of the Cherubim",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Self-Portrait in a Gorget",
+   "aliases": [
+    "Self-portrait with breastplate"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Saint Agatha",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Self-Portrait with Monkey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Captain George K. H. Coussmaker",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Funeral of Patroclus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ashes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Christ Driving the Money Changers from the Temple",
+   "aliases": [
+    "Christ driving the Traders from the Temple"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Potato Harvest",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Trivulzio Madonna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Madonna dell'Impannata",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Jakob Muffel",
+   "aliases": [
+    "Portrait of Jacob Muffel"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Entrance to the Grand Canal, Venice",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Cardinal Pietro Bembo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Mermaid",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Oak at Flagey",
+   "aliases": [
+    "The Oak of Vercingetorix"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Virgin of the Councillors",
+   "aliases": [
+    "Virgin of the Consellers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Hunt Breakfast",
+   "aliases": [
+    "Breakfast after the Hunt"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Jerónimo de Cevallos",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Adèle Besson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Francisco de Pisa",
+   "aliases": [
+    "Portrait of Dr. Francisco de Pisa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "La Tirana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Portrait",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "At the Theatre",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Apollo and Marsyas",
+   "aliases": [
+    "Apollo Flaying Marsyas"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lady Caroline Howard",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Enthroned Madonna and Child",
+   "aliases": [
+    "Madonna di Tarquinia",
+    "Madonna and Child Enthroned"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Allegory of Music",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Happy Family",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Self-Portrait at a Spinet",
+   "aliases": [
+    "Self-portrait at the Spinnet"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Holy Family",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cashmere",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Woman Stroking a Parrot",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Houses on the Achterzaan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Odalisque",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cart with Red and White Ox",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of the Painter Claude Monet",
+   "aliases": [
+    "Claude Monet"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Knitting Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saint Peter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Healing of the Man Born Blind",
+   "aliases": [
+    "Healing the blind",
+    "Christ Healing the Blind"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jan Floreins Altarpiece",
+   "aliases": [
+    "Triptych of Jan Floreins"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Johann Kleberger",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Triumph of Venus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Madonna and Child with Saints Dominic and Thomas Aquinas",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Guidobaldo da Montefeltro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Equality Before Death",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Cardinal Bibbiena",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Seaport with the Embarkation of Saint Ursula",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Nymph by a Stream",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Low Marks Again",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Woman with a Cat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Juan Pardo de Tavera",
+   "aliases": [
+    "Portrait of Cardinal Tavera"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Madonna della Tenda",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Adoration of the Christ Child",
+   "aliases": [
+    "Adoration of the Child"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Self-portrait as David",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portrait of Laura da Pola",
+   "aliases": [
+    "Laura da Pola"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vairumati",
+   "aliases": [
+    "Her Name was Vairumati"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Calm Sea",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rebecca and Eleazar",
+   "aliases": [
+    "Rebecca and Eliezer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Drunken Silenus",
+   "aliases": [],
+   "rank": 7
+  }
+ ]
+}

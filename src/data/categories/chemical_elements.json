@@ -1,0 +1,2317 @@
+{
+ "id": "chemical_elements",
+ "prompt": "Name a chemical element",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-12",
+ "answers": [
+  {
+   "name": "Iron",
+   "aliases": [
+    "Fe",
+    "26Fe",
+    "Ferrum",
+    "Iron uses",
+    "Element 26",
+    "Iron metal",
+    "Uses of iron",
+    "Symbol of iron",
+    "Iron production",
+    "Ferric compounds",
+    "Iron applications",
+    "Heavier than iron",
+    "Extraction of iron",
+    "Properties of iron",
+    "Iron manufacturing"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Lead",
+   "aliases": [
+    "Pb",
+    "Pb2+",
+    "82Pb",
+    "Plumbum",
+    "Plumbic",
+    "Lead ore",
+    "Plumbous",
+    "Lead uses",
+    "Element 82",
+    "Pb element",
+    "Lead mines",
+    "Lead mining",
+    "Uses of lead",
+    "Lead recycling",
+    "Lead's main use"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Helium",
+   "aliases": [
+    "He",
+    "2He",
+    "E939",
+    "Heliums",
+    "Element 2",
+    "Helium gas",
+    "Helium uses",
+    "Solid Helium",
+    "Helium voice",
+    "Cleveite gas",
+    "Helium speech",
+    "Uses of helium",
+    "Atomic number 2",
+    "Inhaling Helium",
+    "Helium shortage"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Lithium",
+   "aliases": [
+    "Li",
+    "3Li",
+    "Litium",
+    "Uthium",
+    "Element 3",
+    "Lithium salt",
+    "Lithium atom",
+    "Lithium mine",
+    "Lithium uses",
+    "Lithium salts",
+    "Lithium metal",
+    "Lithium mines",
+    "Lithium mining",
+    "Atomic number 3",
+    "Uses of lithium"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Aluminium",
+   "aliases": [
+    "Al",
+    "E173",
+    "Aℓ³⁺",
+    "13Al",
+    "Alumium",
+    "Alumino",
+    "Al-free",
+    "Alumnium",
+    "Aluminum",
+    "Aluminun",
+    "Alluminum",
+    "Aluminuum",
+    "Element 13",
+    "Aliuminium",
+    "Aluminized"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Hydrogen",
+   "aliases": [
+    "H2",
+    "₁H",
+    "E949",
+    "Dihydro",
+    "Hidrogen",
+    "Element 1",
+    "Diprotium",
+    "Hydrogens",
+    "Dihydrogen",
+    "Hydrogen gas",
+    "Hydrogen, 1H",
+    "Hydrogen uses",
+    "Inflammable air",
+    "Atomic number 1",
+    "Gaseous hydrogen"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Zinc",
+   "aliases": [
+    "Zn",
+    "Zn2+",
+    "30Zn",
+    "Wilzin",
+    "SHG zinc",
+    "Zinc ions",
+    "Zinc uses",
+    "Element 30",
+    "Zinc tiles",
+    "Mossy zinc",
+    "Zinc pills",
+    "Zinc alloy",
+    "Zinc alloys",
+    "Zinc tablets",
+    "Zinc citrate"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Copper",
+   "aliases": [
+    "Cu",
+    "Cu2+",
+    "29Cu",
+    "CU-7",
+    "Cupric",
+    "Cuprum",
+    "Cuprous",
+    "Tatum-T",
+    "Cupreous",
+    "Red metal",
+    "Element 29",
+    "Copper band",
+    "Copper uses",
+    "Copper sheet",
+    "Tommie Copper"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Fluorine",
+   "aliases": [
+    "F2",
+    "₉F",
+    "F-F",
+    "Ftor",
+    "Fluoro",
+    "Flurine",
+    "Floreen",
+    "Flourine",
+    "Fluroine",
+    "Fluoreen",
+    "Element 9",
+    "Difluorine",
+    "Fluorine gas",
+    "Fluorine uses",
+    "Atomic number 9"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Oxygen",
+   "aliases": [
+    "O₂",
+    "₈O",
+    "O=O",
+    "E948",
+    "Oxygyn",
+    "Oxigen",
+    "Element 8",
+    "Vital air",
+    "Oxygen gas",
+    "Oxygen ion",
+    "Oxygen, 8O",
+    "Pure oxygen",
+    "Oxygen atom",
+    "Nitroaereus",
+    "Oxygen uses"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Gold",
+   "aliases": [
+    "Au",
+    "E175",
+    "79Au",
+    "Auric",
+    "Aurric",
+    "Aurous",
+    "Aurate",
+    "Auride",
+    "Aurides",
+    "Gold Lot",
+    "Lode gold",
+    "Gold uses",
+    "Element 79",
+    "Flour gold",
+    "Gold metal"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sulfur",
+   "aliases": [
+    "₁₆S",
+    "Sulfer",
+    "Sulpur",
+    "Sulpher",
+    "Sulphur",
+    "Sulfurs",
+    "Sulfuric",
+    "Sulphurs",
+    "Sulphuric",
+    "Sulfurous",
+    "brimstone",
+    "Element 16",
+    "Sulphurous",
+    "Sulfur atom",
+    "Beta-sulfur"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mercury",
+   "aliases": [
+    "Hg",
+    "80Hg",
+    "Mercuric",
+    "Mercurous",
+    "Mercurate",
+    "Element 80",
+    "Hydragyrum",
+    "Quicksilver",
+    "Hydrargyrum",
+    "Hygrargyrum",
+    "Mercury uses",
+    "Mercury metal",
+    "Liquid mercury",
+    "Native mercury",
+    "Element mercury"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Carbon",
+   "aliases": [
+    "₆C",
+    "Carbons",
+    "Carbonic",
+    "Element 6",
+    "Carbonous",
+    "Carbon gas",
+    "Carbon atom",
+    "Carbon uses",
+    "Carbon atoms",
+    "Uses of carbon",
+    "Atomic number 6",
+    "Carbon applications",
+    "Properties of carbon",
+    "Applications of carbon",
+    "6th Element Of The Periodic Table"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Arsenic",
+   "aliases": [
+    "As",
+    "33As",
+    "Arsnic",
+    "Arsonic",
+    "Arsenick",
+    "Element 33",
+    "Arsenic gas",
+    "Arsenic uses",
+    "Arsenic mining",
+    "Uses of arsenic",
+    "Arsenical drugs",
+    "Inorganic arsenic",
+    "Arsenic pollution",
+    "Compounds of arsenic",
+    "Arsenic applications"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Nitrogen",
+   "aliases": [
+    "N₂",
+    "₇N",
+    "N≡N",
+    "E941",
+    "Azote",
+    "Nitrum",
+    "Diazyne",
+    "Nitragen",
+    "Element 7",
+    "Burnt air",
+    "Nitrogens",
+    "Dinitrogen",
+    "Azotic air",
+    "S2 2S2 2P3",
+    "Noxious air"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Boron",
+   "aliases": [
+    "₅B",
+    "Boron-10",
+    "Boration",
+    "boracium",
+    "element 5",
+    "Boron uses",
+    "Uses of boron",
+    "Fool's carbon",
+    "Boron chemistry",
+    "Curcumin method",
+    "Atomic number 5",
+    "Boron applications",
+    "Properties of boron",
+    "Boron quantification",
+    "Applications of boron"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Chlorine",
+   "aliases": [
+    "Cl",
+    "Cl2",
+    "E925",
+    "17Cl",
+    "Chlor",
+    "Cl-Cl",
+    "Clorine",
+    "Klorine",
+    "Chlorene",
+    "Chlroine",
+    "Chloreen",
+    "Element 17",
+    "Muriaticum",
+    "Bertholite",
+    "Dichlorine"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Silver",
+   "aliases": [
+    "Ag",
+    "E174",
+    "47Ag",
+    "Argyrum",
+    "Argentum",
+    "Argentate",
+    "Element 47",
+    "Silver ore",
+    "Silver ions",
+    "Silver uses",
+    "Edible silver",
+    "Uses of silver",
+    "ATC code D08AL30",
+    "Silver metallurgy",
+    "Silver processing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Uranium",
+   "aliases": [
+    "92U",
+    "Uranic",
+    "Uranusium",
+    "Element 92",
+    "Uranium uses",
+    "Uranium metal",
+    "Uranium supply",
+    "Uses of uranium",
+    "Uranium poisoning",
+    "Uranium(V) iodide",
+    "Uranium Processing",
+    "Uranium pentaiodide",
+    "Uranium applications",
+    "Properties of uranium",
+    "Applications of uranium"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Beryllium",
+   "aliases": [
+    "Be",
+    "4Be",
+    "Be2+",
+    "Glucine",
+    "Glucium",
+    "Glucinum",
+    "Berylium",
+    "Berilium",
+    "Glucinium",
+    "Element 4",
+    "Berrylium",
+    "Berillium",
+    "Berythium",
+    "glucineum",
+    "Beryllium uses"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Radon",
+   "aliases": [
+    "Rn",
+    "Nt",
+    "RnO3",
+    "86Rn",
+    "Niton",
+    "Radon gas",
+    "Emanation",
+    "Element 86",
+    "Radon uses",
+    "Uses of radon",
+    "Radon trioxide",
+    "Radon poisoning",
+    "Household radon",
+    "Radon daughters",
+    "Radon applications"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Chromium",
+   "aliases": [
+    "Cr",
+    "24Cr",
+    "Cromium",
+    "Kromium",
+    "Chronium",
+    "Chromeium",
+    "Element 24",
+    "Dichromium",
+    "Chromium uses",
+    "Uses of chromium",
+    "Chromium compound",
+    "Trivalent chromium",
+    "Chromium processing",
+    "Chromium applications",
+    "Properties of chromium"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Potassium",
+   "aliases": [
+    "₁₉K",
+    "Potas",
+    "Kalium",
+    "Potass",
+    "Potasium",
+    "Element 19",
+    "Dipotassium",
+    "Potassium ion",
+    "Potassium uses",
+    "Potassium metal",
+    "Uses of potassium",
+    "Potassium compound",
+    "Potassium compounds",
+    "Potassium Metabolism",
+    "Potassium supplement"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Cobalt",
+   "aliases": [
+    "Co",
+    "Co2+",
+    "27Co",
+    "Cobolt",
+    "Cobaltic",
+    "Inapunga",
+    "Cobaltous",
+    "Element 27",
+    "Ferricobalt",
+    "Heart water",
+    "Cobalt uses",
+    "Cobalt alloy",
+    "Cobalt-59 NMR",
+    "Cobalt mining",
+    "Coast disease"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Iodine",
+   "aliases": [
+    "I2",
+    "Jod",
+    "53I",
+    "Iodene",
+    "Jodium",
+    "Iodyne",
+    "Diiodine",
+    "Iodinated",
+    "Element 53",
+    "Iodine gas",
+    "Iodine uses",
+    "Iodine sources",
+    "Iodine allergy",
+    "Uses of iodine",
+    "Iodine toxicity"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Plutonium",
+   "aliases": [
+    "Pu",
+    "94Pu",
+    "Plutium",
+    "Plutoneum",
+    "Element 94",
+    "Pu element",
+    "Plutonium uses",
+    "Natural Plutonium",
+    "Uses of plutonium",
+    "Plutonium metallurgy",
+    "Transporting plutonium",
+    "Plutonium applications",
+    "Properties of plutonium",
+    "Applications of plutonium"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tin",
+   "aliases": [
+    "Sn",
+    "50Sn",
+    "Stannic",
+    "Stannum",
+    "Tinwork",
+    "Tin art",
+    "Stannous",
+    "Gray tin",
+    "Beta-tin",
+    "Tin uses",
+    "Tinworks",
+    "Tincraft",
+    "Alpha-tin",
+    "Tinworker",
+    "Tincrafts"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Phosphorus",
+   "aliases": [
+    "₁₅P",
+    "Phospho",
+    "Fosforus",
+    "Phosporus",
+    "Phosphori",
+    "Element 15",
+    "Phosferous",
+    "Phosporous",
+    "Peak phosphorus",
+    "Phosphorus uses",
+    "Peak phosphorous",
+    "Fifteenth element",
+    "Uses of phosphorus",
+    "Phosphorus compound",
+    "Phosphorus compounds"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Titanium",
+   "aliases": [
+    "Ti",
+    "22Ti",
+    "Titan",
+    "Menachite",
+    "Titaniums",
+    "Element 22",
+    "Titanium ore",
+    "Titaniferous",
+    "Titanium uses",
+    "Titanium bolts",
+    "Titanium sponge",
+    "Titanium jewelry",
+    "Uses of titanium",
+    "Titanium Processing",
+    "Titanium metallurgy"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Xenon",
+   "aliases": [
+    "Xe",
+    "54Xe",
+    "NBTX001",
+    "Xenon gas",
+    "Element 54",
+    "Xenon uses",
+    "Xe element",
+    "Uses of xenon",
+    "Xenon anesthesia",
+    "ATC code N01AX15",
+    "Xenon anaesthesia",
+    "Xenon monofluoride",
+    "Xenon applications",
+    "Properties of xenon",
+    "Xenon chloride laser"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Thorium",
+   "aliases": [
+    "Th",
+    "₉₀Th",
+    "Thoric",
+    "Torium",
+    "Element 90",
+    "Thorium uses",
+    "Uses of thorium",
+    "Thorium processing",
+    "Thorium applications",
+    "Properties of thorium",
+    "Applications of thorium"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Silicon",
+   "aliases": [
+    "Si",
+    "14Si",
+    "Silcon",
+    "Silicis",
+    "Silocon",
+    "Silisium",
+    "Silicium",
+    "Zillifone",
+    "Element 14",
+    "Silicon Age",
+    "Silicon uses",
+    "Silicon alloys",
+    "Refined silicon",
+    "Uses of silicon",
+    "Silicon's ranking"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Magnesium",
+   "aliases": [
+    "Mg",
+    "Mg2+",
+    "12Mg",
+    "Magnium",
+    "Element 12",
+    "Magnessium",
+    "Dow process",
+    "Magnesium uses",
+    "Magnesium salts",
+    "Magnesium ribbon",
+    "Uses of magnesium",
+    "Magnesium processing",
+    "Compounds of magnesium",
+    "Magnesium applications",
+    "Properties of magnesium"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nickel",
+   "aliases": [
+    "Ni",
+    "Ni2+",
+    "28Ni",
+    "Nickelic",
+    "Nickelous",
+    "Element 28",
+    "Nickel uses",
+    "Kupfernickel",
+    "Nickel price",
+    "nickel metal",
+    "Uses of nickel",
+    "Nickel toxicity",
+    "Nickel refining",
+    "Nickel metallurgy",
+    "Nickel mining in BC"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Manganese",
+   "aliases": [
+    "Mn",
+    "Mn2+",
+    "25Mn",
+    "Maganese",
+    "Manganum",
+    "Manganium",
+    "Manganesa",
+    "Mangonese",
+    "Element 25",
+    "Manganesum",
+    "Manganese ore",
+    "Magnesia negra",
+    "Magnesia nigra",
+    "Manganese uses",
+    "Uses of manganese"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sodium",
+   "aliases": [
+    "Na",
+    "11Na",
+    "Sodic",
+    "Sodeum",
+    "Sodanum",
+    "Nitrium",
+    "D lines",
+    "Natrium",
+    "Disodium",
+    "Sodium 23",
+    "Element 11",
+    "Monosodium",
+    "Sodium ion",
+    "Sodium ions",
+    "Tetrasodium"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gallium",
+   "aliases": [
+    "Ga",
+    "31Ga",
+    "Element 31",
+    "Gallium salt",
+    "Gallium uses",
+    "Uses of gallium",
+    "Gallium applications",
+    "Properties of gallium",
+    "Applications of gallium"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Radium",
+   "aliases": [
+    "Ra",
+    "88Ra",
+    "Raydium",
+    "Element 88",
+    "Eka-barium",
+    "Radium uses",
+    "Uses of radium",
+    "Radium applications",
+    "Properties of radium",
+    "Applications of radon",
+    "Applications of radium"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Neptunium",
+   "aliases": [
+    "Np",
+    "93Np",
+    "Element 93",
+    "Np compounds",
+    "Neptunium Bomb",
+    "Neptunium uses",
+    "Uses of neptunium",
+    "Neptunium compound",
+    "Neptunium compounds",
+    "Compounds of neptunium",
+    "Neptunium applications",
+    "Properties of neptunium",
+    "Applications of neptunium"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tungsten",
+   "aliases": [
+    "74W",
+    "Wolfram",
+    "Volfram",
+    "Tungstem",
+    "Tungston",
+    "Wolframium",
+    "Element 74",
+    "Tungstenic",
+    "Tungsten ore",
+    "Tungsten uses",
+    "Tungsten alloy",
+    "Tungsten Mining",
+    "Native tungsten",
+    "Tungsten silver",
+    "Uses of tungsten"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Vanadium",
+   "aliases": [
+    "23V",
+    "V3Si",
+    "Element 23",
+    "Panchromium",
+    "Erythronium",
+    "Vanadium uses",
+    "Vanadium steel",
+    "Vanadium alloy",
+    "Native vanadium",
+    "Uses of vanadium",
+    "Vanadium processing",
+    "Vanadium applications",
+    "Properties of vanadium",
+    "Applications of vanadium",
+    "Biological roles of vanadium"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Caesium",
+   "aliases": [
+    "Cs",
+    "55Cs",
+    "Cesium",
+    "Ceisum",
+    "Caeisum",
+    "Dicaesium",
+    "Element 55",
+    "Cs element",
+    "Cesium uses",
+    "Caesium uses",
+    "Uses of cesium",
+    "Cesium compound",
+    "Uses of caesium",
+    "Caesium compound",
+    "Cesium compounds"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Niobium",
+   "aliases": [
+    "Nb",
+    "41Nb",
+    "Niobic",
+    "Niobous",
+    "Nicobium",
+    "Columbium",
+    "columbite",
+    "Element 41",
+    "Niobium uses",
+    "Uses of niobium",
+    "Niobium processing",
+    "Compounds of niobium",
+    "Niobium applications",
+    "Properties of niobium",
+    "Applications of niobium"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Selenium",
+   "aliases": [
+    "Se",
+    "Se8",
+    "34Se",
+    "Seleniun",
+    "Selenous",
+    "Selenious",
+    "Element 34",
+    "Seleniferous",
+    "Selenium uses",
+    "Uses of selenium",
+    "Cyclooctaselenium",
+    "Selenium pollution",
+    "Selenium applications",
+    "Properties of selenium",
+    "Applications of selenium"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bromine",
+   "aliases": [
+    "Br",
+    "Br2",
+    "35Br",
+    "Br-Br",
+    "Bromin",
+    "Bromeen",
+    "Bromene",
+    "Bromean",
+    "Dibromine",
+    "Element 35",
+    "Bromine gas",
+    "Bromine uses",
+    "Bromine vapor",
+    "Bromine sources",
+    "Uses of bromine"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hassium",
+   "aliases": [
+    "Hs",
+    "E108",
+    "108Hs",
+    "Hasium",
+    "₁₀₈Uno",
+    "Hessium",
+    "Ekaosmium",
+    "Sergenium",
+    "Hassocene",
+    "Unniloctium",
+    "Element 108",
+    "Properties of hassium",
+    "Organohassium chemistry"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Platinum",
+   "aliases": [
+    "Pt",
+    "78Pt",
+    "Platium",
+    "Platinic",
+    "Platnium",
+    "Platinium",
+    "Platinous",
+    "Plantinum",
+    "Element 78",
+    "Platinum uses",
+    "Platinum ingot",
+    "Native platinum",
+    "Platinum mining",
+    "Uses of platinum",
+    "Platinum compound"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Polonium",
+   "aliases": [
+    "Po",
+    "84Po",
+    "Poloneum",
+    "Element 84",
+    "Polonium uses",
+    "Radiotellurium",
+    "Uses of polonium",
+    "Polonium compound",
+    "Polonium poisoning",
+    "Polonium compounds",
+    "Polonium poisonings",
+    "Poisoning by polonium",
+    "Compounds of polonium",
+    "Polonium applications",
+    "Properties of polonium"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Germanium",
+   "aliases": [
+    "Ge",
+    "32Ge",
+    "Ge diodes",
+    "Germanyum",
+    "Element 32",
+    "Ekasilicon",
+    "Germanyium",
+    "Germanium uses",
+    "Germanium whisker",
+    "Uses of germanium",
+    "Compounds of germanium",
+    "Germanium applications",
+    "Properties of germanium",
+    "Applications of germanium",
+    "Basic parameters of germanium"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Astatine",
+   "aliases": [
+    "At",
+    "85At",
+    "Astat",
+    "Dakin",
+    "Dorine",
+    "Astitene",
+    "Astateen",
+    "Astatene",
+    "Alabamium",
+    "Alabamine",
+    "Helvetium",
+    "Element 85",
+    "Eka-iodine",
+    "Astatine gas",
+    "Astatine uses"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Molybdenum",
+   "aliases": [
+    "Mo",
+    "42Mo",
+    "Molybdic",
+    "Molybdous",
+    "Element 42",
+    "Molybdinum",
+    "Molybdenom",
+    "Molibdenum",
+    "Molybdenim",
+    "Molybendum",
+    "Mo element",
+    "Molybdenium",
+    "Molybendium",
+    "Molybdenum uses",
+    "molybdenum atom"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cadmium",
+   "aliases": [
+    "Cd",
+    "Cd2+",
+    "48Cd",
+    "Cadnium",
+    "Dicadmium",
+    "Element 48",
+    "Cd element",
+    "Cadmium uses",
+    "Cadmium cutoff",
+    "Uses of cadmium",
+    "Cadmium compound",
+    "Cadmium compounds",
+    "Compounds of cadmium",
+    "Cadmium applications",
+    "Properties of cadmium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Iridium",
+   "aliases": [
+    "Ir",
+    "77Ir",
+    "Iridic",
+    "Iridious",
+    "Irridium",
+    "Element 77",
+    "Iridium uses",
+    "Uses of iridium",
+    "Compounds of iridium",
+    "Iridium applications",
+    "Properties of iridium",
+    "Applications of iridium",
+    "Iridium production by country"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bismuth",
+   "aliases": [
+    "Bi",
+    "83Bi",
+    "Bizmuth",
+    "Bismith",
+    "Bismouth",
+    "Radium E",
+    "Bismuthic",
+    "Element 83",
+    "Bismuthous",
+    "Bismuth uses",
+    "Uses of bismuth",
+    "Bismuth poisoning",
+    "Sodium bismuthide",
+    "Bismuth applications",
+    "Properties of bismuth"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Calcium",
+   "aliases": [
+    "Ca",
+    "Ca2+",
+    "20Ca",
+    "Calsium",
+    "Element 20",
+    "Calcium ion",
+    "Calcium ions",
+    "Calcium uses",
+    "Uses of calcium",
+    "Calcium compound",
+    "Calcium compounds",
+    "Compounds of calcium",
+    "Calcium applications",
+    "Properties of calcium",
+    "Applications of calcium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Neodymium",
+   "aliases": [
+    "Nd",
+    "60Nd",
+    "Neodym",
+    "Tyrium",
+    "Neodyn",
+    "Neodyne",
+    "Neodynium",
+    "Neodimium",
+    "Niodymium",
+    "Neodumium",
+    "Noedymium",
+    "Element 60",
+    "Neodidymium",
+    "Neodymium uses",
+    "Organoneodymium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Strontium",
+   "aliases": [
+    "Sr",
+    "Sr2+",
+    "38Sr",
+    "Element 38",
+    "Sr element",
+    "Strontium uses",
+    "Uses of strontium",
+    "Strontium Phospide",
+    "Strontium compound",
+    "Strontium compounds",
+    "Compounds of strontium",
+    "Strontium applications",
+    "Properties of strontium",
+    "Applications of strontium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Antimony",
+   "aliases": [
+    "Sb",
+    "51Sb",
+    "Mśdmt",
+    "Antimon",
+    "Stibium",
+    "Stibnum",
+    "Stibnium",
+    "Antimonic",
+    "Hard lead",
+    "Element 51",
+    "Antimonium",
+    "Sb element",
+    "Antimonious",
+    "Lead-antimony",
+    "Regulus metal"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Palladium",
+   "aliases": [
+    "Pd",
+    "XPD",
+    "46Pd",
+    "Paladium",
+    "Palladic",
+    "Palladous",
+    "Element 46",
+    "Pd element",
+    "Palladium uses",
+    "Uses of palladium",
+    "Palladium catalyst",
+    "Palladium catalysis",
+    "Palladium processing",
+    "Palladium applications",
+    "Properties of palladium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Europium",
+   "aliases": [
+    "Eu",
+    "63Eu",
+    "Europum",
+    "Element 63",
+    "Europium uses",
+    "Uses of europium",
+    "Europium applications",
+    "Properties of europium",
+    "Applications of europium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nihonium",
+   "aliases": [
+    "Nh",
+    "Uut",
+    "E113",
+    "113Nh",
+    "₁₁₃Uut",
+    "Japonium",
+    "Rikenium",
+    "Ununtrium",
+    "Yukawanium",
+    "dvi-indium",
+    "ununnubium",
+    "Element 113",
+    "Eka-Thalium",
+    "Nishinanium",
+    "Ekathallium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Technetium",
+   "aliases": [
+    "Tc",
+    "43Tc",
+    "Masurium",
+    "Danubium",
+    "Tecnetium",
+    "panormium",
+    "Element 43",
+    "Technitium",
+    "Technicium",
+    "Technecium",
+    "Tc element",
+    "eka-manganese",
+    "Technetium uses",
+    "Uses of technetium",
+    "Discovery of technetium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Americium",
+   "aliases": [
+    "Am",
+    "95Am",
+    "Americum",
+    "Element 95",
+    "Americanium",
+    "Americium uses",
+    "Uses of americium",
+    "Americium nuclear fuel",
+    "Americium applications",
+    "Properties of americium",
+    "Applications of americium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hafnium",
+   "aliases": [
+    "Hf",
+    "72Hf",
+    "Norium",
+    "Celtium",
+    "Halfnium",
+    "Jargonium",
+    "Norwegium",
+    "Element 72",
+    "Hafnium uses",
+    "Uses of hafnium",
+    "Hafnium applications",
+    "Properties of hafnium",
+    "Applications of hafnium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Samarium",
+   "aliases": [
+    "Sm",
+    "62Sm",
+    "Odinium",
+    "Sarmarium",
+    "Element 62",
+    "Samarium uses",
+    "Uses of samarium",
+    "Samarium applications",
+    "Properties of samarium",
+    "Applications of samarium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Yttrium",
+   "aliases": [
+    "39Y",
+    "Itrium",
+    "Ytrium",
+    "Ittrium",
+    "Yittrium",
+    "Y element",
+    "Element 39",
+    "Yttrium uses",
+    "Yttrium metal",
+    "Uses of yttrium",
+    "Yttrium applications",
+    "Properties of yttrium",
+    "Applications of yttrium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tellurium",
+   "aliases": [
+    "Te",
+    "52Te",
+    "TeBr2",
+    "Telurium",
+    "Tellurous",
+    "Element 52",
+    "Te element",
+    "Tellurium uses",
+    "Tellurium breath",
+    "Uses of tellurium",
+    "Tellurium applications",
+    "Properties of tellurium",
+    "Applications of tellurium"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Argon",
+   "aliases": [
+    "Ar",
+    "E938",
+    "18Ar",
+    "Argon gas",
+    "Element 18",
+    "Argon uses",
+    "Liquid argon",
+    "Uses of argon",
+    "Argon applications",
+    "Properties of argon",
+    "Applications of argon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tantalum",
+   "aliases": [
+    "Ta",
+    "73Ta",
+    "Tantalic",
+    "Tantalium",
+    "Element 73",
+    "Tantalum uses",
+    "Uses of tantalum",
+    "Tantalum compound",
+    "Tantalum compounds",
+    "Compounds of tantalum",
+    "Tantalum applications",
+    "Properties of tantalum",
+    "Applications of tantalum"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Neon",
+   "aliases": [
+    "Ne",
+    "10Ne",
+    "Neon gas",
+    "Metargon",
+    "Neon uses",
+    "Element 10",
+    "Solar neon",
+    "Liquid neon",
+    "Uses of neon",
+    "Atomic number 10",
+    "Neon applications",
+    "Properties of neon",
+    "Applications of neon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Einsteinium",
+   "aliases": [
+    "Es",
+    "99Es",
+    "Athenium",
+    "Element 99",
+    "Einstenium",
+    "Nilennennium",
+    "Einsteinium uses",
+    "Atomic number 99",
+    "Uses of einsteinium",
+    "Einsteinium applications",
+    "Properties of einsteinium",
+    "Applications of einsteinium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Thallium",
+   "aliases": [
+    "Tl",
+    "81Tl",
+    "Thalium",
+    "Tallium",
+    "Thallous",
+    "Element 81",
+    "Thallium uses",
+    "Uses of thallium",
+    "Thallium compound",
+    "Thallium compounds",
+    "Compounds of thallium",
+    "Thallium applications",
+    "Properties of thallium",
+    "Thallium-201 stress test",
+    "Applications of thallium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ruthenium",
+   "aliases": [
+    "Ru",
+    "44Ru",
+    "Vestium",
+    "Ruthenic",
+    "Rutenium",
+    "Ruthenate",
+    "Ruthinium",
+    "Rhutenium",
+    "Element 44",
+    "Ruthenious",
+    "Ru element",
+    "Ruthenium uses",
+    "Uses of ruthenium",
+    "Ruthenium applications",
+    "Properties of ruthenium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Curium",
+   "aliases": [
+    "Cm",
+    "96Cm",
+    "Element 96",
+    "Curium uses",
+    "Uses of curium",
+    "Curium applications",
+    "Properties of curium",
+    "Applications of curium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Zirconium",
+   "aliases": [
+    "Zr",
+    "ZrO",
+    "₄₀Zr",
+    "Element 40",
+    "Zircronium",
+    "Zr element",
+    "Zirconium salt",
+    "Zirconium uses",
+    "Zirconium salts",
+    "Uses of zirconium",
+    "Zirconium monoxide",
+    "Zirconium compounds",
+    "Compounds of zirconium",
+    "Zirconium applications",
+    "Properties of zirconium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Scandium",
+   "aliases": [
+    "Sc",
+    "21Sc",
+    "Skandium",
+    "Element 21",
+    "Sc element",
+    "Scandium uses",
+    "Uses of scandium",
+    "Scandium applications",
+    "Properties of scandium",
+    "Applications of scandium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Oganesson",
+   "aliases": [
+    "Og",
+    "Uuo",
+    "E118",
+    "OgTs₄",
+    "118Og",
+    "₁₁₈Uuo",
+    "Ekaradon",
+    "Oganeson",
+    "Ghiorsium",
+    "Ununocton",
+    "Ununoctium",
+    "Organesson",
+    "Oganessium",
+    "Element 118",
+    "118th element"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Osmium",
+   "aliases": [
+    "Os",
+    "76Os",
+    "Osmic",
+    "Ptene",
+    "Osmous",
+    "Element 76",
+    "Osmium uses",
+    "Uses of osmium",
+    "Compounds of osmium",
+    "Osmium applications",
+    "Properties of osmium",
+    "Applications of osmium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Francium",
+   "aliases": [
+    "Fr",
+    "87Fr",
+    "Catium",
+    "Russium",
+    "Frankium",
+    "Virginium",
+    "Moldavium",
+    "Element 87",
+    "Actinium K",
+    "Alcalinium",
+    "Alkalinium",
+    "eka-cesium",
+    "Eka-caesium",
+    "Francium 223",
+    "Francium uses"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Indium",
+   "aliases": [
+    "In",
+    "49In",
+    "Element 49",
+    "Indium uses",
+    "indium metal",
+    "Element no. 49",
+    "Uses of indium",
+    "Indium compound",
+    "Indium compounds",
+    "Compounds of indium",
+    "Indium applications",
+    "Properties of indium",
+    "Applications of indium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Flerovium",
+   "aliases": [
+    "Fl",
+    "Uuq",
+    "E114",
+    "114Fl",
+    "₁₁₄Uuq",
+    "Eka-Lead",
+    "Flevorium",
+    "Lazarevium",
+    "Element 114",
+    "Ununquadium",
+    "Atlantisium",
+    "Ununquadrium",
+    "114th element",
+    "Flerovium gas",
+    "Properties of flerovium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cerium",
+   "aliases": [
+    "Ce",
+    "58Ce",
+    "Cerous",
+    "Element 58",
+    "Cerium uses",
+    "Uses of cerium",
+    "Cerium applications",
+    "Properties of cerium",
+    "Applications of cerium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Rubidium",
+   "aliases": [
+    "Rb",
+    "37Rb",
+    "Nipigin",
+    "Element 37",
+    "Rb element",
+    "Rubidium uses",
+    "Uses of rubidium",
+    "Rubidium compound",
+    "Rubidium compounds",
+    "Compounds of rubidium",
+    "Rubidium applications",
+    "Properties of rubidium",
+    "Applications of rubidium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Barium",
+   "aliases": [
+    "Ba",
+    "56Ba",
+    "Barrium",
+    "Element 56",
+    "Ba element",
+    "Barium uses",
+    "Uses of barium",
+    "Barium compound",
+    "Barium compounds",
+    "Barium poisoning",
+    "Compounds of barium",
+    "Barium applications",
+    "Properties of barium",
+    "Applications of barium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tennessine",
+   "aliases": [
+    "Ts",
+    "Uus",
+    "HTs",
+    "E117",
+    "117Ts",
+    "₁₁₈Ts",
+    "₁₁₈Uus",
+    "Tenesine",
+    "Tenessine",
+    "Tennesine",
+    "Ekastatine",
+    "Tennessium",
+    "Tennissine",
+    "Tennesside",
+    "Element 117"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Protactinium",
+   "aliases": [
+    "Pa",
+    "91Pa",
+    "brevium",
+    "Meitnium",
+    "Uranium-X",
+    "Element 91",
+    "Pa element",
+    "Proactinium",
+    "Protoactinium",
+    "Protactinium uses",
+    "Uses of protactinium",
+    "Protactinium chloride",
+    "Protactinium applications",
+    "Properties of protactinium",
+    "Applications of protactinium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Berkelium",
+   "aliases": [
+    "Bk",
+    "97Bk",
+    "Berkleium",
+    "Element 97",
+    "Berkellium",
+    "Berkelium uses",
+    "Uses of berkelium",
+    "Berkelium applications",
+    "Properties of berkelium",
+    "Applications of berkelium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Rhenium",
+   "aliases": [
+    "Re",
+    "75Re",
+    "Renium",
+    "Reenium",
+    "Nipponium",
+    "Element 75",
+    "Rhenium uses",
+    "Dvi-manganese",
+    "Uses of rhenium",
+    "Rhenium applications",
+    "Properties of rhenium",
+    "Applications of rhenium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lanthanum",
+   "aliases": [
+    "La",
+    "57La",
+    "Element 57",
+    "Lanthanium",
+    "Lanthanum uses",
+    "Uses of lanthanum",
+    "Lanthanum compound",
+    "Lanthanum monoxide",
+    "metallic lanthanum",
+    "Compounds of lanthanum",
+    "Lanthanum applications",
+    "Properties of lanthanum",
+    "Applications of lanthanum"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dubnium",
+   "aliases": [
+    "Db",
+    "Ha",
+    "105Db",
+    "₁₀₅Unp",
+    "Hahnium",
+    "Dubnadium",
+    "Element 105",
+    "Unnilpentium",
+    "Eka-Tantalum",
+    "Properties of dubnium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Krypton",
+   "aliases": [
+    "Kr",
+    "₃₆Kr",
+    "KrH+",
+    "Kripton",
+    "Element 36",
+    "Kryptonium",
+    "Kr element",
+    "Krypton gas",
+    "Krypton uses",
+    "Kryptonium ion",
+    "Uses of krypton",
+    "Krypton compound",
+    "Krypton compounds",
+    "Compounds of krypton",
+    "Krypton applications"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Actinium",
+   "aliases": [
+    "Ac",
+    "89Ac",
+    "Emanium",
+    "Element 89",
+    "Radioactinium",
+    "Actinium uses",
+    "Actinouranium",
+    "Uses of actinium",
+    "Actinouranium series",
+    "Actinium applications",
+    "Properties of actinium",
+    "Applications of actinium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gadolinium",
+   "aliases": [
+    "Gd",
+    "gad",
+    "64Gd",
+    "Gadolinic",
+    "Gadolinum",
+    "Element 64",
+    "Gadolonium",
+    "Gadolininum",
+    "Gadolinium uses",
+    "Uses of gadolinium",
+    "Gadolinium compound",
+    "Gadolinium compounds",
+    "Compounds of gadolinium",
+    "Gadolinium applications",
+    "Properties of gadolinium"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Californium",
+   "aliases": [
+    "Cf",
+    "98Cf",
+    "Element 98",
+    "Cailfornium",
+    "Californium uses",
+    "Uses of californium",
+    "Californium applications",
+    "Properties of californium",
+    "Applications of californium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Seaborgium",
+   "aliases": [
+    "Sg",
+    "106Sg",
+    "₁₀₆Unh",
+    "Seborgium",
+    "Seaborgeum",
+    "Unnilhexium",
+    "Element 106",
+    "Eka-Wolfram",
+    "Eka-Tungsten",
+    "Properties of seaborgium",
+    "Organoseaborgium chemistry"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Livermorium",
+   "aliases": [
+    "Lv",
+    "Uuh",
+    "E116",
+    "116Lv",
+    "₁₁₆Uuh",
+    "Ununhexium",
+    "Element 116",
+    "Eka-Polonium",
+    "116th element",
+    "Properties of livermorium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Copernicium",
+   "aliases": [
+    "Cn",
+    "Uub",
+    "CnF4",
+    "CnF2",
+    "112Cn",
+    "₁₁₂Uub",
+    "Cn(CN)2",
+    "Ununbium",
+    "Copernicum",
+    "ununnunium",
+    "Element 112",
+    "Eka-mercury",
+    "Copernisium",
+    "Coppernicium",
+    "Copernicium gas"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rhodium",
+   "aliases": [
+    "Rh",
+    "45Rh",
+    "Rhodic",
+    "Rodium",
+    "Element 45",
+    "Rh element",
+    "Rhodium uses",
+    "Rhodium mining",
+    "Uses of rhodium",
+    "Rhodium compound",
+    "Rhodium compounds",
+    "Compounds of rhodium",
+    "Rhodium applications",
+    "Properties of rhodium",
+    "Applications of rhodium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Promethium",
+   "aliases": [
+    "Pm",
+    "61Pm",
+    "Illinium",
+    "Cyclonium",
+    "Element 61",
+    "Florentium",
+    "Promethium uses",
+    "Uses of promethium",
+    "Promethium applications",
+    "Properties of promethium",
+    "Applications of promethium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Moscovium",
+   "aliases": [
+    "Mc",
+    "Uup",
+    "115Mc",
+    "₁₁₅Uup",
+    "Moskovium",
+    "Moscowium",
+    "Muscovium",
+    "Ekabismuth",
+    "Element 115",
+    "Langevinium",
+    "Ununpentium",
+    "115th element",
+    "Properties of moscovium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Terbium",
+   "aliases": [
+    "Tb",
+    "65Tb",
+    "Terbic",
+    "Turbium",
+    "Element 65",
+    "Terbium uses",
+    "Uses of terbium",
+    "Terbium applications",
+    "Properties of terbium",
+    "Applications of terbium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nobelium",
+   "aliases": [
+    "No",
+    "Unb",
+    "102No",
+    "₁₀₂Unb",
+    "Nobleium",
+    "Unnilbium",
+    "Element 102",
+    "Eka-ytterbium",
+    "Nobelium compounds",
+    "Properties of nobelium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rutherfordium",
+   "aliases": [
+    "Rf",
+    "Unq",
+    "104Rf",
+    "₁₀₄Ku",
+    "₁₀₄Unq",
+    "Element 104",
+    "Eka-Hafnium",
+    "Kurchatovium",
+    "Unnilquadium",
+    "Kurchatorium",
+    "Ruterfordium",
+    "Rutherfordium(IV) chloride",
+    "Properties of rutherfordium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lutetium",
+   "aliases": [
+    "Lu",
+    "71Lu",
+    "Lutecium",
+    "Cassiopeum",
+    "Cassiopium",
+    "Element 71",
+    "Cassiopeium",
+    "Lutetium uses",
+    "Uses of lutetium",
+    "Compounds of lutetium",
+    "Lutetium applications",
+    "Lutetium orthosilicate",
+    "Properties of lutetium",
+    "Applications of lutetium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Darmstadtium",
+   "aliases": [
+    "Ds",
+    "110Ds",
+    "₁₁₀Uun",
+    "Policium",
+    "Ununnilium",
+    "Damstadium",
+    "Element 110",
+    "Darmstatium",
+    "Darmstadium",
+    "Eka-Platinum",
+    "Darmstatdium",
+    "Becquerelium",
+    "Darnstadtium",
+    "Properties of darmstadtium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Praseodymium",
+   "aliases": [
+    "Pr",
+    "59Pr",
+    "Element 59",
+    "Praseodynium",
+    "Praseodimium",
+    "Prasiodymium",
+    "Praeseodymium",
+    "Praseodidymium",
+    "Praseodymium uses",
+    "Organopraseodymium",
+    "Uses of praseodymium",
+    "Praseodymium applications",
+    "Properties of praseodymium",
+    "Organopraseodymium compounds",
+    "Applications of praseodymium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lawrencium",
+   "aliases": [
+    "Lr",
+    "Lw",
+    "103Lr",
+    "₁₀₃Lw",
+    "₁₀₃Unt",
+    "Unniltrium",
+    "Laurencium",
+    "Element 103",
+    "Eka-lutetium",
+    "Properties of lawrencium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ytterbium",
+   "aliases": [
+    "Yb",
+    "70Yb",
+    "Ytterbic",
+    "Yterbium",
+    "Iterbium",
+    "Spectrium",
+    "Itterbium",
+    "Element 70",
+    "Yitterbium",
+    "Neoytterbium",
+    "Aldebaranium",
+    "Ytterbium uses",
+    "Ytterbium metal",
+    "Uses of ytterbium",
+    "Ytterbium dodecaboride"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dysprosium",
+   "aliases": [
+    "Dy",
+    "66Dy",
+    "Element 66",
+    "Disprosium",
+    "Dysprosium uses",
+    "Uses of dysprosium",
+    "Dysprosium compound",
+    "Dysprosium compounds",
+    "Compounds of dysprosium",
+    "Dysprosium applications",
+    "Properties of dysprosium",
+    "Applications of dysprosium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Meitnerium",
+   "aliases": [
+    "Mt",
+    "E109",
+    "109Mt",
+    "₁₀₉Uue",
+    "Metnerium",
+    "Unnilenium",
+    "Mietnerium",
+    "Unnilennium",
+    "Element 109",
+    "Eka-Iridium",
+    "Properties of meitnerium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Holmium",
+   "aliases": [
+    "Ho",
+    "67Ho",
+    "Holmic",
+    "Element 67",
+    "Philippium",
+    "Holmium uses",
+    "Organoholmium",
+    "Uses of holmium",
+    "Holmium compound",
+    "Holmium compounds",
+    "Compounds of holmium",
+    "Holmium applications",
+    "Properties of holmium",
+    "Organoholmium compounds",
+    "Applications of holmium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bohrium",
+   "aliases": [
+    "Bh",
+    "107Bh",
+    "₁₀₇Uns",
+    "Borhium",
+    "Perbohrate",
+    "Element 107",
+    "Eka-Rhenium",
+    "Unnilseptium",
+    "Perbohric acid",
+    "Properties of bohrium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fermium",
+   "aliases": [
+    "Fm",
+    "₁₀₀Fm",
+    "₁₀₀Unn",
+    "Ferminum",
+    "Centurium",
+    "Element 100",
+    "Unnilnilium",
+    "Chemistry Fm",
+    "Fermium compounds",
+    "Compounds of fermium",
+    "Properties of fermium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Erbium",
+   "aliases": [
+    "Er",
+    "68Er",
+    "Urbium",
+    "Element 68",
+    "Erbium uses",
+    "Organoerbium",
+    "Uses of erbium",
+    "Erbium applications",
+    "Properties of erbium",
+    "Organoerbium compounds",
+    "Applications of erbium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mendelevium",
+   "aliases": [
+    "Md",
+    "Mv",
+    "101Md",
+    "₁₀₁Mv",
+    "₁₀₁Unu",
+    "Unnilunium",
+    "Mendlevium",
+    "Element 101",
+    "Eka-thulium",
+    "Mendeleevium",
+    "Mendellevium",
+    "Mendelevium compounds",
+    "Properties of mendelevium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Roentgenium",
+   "aliases": [
+    "Rg",
+    "111Rg",
+    "₁₁₁Uuu",
+    "Eka-Gold",
+    "Unununium",
+    "Rogentium",
+    "Röntgenium",
+    "Element 111",
+    "Roentogenium",
+    "Element 111 Rg",
+    "Properties of roentgenium"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Thulium",
+   "aliases": [
+    "Tm",
+    "₆₉Tm",
+    "Thullium",
+    "Element 69",
+    "Thulium uses",
+    "Uses of thulium",
+    "Compounds of thulium",
+    "Thulium applications",
+    "Properties of thulium",
+    "Applications of thulium"
+   ],
+   "rank": 7
+  }
+ ]
+}

@@ -21,6 +21,12 @@ describe('normalize', () => {
     expect(normalize("Guns N' Roses")).toBe('gunsnroses');
   });
 
+  it('reads + and # so C++ and C# stay apart from C', () => {
+    expect(normalize('C++')).toBe(normalize('C plus plus'));
+    expect(normalize('C#')).toBe(normalize('C Sharp'));
+    expect(normalize('C++')).not.toBe(normalize('C'));
+  });
+
   it('reads & as "and" and drops a leading "the"', () => {
     expect(normalize('The Beatles')).toBe('beatles');
     expect(normalize('Simon & Garfunkel')).toBe(normalize('Simon and Garfunkel'));

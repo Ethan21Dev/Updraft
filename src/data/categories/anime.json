@@ -1,0 +1,9232 @@
+{
+ "id": "anime",
+ "prompt": "Name an anime",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+ "built": "2026-12-12",
+ "answers": [
+  {
+   "name": "Neon Genesis Evangelion",
+   "aliases": [
+    "NGE",
+    "Evangelion",
+    "Neon gensis",
+    "Neon Genesis",
+    "Evangelion tv",
+    "Evangelion plot",
+    "Evangelion games",
+    "Shinseiki Evangelion",
+    "New century evangelion",
+    "Live Action Evangelion",
+    "Evangelion Live Action",
+    "Neon gensis evangelion",
+    "Neon Genisis Evangelion",
+    "Evangelion plot summary",
+    "Neon Genisis Evangellion"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Puella Magi Madoka Magica",
+   "aliases": [
+    "PMMM",
+    "Puella Magi",
+    "Oriko Magica",
+    "Madoka Magica",
+    "Madoka Magika",
+    "Magica Quartet",
+    "Puella Magi Madoka",
+    "Mahō Shōjo Madoka Magica",
+    "Mahō Shōjo Madoka Magika",
+    "Magical Girl Oriko Magica",
+    "Mahou Shoujo Madoka Magica",
+    "Magical Girl Madoka Magica"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Cowboy Bebop",
+   "aliases": [
+    "Cowboy Bepop",
+    "CowboyBeebop",
+    "Cowboy Bebob",
+    "Coyboy bebop",
+    "Cowyboy bebop"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dragon Ball Z",
+   "aliases": [
+    "DBZ",
+    "Dragonball Zeta",
+    "Dragonballz.com",
+    "Dragonball Z Trading Card Game",
+    "The Dragonball Z Adventure Game",
+    "Dragon Ball GT Trading Card Game",
+    "Cultural impact of Dragon Ball Z",
+    "Dragonball Z Collectible Card Game",
+    "Dragon Ball Z - Anime Adventure Game"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Attack on Titan",
+   "aliases": [
+    "AoT",
+    "Attack"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Angel Beats!",
+   "aliases": [
+    "AB!",
+    "Angel Beats! Heaven's Door"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Girls und Panzer",
+   "aliases": [
+    "GuP",
+    "Girls and Tank",
+    "Girls & Panzer"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dragon Ball Super",
+   "aliases": [
+    "DBS"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Pokémon",
+   "aliases": [
+    "Pokémon TV",
+    "Pokemon anime",
+    "Pokémon Smash",
+    "Pokémon Sunday",
+    "Pokémon Cartoon",
+    "Pokémon tv series",
+    "Pokémon the Series",
+    "Pokemon best wishes",
+    "Pokémon animated series",
+    "Pokemon advanced generation"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Lycoris Recoil",
+   "aliases": [
+    "LycoReco",
+    "Licorice Recoil"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Psycho-Pass",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Yuri on Ice",
+   "aliases": [
+    "YOI",
+    "ユーリ!!! on ICE"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Sonic X",
+   "aliases": [
+    "Sonic Anime",
+    "Sonic Drive",
+    "Sonic X comics",
+    "Sonic the Anime",
+    "Sonic X Universe",
+    "Sonic the Hedgehog",
+    "Sonic X Theme Music",
+    "Sonic X Trading Card Game"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Samurai Champloo",
+   "aliases": [
+    "Samurai Chanpuru",
+    "Samuria Champloo",
+    "Samerai champloo",
+    "Sameria champloo",
+    "Samurai shamploo",
+    "Samurai Chanpuruu",
+    "Samurai Champuruu"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Serial Experiments Lain",
+   "aliases": [
+    "SEL",
+    "Lain",
+    "SE Lain",
+    "Serial Lain",
+    "Lain Iwakura",
+    "Iwakura Lain",
+    "Experiments Lain",
+    "Serial Experiments",
+    "Serial experiements lain"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Revolutionary Girl Utena",
+   "aliases": [
+    "Utena",
+    "Tenjō Utena",
+    "Utena Tenjō",
+    "Shojo Kakumei Utena",
+    "Shoujo Kakumei Utena",
+    "Shoojo Kakumei Utena",
+    "Syôzyo Kakumei Utena",
+    "Syoozyo Kakumei Utena",
+    "Syouzyo Kakumei Utena",
+    "Revolutionary Girl Utena media information"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Digimon Fusion",
+   "aliases": [
+    "Digimon Hunters",
+    "Digimon Xros Wars",
+    "Digimon Cross Wars",
+    "Digimon Fusion Battles"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Heidi, Girl of the Alps",
+   "aliases": [
+    "Heidi",
+    "Alps no Shōjo Heidi",
+    "Alps no Shoujo Heidi"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dragon Ball Daima",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Gurren Lagann",
+   "aliases": [
+    "Lagann",
+    "Guren Lagan",
+    "Guren Lagun",
+    "Guran Lagan",
+    "Gurren ragun",
+    "Gooren lagan",
+    "Gurran Lagan",
+    "Guran Lagann",
+    "Gurann Lagan",
+    "Gurren Lagaan",
+    "Gurren Laggan",
+    "Gurren Laggun",
+    "Gurren-ragann",
+    "Gurren legann",
+    "Gurran Lagann"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Digimon Tamers",
+   "aliases": [
+    "Digimon 03",
+    "Digimon Tamer"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mobile Suit Gundam SEED",
+   "aliases": [
+    "ガンダムSEED",
+    "SEED Club",
+    "Gundam SEED",
+    "Freedom Gundam",
+    "Gundam Freedom",
+    "Gundam Seed Astray",
+    "Gundam Seed Ashtray",
+    "Gundam SEED X Astray",
+    "Kidō Senshi Gundam SEED",
+    "ZGMF-X10A Freedom Gundam",
+    "Kidou Senshi Gundam Seed",
+    "Gundam Seed Astray Red Frame",
+    "Gundam Seed Astray Blue Frame",
+    "Mobile Suit Gundam SEED Astray",
+    "Mobile Suit Gundam Seed X Astray"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Pokémon Horizons: The Series",
+   "aliases": [
+    "Pokémon Horizons"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "One Piece",
+   "aliases": [
+    "OP",
+    "One Piece anime",
+    "One Piece 4Kids dub",
+    "One Piece Anime Adaptions"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mobile Fighter G Gundam",
+   "aliases": [
+    "G Gundam",
+    "Gundam G",
+    "Polcarino Gundam",
+    "Kidō Butōden G Gundam",
+    "Kidou Butouden G Gundam"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Hetalia: Axis Powers",
+   "aliases": [
+    "Hetalia",
+    "Axis Powers Hetalia",
+    "Axis hetalia powers",
+    "Hetalia world series",
+    "Hetalia The Beautiful World"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Space Battleship Yamato",
+   "aliases": [
+    "Yamato",
+    "Great Yamato",
+    "Yamato weapon",
+    "Cosmoship Yamato",
+    "Uchu senkan Yamato",
+    "Dai Yamato Zero-go",
+    "Uchuu Senkan Yamato",
+    "Space Cruiser Yamato",
+    "Great Yamato No. Zero",
+    "Space Battle Cruiser Yamato",
+    "Space Battleship Yamato planets"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Dragon Ball GT",
+   "aliases": [
+    "One star dragon",
+    "Two star dragon",
+    "Revenge Death Ball"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Duel Masters",
+   "aliases": [
+    "Duel Master",
+    "Duel Masters 3",
+    "Duel Masters VS",
+    "Duel master cards",
+    "Zero Duel Masters",
+    "Duel Masters de Asobo",
+    "Duel Masters Victory V3",
+    "Duel Masters Cross Shock",
+    "Shinseiki Duel Masters Flash",
+    "Duel Masters Versus Revolution"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ghost in the Shell: Stand Alone Complex",
+   "aliases": [
+    "GITSSAC",
+    "The Lost Memory",
+    "Stand Alone Complex",
+    "Ghost in the Shell SAC",
+    "Living Inside the Shell",
+    "Ghost in the shell 2nd gig",
+    "Revenge of the Cold Machines",
+    "Ghost In The Shell Stand Alone Complex 2"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Aggretsuko",
+   "aliases": [
+    "Retuko",
+    "Retsuko"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mobile Suit Gundam",
+   "aliases": [
+    "MSG",
+    "Gundam '79",
+    "Gundam 0079",
+    "First Gundam",
+    "Kidou Senshi Gundam"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kabaneri of the Iron Fortress",
+   "aliases": [
+    "Kabaneri",
+    "Kōtetsujō no Kabaneri",
+    "Koutetsujou no Kabaneri"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kill la Kill",
+   "aliases": [
+    "KlK"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ojamajo Doremi",
+   "aliases": [
+    "Ojamajo",
+    "Doremi anime",
+    "Magical Doremi",
+    "Ojamajo Dolemi",
+    "Doremi Harukaze",
+    "Motto Ojamajo Doremi",
+    "Ojamajo Doremi series",
+    "Ojamajo Doremi Sharp Movie"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "The Mysterious Cities of Gold",
+   "aliases": [
+    "MCoG",
+    "Esteban, Child of the Sun",
+    "Esteban, a Boy from the Sun"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Smile PreCure!",
+   "aliases": [
+    "Smile Charge!",
+    "Smile Pretty Cure"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Bleach",
+   "aliases": [
+    "Bleach anime"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Transformers: Cybertron",
+   "aliases": [
+    "Transformers Galaxy Force"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Beyblade Burst",
+   "aliases": [
+    "Beybattle Burst",
+    "Beyblade Burst Battle Zero"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Darker than Black",
+   "aliases": [
+    "Darker than black 2",
+    "Darker than BLACK Kuro no Keiyakusha"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mobile Suit Gundam 00",
+   "aliases": [
+    "Gundam 00",
+    "Gundam 00 S2",
+    "Kido Senshi Gundam 00",
+    "Kidou Senshi Gundam 00",
+    "Mobile Suit Gundam 00P",
+    "Mobile Suit Gundam 00F",
+    "Mobile Suit Gundam 00V",
+    "Mobile Suit Gundam 00 timeline",
+    "Mobile Suit Gundam 00 Second Season",
+    "Mobile Suit Gundam 00 Gundam Meisters"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Sailor Moon",
+   "aliases": [
+    "Sailor Wars",
+    "Bishōjo Senshi Sailor Moon",
+    "Bishoujo Senshi Sailor Moon"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Mobile Suit Gundam SEED Destiny",
+   "aliases": [
+    "Seed destiny",
+    "Gundam SEED DESTINY",
+    "Strike Freedom Gundam",
+    "Infinite Justice Gundam",
+    "ZGMF-X42S Destiny Gundam",
+    "Mobile Suit Gundam SEED Movie",
+    "ZGMF-X20A Strike Freedom Gundam",
+    "Kidō Senshi Gundam SEED Destiny",
+    "Kidou Senshi Gundam SEED Destiny",
+    "ZGMF-X19A Infinite Justice Gundam",
+    "Ji Dong Zhan Shi gandamuSEED Destiny"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Panty & Stocking with Garterbelt",
+   "aliases": [
+    "Garterbelt",
+    "Panty Anarchy",
+    "Panty & Stocking",
+    "Stocking Anarchy",
+    "New Panty & Stocking with Garterbelt"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Paranoia Agent",
+   "aliases": [
+    "Paranoia"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Gankutsuou: The Count of Monte Cristo",
+   "aliases": [
+    "Gankutsuo",
+    "Gankutsuou"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Free!",
+   "aliases": [
+    "Free! - Eternal Summer",
+    "Free! - Iwatobi Swim Club",
+    "Free! - Dive to the Future"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Bleach: Thousand-Year Blood War",
+   "aliases": [
+    "TYBW",
+    "Thousand year blood war"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Digimon Frontier",
+   "aliases": [
+    "Digimon",
+    "Digimon 04",
+    "Digimon Frontier plot summary"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Wonder Egg Priority",
+   "aliases": [
+    "Wonder Egg"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Fullmetal Alchemist: Brotherhood",
+   "aliases": [
+    "FMA Brotherhood",
+    "Fullmetal Alchemist 2009",
+    "Full Metal Alchemist Brotehrhood"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Arabian Nights: Sinbad's Adventures",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": ".hack//Sign",
+   "aliases": [
+    ".hack//sighn",
+    "Dot hack sign",
+    ".hack//Unison",
+    ".hack//Intermezzo",
+    ".hack//SIGN Original Soundtracks"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Last Exile",
+   "aliases": [
+    "Exile",
+    "Last Exile Plot",
+    "Last exile silver wings"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Peter Pan: The Animated Series",
+   "aliases": [
+    "Peter Pan No Boken",
+    "Peter Pan no Bouken",
+    "The Adventures of Peter Pan",
+    "Saban's Adventures of Peter Pan"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Charlotte",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Flint the Time Detective",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Magical Princess Minky Momo",
+   "aliases": [
+    "Minky Momo",
+    "Magical Princess GiGi",
+    "Fairy Princess Minky Momo",
+    "The Magical World of Gigi",
+    "Mahō no Princess Minky Momo",
+    "Mahou no Princess Minky Momo",
+    "Minky Momo in Yume ni Kakeru Hashi"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Sally the Witch",
+   "aliases": [
+    "Yumeno Sally",
+    "Sally Yumeno",
+    "Mahōtsukai Sally",
+    "Mahoutsukai Sally",
+    "Sally the Witch 2",
+    "Sally the Magician",
+    "Sarii the Magician",
+    "Little Witch Sally",
+    "Magical Witch Sally"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Anohana",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Eden of the East",
+   "aliases": [
+    "Eden of East",
+    "Higashi no Eden"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Odd Taxi",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Lazarus",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "DokiDoki! PreCure",
+   "aliases": [
+    "Dokidoki Pretty Cure"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Doraemon",
+   "aliases": [
+    "Doraemon 2005",
+    "Doraemon Gadget Cat from the Future"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Zombie Land Saga",
+   "aliases": [
+    "ZLS",
+    "Zombieland Saga Revenge"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Digimon Adventure",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Yamishibai: Japanese Ghost Stories",
+   "aliases": [
+    "Yamishibai"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kaleido Star",
+   "aliases": [
+    "Kaleido Star Legend of the Phoenix"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Pinocchio: The Series",
+   "aliases": [
+    "Mokku of the Oak Tree",
+    "Saban's Adventures of Pinocchio"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Nadia: The Secret of Blue Water",
+   "aliases": [
+    "Nadia",
+    "Nadia Ra Alwar",
+    "Nadia gekijoban",
+    "Secret of Blue Water",
+    "Fushigi no Umi no Nadia",
+    "Nadia of the Mysterious Seas"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Eureka Seven",
+   "aliases": [
+    "Eureka 7",
+    "Ureka seven",
+    "Project EUREKA",
+    "Eureka Seven New Wave",
+    "Kōkyōshihen Eureka Sebun",
+    "Kōkyōshihen Eureka Seven",
+    "Koukyoushihen Eureka Seven",
+    "Eureka Seven in other media",
+    "Eureka Seven vol 1 New Wave",
+    "Symphonic Psalms Eureka Seven",
+    "Psalms of Planets Eureka seveN",
+    "Eureka Seven Pocket Full Of Rainbows"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ashita no Nadja",
+   "aliases": [
+    "Nadja Applefield",
+    "The Adventures of Nadja"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Stitch!",
+   "aliases": [
+    "Sitch!",
+    "Stich!",
+    "Stitch anime",
+    "Yuna & Stitch"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Ronja, the Robber's Daughter",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Science Ninja Team Gatchaman",
+   "aliases": [
+    "Gatchaman",
+    "Science Ninja Team",
+    "Kagaku Ninjatai Gatchaman",
+    "Science Ninja Team the Gatchaman"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Romeo and the Black Brothers",
+   "aliases": [
+    "Romeo no Aoi Sora",
+    "Mga Munting Pangarap ni Romeo"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Transformers: Armada",
+   "aliases": [
+    "TF Armada"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Grimm's Fairy Tale Classics",
+   "aliases": [
+    "New Grimm's Fairy Tale Classics"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Blood-C",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Yashahime",
+   "aliases": [
+    "Hanyō no Yashahime"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Darling in the Franxx",
+   "aliases": [
+    "Franxx",
+    "Darling in the Frankxx"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jetter Mars",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Ōban Star-Racers",
+   "aliases": [
+    "Molly star-racer"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Naruto",
+   "aliases": [
+    "Naruto run",
+    "Naruto anime",
+    "Naruto anime series",
+    "Naruto Hurricane Chronicles",
+    "Naruto Shippuuden Animation Credits"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Vision of Escaflowne",
+   "aliases": [
+    "Escaflowne",
+    "Tenkū no Escaflowne",
+    "Tenkuu no Escaflowne",
+    "Escaflowne of the Heavens"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Big O",
+   "aliases": [
+    "Big duo",
+    "Big Fau",
+    "Big O II",
+    "Big O anime",
+    "Enemies of Big O",
+    "Enemies of The Big O"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Haibane Renmei",
+   "aliases": [
+    "Haibane",
+    "Haibane remnei",
+    "Haibane renmai",
+    "Haibane Renamei"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sakura Quest",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Gargantia on the Verdurous Planet",
+   "aliases": [
+    "Gargantia",
+    "Suisei no Gargantia"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "RahXephon",
+   "aliases": [
+    "Raxephon",
+    "RahXephone",
+    "Rahxeophon",
+    "RahXepheon",
+    "RahXephon tagen hensōkyoku"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Death Parade",
+   "aliases": [
+    "Death Billiards"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "BanG Dream! It's MyGO!!!!!",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Tales of Little Women",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Pretty Cure",
+   "aliases": [
+    "Cure White",
+    "Futari ha Pre Cure",
+    "Pretty Cure Max Heart",
+    "Futari wa pretty cure",
+    "Futari wa Pretty Cure Max Heart"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Girls Band Cry",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Dog of Flanders",
+   "aliases": [
+    "Flanders no Inu",
+    "A Dog of Flanders"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "HappinessCharge Pretty Cure!",
+   "aliases": [
+    "Cure Honey",
+    "Cure Lovely",
+    "Cure Fortune",
+    "Cure Princess",
+    "HappinessCharge",
+    "HappinessCharge Precure"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Akudama Drive",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Grendizer",
+   "aliases": [
+    "Grandizer",
+    "UFO Robo Grendizer",
+    "UFO Robot Grendizer",
+    "Ufo Robot Grendizer Raids"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Plastic Memories",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Shirobako",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Yuki Yuna Is a Hero",
+   "aliases": [
+    "Yuki Yuna",
+    "Washio Sumi is a Hero",
+    "Yuki Yuna wa Yusha de Aru",
+    "Yūki Yūna wa Yūsha-bu Shozoku"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bakugan Battle Brawlers",
+   "aliases": [
+    "Bakugan",
+    "Bakugan Darkus",
+    "Battle Brawlers",
+    "Bakugan New Vestroia"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dragon Ball",
+   "aliases": [
+    "DB",
+    "Dragonball Anime"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Transformers: Victory",
+   "aliases": [
+    "Victory Leo",
+    "Tatakae! Chō Robot Seimeitai Transformers V",
+    "Tatakae! Chou Robot Seimeitai Transformers V"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "91 Days",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Transformers: Super-God Masterforce",
+   "aliases": [
+    "God Ginrai",
+    "God Bomber",
+    "Masterforce",
+    "Super Ginrai",
+    "Chojin Masterforce",
+    "Super-God Masterforce",
+    "Transformers Masterforce"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Go! Princess Pretty Cure",
+   "aliases": [
+    "Cure Flora",
+    "Cure Mermaid",
+    "Cure Twinkle",
+    "Cure Scarlet",
+    "Go! Princess Precure"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ergo Proxy",
+   "aliases": [
+    "Proxy",
+    "Ergo Proxy glossary"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Transformers: The Headmasters",
+   "aliases": [
+    "The Headmasters"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Persona 5: The Animation",
+   "aliases": [
+    "P5A",
+    "Persona 5"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Day I Became a God",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Hug! PreCure",
+   "aliases": [
+    "Hugtto! PreCure",
+    "HUG! Pretty Cure",
+    "HUGtto! Pretty Cure"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Please Teacher!",
+   "aliases": [
+    "Onegai Teacher",
+    "Teach Me, Teacher",
+    "Don't Cry, Teacher",
+    "One More Time, Teacher",
+    "This Isn't Right, Teacher"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Witchy Pretty Cure!",
+   "aliases": [
+    "Cure Felice",
+    "Cure Miracle",
+    "Cure Magical",
+    "Witchy Precure",
+    "Maho Girls Pretty Cure!",
+    "Mahōtsukai Pretty Cure!",
+    "Mahou Tsukai Pretty Cure!"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kantai Collection",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Wolf's Rain",
+   "aliases": [
+    "Wolf rain",
+    "Wolves rain",
+    "Wolf's Reign",
+    "Wolf's Rain Kiba",
+    "Wolf's rain blue",
+    "Wolf's Rain soundtracks"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Michiko & Hatchin",
+   "aliases": [
+    "Michiko e Hatchin",
+    "Michiko to Hacchin",
+    "Michiko to Hatchin"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Story of Pollyanna, Girl of Love",
+   "aliases": [
+    "Story of Pollyanna",
+    "Pollyanna Monogatari",
+    "Ai Shojo Pollyanna Monogatari",
+    "Ai Shoujo Pollyanna Monogatari",
+    "Tale of Pollyanna, Girl of Love"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Terror in Resonance",
+   "aliases": [
+    "Zankyo no Terror",
+    "Zankyou no Terror",
+    "Terror of Resonance"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Voltes V",
+   "aliases": [
+    "Voltes",
+    "Voltes 5",
+    "Chōdenji Machine Voltes V",
+    "Choudenji Machine Voltes V",
+    "Super Electromagnetic Machine Voltes V"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Moomin",
+   "aliases": [
+    "Tanoshii Moomin Ikka",
+    "Tales from Moominvalley",
+    "Tanoshii Moomin Ikka Boken Nikki"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Demon Slayer: Kimetsu no Yaiba",
+   "aliases": [
+    "Demon Slayer",
+    "Kimetsu no Yaiba"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Wonderful Wizard of Oz",
+   "aliases": [
+    "The Emerald City of Oz",
+    "The Marvelous Land of Oz"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Aldnoah.Zero",
+   "aliases": [
+    "AZ",
+    "ΛLDNOΛH.ZERO"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Street Fighter II V",
+   "aliases": [
+    "SFIIV",
+    "Street Fighter II Victory",
+    "Plot of Street Fighter II V"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Yurikuma Arashi",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Dragon Ball Z Kai",
+   "aliases": [
+    "DB Kai",
+    "DBZ Kai"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Monster Rancher",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "High School Fleet",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Texhnolyze",
+   "aliases": [
+    "Texnolyze",
+    "Texhonlyze"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Final Fantasy: Unlimited",
+   "aliases": [
+    "FFU"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Anne Shirley",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "A Place Further than the Universe",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Fullmetal Alchemist",
+   "aliases": [
+    "Fullmetal Alchemist 2003"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Soaring Sky! Pretty Cure",
+   "aliases": [
+    "Soaring Sky! Precure",
+    "Hirogaru Sky! Precure",
+    "Hirogaru Sky! Pretty Cure"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Guilty Crown",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Akiba Maid War",
+   "aliases": [
+    "Akiba Maid Sensō",
+    "Akiba Maid Sensou"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Carole & Tuesday",
+   "aliases": [
+    "Carol & Tuesday"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mobile Suit Gundam GQuuuuuuX",
+   "aliases": [
+    "Gquuuuuux",
+    "Gundam GQX",
+    "Gundam Gquuuuuux",
+    "Mobile Suit Gundam GQX",
+    "Kidō Senshi Gundam GQuuuuuuX",
+    "Kidou Senshi Gundam GQuuuuuuX",
+    "Mobile Suit Gundam GQuuuuuuX Beginning"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Noir",
+   "aliases": [
+    "Noir anime",
+    "Noir series",
+    "Noir tv show",
+    "Noir settings",
+    "Fictional settings of Noir"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Re:Creators",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Death Note",
+   "aliases": [
+    "Death note justice",
+    "Guidance death note",
+    "Impatience death note",
+    "Deathnote Anime Plotlines"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Scott Pilgrim Takes Off",
+   "aliases": [
+    "Scott Pilgrim The Anime"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "BNA: Brand New Animal",
+   "aliases": [
+    "BNA",
+    "Brand New Animal"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Metallic Rouge",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Digimon Ghost Game",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Secret of Cerulean Sand",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Bosco Adventure",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Jellyfish Can't Swim in the Night",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Mobile Suit Zeta Gundam",
+   "aliases": [
+    "MSZG",
+    "Gundam Z",
+    "Z Gundam",
+    "Zeta Gundam",
+    "Gundam Zeta",
+    "Mobile Suit Gundam Z",
+    "Mobile Suit Z Gundam",
+    "Mobile Suit Zeta Gundam A New Translation I"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Battle B-Daman",
+   "aliases": [
+    "Battle Beadman",
+    "B-Legend! Battle Bedaman",
+    "B-Legend! Battle B-Daman",
+    "B-Densetsu! Battle B-Daman",
+    "All Japan B-Daman Association"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Izetta: The Last Witch",
+   "aliases": [
+    "Izetta",
+    "Shūmatsu no Izetta",
+    "Shuumatsu no Izetta"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "SK8 the Infinity",
+   "aliases": [
+    "SK∞ the Infinity"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Id – Invaded",
+   "aliases": [
+    "INVADED"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Birdie Wing",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Madlax",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Mononoke",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Digimon Adventure 02",
+   "aliases": [
+    "Digimon 02",
+    "Digimon II",
+    "Digimon Zero Two"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tekkaman Blade",
+   "aliases": [
+    "Tekkaman Evil",
+    "Teknoman Blade",
+    "Teknoman Slade",
+    "Tekkaman Rapier",
+    "Tekkaman Blade 2",
+    "Space Knight Tekkaman Blade",
+    "Uchu no Kishi Tekkaman Blade",
+    "Uchuu no Kishi Tekkaman Blade",
+    "Space Knight Tekkaman Blade II",
+    "Uchu no Kishi Tekkaman Blade II",
+    "Uchu no Kishi Tekkaman Blade II – See You",
+    "Uchuu no kishi Tekkaman Blade Space Knights"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Shinkansen Henkei Robo Shinkalion",
+   "aliases": [
+    "Shinkalion"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "AKB0048",
+   "aliases": [
+    "AKB0048 next stage"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mobile Suit Gundam Wing",
+   "aliases": [
+    "Gundam W",
+    "Gundam Wing",
+    "Mobile Doll",
+    "Mobile dolls",
+    "Shin Kidō Senki Gundam W",
+    "Shin Kidou Senki Gundam W",
+    "New Mobile Report Gundam Wing"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Spy × Family",
+   "aliases": [
+    "S×F",
+    "Spy x Family"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Vivy: Fluorite Eye's Song",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Apocalypse Hotel",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Deca-Dence",
+   "aliases": [
+    "DECA-DANCE"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Delicious Party Pretty Cure",
+   "aliases": [
+    "Delicious Party PreCure"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Sonny Boy",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Tai Chi Chasers",
+   "aliases": [
+    "Taichi Chaser",
+    "Thi Chi Chasers"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Steins;Gate",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "BanG Dream! Ave Mujica",
+   "aliases": [
+    "Ave Mujica",
+    "BanG Dream! Ave Mujica Prima Aurora"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Macross Frontier",
+   "aliases": [
+    "Macross F",
+    "Macross Flontier",
+    "Macross Flontiel"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mobile Suit Gundam: The Witch from Mercury",
+   "aliases": [
+    "Gundam Witch",
+    "Witch from Mercury"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Future Boy Conan",
+   "aliases": [
+    "Mirai shonen conan",
+    "Mirai Shounen Conan",
+    "Conan, the Boy in Future"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jewelpet",
+   "aliases": [
+    "Jewel Pets",
+    "Jewelpet Twinkle",
+    "Jewelpet Sunshine",
+    "Jewelpet Happiness",
+    "Jewelpet Kira Deco!"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Case Closed",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Symphogear",
+   "aliases": [
+    "Symphogeah",
+    "Senki Zessho Symphogear",
+    "Senkizesshou Symphogear",
+    "Senhime Zesshō Symphogear",
+    "Senki Zesshō Symphogear G",
+    "Senki Zesshō Symphogear GX",
+    "Senki Zesshō Symphogear XV",
+    "Senki Zesshō Symphogear AXZ"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Wonderful Pretty Cure!",
+   "aliases": [
+    "Wonderful Precure!"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Macross 7",
+   "aliases": [
+    "Macross Seven",
+    "Macross 7 Trash",
+    "Macross 7 Encore",
+    "Macross Dynamite 7"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Outlaw Star",
+   "aliases": [
+    "Outlaw Star 2",
+    "Seihō Bukyō Outlaw Star"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "C",
+   "aliases": [
+    "C control",
+    "C for Control",
+    "Control Possibility",
+    "The Money of Soul and Possibility Control",
+    "C： The Money of Soul and Possibility Control"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Blood+",
+   "aliases": [
+    "Blood Plus",
+    "Blood One Night Kiss"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Nintama Rantarō",
+   "aliases": [
+    "Nintama Rantarou",
+    "Ninjaboy Rantaro",
+    "Rantarō the Ninja Boy"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Jungle Book",
+   "aliases": [
+    "Jungle Book Shonen Mowgli",
+    "Jungle Jungle Baat Chali Hai"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Kirby: Right Back at Ya!",
+   "aliases": [
+    "KRBaY",
+    "Kirby anime",
+    "Hoshi no Kirby",
+    "Kirby of the Stars",
+    "Kirby Right Back at You"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "HeartCatch PreCure!",
+   "aliases": [
+    "HeartCatch",
+    "Heartcatch Pretty Cure"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Fena: Pirate Princess",
+   "aliases": [
+    "Pirate Princess"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Yes! PreCure 5",
+   "aliases": [
+    "Yes! Pretty Cure 5"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Berserk",
+   "aliases": [
+    "Berserk 1997",
+    "Berserk Forces",
+    "Kenpū Denki Berserk",
+    "Kenpuu Denki Berserk"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dororo",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Porphy no Nagai Tabi",
+   "aliases": [
+    "The Long Journey of Porphy"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Aquatope on White Sand",
+   "aliases": [
+    "Shiroisuna no Aquatope",
+    "Aquatope of White Sand"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Canaan",
+   "aliases": [
+    "Canaan anime"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Witchblade",
+   "aliases": [
+    "Witchblade anime"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "The Swiss Family Robinson: Flone of the Mysterious Island",
+   "aliases": [
+    "Fushigi na Shima Flone"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Nier: Automata Ver1.1a",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Sarazanmai",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Yu-Gi-Oh! 5D's",
+   "aliases": [
+    "YGO 5Ds",
+    "Yugioh 5d",
+    "Yuugiou 5D's"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Healin' Good Pretty Cure",
+   "aliases": [
+    "Cure Grace",
+    "Cure Earth",
+    "Cure Sparkle",
+    "Cure Fontaine",
+    "Healin Good Precure"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jing: King of Bandits",
+   "aliases": [
+    "Jing",
+    "Ō Dorobō Jing",
+    "Ou Dorobou Jing",
+    "Bandit King Jing",
+    "King of Bandit Jing",
+    "King of Bandit Jing in Seventh Heaven"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sound of the Sky",
+   "aliases": [
+    "Sounds of the Skies"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Noein",
+   "aliases": [
+    "Noein anime",
+    "Noein - To Your Other Self"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mr. Osomatsu",
+   "aliases": [
+    "Osomatsu-san",
+    "Mr. Osomatsu the Movie"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Godzilla Singular Point",
+   "aliases": [
+    "Godzilla S.P",
+    "Godzilla Ultima",
+    "Godzilla Amphibia",
+    "Godzilla Aquatilis",
+    "Godzilla Terristris",
+    "Godzilla Fest Online 2020"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Train to the End of the World",
+   "aliases": [
+    "Shūmatsu Train Doko e Iku",
+    "Shuumatsu Train Doko e Iku?",
+    "Where Does the Doomsday Train Go?"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Star Twinkle PreCure",
+   "aliases": [
+    "Cure Star",
+    "Star☆Twinkle Pretty Cure"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Superbook",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Samurai Pizza Cats",
+   "aliases": [
+    "Samurai Cats",
+    "Samurai pizza cat",
+    "Legendary Ninja Cats",
+    "Saban's Samurai Pizza Cats"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pui Pui Molcar",
+   "aliases": [
+    "Molcar",
+    "Pui Pui Molcar Driving School",
+    "Pui Pui Molcar Let's! Molcar Party!"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Megalobox",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Sengoku Basara: Samurai Kings",
+   "aliases": [
+    "Samurai Kings",
+    "Sengoku Basara",
+    "Sengoku Basara II"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Den-noh Coil",
+   "aliases": [
+    "Denno Coil",
+    "Cyber Coil",
+    "Dennou Coil",
+    "Coil a circle of children"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Super Dimension Fortress Macross",
+   "aliases": [
+    "SDFM",
+    "Sdf macross",
+    "SDF-1 Macross",
+    "Chōjikū Yōsai Macross",
+    "Space Fortress Macross",
+    "Super Dimension Fortress",
+    "Choujikuu Yousai Macross",
+    "Super Dimensional Fortress",
+    "Super Space Fortress Macross",
+    "Super Dimensional Fortress Macross",
+    "Super Dimension Fortress Macross, The",
+    "Super Space Dimensional Fortress Macross"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tsuki ga Kirei",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Princess Principal",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "You and Idol Pretty Cure",
+   "aliases": [
+    "Idol PreCure",
+    "Kimi to Idol PreCure",
+    "You and Idol PreCure",
+    "Kimi to Idol Pretty Cure"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dusk Beyond the End of the World",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Sherlock Hound",
+   "aliases": [
+    "Il fiuto di Sherlock Holmes"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bomberman Jetters",
+   "aliases": [
+    "Bomberman Jetterz"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Flip Flappers",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Creamy Mami, the Magic Angel",
+   "aliases": [
+    "Creamy Mami",
+    "Creamy Mamy",
+    "Magical Angel Creamy Mami",
+    "Mahō no Tenshi Creamy Mami",
+    "Mahou no Tenshi Creamy Mami",
+    "Pretty Creamy the Perfect Pop Star"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Luck & Logic",
+   "aliases": [
+    "Hina Logic",
+    "Hina Logic~from Luck & Logic~"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nobunaga the Fool",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Magical Girl Lyrical Nanoha",
+   "aliases": [
+    "Mgln",
+    "Lyrical Nanoha",
+    "Magical Nanoha",
+    "Magical Girl Nanoha",
+    "Lyrical Girl Nanoha",
+    "Magical Lyrical Girl",
+    "Lyrical Magical Girl",
+    "Lyrical Magical Nanoha",
+    "Magical Lyrical Nanoha",
+    "Magical lyrical strikers",
+    "Mahō Shōjo Lyrical Nanoha",
+    "Mahou Shōjo Lyrical Nanoha",
+    "Mahou Shoujo Lyrical Nanoha",
+    "Magical Lyrical Girl Nanoha",
+    "Lyrical Magical Girl Nanoha"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Danganronpa 3: The End of Hope's Peak High School",
+   "aliases": [
+    "Danganronpa 3",
+    "Danganronpa Surī",
+    "ダンガンロンパ3 –The End of 希望ヶ峰学園–"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kuromukuro",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Captain Earth",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Kaidan Restaurant",
+   "aliases": [
+    "Thriller Restaurant"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Millionaire Detective Balance: Unlimited",
+   "aliases": [
+    "Millionaire Detective"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Digimon Data Squad",
+   "aliases": [
+    "Data Squad",
+    "Digimon Savers",
+    "Digimon Savers plot summary"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "My Daddy Long Legs",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Dogtanian and the Three Muskehounds",
+   "aliases": [
+    "Dogtanian",
+    "Muskehound",
+    "Muskehounds",
+    "Woof Woof Three Musketeers",
+    "Dogtanian and the Three Muskadogs"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Legend of Heavenly Sphere Shurato",
+   "aliases": [
+    "Shurato",
+    "Tenku Senki Shurato",
+    "Tenkuu Senki Shurato"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hell Girl",
+   "aliases": [
+    "Girl from Hell",
+    "Girl From Hells"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Astro Boy",
+   "aliases": [
+    "Astro Boy - Power Up!",
+    "ASTRO BOY Mighty Atom",
+    "ASTRO BOY Tetsuwan Atom",
+    "Astro Boy Battle Of Steel Island"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Iroduku: The World in Colors",
+   "aliases": [
+    "Iroduku",
+    "Iroduku Sekai no Ashita kara"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Trigun Stampede",
+   "aliases": [
+    "Trigun",
+    "Trigun Stargaze"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Blassreiter",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Tropical-Rouge! Pretty Cure",
+   "aliases": [
+    "Tropical-Rouge! PreCure"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Lost Village",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Transformers: Energon",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Warlords of Sigrdrifa",
+   "aliases": [
+    "Senyoku no Sigrdrifa"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Yu-Gi-Oh!",
+   "aliases": [
+    "Yu-Gi-Oh Toei anime"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Katana Maidens: Toji No Miko",
+   "aliases": [
+    "Mini Toji",
+    "Toji no Miko",
+    "Katana Maidens"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Star Detective Precure!",
+   "aliases": [
+    "Meitantei Precure!",
+    "Star Detective Pretty Cure!"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Re-Main",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Cinderella",
+   "aliases": [
+    "Cinderella Monogatari",
+    "The Story of Cinderella"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mnemosyne",
+   "aliases": [
+    "Mnemosyne anime",
+    "Daughters of Mnemosyne",
+    "Mnemosyne no Musume-tachi",
+    "Rin-Daughter of Mnemosyne",
+    "RIN ~Daughters of Mnemosyne~",
+    "Mnemosyne -Mnemosyne no Musumetachi-"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kiznaiver",
+   "aliases": [
+    "KIznaiver Maki",
+    "Kiznaiver yuta"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jujutsu Kaisen",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Magical Sisters LuluttoLilly",
+   "aliases": [
+    "LuluttoLilly"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Frieren",
+   "aliases": [
+    "Soso no Frieren",
+    "Sousou no Frieren",
+    "Frieren at the Funeral"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Banner of the Stars",
+   "aliases": [
+    "Banner of the Stars II",
+    "Banner of the Stars III"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Lilpri",
+   "aliases": [
+    "Hime-change! Otogitic Idol Lilpri",
+    "Hime Chen Otogi Chikku Idol Lilpri",
+    "Spellbound! Magical Princess Lilpri"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Tama and Friends",
+   "aliases": [
+    "Tamaandfriends.tv"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Blue Gender",
+   "aliases": [
+    "Blue"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Oshi no Ko",
+   "aliases": [
+    "OnK"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Yu-Gi-Oh! Duel Monsters",
+   "aliases": [
+    "Duel Monsters",
+    "Rulers of the Duel"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Fractale",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Adventures of Hutch the Honeybee",
+   "aliases": [
+    "Honeybee Hutch"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Beast King GoLion",
+   "aliases": [
+    "Golion",
+    "Fight! Golion",
+    "Hyaku Jūō GoLion",
+    "Hyakujuu-ou GoLion",
+    "Hundred Beast King GoLion",
+    "The King of Hundred Beasts GoLion"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bakugan Battle Brawlers: New Vestroia",
+   "aliases": [
+    "New Vestroia"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Waiting in the Summer",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Tamako Market",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Back Arrow",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Super Doll Licca-chan",
+   "aliases": [
+    "Super Doll Licca",
+    "SuperdollRika-chan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Hanasaku Iroha",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Cute High Earth Defense Club Love!",
+   "aliases": [
+    "Binan Kōkō Chikyū Bōei-bu Love!",
+    "Binan Koukou Chikyuu Bouei-bu Love"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Shinzo",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Amaim Warrior at the Borderline",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Chainsaw Man",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Rilu Rilu Fairilu",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Wake Up, Girls!",
+   "aliases": [
+    "WUG",
+    "Wake Up, Girl Zoo!",
+    "Wake Up, Girls! - Seven Idols",
+    "Wake Up, Girls! Shichi-nin no Idol"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Ground Defense Force! Mao-chan",
+   "aliases": [
+    "Mao-chan",
+    "Earth Defender Mao-chan",
+    "Rikujō Bōeitai Mao-chan",
+    "Rikujou Boueitai Mao-chan",
+    "Ground Defence Force Mao-chan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bakugan: Battle Planet",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Samurai Flamenco",
+   "aliases": [
+    "Samumenco"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Now and Then, Here and There",
+   "aliases": [
+    "NTHT",
+    "Now then here there"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Do It Yourself!!",
+   "aliases": [
+    "DIY!!"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mazinger Edition Z: The Impact!",
+   "aliases": [
+    "Shin Mazinger",
+    "Shin Mazinger Z",
+    "Shin Mazinger Zero",
+    "Shin Mazinger Z Impact",
+    "Shin Mazinger Shogeki! Z Hen",
+    "Shin Mazinger Shougeki! Z Hen"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mewkledreamy",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Ghost in the Shell",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Penguindrum",
+   "aliases": [
+    "Mawaru Penguindrum",
+    "Spinning Penguindrum"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mobile Suit Gundam: Iron-Blooded Orphans",
+   "aliases": [
+    "Gundam IBO",
+    "Tekketsu no Orphans",
+    "Iron-blooded orphans",
+    "Gundam Iron-Blooded Orphans"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Please Twins!",
+   "aliases": [
+    "Onegai Twins",
+    "We Are Three Twins"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Armored Fleet Dairugger XV",
+   "aliases": [
+    "Dairugger",
+    "Dairugger XV",
+    "Kikō Kantai Dairugger XV",
+    "Kikou Kantai Dairugger XV"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bubblegum Crisis Tokyo 2040",
+   "aliases": [
+    "BGC2040",
+    "Bubblegum Crisis",
+    "Bubblegum Crisis 2040"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Seven of Seven",
+   "aliases": [
+    "7 of seven"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pokémon Chronicles",
+   "aliases": [
+    "Pokemon Housou"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Urusei Yatsura",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Vividred Operation",
+   "aliases": [
+    "Vividred",
+    "Vividred.net"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kaina of the Great Snow Sea",
+   "aliases": [
+    "Ōyukiumi no Kaina",
+    "Ooyukiumi no Kaina",
+    "Ouyukiumi no Kaina"
+   ],
+   "rank": 3
+  },
+  {
+   "name": ".hack//Roots",
+   "aliases": [
+    "Dot Hack Roots"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Appare-Ranman!",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Tada Never Falls in Love",
+   "aliases": [
+    "Tada-kun wa Koi o Shinai",
+    "Tada-kun wa Koi wo Shinai"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Shinobi no Ittoki",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Yu-Gi-Oh! GX",
+   "aliases": [
+    "YGO GX",
+    "Yugiou GX",
+    "Yuugiou GX",
+    "YugiohGX.com",
+    "Yu-Gi-Oh! Genex",
+    "Yu-Gi-Oh! GX manga",
+    "Yu-Gi-Oh! GX media and release information"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Gundam Reconguista in G",
+   "aliases": [
+    "Reconguista in G",
+    "Gundam Reconguista"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Princess Sara",
+   "aliases": [
+    "Shōkōjo Sara",
+    "Shoukoujo Sara",
+    "Princess Sarah",
+    "Little Princess Sara",
+    "A Little Princess Sara",
+    "A Little Princess Sarah"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sakugan",
+   "aliases": [
+    "Sakugan Labyrinth Marker"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "My Hero Academia",
+   "aliases": [
+    "MHA",
+    "Boku no Hero",
+    "Boku no Hero Academia"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Zenshu",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Rio: Rainbow Gate!",
+   "aliases": [
+    "Rio Rollins",
+    "Rainbow Gate",
+    "Rio Tachibana",
+    "Rio Rollins Tachibana"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Stellvia",
+   "aliases": [
+    "Sora no Stellvia",
+    "Uchū no Stellvia",
+    "Uchuu no Stellvia",
+    "Stellvia of the universe"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Samurai 7",
+   "aliases": [
+    "Samurai Seven",
+    "Akira Kurosawa's Samurai 7"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Negima!?",
+   "aliases": [
+    "Negima Neo",
+    "Mahō Sensei Negima!? Neo-Pactio Fight!!",
+    "Mahou Sensei Negima!? Neo-Pactio Fight!!"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Inazuma Eleven: Orion no Kokuin",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Fafner in the Azure",
+   "aliases": [
+    "Fafner",
+    "Sōkyū no Fafner",
+    "Soukyuu no Fafner",
+    "Fafner of the azure",
+    "Sōkyū no Fafner THE BEYOND"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Rurouni Kenshin",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "R.O.D the TV",
+   "aliases": [
+    "Read or Die The TV"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Shima Shima Tora no Shimajirō",
+   "aliases": [
+    "Shimajiro",
+    "Shimajirо̄",
+    "Shimajiro Shimano",
+    "Shimano Shimajiro",
+    "Shima Shima Tora no Shimajirou",
+    "Hakken Taiken Daisuki! Shimajirō"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "JoJo's Bizarre Adventure",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Burst Angel",
+   "aliases": [
+    "Burst angel infinity"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Inazuma Eleven: Ares",
+   "aliases": [
+    "Inazuma Eleven Ares no Tenbin"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Boogiepop Phantom",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Hand Shakers",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Aki Sora",
+   "aliases": [
+    "Sora Aoi"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Turn A Gundam",
+   "aliases": [
+    "System-∀99 ∀ Gundam",
+    "WD-M01 Turn A Gundam",
+    "SYSTEM ∀-99 (WD-M01) ∀ Gundam"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "K",
+   "aliases": [
+    "Neko",
+    "K Project"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bocchi the Rock!",
+   "aliases": [
+    "Eiga Bocchi the Rock! Hoshi no Ashiato"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The Flying House",
+   "aliases": [
+    "Tondera House no Daibōken"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Andersen Monogatari",
+   "aliases": [
+    "Hans Christian Andersen Stories"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Cyber Team in Akihabara",
+   "aliases": [
+    "Akihabara Denno Gumi",
+    "Akihabara Dennou Gumi",
+    "Akihabara Dennou Kumi Peta Pies!"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Vinland Saga",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Suite PreCure",
+   "aliases": [
+    "Suite Pretty Cure"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Yu-Gi-Oh! Arc-V",
+   "aliases": [
+    "Yu-Gi-Oh! Arc-Five"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Chōdenji Robo Combattler V",
+   "aliases": [
+    "Combattler",
+    "Combattler V",
+    "Choudenji Robo Combattler V",
+    "Super Electromagnetic Robo Combattler V",
+    "Super Electromagnetic Robot Combattler V",
+    "Ultra Electromagnetic Robot Combattler V"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Just Because!",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Dance with Devils",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Marvel Anime",
+   "aliases": [
+    "X-Men Anime",
+    "Blade Anime",
+    "Iron Man Anime",
+    "Wolverine Anime"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Buddy Daddies",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Suicide Squad Isekai",
+   "aliases": [
+    "ISEKAI Suicide Squad"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pretty Rhythm: Rainbow Live",
+   "aliases": [
+    "PRRL"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Getter Robo",
+   "aliases": [
+    "Getta Robo",
+    "Shin Getter",
+    "Getter Robot",
+    "Neo Getter Robo",
+    "Shin Getter Robo",
+    "Shin Getter Robot"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kado: The Right Answer",
+   "aliases": [
+    "Seikaisuru Kado"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mega Man Star Force",
+   "aliases": [
+    "Mega Man Star Force Tribe",
+    "Shooting Star Rockman Tribe"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Nagi-Asu: A Lull in the Sea",
+   "aliases": [
+    "Nagiasu",
+    "Nagi no Asukara",
+    "A Lull in the Sea"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Beast Wars II: Super Life-Form Transformers",
+   "aliases": [
+    "Beast wars 2",
+    "Beast Wars Second",
+    "Beast Wars the Second",
+    "Beast Wars II Chō Seimeitai Transformers",
+    "Beast Wars II Chou Seimeitai Transformers"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kamichu!",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Najica Blitz Tactics",
+   "aliases": [
+    "Najica",
+    "Najica Dengeki Sakusen"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Petite Princess Yucie",
+   "aliases": [
+    "Puchi Pri*Yucie",
+    "Puchi Puri Yucie",
+    "Petite princess Yutie"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Umamusume: Pretty Derby",
+   "aliases": [
+    "Umamusume"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Great Pretender",
+   "aliases": [
+    "GREAT PRETENDER razbliuto"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "S-CRY-ed",
+   "aliases": [
+    "HOLY Members of Scryed"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Love Live! Superstar!!",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "SSSS.Gridman",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Gatchaman Crowds",
+   "aliases": [
+    "Gatchaman Crowds Insight"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "PreCure Splash Star",
+   "aliases": [
+    "Splash Star",
+    "Pretty Cure Splash Star",
+    "Futari wa Precure Splash Star",
+    "Futari wa pretty cure splash star"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mahō no Mako-chan",
+   "aliases": [
+    "Magical Mako",
+    "Syrenka Mako",
+    "Mako the Mermaid",
+    "Magical Mako-chan",
+    "Mako-chan’s Magic",
+    "Mahou no Mako-chan"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Yatterman",
+   "aliases": [
+    "Yattaman",
+    "Yattermen"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "The King of Braves GaoGaiGar",
+   "aliases": [
+    "GAOGAIGA",
+    "GaoGaiGar",
+    "Yūsha Ō Gaogaigar",
+    "Yuusha-O GaoGaiGar",
+    "Yuusha-Oh GaoGaiGar",
+    "Brave King Gaogaigar",
+    "Antagonists in The King of Braves GaoGaiGar",
+    "Protagonists in The King of Braves GaoGaiGar"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Space Dandy",
+   "aliases": [
+    "Space Galaga"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Power of Hope: PreCure Full Bloom",
+   "aliases": [
+    "Power of Hope ~Pretty Cure Full Bloom~"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Battle Spirits: Saikyou Ginga Ultimate Zero",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Marvel Future Avengers",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Popee the Performer",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Yurei Deco",
+   "aliases": [
+    "You0 Deco",
+    "Yūreideko"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Devil Survivor 2: The Animation",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Zegapain",
+   "aliases": [
+    "Zegapain NOT",
+    "Zegapain XOR",
+    "ZEGAPAIN-zegapein-"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Isekai Quartet",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Magical Shopping Arcade Abenobashi",
+   "aliases": [
+    "Magical Shopping Arcade",
+    "Magical Shopping District",
+    "Abenobashi Mahō Shōtengai",
+    "Abenobashi Mahou Shotengai",
+    "Abenobashi Mahou Shoutengai",
+    "Abenobashi Magical Shopping District"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lupin the Third: The Woman Called Fujiko Mine",
+   "aliases": [
+    "Fujiko Mine's Lie",
+    "The Woman Called Fujiko Mine",
+    "Lupin the Third Mine Fujiko to Iu Onna"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ninja Senshi Tobikage",
+   "aliases": [
+    "Tobikage",
+    "Ninja Robots",
+    "Ninja Robot Tobikage",
+    "Ninja Warrior Tobikage",
+    "Tobikage the Ninja Warrior"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mayonaka Punch",
+   "aliases": [
+    "Midnight Punch"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ghost Slayers Ayashi",
+   "aliases": [
+    "Ayakashi ayashi",
+    "Tenpō Ibun Ayakashi Ayashi",
+    "Tenpou Ibun Ayakashi Ayashi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Corrector Yui",
+   "aliases": [
+    "Yui Kasuga",
+    "Correctors"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Monsuno",
+   "aliases": [
+    "Monsuno Trading Card Game"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "I'm Gonna Be An Angel!",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Belle and Sebastian",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Stars Align",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Ojarumaru",
+   "aliases": [
+    "Ojyarumaru"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tokyo 24th Ward",
+   "aliases": [
+    "Tokyo 24-ku"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tari Tari",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "GoShogun",
+   "aliases": [
+    "Sengoku Majin GoShogun"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Grow Up Show",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Irresponsible Captain Tylor",
+   "aliases": [
+    "Captain Tylor",
+    "Musekinin Galaxy Tylor",
+    "Musekinin Kanchō Tylor",
+    "Musekinin Kanchou Tylor",
+    "Irresponsible Captain Taylor",
+    "The Most Irresponsible Man in Space"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Persona: Trinity Soul",
+   "aliases": [
+    "Trinity Soul",
+    "Persona Trinity"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Maple Town",
+   "aliases": [
+    "Maple Town Story",
+    "Maple Town Stories",
+    "Maple Town Monogatari",
+    "New Maple Town Stories"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wagamama High Spec",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Folktales from Japan",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Golden Warrior Gold Lightan",
+   "aliases": [
+    "Lightan",
+    "Gold Robot",
+    "Gold Raitan",
+    "Gold Lightan",
+    "Time Lightan",
+    "Gold Lighter",
+    "Golden Robot",
+    "Scope Lightan",
+    "Denji lightan",
+    "Ogon Senshi Gold Raitan",
+    "Ōgon Senshi Gold Lightan",
+    "Ougon Senshi Gold Lightan",
+    "Gold Lightan, The Gold Warrior"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fables of the Green Forest",
+   "aliases": [
+    "Chuck the Beaver",
+    "Rocky Chuck the Woodchuck"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Saint Seiya",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Reideen the Brave",
+   "aliases": [
+    "Brave Radeen",
+    "Brave Rydeen",
+    "Brave Raidin",
+    "Yūsha Reideen",
+    "Brave Reideen",
+    "Brave Raideen",
+    "Raidin the Brave",
+    "Raideen the Brave",
+    "Reideen the Superior",
+    "Raideen the Superior"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fresh Pretty Cure!",
+   "aliases": [
+    "Cure Pine",
+    "Cure Peach",
+    "Cure Berry",
+    "Cure Passion",
+    "Fresh PreCure"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kaginado",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Shaman King",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Muteking, The Dashing Warrior",
+   "aliases": [
+    "Muteking",
+    "Tondemo Senshi Muteking"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Anne of Green Gables",
+   "aliases": [
+    "Akage no Anne",
+    "Road to Green Gables"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bakugan: Gundalian Invaders",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Chargeman Ken!",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Hyouka",
+   "aliases": [
+    "Hyōka"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ghost Hound",
+   "aliases": [
+    "Ghost Hound DS",
+    "Shinreigari/GHOST HOUND"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ghost Stories",
+   "aliases": [
+    "Ghost stories anime",
+    "School's Ghost Story",
+    "School Ghost Stories",
+    "Ghost Stories in School"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Concrete Revolutio",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Le Chevalier D'Eon",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Gundam Build Divers Re:Rise",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Deltora Quest",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Gymnastics Samurai",
+   "aliases": [
+    "Taisō Samurai",
+    "Taisou-Samurai"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ninja Kamui",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Trapp Family Story",
+   "aliases": [
+    "Trapp Ikka Monogatari"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lupin the 3rd Part I",
+   "aliases": [
+    "Lupin the Third",
+    "Lupin III Part I",
+    "Lupin iii part 1",
+    "Lupin The Third Part I",
+    "Lupin the Third Part 1"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Casshern Sins",
+   "aliases": [
+    "Casshan Sins"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Persona 4: The Animation",
+   "aliases": [
+    "P4A",
+    "P4tA",
+    "Persona 4",
+    "Persona 4 the Golden Animation"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Zoids Wild",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Getter Robo Go",
+   "aliases": [
+    "Venger Robo",
+    "Getter Robot Go",
+    "Getter Robo Gou"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Tower of Druaga",
+   "aliases": [
+    "ドルアーガの塔 ～the Aegis of URUK～"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wowser",
+   "aliases": [
+    "Wowzer"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dai-Guard",
+   "aliases": [
+    "Chikyū Bōei Kigyō Dai-Guard"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gilgamesh",
+   "aliases": [
+    "Gilgamesh anime"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fate/Stay Night: Unlimited Blade Works",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Junji Ito Collection",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Devil May Cry: The Animated Series",
+   "aliases": [
+    "Devil May Cry",
+    "Devil May Cry Anime",
+    "Devil May Cry Animated Series"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "King's Raid: Successors of the Will",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Martian Successor Nadesico",
+   "aliases": [
+    "Nadesico",
+    "ND-001 Nadesico",
+    "Naze Nani Nadesico",
+    "Kidosenkan Nadesico",
+    "Kidou Senkan Nadesico",
+    "Mobile Battleship Nadesico",
+    "Meteor Schlattschiff Nadesico"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Agatha Christie's Great Detectives Poirot and Marple",
+   "aliases": [
+    "Agatha Christie Poirot and Marple",
+    "Agatha Christie no Meitantei Poirot to Marple"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Armored Trooper VOTOMS",
+   "aliases": [
+    "Votoms",
+    "Armored Troopers Votoms",
+    "Animated Trooper Votoms"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Marvel Disk Wars: The Avengers",
+   "aliases": [
+    "Disk wars avengers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Magical Emi, the Magic Star",
+   "aliases": [
+    "Magical Emi",
+    "Emi Magique",
+    "Magic Star Magical Emi",
+    "Mahō no Star Magical Emi",
+    "Magical Star Magical Emi",
+    "Mahou no Star Magical Emi",
+    "Maho no Star Majikaru Emi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yume no Crayon Oukoku",
+   "aliases": [
+    "Yume no Crayon Ōkoku",
+    "Yume no Kureyon Ōkoku",
+    "Yume no Crayon Ohkoku",
+    "Yume no Crayon Ookoku",
+    "Yume no Kureyon Oukoku",
+    "Yume no Kureyon Ohkoku",
+    "Yume no Kureyon Ookoku"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Classroom Crisis",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Goodbye, Lara",
+   "aliases": [
+    "Sayonara Lara"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mobile Suit Gundam AGE",
+   "aliases": [
+    "Gundam Age",
+    "Kidō Senshi Gundam AGE",
+    "Kidou Senshi Gundam AGE"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Speed Grapher",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Star Blazers: Space Battleship Yamato 2199",
+   "aliases": [
+    "Yamato 2199",
+    "Star Blazers 2199",
+    "Uchuu Senkan Yamato 2199",
+    "Space Battleship Yamato 2199"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bismark",
+   "aliases": [
+    "Bismarck",
+    "Sei Jūshi Bismark",
+    "Star Musketeer Bismark",
+    "Bismark the Star Musketeers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Revenger",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Ragnarok the Animation",
+   "aliases": [
+    "Ragnarok",
+    "Ragnarok the anime"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Witch Hunter Robin",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Marine Boy",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Godannar",
+   "aliases": [
+    "Godanner",
+    "Shinkon Gattai Godannar"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Highspeed Etoile",
+   "aliases": [
+    "Highspeed Étoile Paddock Stories"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yu-Gi-Oh! Zexal",
+   "aliases": [
+    "Zexal"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fairy Gone",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Gregory Horror Show",
+   "aliases": [
+    "GREGORY HORROR SHOW SOUL COLLECTOR",
+    "GREGORY HORROR SHOW THE SECOND GUEST",
+    "GREGORY HORROR SHOW - THE LAST TRAIN -"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Genesis Climber MOSPEADA",
+   "aliases": [
+    "Mospeada",
+    "Kikō Sōseiki Mospeada"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "18if",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Vicky the Viking",
+   "aliases": [
+    "Wiki de Viking",
+    "Vick the Viking",
+    "Little Viking Vicke",
+    "Chiisana Viking Bikke",
+    "Chiisana Viking Vicky"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kirakira Pretty Cure a la Mode",
+   "aliases": [
+    "Cure Whip",
+    "Cure Gelato",
+    "Cure Custard",
+    "Cure Macaron",
+    "Cure Parfait",
+    "Cure Chocolat",
+    "Kirakira PreCure a la Mode"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Turkey! Time to Strike",
+   "aliases": [
+    "Turkey"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Apothecary Diaries",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Valvrave the Liberator",
+   "aliases": [
+    "Valvrave",
+    "Kakumeiki Valvrave"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Love Flops",
+   "aliases": [
+    "Renai Flops"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Granblue Fantasy: The Animation",
+   "aliases": [
+    "Granblue Fantasy"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Food for the Soul",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Crush Gear Turbo",
+   "aliases": [
+    "Crush Gear",
+    "Crush Gear Nitro",
+    "FIGHT! Crush Gear Turbo",
+    "Gekito! Crush Gear Turbo",
+    "Gekitou! Crush Gear Turbo"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "BanG Dream!",
+   "aliases": [
+    "BanG Dream! Film Live",
+    "BanG Dream! Yume∞Mita",
+    "BanG Dream! Poppin'Dream!",
+    "BanG Dream! Film Live 2nd Stage"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Aura Battler Dunbine",
+   "aliases": [
+    "Dunbine",
+    "Seisenshi Dunbine",
+    "New Story of Aura Battler Dunbine"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Katri, Girl of the Meadows",
+   "aliases": [
+    "Katri Ukonniemi",
+    "Makiba no Shōjo Katri"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Basquash!",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "K-On!",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Magnificent Kotobuki",
+   "aliases": [
+    "Kōya no Kotobuki Hikōtai",
+    "Kouya no Kotobuki Hikoutai",
+    "Kotobuki Squadron in the Wilderness",
+    "The Magnificent Kotobuki Complete Edition"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Digimon Universe: App Monsters",
+   "aliases": [
+    "Digimon appli monsters"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shining Tears X Wind",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Magical Destroyers",
+   "aliases": [
+    "Mahō Shōjo Magical Destroyers",
+    "Magical Girl Magical Destroyers"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Battle Girls: Time Paradox",
+   "aliases": [
+    "Sengoku Otome ~Momoiro Paradox~"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Galilei Donna",
+   "aliases": [
+    "Galileo Donna"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Super Dimension Century Orguss",
+   "aliases": [
+    "Orguss",
+    "Orguss 02",
+    "Super Century",
+    "Dimension Century",
+    "Chōjikū Seiki Orguss",
+    "Super Dimension Orguss",
+    "Choujikuu Seiki Orguss",
+    "Super Dimension Century",
+    "Dimension Century Orguss",
+    "Super Dimension Century Orguss 02",
+    "Super Dimension Century Orguss two"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Joran: The Princess of Snow and Blood",
+   "aliases": [
+    "Joran"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The SoulTaker",
+   "aliases": [
+    "SoulTaker, The"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Space Patrol Luluco",
+   "aliases": [
+    "Luluco",
+    "Uchū Patrol Luluco",
+    "Uchuu Patrol Luluco"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Princession Orchestra",
+   "aliases": [
+    "Princess Session Orchestra"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "NieA 7",
+   "aliases": [
+    "Nie7",
+    "Nie7a",
+    "Neia 7",
+    "Niea Under 7"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Night Head Genesis",
+   "aliases": [
+    "Night Head"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lost Song",
+   "aliases": [
+    "List of Lost Song episodes"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Revisions",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Getsumento Heiki Mina",
+   "aliases": [
+    "Mina Tsukishiro",
+    "Getsumento Heiki Miina",
+    "Getsumen Usagi Heiki Mina",
+    "Rabbit Force Mina Tukisiro"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "A Little Snow Fairy Sugar",
+   "aliases": [
+    "Sugar snow fairy",
+    "Snow fairy sugar",
+    "Tiny Snow Fairy Sugar",
+    "Tiny Little Snow Fairy",
+    "Little Snow Fairy Sugar",
+    "Chicchana Yukitsukai Sugar",
+    "Sugar the little snow fairy"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Darker than Black: Gemini of the Meteor",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Calimero",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Cutie Honey Flash",
+   "aliases": [
+    "Cutey Honey F",
+    "Cutie Honey F",
+    "Cutey Honey Flash"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Granbelm",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Brave Police J-Decker",
+   "aliases": [
+    "J-Decker",
+    "Hero Police Jieidetsuka",
+    "Yūsha Keisatsu J-Decker"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Re:Zero",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Lord of Vermilion: The Crimson King",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Adventures of Tom Sawyer",
+   "aliases": [
+    "Tom Sawyer",
+    "Tom Sawyer no Boken",
+    "Tom Sawyer no Bouken"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Brave Express Might Gaine",
+   "aliases": [
+    "Mightgaine",
+    "Yūsha Tokkyū Might Gaine",
+    "Yuusha Tokkyuu Might Gaine"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Infinite Ryvius",
+   "aliases": [
+    "Ryvius",
+    "Mugen no Ryvius"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Princess Tutu",
+   "aliases": [
+    "Prcs Tutu"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Battle Spirits: Shounen Toppa Bashin",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Maya the Honey Bee",
+   "aliases": [
+    "Maya",
+    "Maya the Bee",
+    "Mitsubachi Maya no Bōken",
+    "Mitsubachi Maya no Bouken",
+    "The New Adventures of Maya the Bee"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tōshō Daimos",
+   "aliases": [
+    "Daimos",
+    "Toushou Daimos",
+    "Fighting General Daimos"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Littl' Bits",
+   "aliases": [
+    "Lit'l bits",
+    "The Little Bits"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gamba no Bouken",
+   "aliases": [
+    "Ganba no Boken",
+    "Gamba no Bōken",
+    "Ganba no Bouken",
+    "Gamba and Friends",
+    "The Adventures of Gamba"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Backflip!!",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Macross Delta",
+   "aliases": [
+    "Macross Delta Scramble"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tweeny Witches",
+   "aliases": [
+    "20 Witches",
+    "The adventures of tweeny witches"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shigofumi: Letters from the Departed",
+   "aliases": [
+    "Shigofumi",
+    "Shigofumi ~Stories of Last Letter~"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ace Attorney",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Etotama",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Mars Red",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Yu-Gi-Oh! VRAINS",
+   "aliases": [
+    "Vrains"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hand Maid May",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Wonderful Adventures of Nils",
+   "aliases": [
+    "Nils no fushigi na tabi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "RWBY: Ice Queendom",
+   "aliases": [
+    "Ice Queendom"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Release the Spyce",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Dragon Ball Super: Beerus",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Tokyo Magnitude 8.0",
+   "aliases": [
+    "Tm8",
+    "Tokyo M8",
+    "Tokyo Magnitude",
+    "Tokyo Magnitude 8"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kaiba",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Galaxy Railways",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Jeanie with the Light Brown Hair",
+   "aliases": [
+    "Kaze no Naka no Shōjo Kinpatsu no Jeanie",
+    "Kaze no Naka no Shoujo Kinpatsu no Jeanie"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Montana Jones",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "RobiHachi",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Great Mazinger",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Kizuna no Allele",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Bush Baby",
+   "aliases": [
+    "Daisōgen no Chiisana Tenshi Bush Baby",
+    "Bush Baby, Little Angel of the Grasslands"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dual! Parallel Trouble Adventure",
+   "aliases": [
+    "Dual!",
+    "Parallel Dual",
+    "Dual! Parare Lunlun Monogatari",
+    "Dual! Parare Runrun Monogatari",
+    "Dual! Paralle lunlun monogatari",
+    "Parallel Trouble Adventure Dual!",
+    "Dual! Parallel Trouble Adventures",
+    "Parallel Trouble Adventures Dual!",
+    "Dual! Parallel Lun-Lun Monogatari"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Night Raid 1931",
+   "aliases": [
+    "Senko no Night Raid",
+    "Senkou no Night Raid"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gasaraki",
+   "aliases": [
+    "Tactical Armor Custom Gasaraki"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Brave of Sun Fighbird",
+   "aliases": [
+    "Fighbird",
+    "Taiyō no Yūsha Fighbird",
+    "Taiyou no Yuusha Fighbird",
+    "Brave Fighter of Sun Fighbird"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "YuYu Hakusho",
+   "aliases": [
+    "Yuu Yuu Hakusho"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sirius the Jaeger",
+   "aliases": [
+    "Ten Ōkami Sirius the Jaeger"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "ID-0",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Sanrio Boys",
+   "aliases": [
+    "Sanrio Danshi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Seiren",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Yu-Gi-Oh! Sevens",
+   "aliases": [
+    "Yu-Gi-Oh! Seven"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Regalia: The Three Sacred Stars",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Tekken: Bloodline",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Space Runaway Ideon",
+   "aliases": [
+    "Ideon",
+    "Space Runway Ideon",
+    "Densetsu Kyojin Ideon"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "One Room",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Gintama",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "The Brave of Gold Goldran",
+   "aliases": [
+    "Goldran",
+    "Gold Brave Goldran",
+    "Ōgon Yūsha Goldran",
+    "Golden Brave Goldran",
+    "Ougon Yuusha Goldran"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Onegai My Melody",
+   "aliases": [
+    "My Melody",
+    "Onegai My Melody Kirara☆",
+    "Onegai My Melody ~Kuru Kuru Shuffle~"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Dandadan",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Manga Fairy Tales of the World",
+   "aliases": [
+    "Tales of Magic",
+    "Manga Sekai Mukashi Banashi"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tenkai Knights",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Gundam Build Divers",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Blue Dragon",
+   "aliases": [
+    "Blue Dragon ST",
+    "Blue Dragon anime"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Star-Myu",
+   "aliases": [
+    "Star-Mu",
+    "High School Star Musical"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Betterman",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Armored Police Metal Jack",
+   "aliases": [
+    "Metal Jack",
+    "Kikō Keisatsu Metal Jack",
+    "Kikou Keisatsu Metal Jack"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Vandread",
+   "aliases": [
+    "Vandread 2nd Stage",
+    "Vandread Taidouhen",
+    "Vandread Extra Stage"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "King's Game The Animation",
+   "aliases": [
+    "Ousama Game",
+    "Ōsama Game The Animation"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Button Nose",
+   "aliases": [
+    "Dream-Star Button Nose",
+    "Yume no Hoshi no Button Nose"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Starzinger",
+   "aliases": [
+    "Starsinger",
+    "SF Saiyūki Starzinger",
+    "Sci-fi saiyuki starzinger",
+    "Sci-Fi West Saga Starzinger",
+    "Science Fiction Saiyuki Starzinger"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "World Dai Star",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Baby Felix",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Story of the Alps: My Annette",
+   "aliases": [
+    "Alps Monogatari Watashi no Annette"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Heroines Run the Show",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Aoi Bungaku",
+   "aliases": [
+    "Aoi Bungaku Series"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Virtua Fighter",
+   "aliases": [
+    "Virtua Fighter Animation"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Earth Maiden Arjuna",
+   "aliases": [
+    "Arjuna",
+    "Earth Girl Arjuna",
+    "Chikyū Shōjo Arjuna",
+    "Chikyuu Shojo Arjuna",
+    "Chikyuu Shoujo Arjuna"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Girl Who Leapt Through Space",
+   "aliases": [
+    "Sora Kake Girl",
+    "Sora Kake Girl D"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Gungrave",
+   "aliases": [
+    "Gungrave anime"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Lupin the 3rd Part III",
+   "aliases": [
+    "Lupin III Part 3",
+    "Cross His Name Off the List",
+    "Kill the Atomic Submarine Ivanov",
+    "The Fire Is Not Suitable for a Diamond",
+    "The Strategy of Beirut Mobile Bank Robbery"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Mushoku Tensei",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Super Dimension Cavalry Southern Cross",
+   "aliases": [
+    "SDCSC",
+    "Super Cavalry",
+    "Cavalry Cross",
+    "Dimension Cavalry",
+    "Cavalry Southern Cross",
+    "Super Dimension Cavalry",
+    "Chōjikū Kidan Southern Cross",
+    "Dimension Cavalry Southern Cross",
+    "Super Dimensional Cavalry Southern Cross"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Genji Tsūshin Agedama",
+   "aliases": [
+    "Genji Tsuushin Agedama"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ox Tales",
+   "aliases": [
+    "The Tales of Boes' Gang"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Transformers: Robots in Disguise",
+   "aliases": [
+    "Car Robots"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Buddy Complex",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Super Life-Form Transformers: Beast Wars Neo",
+   "aliases": [
+    "Beast Wars Neo"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Time Bokan 24",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Red Garden",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Gear Fighter Dendoh",
+   "aliases": [
+    "Dendoh",
+    "Gear Senshi",
+    "Gear Fighter Dendō"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Powerpuff Girls Z",
+   "aliases": [
+    "PowerPuff Z",
+    "Demashita Powerpuff Girls Z",
+    "Demashitaa! Powerpuff Girls Z",
+    "They're Here! Powerpuff Girls Z"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "MapleStory",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Nekketsu Saikyō Go-Saurer",
+   "aliases": [
+    "Gosaurer",
+    "Nekketsu Saikyo Gozaurer",
+    "Ultimate Passion Go-Saurer",
+    "Matchless Passion Go-Saurer",
+    "Hot-Blooded Strongest Go-Saurer"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ulysses 31",
+   "aliases": [
+    "Ulysses",
+    "Ulysse 31"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kemonozume",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Celestial Method",
+   "aliases": [
+    "Sora no Method"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Double Decker! Doug & Kirill",
+   "aliases": [
+    "Double Decker!"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Un-Go",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Daigunder",
+   "aliases": [
+    "Bakuto Sengen Daigunder",
+    "Bakutou Sengen Daigunder"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Matchless Raijin-Oh",
+   "aliases": [
+    "Raijin-Oh",
+    "Zettai Muteki Raijin-Oh"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Zoids: Fuzors",
+   "aliases": [
+    "Fuzor",
+    "Fuzor Zoids"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mobile Suit Victory Gundam",
+   "aliases": [
+    "MSVG",
+    "V Gundam",
+    "Gundam V",
+    "V2 Gundam",
+    "Victory Gundam",
+    "Victory 2 Gundam",
+    "Mobile Suit V Gundam",
+    "Kidō Senshi V Gundam",
+    "Kidou Senshi V Gundam",
+    "LM314V21 Victory 2 Gundam",
+    "V2 Gundam Assault Buster Type"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Humanoid Monster Bem",
+   "aliases": [
+    "Yokai Ningen Bem",
+    "Youkai Ningen Bem",
+    "Humanoid Monster Bemu"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Casshan",
+   "aliases": [
+    "CASSHERN",
+    "Shinzo Ningen Casshan",
+    "Shinzou Ningen Casshan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Romeo × Juliet",
+   "aliases": [
+    "RomeoXJuliet",
+    "Romeo and Juliet"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tenchi Muyo! GXP",
+   "aliases": [
+    "Tenchi GXP"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Let's Go Quintuplets!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dog Days",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ixion Saga DT",
+   "aliases": [
+    "Ixion Saga"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Brave Fighter of Legend Da-Garn",
+   "aliases": [
+    "Da-Garn",
+    "Densetsu no Yūsha Da-Garn",
+    "Densetsu no Yuusha Da-Garn",
+    "Brave of the Legend Da Garn"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sword Art Online",
+   "aliases": [
+    "SAO",
+    "Sword Art Online Abridged"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Brain Powerd",
+   "aliases": [
+    "BrainPowered"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kakegurui",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tomica Bond Combination Earth Granner",
+   "aliases": [
+    "EarthGranner",
+    "Tomica Bondcombine EarthGranner",
+    "Tomica Kizuna Gattai Earth Granner",
+    "Tomica Kizuna Mode Combine Earth Granner"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Adventures of the Little Prince",
+   "aliases": [
+    "The Little Prince"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Ultraman",
+   "aliases": [
+    "Ultraman Joneus",
+    "Ultraman Joeneus",
+    "The Adventures of Ultraman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Renkin 3-kyū Magical? Pokān",
+   "aliases": [
+    "Pokan",
+    "Magical Pokan",
+    "Magical Pokahn",
+    "Magical Pokaan",
+    "Renkin 3-Kyuu Magical",
+    "Renkin 3-kyuu Magical? Pokahn",
+    "Renkin San-kyuu Magical? Pokaan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Rolling Girls",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Shenmue: The Animation",
+   "aliases": [
+    "Shenmue"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wan Wan Celeb Soreyuke! Tetsunoshin",
+   "aliases": [
+    "Tetsunoshin",
+    "Wan Wan Serebu Soreyuke! Tetsunoshin",
+    "Bowwow Celebrity Poodle Let's Go! Tetsunoshin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Argevollen",
+   "aliases": [
+    "Shirogane no Ishi Argevollen"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Reign: The Conqueror",
+   "aliases": [
+    "Reign"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Flower Witch Mary Bell",
+   "aliases": [
+    "Mary Bell",
+    "Mary Bell to Utaō",
+    "Floral Elf Mary Bell",
+    "Floral Witch Mary Bell",
+    "Flower Magician Marybell",
+    "Floral Magician Mary Bell",
+    "Let's Sing with Mary Bell!",
+    "Hana no Mahōtsukai Mary Bell",
+    "Hana no Mahoutsukai Mary Bell"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fanfare of Adolescence",
+   "aliases": [
+    "Gunjō no Fanfare",
+    "Gunjou no Fanfare"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Case File no. 221: Kabukicho",
+   "aliases": [
+    "Kabukichō Sherlock"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tico and Friends",
+   "aliases": [
+    "Nanatsu no Umi no Tico",
+    "Tico of the Seven Seas"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Genesis of Aquarion",
+   "aliases": [
+    "Sōsei no Aquarion",
+    "Sousei no Aquarion",
+    "Genisis of Aquarion"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lightspeed Electroid Albegas",
+   "aliases": [
+    "Albegas",
+    "Kosoku Denjin Albegas",
+    "Kosoku Denshin Albegas",
+    "Lightspeed Electron Albegas",
+    "Lightspeed Electron Arbegas",
+    "Lightspeed ElectroGod Albegas",
+    "Lightspeed ElectroGod Arbegas"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Simoun",
+   "aliases": [
+    "Simoun OST 1",
+    "Simoun OST 2"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Code Geass Lelouch of the Rebellion",
+   "aliases": [
+    "Code Geass"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pokémon Origins",
+   "aliases": [
+    "Pokémon The Origin"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hana no Ko Lunlun",
+   "aliases": [
+    "Hana no Ko Runrun",
+    "The Flower Child Lunlun"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Dennō Bōkenki Webdiver",
+   "aliases": [
+    "Webdiver",
+    "Dennou Boukenki Webdiver"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ghost in the Shell: SAC 2045",
+   "aliases": [
+    "GITS SAC 2045"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Little Women II: Jo's Boys",
+   "aliases": [
+    "Jo's Boys",
+    "Little Women II"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Planet With",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ayakashi: Samurai Horror Tales",
+   "aliases": [
+    "Ayakashi",
+    "Samurai Horror Tales"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hello! Lady Lynn",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Junji Ito Maniac: Japanese Tales of the Macabre",
+   "aliases": [
+    "Junji Ito Maniac"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Argento Soma",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Overtake!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Space Emperor God Sigma",
+   "aliases": [
+    "Godsigma",
+    "Uchu taitei god sigma"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Arcadia of My Youth: Endless Orbit SSX",
+   "aliases": [
+    "Harlock SSX",
+    "Endless Road SSX",
+    "Endless Orbit SSX",
+    "Captain Harlock SSX",
+    "Waga Seishun no Arukadia - Mugen Kidō SSX"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fairy Tail",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dragon Pilot: Hisone and Masotan",
+   "aliases": [
+    "Dragon Pilot",
+    "Hisone to Masotan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Monster Hunter Stories: Ride On",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Legend of Zorro",
+   "aliases": [
+    "Kaiketsu Zorro"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sgt. Frog",
+   "aliases": [
+    "Sargeant Frog",
+    "Sergeant Frog"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kum-Kum",
+   "aliases": [
+    "Kumu Kumu",
+    "Wanpaku Omukashi Kum-Kum",
+    "Wanpaku Ohmukashi Kum Kum",
+    "Wanpaku Oomukashi Kum Kum",
+    "Wanpaku Oumukashi Kum Kum"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Skate-Leading Stars",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dino Mech Gaiking",
+   "aliases": [
+    "Gaiking",
+    "Daikū Maryū Gaiking",
+    "Daikuu Maryuu Gaiking"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Inuyasha: The Final Act",
+   "aliases": [
+    "Inuyasha final act",
+    "Inuyasha Kanketsuhen"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "After War Gundam X",
+   "aliases": [
+    "AWGX",
+    "Gundam X",
+    "After War",
+    "After War Gundam",
+    "Kidō Shinseiki Gundam X",
+    "Kidou Shinseiki Gundam X",
+    "Mobile New Century Gundam X"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "My-HiME",
+   "aliases": [
+    "Mu-hime",
+    "Mai hime",
+    "My-HiME EXA",
+    "My-HiME Destiny",
+    "My-HiME Project",
+    "Mai-Hime Destiny",
+    "My-HiME soundtracks",
+    "Mai HiME Soundtracks"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "3000 Leagues in Search of Mother",
+   "aliases": [
+    "母をたずねて3000里",
+    "3000 Miles In Search of Mother"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Figure 17",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "My-Otome",
+   "aliases": [
+    "Mai Otome",
+    "My-Otohime",
+    "My-Otome Gems",
+    "Mai-Otome Gems"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fushigi no Kuni no Alice",
+   "aliases": [
+    "Fushigi no Kuni no Arisu"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Green Green",
+   "aliases": [
+    "Green green tv"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Auto Boy - Carl from Mobile Land",
+   "aliases": [
+    "Auto Boy",
+    "Norimono Man Mobile Land no Car-kun"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wish Upon the Pleiades",
+   "aliases": [
+    "Hokago no Pleiades",
+    "Houkago no Pleiades",
+    "Afterschool Pleiades"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Zoids: New Century",
+   "aliases": [
+    "Zoids Zero",
+    "New Century Zero",
+    "Zoids Shinseiki/Zero"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "This Ugly yet Beautiful World",
+   "aliases": [
+    "Ugly Yet Beautiful World",
+    "Ugly and Beautiful World",
+    "This Ugly and Beautiful World"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chōsoku Henkei Gyrozetter",
+   "aliases": [
+    "Gyrozetter",
+    "Chousoku Henkei Gyrozetter"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Punch Line",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Trouble Chocolate",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Innocent Venus",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Shine On! Bakumatsu Bad Boys!",
+   "aliases": [
+    "Shine On! Bakumatsu Boys"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Element Hunters",
+   "aliases": [
+    "Element Hunter"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gundam Build Fighters",
+   "aliases": [
+    "GBF"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "World Conquest Zvezda Plot",
+   "aliases": [
+    "Sekai Seifuku Bouryaku no Zvezda"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Endride",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Chain Chronicle",
+   "aliases": [
+    "Chain Chronicle V",
+    "Chain Chronicle Vita"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "22/7",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Occult Academy",
+   "aliases": [
+    "Seikimatsu Occult Gakuin",
+    "Seikimatsu Occult Academy",
+    "End of Century Occult Academy"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Code-E",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Yo-kai Watch!",
+   "aliases": [
+    "Youkai Watch!"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Genki Bakuhatsu Ganbaruger",
+   "aliases": [
+    "Ganbaruger",
+    "Energy Bomb Ganbaruger",
+    "Genki Bakuhatsu Ganbarugā"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Time Bokan",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tokyo Majin",
+   "aliases": [
+    "Majin Gakuen",
+    "Tokyo Majin Gakuen Kenpucho",
+    "Tokyo Majin Gakuen Kenpuchou",
+    "Tokyo Majin Gakuen Kenpuuchou",
+    "Tokyo Majin Gakuen Kenpucho to",
+    "Tokyo Majin Gakuen Kenpucho Tou",
+    "Tokyo Majin Gakuen Kenpuchou Tou"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Glasslip",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Day Break Illusion",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Digimon Beatbreak",
+   "aliases": [
+    "Beatbreak"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Love Live! Nijigasaki High School Idol Club",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Trickster",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Bannertail: The Story of Gray Squirrel",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Princess Nine",
+   "aliases": [
+    "Princess 9"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Phantom in the Twilight",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Requiem from the Darkness",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Saint Seiya Omega",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Future GPX Cyber Formula",
+   "aliases": [
+    "Cyberformula",
+    "新世紀GPXサイバーフォーミュラ",
+    "Future GPX Cyber Formula 11",
+    "Future GPX Cyber Formula SIN",
+    "Future GPX Cyber Formula ZERO",
+    "Shinseiki GPX Cyber Formula VS"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Red Baron",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Crayon Shin-chan",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Moetan",
+   "aliases": [
+    "Moetan DS",
+    "Moeru kotoba moetan",
+    "Moeru Eitango Moetan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Zoids: Chaotic Century",
+   "aliases": [
+    "Chaotic Century"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Heat Guy J",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "That Time I Got Reincarnated as a Slime",
+   "aliases": [
+    "Tensei shitara Slime Datta Ken"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Afterlost",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tsuritama",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Power Stone",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Thunderbirds 2086",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Victory Kickoff!!",
+   "aliases": [
+    "Galaxy Kickoff!!",
+    "Ginga e Kickoff!!"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Momentary Lily",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Pretty Rhythm: Aurora Dream",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Remi, Nobody's Girl",
+   "aliases": [
+    "Ie Naki Ko Remi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Manaria Friends",
+   "aliases": [
+    "Mysteria Friends"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "RErideD: Derrida, who leaps through time",
+   "aliases": [
+    "Tokigoe no Derrida",
+    "Toki Koe no Derrida"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Steins;Gate 0",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Yu-Gi-Oh! Capsule Monsters",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Gibiate",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Story of Perrine",
+   "aliases": [
+    "Perrine Monogatari"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Rage of Bahamut",
+   "aliases": [
+    "Shingeki no Bahamut Genesis"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Star Blazers: Space Battleship Yamato 2202",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Strain: Strategic Armored Infantry",
+   "aliases": [
+    "Sōkō no Strain"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Zillion",
+   "aliases": [
+    "Akai Kōdan Zillion"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cross Ange",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tactical Roar",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Black Heaven",
+   "aliases": [
+    "The Legend of Black Heaven"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nobody's Boy: Remi",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "BeyWheelz",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Blue Exorcist",
+   "aliases": [
+    "Ao no Exorcist"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Time Travel Tondekeman",
+   "aliases": [
+    "Time Quest",
+    "Tondekeman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Phi Brain: Puzzle of God",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Hunter × Hunter",
+   "aliases": [
+    "H×H",
+    "Hunter x Hunter"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Allison & Lillia",
+   "aliases": [
+    "Allison to Lillia"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Last Hope",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Koi suru Tenshi Angelique",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Jushin Liger",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "GeGeGe no Kitarō",
+   "aliases": [
+    "GeGeGe no Kitarou"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Noozles",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Endro!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Android Kikaider: The Animation",
+   "aliases": [
+    "Android Kikaider"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Magical Girl Lyrical Nanoha ViVid",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Dinozaurs",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Pretty Rhythm: Dear My Future",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Angel Links",
+   "aliases": [
+    "Seihō Tenshi Angel Links",
+    "Seihou Tenshi Angel Links"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kemurikusa",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "B-Daman Crossfire",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "El Cazador de la Bruja",
+   "aliases": [
+    "El Cazador"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Geneshaft",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Touken Ranbu: Hanamaru",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ronin Warriors",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Wizard Barristers",
+   "aliases": [
+    "Wizard Barristers Benmashi Cecil"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fantasista Doll",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "The Genie Family",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Yattodetaman",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rampo Kitan: Game of Laplace",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Les Misérables: Shōjo Cosette",
+   "aliases": [
+    "Shōjo Cosette",
+    "Les Misérables",
+    "Shoujo Cosette"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Twin Princess of Wonder Planet",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Layton Mystery Tanteisha: Katori no Nazotoki File",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rascal the Raccoon",
+   "aliases": [
+    "Araiguma Rascal"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Robin Hood",
+   "aliases": [
+    "Robin Hood no Daibōken",
+    "The Legend of Robin Hood"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Machine Robo Rescue",
+   "aliases": [
+    "Shutsugeki! Machine Robo Rescue"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Brave Bang Bravern!",
+   "aliases": [
+    "Bang Brave Bang Bravern",
+    "Yūki Bakuhatsu Bang Bravern"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "I My Me! Strawberry Eggs",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Obake no Q-Tarō",
+   "aliases": [
+    "Obake no Kyutaro",
+    "Little Ghost Q-Taro"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Magical Girl Lyrical Nanoha A's",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "World Fairy Tale Series",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Salaryman's Club",
+   "aliases": [
+    "Ryman's Club"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Magical Girl Lyrical Nanoha Exceeds Gun Blaze Vengeance",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Daphne in the Brilliant Blue",
+   "aliases": [
+    "Hikari to Mizu no Daphne"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Natsuiro Kiseki",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Legendz",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "D.I.C.E.",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "God Mars",
+   "aliases": [
+    "Roku Shin Gattai God Mars",
+    "Six God Combination Godmars"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Psycho Armor Govarian",
+   "aliases": [
+    "Govarian"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Pon no Michi",
+   "aliases": [
+    "The Way of Pon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Lupin the 3rd Part IV: The Italian Adventure",
+   "aliases": [
+    "The Italian Adventure",
+    "Lupin the Third Part IV",
+    "Lupin III - The Italian adventure"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Mobile Suit Gundam ZZ",
+   "aliases": [
+    "Gundam ZZ",
+    "Gundam Double Zeta",
+    "Kidō Senshi Gundam ZZ",
+    "Kidou Senshi Gundam ZZ",
+    "Mobile Suit Gundam Double Zeta"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Uninhabited Planet Survive!",
+   "aliases": [
+    "Planet Survival",
+    "Mujin Wakusei Survive"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Divergence Eve",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Zoids: Genesis",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Little Women",
+   "aliases": [
+    "Little Women's Four Sisters"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Super Milk Chan",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Thumbelina: A Magical Story",
+   "aliases": [
+    "The Story of Princess Thumbelina"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ninja Scroll: The Series",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Sacred Seven",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Maesetsu!",
+   "aliases": [
+    "Maesetsu! Opening Act"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Legend of Snow White",
+   "aliases": [
+    "The Legend of Princess Snow White"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "The Rising of the Shield Hero",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Fate/Extra Last Encore",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Little Lord Fauntleroy",
+   "aliases": [
+    "Little Prince Cedie"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hell's Paradise",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Serendipity the Pink Dragon",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Kamisama Minarai: Himitsu no Cocotama",
+   "aliases": [
+    "Cocotama"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gravion",
+   "aliases": [
+    "Gravion Zwei",
+    "Chōjūshin Gravion",
+    "Choujuushin Gravion",
+    "Super Heavy God Gravion"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kaguya-sama: Love Is War",
+   "aliases": [
+    "Kaguya-sama wa Kokurasetai"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Special Armored Battalion Dorvack",
+   "aliases": [
+    "Tokusō Kihei Dorvack",
+    "Powered Armor Dorvack",
+    "Tokusou Kihei Dorvack"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "God Mazinger",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Saban's Adventures of the Little Mermaid",
+   "aliases": [
+    "Adventures of the Little Mermaid"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Brigadoon",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Kiba",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rumble Garanndoll",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Gyakuten! Ippatsuman",
+   "aliases": [
+    "Ippatsuman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Little Lulu and Her Little Friends",
+   "aliases": [
+    "Little Lulu",
+    "Little Lulu to Chicchai Nakama"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fairy Ranmaru",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ikkyū-san",
+   "aliases": [
+    "Ikkyuu-san"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Heroic Age",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ai no Gakko Cuore Monogatari",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Giovanni's Island",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Zenderman",
+   "aliases": [
+    "Zendaman"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Aquarion Logos",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Attacker You!",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Healer Girl",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Listeners",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Temple the Balloonist",
+   "aliases": [
+    "Fūsen Shōjo Temple-chan",
+    "Fuusen Shoujo Temple-chan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Fireball",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Blue Comet SPT Layzner",
+   "aliases": [
+    "Aoki Ryūsei SPT Layzner",
+    "Blue Meteor SPT Layzner"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Panda-Z",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Extreme Hearts",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Danganronpa: The Animation",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Gun Sword",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "King Arthur",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Magical Hat",
+   "aliases": [
+    "Magical Hat's Turbo Flight! Adventure"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Overman King Gainer",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Lady Jewelpet",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Taotao",
+   "aliases": [
+    "Taotao Ehonkan"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Treasure Island",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Saber Marionette J",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "KamiErabi God.app",
+   "aliases": [
+    "KamiErabi"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Maebashi Witches",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "SSSS.Dynazenon",
+   "aliases": [
+    "SSSS.DYNΛZENON"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Nerima Daikon Brothers",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mrs. Pepper Pot",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "True Tears",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Visual Prison",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Piccolino no Bōken",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Shin Tetsujin-28",
+   "aliases": [
+    "Taiyō no Shisha Tetsujin 28-gō",
+    "Taiyou no Shisha Tetsujin 28-gō",
+    "Taiyō no Shisha Tetsujin Nijūhachi-gō",
+    "Taiyou no Shisha Tetsujin Nijuuhachi-gou"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Burn-Up Excess",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "BBK/BRNK",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Glass Fleet",
+   "aliases": [
+    "Glass no Kantai"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Umi Monogatari",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "A Certain Magical Index",
+   "aliases": [
+    "To Aru Majutsu no Index"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Marginal Service",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hello! Sandybell",
+   "aliases": [
+    "Hello! Sandybelle"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dorami-chan: Hello, Dynosis Kids!!",
+   "aliases": [
+    "Hello, Dynosis Kids"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Protocol: Rain",
+   "aliases": [
+    "Our Rainy Protocol",
+    "Bokura no Ameiro Protocol"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Price of Smiles",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mīmu Iro Iro Yume no Tabi",
+   "aliases": [
+    "Meme Iro Iro Yume no Tabi",
+    "Mimu, the Traveller of Many Dreams"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fancy Lala",
+   "aliases": [
+    "Mahō no Stage Fancy Lala",
+    "Mahou no Stage Fancy Lala"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Solty Rei",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Star Driver",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "ClassicaLoid",
+   "aliases": [
+    "Classica Lloyd"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lagrange: The Flower of Rin-ne",
+   "aliases": [
+    "Rinne no Lagrange"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lucy-May of the Southern Rainbow",
+   "aliases": [
+    "Minami no Niji no Lucy",
+    "Lucy of the Southern Rainbow"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tokyo Ghoul season 1",
+   "aliases": [
+    "TG",
+    "Tokyo Ghoul"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ultimate Girls",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kyousougiga",
+   "aliases": [
+    "Kyōsōgiga"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Idolmaster: Xenoglossia",
+   "aliases": [
+    "iDOLM@STER Xenoglossia"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bananya",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "God Eater",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Giant Beasts of Ars",
+   "aliases": [
+    "Ars no Kyojū",
+    "Ars no Kyojuu"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Two Car",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Laura, the Prairie Girl",
+   "aliases": [
+    "Sōgen no Shōjo Laura",
+    "Sougen no Shoujo Laura"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Arrow Emblem: Hawk of the Grand Prix",
+   "aliases": [
+    "Arrow Emblem Grand Prix no Taka"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Acrobunch",
+   "aliases": [
+    "Acrobunch in Devil-Land",
+    "Makyō Densetsu Acrobunch",
+    "Makyou Densetsu Acrobunch"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Cutie Honey Universe",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dancouga – Super Beast Machine God",
+   "aliases": [
+    "Chōjū Kishin Dancouga",
+    "Choujuu Kishin Dancouga"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "PaRappa the Rapper",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Action Heroine Cheer Fruits",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Classroom of the Elite",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mighty Cat Masked Niyander",
+   "aliases": [
+    "Mighty Cat Masked Niyandar"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Monchhichi",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sengoku Basara: End of Judgement",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ayaka: A Story of Bonds and Wounds",
+   "aliases": [
+    "Ayaka"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "In the Beginning: The Bible Stories",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Inazuma Eleven GO: Chrono Stone",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "X",
+   "aliases": [
+    "X/1999"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kagewani",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Juuni Senshi Bakuretsu Eto Ranger",
+   "aliases": [
+    "Jūni Senshi Bakuretsu Eto Ranger"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Makai Senki Disgaea",
+   "aliases": [
+    "Disgaea"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nightwalker: The Midnight Detective",
+   "aliases": [
+    "Nightwalker"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Brave Exkaiser",
+   "aliases": [
+    "Brave Exkaizer",
+    "Yūsha Exkaiser",
+    "Brave Fighter Exkizer"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yu-Gi-Oh! Go Rush!!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hatara Kizzu Maihamu Gumi",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Marie & Gali",
+   "aliases": [
+    "Marie & Gali ver.2.0"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Metal Armor Dragonar",
+   "aliases": [
+    "Armor War Dragonar",
+    "Kikō Senki Dragonar"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Dancouga Nova – Super God Beast Armor",
+   "aliases": [
+    "Jūsō Kikō Dancouga Nova",
+    "Juusou Kikou Dancouga Nova",
+    "Juusou Kikou Dancougar Nova"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Love, Chunibyo & Other Delusions",
+   "aliases": [
+    "Chunibyo",
+    "Chūnibyō demo Koi ga Shitai!"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Persia, the Magic Fairy",
+   "aliases": [
+    "Mahō no Yōsei Persia",
+    "Mahou no Yousei Persia"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Xenosaga: The Animation",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Delusional Monthly Magazine",
+   "aliases": [
+    "Monthly Mōsō Science"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ai Tenchi Muyo!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Narenare: Cheer for You!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Saint Beast",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Majokko Megu-chan",
+   "aliases": [
+    "Megu, the Little Witch"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "L/R: Licensed by Royalty",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lupin the 3rd Part 6",
+   "aliases": [
+    "Lupin the Third Part 6"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "AM Driver",
+   "aliases": [
+    "Get Ride! Amdriver"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Active Raid",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Three Musketeers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Coyote Ragtime Show",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Himawari!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mach GoGoGo",
+   "aliases": [
+    "New Mach GoGoGo"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Uta Kata",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dragonaut: The Resonance",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tomica Hyper Rescue Drive Head Kidō Kyūkyū Keisatsu",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tekkaman: The Space Knight",
+   "aliases": [
+    "Tekkaman"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hurricane Polymar",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kon'nichiwa Anne: Before Green Gables",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Onegai! Samia-don",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Idol Angel Yokoso Yoko",
+   "aliases": [
+    "Idol Tenshi Yōkoso Yōko",
+    "Idol Tenshi Youkoso Youko"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Little Memole",
+   "aliases": [
+    "Tongari Bōshi no Memole",
+    "Tongari Boushi no Memole"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Great Passage",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Angel Tales",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Huckleberry no Bōken",
+   "aliases": [
+    "Huckleberry no Bouken"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Ani Tore! EX",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Lupin the 3rd Part II",
+   "aliases": [
+    "Lupin III Part II",
+    "The New Lupin III"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Viewtiful Joe",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ruy, the Little Cid",
+   "aliases": [
+    "Little El Cid",
+    "Little El Cid no Bōken",
+    "Little El Cid no Bouken",
+    "Adventures of Little El Cid"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Legend of Heroes: Trails of Cold Steel – Northern War",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Garo: The Animation",
+   "aliases": [
+    "Garo -Honō no Kokuin-"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Space Carrier Blue Noah",
+   "aliases": [
+    "Uchū Kūbo Blue Noah"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mebius Dust",
+   "aliases": [
+    "Möbius Dust"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Unchallengable Daitarn 3",
+   "aliases": [
+    "Daitarn 3",
+    "Muteki Kōjin Daitarn 3",
+    "Muteki Koujin Daitarn 3",
+    "Invincible Steel Man Daitarn 3"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Blue Reflection Ray",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Necronomico and the Cosmic Horror Show",
+   "aliases": [
+    "Necronomico no Cosmic Horror Show"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Lupin the 3rd Part 5",
+   "aliases": [
+    "Lupin the Third Part 5"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mechanical Arms",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Steel Jeeg",
+   "aliases": [
+    "Kōtetsu Jeeg",
+    "Koutetsu Jeeg"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Uchū Majin Daikengo",
+   "aliases": [
+    "Daikengo",
+    "Uchuu Majin Daikengo"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "NG Knight Ramune & 40",
+   "aliases": [
+    "NG Knight Lamune & 40"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gad Guard",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Carried by the Wind: Tsukikage Ran",
+   "aliases": [
+    "Kazemakase Tsukikage Ran"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Witchy Pretty Cure!! Mirai Days",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hustle Punch",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jankenman",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Demetan Croaker, The Boy Frog",
+   "aliases": [
+    "Demetan",
+    "The Brave Frog",
+    "Kerokko Demetan",
+    "Demetan the Frog"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "M3: The Dark Metal",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Fantastic Children",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Fate/Grand Order – Absolute Demonic Front: Babylonia",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bikkuriman",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "New Moomin",
+   "aliases": [
+    "Shin Moomin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Metal Fighter Miku",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Flag",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Monarch: The Big Bear of Tallac",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Naruto: Shippūden",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Space Warrior Baldios",
+   "aliases": [
+    "Uchū Senshi Baldios"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mr. Stain on Junk Alley",
+   "aliases": [
+    "Mr. Stain"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Future Robot Daltanious",
+   "aliases": [
+    "Mirai Robo Daltanious"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Urawa no Usagi-chan",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "City Hunter",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sakura Wars",
+   "aliases": [
+    "Sakura Wars TV"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Avenger",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Moero! Top Striker",
+   "aliases": [
+    "Burn! Top Striker"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Stratos 4",
+   "aliases": [
+    "STRATOS 4 Advance"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Genji Monogatari Sennenki",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Negative Positive Angler",
+   "aliases": [
+    "NegaPosi Angler"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fang of the Sun Dougram",
+   "aliases": [
+    "Dougram",
+    "Taiyō no Kiba Dougram",
+    "Taiyou no Kiba Dougram"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Majokko Tickle",
+   "aliases": [
+    "Magic Tickle",
+    "Magical Girl Tickle",
+    "Tickle the Witch Girl"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Reideen",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Futakoi Alternative",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Shikizakura",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Burn-Up Scramble",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Blue Blink",
+   "aliases": [
+    "Aoi Blink"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Girl in Twilight",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Scar on the Praeter",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Uchūsen Sagittarius",
+   "aliases": [
+    "Uchuusen Sagittarius",
+    "Spaceship Sagittarius",
+    "The Space Sagittarius"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "IGPX",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Onmyo Kaiten Re:Birth Verse",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Great Dangaioh",
+   "aliases": [
+    "Dangaioh G",
+    "Haja Kyosei Great Dangaiō",
+    "Hyper Combat Giant Great Dangaioh"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Okawari-Boy StarzanS",
+   "aliases": [
+    "Starzan S"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Video Warrior Laserion",
+   "aliases": [
+    "Laserion",
+    "Video Senshi Laserion"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Saint October",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Makura no Danshi",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Miracle Train: Ōedo-sen e Yōkoso",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ani*Kuri15",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Aquarian Age: Sign for Evolution",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Adventures of Pepero",
+   "aliases": [
+    "Andes Shōnen Pepero no Bōken",
+    "Andes Shounen Pepero no Bouken",
+    "The Adventures of Pepero the Andes Boy"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Idol Time PriPara",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Dirty Pair",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Magical Project S",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sakura Wars: The Animation",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Eden",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Yatterman Night",
+   "aliases": [
+    "Yoru no Yatterman"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pingu in the City",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Neo Ranga",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bucchigiri?!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Cluster Edge",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "YAT Anshin! Uchū Ryokō",
+   "aliases": [
+    "YAT Anshin! Uchuu Ryokou"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Absolute Boy",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Onipan!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Miracle Girl Limit-chan",
+   "aliases": [
+    "Miracle Shōjo Limit-chan",
+    "Miracle Shoujo Limit-chan"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Adventures of the Little Koala",
+   "aliases": [
+    "Koala Boy Kokki",
+    "Koala Boy Kockey"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Full Metal Panic? Fumoffu",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mars Daybreak",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Sisters of Wellber",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ingress",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Night Head 2041",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tenchi Universe",
+   "aliases": [
+    "Tenchi Muyō!",
+    "Tenchi Muyou!"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jubei-chan: The Ninja Girl",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Astro Note",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Maeterlinck's Blue Bird: Tyltyl and Mytyl's Adventurous Journey",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Guzura",
+   "aliases": [
+    "Oraa Guzura Dado"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Scarlet Nexus",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bumpety Boo",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tetsujin 28-go",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Idol Densetsu Eriko",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Wolf Boy Ken",
+   "aliases": [
+    "Ōkami Shōnen Ken",
+    "Ken, The Wolf Boy",
+    "Ookami Shonen Ken"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Pokonyan!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Groizer X",
+   "aliases": [
+    "Gloizer X"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Superior Defender Gundam Force",
+   "aliases": [
+    "SD Gundam Force"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Little Pollon",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tesagure! Bukatsu-mono",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Robot Girls Z",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Wooser's Hand-to-Mouth Life",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Dragon Dentist",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Milky Subway: The Galactic Limited Express",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Anime Himitsu no Hanazono",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Saiyuki Reload",
+   "aliases": [
+    "Saiyuuki Reload"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Meiji Gekken: 1874",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Battle Programmer Shirase",
+   "aliases": [
+    "BPS"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yamato Takeru",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Special 7: Special Crime Investigation Unit",
+   "aliases": [
+    "Special Crime Investigation Unit Special 7"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Magical Girl Lyrical Nanoha Strikers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Don Chuck Monogatari",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "My Patrasche",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Popolocrois",
+   "aliases": [
+    "Popolocrois Story",
+    "Popolocrois Monogatari"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Galaxy Cyclone Braiger",
+   "aliases": [
+    "Braiger",
+    "Ginga Senpū Braiger",
+    "Ginga Senpuu Braiger"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sonic Soldier Borgman",
+   "aliases": [
+    "Borgman",
+    "Chōon Senshi Borgman"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Astroganger",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Family's Defensive Alliance",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Anime-Gatari",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Project 575",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mama Is Just a Fourth Grade Pupil",
+   "aliases": [
+    "Mama wa Shōgaku 4 Nensei"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Fate/Stay Night",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Otogi-Jūshi Akazukin",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Instant History",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Pastel Yumi, the Magic Idol",
+   "aliases": [
+    "Mahō no Idol Pastel Yumi",
+    "Mahō no Idol Pastel Yuumi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The Twins at St. Clare's",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Gundam Build Fighters Try",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kawagoe Boys Sing",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Madö King Granzört",
+   "aliases": [
+    "Granzort",
+    "Madōō Granzort",
+    "Mado-oh Granzort",
+    "Madouou Granzort",
+    "Madoh Oh Granzort",
+    "Madou King Granzort"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Laid-Back Camp",
+   "aliases": [
+    "Yuru Camp"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Inazuma Eleven",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Number24",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "La Seine no Hoshi",
+   "aliases": [
+    "Star of the Seine"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Opus Colors",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Magne Robo Gakeen",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Real Drive",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Gordian Warrior",
+   "aliases": [
+    "Tōshi Gordian",
+    "Toushi Gordian"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "The King Kong Show",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Comet Lucifer",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Marginal Prince",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Battle Girl High School",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Jura Tripper",
+   "aliases": [
+    "Kyōryū Bōkenki Jura Tripper",
+    "Dino Adventure Jurassic Tripper"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "VS Knight Ramune & 40 Fire",
+   "aliases": [
+    "VS Knight Lamune & 40 Fire"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Battle Spirits: Sword Eyes",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Wakakusa no Charlotte",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "The Cosmopolitan Prayers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mezzo DSA",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Eternal Boys",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Matoi the Sacred Slayer",
+   "aliases": [
+    "Sōshin Shōjo Matoi",
+    "Soushin Shoujo Matoi"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Housing Complex C",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mahōtsukai Chappy",
+   "aliases": [
+    "Chappy",
+    "Chappy the Witch"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bermuda Triangle: Colorful Pastrale",
+   "aliases": [
+    "Colorful Pastrale"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tamagotchi!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Inazuma Eleven GO",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Iii Icecrin",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Puzzle & Dragons X",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Shadowverse",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Di Gi Charat Nyo!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Round-Vernian Vifam",
+   "aliases": [
+    "Ginga Hyōryū Vifam",
+    "Galactic Drifter Vifam"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Romance of the Three Kingdoms",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Elves of the Forest",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mechander Robo",
+   "aliases": [
+    "Gasshin Sentai Mechander Robo"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Kimba the White Lion",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Urahara",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Chickip Dancers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Angie Girl",
+   "aliases": [
+    "Joō-heika no Petite Angie",
+    "Her Majesty's Petite Angie"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Shōnen Ninja Kaze no Fujimaru",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ultraviolet: Code 044",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Million Arthur",
+   "aliases": [
+    "Hangyakusei Million Arthur",
+    "Operation Han-Gyaku-Sei Million Arthur"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mock & Sweet",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Machine Robo: Revenge of Cronos",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "A.D. Police: To Protect and Serve",
+   "aliases": [
+    "A.D.",
+    "AD Police"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Itadakiman",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Soar High! Isami",
+   "aliases": [
+    "Tobe! Isami"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chaos Dragon",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Wakusei Robo Danguard Ace",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Vertex Force",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Keroro",
+   "aliases": [
+    "Keroro Gunsō☆",
+    "Keroro Gunsou☆"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mashin Creator Wataru",
+   "aliases": [
+    "Mashin Sōzōden Wataru",
+    "Machine Genesis Wataru",
+    "Mashin Souzouden Wataru",
+    "Magic God Creation Legend Wataru"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Meganebu!",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Famous Dog Lassie",
+   "aliases": [
+    "Meiken Lassie"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gigantic Formula",
+   "aliases": [
+    "Kishin Taisen Gigantic Formula"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Saber Marionette J to X",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Bubu Chacha",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Time Travel Girl",
+   "aliases": [
+    "Time Travel Shōjo",
+    "Time Travel Shoujo"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gowappa 5 Gōdam",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hime-sama Goyōjin",
+   "aliases": [
+    "Hime-sama Goyoujin"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Katsugeki/Touken Ranbu",
+   "aliases": [
+    "Katsugeki Tōken Ranbu"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Nazotokine",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "G-On Riders",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Si-Vis: The Sound of Heroes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ippatsu Kanta-kun",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Prince Planet",
+   "aliases": [
+    "Planet Boy Papi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Super Robot Wars Original Generation: The Inspector",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zoids",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chō Kōsoku Galvion",
+   "aliases": [
+    "Galvion",
+    "Chou Kousoku Galvion",
+    "Super High Speed Galvion"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sasami: Magical Girls Club",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kinkyū Hasshin Saver Kids",
+   "aliases": [
+    "The Rescue Kids",
+    "Kinkyuu Hasshin Saver Kids"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Devichil",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Koguma no Misha",
+   "aliases": [
+    "Misha the Little Bear"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chiisana Obake Acchi, Kocchi, Socchi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Infini-T Force",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Parasol Henbē",
+   "aliases": [
+    "Henbe",
+    "Parasol Henbee",
+    "Parasol Henbei"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Heavy Metal L-Gaim",
+   "aliases": [
+    "L-Gaim",
+    "Jūsenki L-Gaim",
+    "Juusenki L-Gaim",
+    "Heavy Fighting Machine L-Gaim"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nazca",
+   "aliases": [
+    "Jikū Tenshō Nazca",
+    "Jikuu Tenshou Nazca"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Manga Sarutobi Sasuke",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lalabel, the Magical Girl",
+   "aliases": [
+    "Lalabel",
+    "Mahō Shōjo Lalabel",
+    "Mahou Shoujo Lalabel",
+    "Magical Girl Lalabel"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Paul's Miraculous Adventure",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Snow Queen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hiwou War Chronicles",
+   "aliases": [
+    "Karakuri Kiden Hiwou Senki"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Garo: Vanishing Line",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Yearling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Combat Mecha Xabungle",
+   "aliases": [
+    "Xabungle",
+    "Blue Gale Xabungle",
+    "Sentō Mecha Xabungle"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gatchaman II",
+   "aliases": [
+    "Kagaku Ninja-tai Gatchaman II",
+    "Science Ninja Team Gatchaman II"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gokū no Daibōken",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Net Ghost PiPoPa",
+   "aliases": [
+    "Web Ghosts PiPoPa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "UFO Warrior Dai Apolon",
+   "aliases": [
+    "UFO Senshi Dai Apolon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Skyers 5",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "W'z",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tiger Mask W",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ozuma",
+   "aliases": [
+    "Ozma"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Love Kome",
+   "aliases": [
+    "Love Rice"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cosmo Warrior Zero",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Papillon Rose",
+   "aliases": [
+    "Papillon Rose New Season"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stand My Heroes",
+   "aliases": [
+    "STAND MY HEROES PIECE OF TRUTH"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Musashi Gundoh",
+   "aliases": [
+    "Gun-dou Musashi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tetsuryō! Meet with Tetsudō Musume",
+   "aliases": [
+    "Tetsuryou! Meet with Tetsudo Musume"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hazedon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dinosaur War Izenborg",
+   "aliases": [
+    "Izenborg",
+    "Kyōryū Daisensō Izenborg",
+    "Kyouryuu Daisensou Izenborg"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Project Blue Earth SOS",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Reporter Blues",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tales of Zestiria the X",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Reflection",
+   "aliases": [
+    "THE REFLECTION WAVE ONE"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Miss Monochrome",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kurau Phantom Memory",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "SD Gundam Sangokuden Brave Battle Warriors",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kiddy Girl-and",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Space Ace",
+   "aliases": [
+    "Uchū Ace",
+    "Uchuu Ace"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Super Robot Wars Original Generation: Divine Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dragon Quest",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jewelpet: Magical Change",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anyamaru Tantei Kiruminzuu",
+   "aliases": [
+    "Anyamal Tantei Kiruminzoo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Space Battleship Yamato III",
+   "aliases": [
+    "Uchū Senkan Yamato 3"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Silver Guardian",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aquarion Evol",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kōtetsu Sangokushi",
+   "aliases": [
+    "Koutetsu Sangokushi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Caligula",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "\"Deji\" Meets Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Space Battleship Yamato II",
+   "aliases": [
+    "Uchū Senkan Yamato 2"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aquarion: Myth of Emotions",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Full Metal Panic! season 2",
+   "aliases": [
+    "Full Metal Panic! The Second Raid"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Windy Tales",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chaos;Child",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Animated Classics of Japanese Literature",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Invincible Robo Trider G7",
+   "aliases": [
+    "Trider G7",
+    "Muteki Robo Trider G7",
+    "Invincible King Trider G7"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eureka Seven: AO",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Wonderful Galaxy of Oz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Time Bokan 2000: Kaitou Kiramekiman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Otogi Zoshi",
+   "aliases": [
+    "Otogizoushi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sekkō Boys",
+   "aliases": [
+    "Sekkou Boys"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kenka Bancho Otome: Girl Beats Boys",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Magical Angel Sweet Mint",
+   "aliases": [
+    "Mahō no Angel Sweet Mint"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Legend of Mana: The Teardrop Crystal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "GaruGaku",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Human Revolution",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Brave Beats",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Time Prisoners",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Getter Robo G",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Panyo Panyo Di Gi Charat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Invincible Super Man Zambot 3",
+   "aliases": [
+    "Muteki Chōjin Zambot 3",
+    "Muteki Choujin Zambot 3"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shingu: Secret of the Stellar Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hippo and Thomas",
+   "aliases": [
+    "Hyppo and Thomas"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Okojo-san",
+   "aliases": [
+    "Shiawase Sou no Okojo-san"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wonder Beat Scramble",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gulliver Boy",
+   "aliases": [
+    "Kūsō Kagaku Sekai Gulliver Boy",
+    "Imagination Science World Gulliver Boy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Steel God Jeeg",
+   "aliases": [
+    "Shin Jeeg",
+    "Kōtetsushin Jeeg",
+    "Koutetsushin Jeeg"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wild Arms: Twilight Venom",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chimimo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zero Tester",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sweet Valerian",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Forza! Hidemaru",
+   "aliases": [
+    "Forza! Mario"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wandaba Style",
+   "aliases": [
+    "Mōsō Kagaku Series Wandaba Style"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Melancholy of Haruhi Suzumiya",
+   "aliases": [
+    "Suzumiya Haruhi no Yūutsu",
+    "Suzumiya Haruhi no Yuuutsu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cybuster",
+   "aliases": [
+    "Masō Kishin Cybuster",
+    "Masou Kishin Cybuster"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Viper's Creed",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Animation x Paralympic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Strange Dawn",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chōgattai Majutsu Robo Ginguiser",
+   "aliases": [
+    "Chougattai Majutsu Robo Ginguiser"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Seraphim Call",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Boku no Imōto wa \"Ōsaka Okan\"",
+   "aliases": [
+    "Boku no Imouto wa \"Osaka Okan\""
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lord of Lords: Ryū Knight",
+   "aliases": [
+    "Haō Taikei Ryū Knight"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bomberman B-Daman Bakugaiden V",
+   "aliases": [
+    "Bomberman B-Daman Bakugaiden Victory"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Attack on Tomorrow!",
+   "aliases": [
+    "Ashita e Attack!"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "BlazBlue Alter Memory",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Demon Beast Invasion",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Panzer World Galient",
+   "aliases": [
+    "Kikōkai Galient"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Space Symphony Maetel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Space Boy Soran",
+   "aliases": [
+    "Uchū Shōnen Soran"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aru Asa Dummy Head Mike ni Natteita Ore-kun no Jinsei",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "180-Byō de Kimi no Mimi o Shiawase ni Dekiru ka?",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Paboo & Mojies",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dai-Shogun – Great Revolution",
+   "aliases": [
+    "Fūun Ishin Dai Shogun"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Idol Memories",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Galactic Gale Baxingar",
+   "aliases": [
+    "Baxingar",
+    "Ginga Reppū Baxingar",
+    "Ginga Reppuu Baxingar"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hoshi no Ko Chobin",
+   "aliases": [
+    "Chobin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Butlers: Chitose Momotose Monogatari",
+   "aliases": [
+    "Butlers x Battlers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yadamon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Egumi Legacy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Manga Mito Kōmon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hacka Doll",
+   "aliases": [
+    "Hacka Doll the Animation"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Soccer Fever",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "B-Daman Fireblast",
+   "aliases": [
+    "Cross Fight B-Daman eS"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pluster World",
+   "aliases": [
+    "Bōken Yūki Pluster World",
+    "Bouken Yuuki Pluster World"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tribe Cool Crew",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Balatack",
+   "aliases": [
+    "Baratack",
+    "Barattack",
+    "Chōjin Sentai Balatack"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The New Adventures of Hutch the Honeybee",
+   "aliases": [
+    "New Honeybee Hutch"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Inherit the Winds",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Future's Folktales",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Heroes: Legend of the Battle Disks",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zenmai Zamurai",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shōnen Hollywood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dotakon",
+   "aliases": [
+    "Mechakko Dotakon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Legend of Condor Hero",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shin Hakkenden",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zukkoke Knight - Don De La Mancha",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nanami-chan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Galactic Whirlwind Sasuraiger",
+   "aliases": [
+    "Sasuraiger",
+    "Ginga Shippū Sasuraiger"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "F-Zero: GP Legend",
+   "aliases": [
+    "F-Zero Falcon Densetsu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Space Pirate Mito",
+   "aliases": [
+    "Stellar Buster Mito",
+    "Uchū Kaizoku Mito no Daibōken",
+    "Uchuu Kaizoku Mito no Daibouken"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yoroi-Shinden Samurai Troopers",
+   "aliases": [
+    "New Armor Legend Samurai Troopers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kaze no Yojimbo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gdgd Fairies",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Power DoLLS: Detachment of Limited Line Service",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blocker Gundan 4 Machine Blaster",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kochoki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dotto! Koni-chan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vampire Holmes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Evil or Live",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "X-Men",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yes! Pretty Cure 5 GoGo!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Simple Thinking About Blood Type",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Piano: The Melody of a Young Girl's Heart",
+   "aliases": [
+    "Piano"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Muteking the Dancing Hero",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rescueman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Musashi, the Samurai Lord",
+   "aliases": [
+    "Karakuri Kengō Den Musashi Lord"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hakaba Kitarō",
+   "aliases": [
+    "Graveyard Kitaro"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dandivine",
+   "aliases": [
+    "Jyuou Mujin Dandivine",
+    "Jyuо̄ Mujin Dandivine",
+    "Jyu-Oh Mujin Dandivine",
+    "Beast King War God Dandivine"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Oku-sama wa Mahō Shōjo: Bewitched Agnes",
+   "aliases": [
+    "Oku-sama wa Mahō Shōjo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Love Love?",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Akahori Gedou Hour Rabuge",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Robby the Rascal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dinosaur King",
+   "aliases": [
+    "Ancient Ruler Dinosaur King DKidz Adventure"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shōwa Monogatari",
+   "aliases": [
+    "Shouwa Monogatari"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Xuan Yuan Sword Luminary",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Adventures of Marco Polo",
+   "aliases": [
+    "Marco Polo's Adventures"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Generator Gawl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Patlabor: The TV Series",
+   "aliases": [
+    "Mobile Police Patlabor"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dynamic Chord",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Topo Gigio",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gaiking: Legend of Daiku-Maryu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aesop's World",
+   "aliases": [
+    "Aesop World"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kowarekake no Orgel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yomigaeru Sora – Rescue Wings",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bakumatsu Gijinden Roman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Whirlwind! Iron Leaguer",
+   "aliases": [
+    "Shippū! Iron Leaguer",
+    "Shippuu! Iron Leaguer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tamagon the Counselor",
+   "aliases": [
+    "Kaiketsu Tamagon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Haitai Nanafa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Giant Gorg",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ki Fighter Taerang",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shining Hearts: Shiawase no Pan",
+   "aliases": [
+    "Shining Hearts"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dream Festival!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Leo the Lion",
+   "aliases": [
+    "New Jungle Emperor, Go Ahead Leo!"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Musumet",
+   "aliases": [
+    "Ryūsei Sentai Musumet",
+    "Ryuusei Sentai Musumet"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gloomy the Naughty Grizzly",
+   "aliases": [
+    "Itazuraguma no Gloomy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Machine Robo: Battle Hackers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Holly the Ghost",
+   "aliases": [
+    "Obake no Holly"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Z.O.E. Dolores, I",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chance Pop Session",
+   "aliases": [
+    "Chance Triangle Session"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kimi to Fit Boxing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Monkey Magic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cheating Craft",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Grendizer U",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blade",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Free Fire Daybreak",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Firestorm",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kasumin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wolverine",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "RoboDz Kazagumo Hen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Iron Man",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gatchaman Fighter",
+   "aliases": [
+    "Gatchaman F",
+    "Kagaku Ninja-tai Gatchaman F"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Record of Lodoss War: Chronicles of the Heroic Knight",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hakugei: Legend of the Moby Dick",
+   "aliases": [
+    "Hakugei Densetsu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kamui the Ninja",
+   "aliases": [
+    "Ninpū Kamui Gaiden",
+    "Ninpuu Kamui Gaiden",
+    "The Chronicles of Kamui the Ninja"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Brave Command Dagwon",
+   "aliases": [
+    "Yūsha Shirei Dagwon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tales of Eternia: The Animation",
+   "aliases": [
+    "Tales of Eternia"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Classic Stars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Miru: Paths to My Future",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hoka Hoka Kazoku",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Izumo: Takeki Tsurugi no Senki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Run for Money: The Great Mission",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rakugo Tennyo Oyui",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "LONA",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Invincible King Tri-Zenon",
+   "aliases": [
+    "Tri-Zenon",
+    "Muteki-Ō Tri-Zenon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Doteraman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Supercar Gattiger",
+   "aliases": [
+    "Gattiger",
+    "Chō Supercar Gattiger",
+    "Chou Supercar Gattiger",
+    "Super Supercar Gattiger"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sekiro: No Defeat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Two Lottes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Irodorimidori",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bōken Korobokkuru",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dagon in the Land of Weeds",
+   "aliases": [
+    "Ikinari Dagon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Urikupen Kyūjotai",
+   "aliases": [
+    "Urikupen Kyuujotai"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "St. Luminous Mission High School",
+   "aliases": [
+    "St. Luminous Jogakuin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Josephina the Whale",
+   "aliases": [
+    "Kujira no Josephina"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yūsei Kamen",
+   "aliases": [
+    "Yuusei Kamen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Engage Planet Kiss Dum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aqua Kids",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vampiyan Kids",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Takt Op. Destiny",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Full-Blast Science Adventure – So That's How It Is",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Din Dong",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alice SOS",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Captain Tsubasa: Road to 2002",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tsukihime, Lunar Legend",
+   "aliases": [
+    "Shingetsutan Tsukihime"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Akiba-chan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saru Get You -On Air-",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pikaia!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yokoyama Mitsuteru Sangokushi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Egg Car",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "You're Under Arrest",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Geisters",
+   "aliases": [
+    "Geisters FRACTIONS OF THE EARTH"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ketchup: Cats Who Cook",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fight Da!! Pyūta",
+   "aliases": [
+    "Fight! Puter",
+    "Fight!! Pyuta"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fūsen no Doratarō",
+   "aliases": [
+    "Dorataro the Balloon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Takoyaki Mantoman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shinkai Densetsu Meremanoid",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vegetable Fairies: N.Y. Salad",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Suzakinishi the Animation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Legend of DUO",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dokkan! Robotendon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dokachin the Primitive Boy",
+   "aliases": [
+    "Dokachin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sengoku Paradise",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crimson Wolf",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chibikko Kaiju Yadamon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "GR: Giant Robo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blue Archive the Animation",
+   "aliases": [
+    "Blue Archive"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "ViVid Strike!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "SD Gundam World Heroes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shimajirō no Wow!",
+   "aliases": [
+    "Shimajirou no Wow!"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "KonoSuba",
+   "aliases": [
+    "Kono Subarashii Sekai ni Shukufuku o!"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Night Wizard The ANIMATION",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bikkuriman 2000",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hit o Nerae!",
+   "aliases": [
+    "Hit wo Nerae!"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rail Romanesque",
+   "aliases": [],
+   "rank": 7
+  }
+ ]
+}

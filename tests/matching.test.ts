@@ -140,6 +140,25 @@ describe('AnswerMatcher', () => {
     expect(m.match('Abcdefgz')?.answer.name).toBe('Abcdefgx');
   });
 
+  it('gives a deep-tail name one typo fewer than the ranked list', () => {
+    const answers: Answer[] = [{ name: 'Stephen Carey', aliases: [], rank: 7 }];
+    const ranked = new AnswerMatcher(answers);
+    const deep = new AnswerMatcher(answers, [], 0);
+    expect(deep.match('Stephen Carey')?.answer.name).toBe('Stephen Carey');
+    expect(deep.match('Stephen Carrey')?.answer.name).toBe('Stephen Carey');
+    // Two typos: fine in the ranked list, too many in the deep tail.
+    expect(ranked.match('Stepen Cary')?.answer.name).toBe('Stephen Carey');
+    expect(deep.match('Stepen Cary')).toBeNull();
+  });
+
+  it('takes a deep-tail alias only when typed exactly', () => {
+    const answers: Answer[] = [{ name: 'Dorothy Shakespear', aliases: ['Shakespear'], rank: 7 }];
+    const deep = new AnswerMatcher(answers, [], 0);
+    expect(deep.match('Shakespear')?.answer.name).toBe('Dorothy Shakespear');
+    expect(deep.match('Shakespeare')).toBeNull();
+    expect(new AnswerMatcher(answers).match('Shakespeare')?.answer.name).toBe('Dorothy Shakespear');
+  });
+
   it('matches every name and alias in the dinosaur list to itself', () => {
     for (const answer of dinosaurs.answers) {
       for (const text of [answer.name, ...answer.aliases]) {

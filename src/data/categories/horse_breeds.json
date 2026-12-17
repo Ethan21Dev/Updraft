@@ -1,8 +1,8 @@
 {
  "id": "horse_breeds",
  "prompt": "Name a horse breed",
- "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-12",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
+ "built": "2026-12-17",
  "answers": [
   {
    "name": "Arabian horse",
@@ -3573,6 +3573,54 @@
     "Polish Arabian horse"
    ],
    "rank": 7
+  },
+  {
+   "name": "Belgian Trotter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Canadian Sport Horse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Carrossier noir du Cotentin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "German Trotter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Luxembourg Warmblood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Namaqua Pony",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Qatgani",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Xilingol horse",
+   "aliases": [
+    "Xilingol"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Clay Trotting Horses",
+   "aliases": [],
+   "rank": 7
   }
- ]
+ ],
+ "deep": 460
 }

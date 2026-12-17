@@ -121,25 +121,28 @@ export interface MatchResult {
 /** Matches typed answers against one category's names and aliases. */
 export class AnswerMatcher {
   private readonly exact = new Map<string, Answer>();
-  private readonly keys: Array<{ key: string; answer: Answer; alias: boolean }> = [];
+  private readonly keys: Array<{ key: string; answer: Answer; strictness: number }> = [];
   private readonly reject: Set<string>;
 
-  constructor(answers: readonly Answer[], reject: readonly string[] = []) {
+  /** `deep`: answers from this index on are the niche tail (see Category.deep). */
+  constructor(answers: readonly Answer[], reject: readonly string[] = [], deep = Infinity) {
     this.reject = new Set(reject.map(normalize));
-    for (const answer of answers) {
+    answers.forEach((answer, index) => {
       [answer.name, ...answer.aliases].forEach((text, i) => {
         const key = normalize(text);
         if (!key) return;
         const existing = this.exact.get(key);
         // If two answers share a key, keep the better known one (lower rank).
         if (!existing || answer.rank < existing.rank) this.exact.set(key, answer);
-        this.keys.push({ key, answer, alias: i > 0 });
+        // A deep-tail alias (often a bare surname) must be typed exactly.
+        const strictness = index >= deep ? (i > 0 ? Infinity : 1) : i > 0 ? 1 : 0;
+        this.keys.push({ key, answer, strictness });
       });
-    }
+    });
   }
 
   static forCategory(category: Category): AnswerMatcher {
-    return new AnswerMatcher(category.answers, category.reject);
+    return new AnswerMatcher(category.answers, category.reject, category.deep ?? Infinity);
   }
 
   /** Returns the answer the text refers to, or null if it isn't recognized. */
@@ -164,8 +167,9 @@ export class AnswerMatcher {
       if (entry.key[0] !== key[0]) continue;
       // Aliases (old names, spellings, nicknames) get one typo fewer than the
       // main name, so a near miss of an obscure alias ("Bospor" for Kerch)
-      // can't pass for a different answer ("Boston").
-      const max = typoBudget(key, entry.key) - (entry.alias ? 1 : 0);
+      // can't pass for a different answer ("Boston"). A deep-tail name gets
+      // one typo fewer too, and its aliases none.
+      const max = typoBudget(key, entry.key) - entry.strictness;
       if (max <= 0) continue;
       const d = editDistance(key, entry.key, max);
       if (d > max) continue;

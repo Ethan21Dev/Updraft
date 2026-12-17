@@ -1,8 +1,8 @@
 {
  "id": "sports",
  "prompt": "Name a sport",
- "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-12",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
+ "built": "2026-12-17",
  "answers": [
   {
    "name": "Chess",
@@ -1544,6 +1544,7 @@
     "skeleton sport",
     "Skeleton racing",
     "Skeleton+racers",
+    "Skeleton racers",
     "Women's skeleton",
     "Skeleton Sledding",
     "Skeleton Junior World Championships"
@@ -6012,6 +6013,3325 @@
    "name": "Mob football",
    "aliases": [],
    "rank": 7
+  },
+  {
+   "name": "Rugby football",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Marathon",
+   "aliases": [
+    "marathon race"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "American football",
+   "aliases": [
+    "American rules football"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Running",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aikido",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Snooker",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "High jump",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Long jump",
+   "aliases": [
+    "broad jump"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pole vault",
+   "aliases": [
+    "pole vaulting"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shot put",
+   "aliases": [
+    "shot putting"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Artistic gymnastics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Javelin throw",
+   "aliases": [
+    "javelin throwing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rhythmic gymnastics",
+   "aliases": [
+    "rhythmic sportive gymnastics"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Discus throw",
+   "aliases": [
+    "discus",
+    "discus throwing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mahjong",
+   "aliases": [
+    "mahjongg"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rugby sevens",
+   "aliases": [
+    "rugby union sevens"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Decathlon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Race walking",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gaelic football",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Paintball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rugby league",
+   "aliases": [
+    "rugby league football"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Arm wrestling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hammer throw",
+   "aliases": [
+    "hammer throwing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kart racing",
+   "aliases": [
+    "karting",
+    "racing kart"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aerobics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Beach soccer",
+   "aliases": [
+    "beach football"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sprint",
+   "aliases": [
+    "sprints",
+    "sprint running",
+    "sprinting events"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Heptathlon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Trampolining",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dressage",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "400 metres",
+   "aliases": [
+    "400 m",
+    "400 meter",
+    "400 metre",
+    "400 meters",
+    "400-metre run",
+    "400 metres run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "BMX",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hurdling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Road bicycle racing",
+   "aliases": [
+    "road bike racing",
+    "road cycling race",
+    "road bicycle race",
+    "bicycle road race",
+    "road cycle racing",
+    "bicycle road cycling"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Butterfly stroke",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Half marathon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Show jumping",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "200 metres",
+   "aliases": [
+    "200 m",
+    "200 meter",
+    "200 metre",
+    "200 meters",
+    "200-metre run",
+    "200 metres run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Breaststroke",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Slalom skiing",
+   "aliases": [
+    "slalom"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ultramarathon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Canadian football",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Foil",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Track cycling",
+   "aliases": [
+    "Track bike"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "3x3 basketball",
+   "aliases": [
+    "3x3"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chess boxing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cross country running",
+   "aliases": [
+    "cross country",
+    "cross country race"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mountain biking",
+   "aliases": [
+    "all-mountain"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chess problem",
+   "aliases": [
+    "chess composition"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cyclo-cross",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "800 metres",
+   "aliases": [
+    "800 m",
+    "800 meter",
+    "800 metre",
+    "800 meters",
+    "800-metre run",
+    "800 metres run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Backstroke",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vault",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "5000 metres",
+   "aliases": [
+    "5000 m",
+    "5000 meter",
+    "5000 metre",
+    "5000 meters",
+    "5000-meter run",
+    "5000-metre run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Iaido",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Acrobatic gymnastics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Drifting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Front crawl",
+   "aliases": [
+    "forward crawl",
+    "American crawl",
+    "Australian crawl"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Giant slalom",
+   "aliases": [
+    "giant slalom skiing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pole dance",
+   "aliases": [
+    "pole dancing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Streetball",
+   "aliases": [
+    "street basketball"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "1500 metres",
+   "aliases": [
+    "1500 m",
+    "1500 meter",
+    "1500 metre",
+    "1500 meters",
+    "1500-metre run",
+    "1500 metres run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "400 metres hurdles",
+   "aliases": [
+    "400 m hurdles",
+    "400 metre hurdle",
+    "400 meter hurdles",
+    "400 metre hurdles",
+    "400 meters hurdles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ice dance",
+   "aliases": [
+    "ice dancing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Long-distance running",
+   "aliases": [
+    "distance",
+    "distance running",
+    "long distance race"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Beach handball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "MotoGP",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aerobatics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Downhill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "10,000 metres",
+   "aliases": [
+    "10000 m",
+    "10000 meter",
+    "10000 metre",
+    "10000 meters",
+    "10000-metre run",
+    "10000 metres run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "110 metres hurdles",
+   "aliases": [
+    "110 m hurdles",
+    "110 metre hurdle",
+    "110 meter hurdles",
+    "110 metre hurdles",
+    "110 meters hurdles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Medley swimming",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Open water swimming",
+   "aliases": [
+    "wild swimming"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pool",
+   "aliases": [
+    "pool billiards"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "100 metres hurdles",
+   "aliases": [
+    "100 m hurdles",
+    "100 metre hurdle",
+    "100 meter hurdles",
+    "100 metre hurdles",
+    "100 meters hurdles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "60 metres",
+   "aliases": [
+    "60 meter",
+    "60 metre",
+    "60 meters",
+    "60-metre run",
+    "60 metres run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Super-G",
+   "aliases": [
+    "SG",
+    "super giant slalom",
+    "super giant slalom skiing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "4 × 100 metres relay",
+   "aliases": [
+    "4x100 metres relay"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "4 × 400 metres relay",
+   "aliases": [
+    "4x400 metres relay"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Freestyle swimming",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Middle-distance running",
+   "aliases": [
+    "middle distance race"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Telemark skiing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kumite",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "3000 metres steeplechase",
+   "aliases": [
+    "3000mSC",
+    "3000m steeplechase",
+    "3000 meter steeplechase",
+    "3000 metre steeplechase",
+    "3000 meters steeplechase"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Canoe slalom",
+   "aliases": [
+    "kayak slalom",
+    "whitewater slalom",
+    "canoe/kayak slalom"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sabre",
+   "aliases": [
+    "sabre fencing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "3000 metres",
+   "aliases": [
+    "3000 m",
+    "3000 meter",
+    "3000 metre",
+    "3000 meters",
+    "3000-meter run",
+    "3000-metre run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Carom billiards",
+   "aliases": [
+    "carom",
+    "carambole billiards"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Caving",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Keirin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Trail running",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cycle ball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Equestrian vaulting",
+   "aliases": [
+    "vaulting"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eventing",
+   "aliases": [
+    "three-day eventing",
+    "equestrian eventing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jai alai",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Time trial",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "60 metres hurdles",
+   "aliases": [
+    "60m hurdles",
+    "60 metre hurdle",
+    "60 meter hurdles",
+    "60 metre hurdles",
+    "60 meters hurdles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Canoe sprint",
+   "aliases": [
+    "canoe racing",
+    "kayak sprint"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aerobic gymnastics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Formula racing",
+   "aliases": [
+    "open wheel racing",
+    "single seater racing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "20 kilometres race walk",
+   "aliases": [
+    "20km race walk",
+    "20 kilometres walk"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "50 kilometres race walk",
+   "aliases": [
+    "50 kilometres walk"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alpine skiing combined",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Big air",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Downhill mountain biking",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Endurance riding",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Finswimming",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hillclimbing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Individual time trial",
+   "aliases": [
+    "itt"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Snowboard cross",
+   "aliases": [
+    "boardercross"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Field handball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Harness racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mile run",
+   "aliases": [
+    "mile",
+    "One Mile",
+    "1-mile run",
+    "one mile run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Slopestyle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cross-country cycling",
+   "aliases": [
+    "VTT cross-country"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Formula Renault",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Motorcycle trials",
+   "aliases": [
+    "trials",
+    "observed trials"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ski cross",
+   "aliases": [
+    "Skiercross"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Steeplechase",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tchoukball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wheelchair racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Formula 3000",
+   "aliases": [
+    "F3000"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Freestyle football",
+   "aliases": [
+    "freestyle fotbal",
+    "freestyle soccer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Freestyle motocross",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rallycross",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Road running",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rogaining",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1000 metres",
+   "aliases": [
+    "1000 m",
+    "1000 meter",
+    "1000 metre",
+    "1000 meters",
+    "1000-metre run",
+    "1000 metres run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Criterium",
+   "aliases": [
+    "crit"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Endurance racing",
+   "aliases": [
+    "endurance race"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stadion",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stock car racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Synchronized skating",
+   "aliases": [
+    "synchronised skating"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Athletics pentathlon",
+   "aliases": [
+    "pentathlon in athletics",
+    "men's athletics pentathlon",
+    "track and field pentathlon",
+    "pentathlon in track and field"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mogul skiing",
+   "aliases": [
+    "moguls"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Moto2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moto3",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Omnium",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Single scull",
+   "aliases": [
+    "single"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Superbike racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Supermoto",
+   "aliases": [
+    "supermotard"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Swimming stroke",
+   "aliases": [
+    "swimming style"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "50 metres",
+   "aliases": [
+    "50 meters"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Caber toss",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kickball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Player",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "80 metres hurdles",
+   "aliases": [
+    "80 m hurdles",
+    "80 metre hurdle",
+    "80 meter hurdles",
+    "80 metre hurdles",
+    "80 meters hurdles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Adventure racing",
+   "aliases": [
+    "expedition racing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Beach rugby",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Greek wrestling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lead climbing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Light flyweight",
+   "aliases": [
+    "junior flyweight"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pair skating",
+   "aliases": [
+    "pairs",
+    "pairs skating",
+    "paired skating"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Silambam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Snowkiting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sports car racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Touring car racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tumbling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aggressive inline skating",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Clean and jerk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Diaulos",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dolichos",
+   "aliases": [
+    "dolichus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ekiden",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Formula Ford",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hyrox",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "MotoE World Championship",
+   "aliases": [
+    "MotoE",
+    "MotoE World Cup",
+    "FIM Enel MotoE™ World Cup"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Obstacle course racing",
+   "aliases": [
+    "OCR",
+    "obstacle race",
+    "obstacle racing",
+    "obstacle course race"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "One hour run",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Standing high jump",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Team pursuit",
+   "aliases": [
+    "cycle team pursuit"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Team time trial",
+   "aliases": [
+    "TTT"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ten-ball",
+   "aliases": [
+    "10-ball"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wheel gymnastics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "2000 metres",
+   "aliases": [
+    "2000 m",
+    "2000 meter",
+    "2000 metre",
+    "2000 meters",
+    "2000-metre run",
+    "2000 metres run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "2005–06 A1 Grand Prix season",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Canarian wrestling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Long-track speed skating",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Points race",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Practical shooting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Skeet shooting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Speed climbing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "2006–07 A1 Grand Prix season",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bunkai",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hornussen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Scratch race",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Straight pool",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Super flyweight",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Swedish relay",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "300 metres",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Baseball5",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Road racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "10 kilometres race walk",
+   "aliases": [
+    "10 km walk",
+    "10 km race walk",
+    "10 kilometer walk",
+    "10-kilometre walk",
+    "10 kilometres walk",
+    "10,000 metres walk"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "4 × 200 metres relay",
+   "aliases": [
+    "4x200 m relay",
+    "4x200 metres relay"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Amateur boxing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Artistic cycling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Canoe marathon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cross-country riding",
+   "aliases": [
+    "cross-country equestrianism"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Elimination race",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Team sprint",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "2027 Formula 2 Championship",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "24-hour run",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Beach wrestling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Box lacrosse",
+   "aliases": [
+    "box",
+    "boxla",
+    "indoor lacrosse"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Freeride",
+   "aliases": [
+    "freeride mountain biking"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Freestyle BMX",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gravel cycling",
+   "aliases": [
+    "gravel bicycle racing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Road skating",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ski ballet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tandem skydiving",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Trap shooting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Weight throw",
+   "aliases": [
+    "weight throwing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "10K run",
+   "aliases": [
+    "10-kilometre run",
+    "10 kilometres run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "4 × 800 metres relay",
+   "aliases": [
+    "4x800 metres relay"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "BMX racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Backcountry skiing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flat racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Four-cross",
+   "aliases": [
+    "mountain-cross"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Iaijutsu",
+   "aliases": [
+    "iaijitsu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kettlebell lifting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Piphilology",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Single skating",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Three-cushion billiards",
+   "aliases": [
+    "3-cushion",
+    "Three-cushion"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "150 metres",
+   "aliases": [
+    "150-meter dash"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "35 kilometres race walk",
+   "aliases": [
+    "35km racewalk",
+    "35 kilometres walk"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "4 × 1500 metres relay",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "50 metres hurdles",
+   "aliases": [
+    "50 m hurdles",
+    "50 metre hurdle",
+    "50 meter hurdles",
+    "50 metre hurdles",
+    "50 meters hurdles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aerial skiing",
+   "aliases": [
+    "aerial",
+    "aerials",
+    "aerials freestyle skiing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Autocross",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Club throw",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ISSF 10 meter air rifle",
+   "aliases": [
+    "10 meter air rifle",
+    "10 metre air rifle"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "ISSF Olympic trap",
+   "aliases": [
+    "bunker trap",
+    "Olympic trap",
+    "international trap"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Motor-paced racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Oval track racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Para rowing",
+   "aliases": [
+    "adaptive rowing",
+    "Paralympic rowing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Polocrosse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Power hockey",
+   "aliases": [
+    "wheelchair hockey",
+    "powerchair hockey",
+    "electric wheelchair hockey"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rugby league nines",
+   "aliases": [
+    "rugby nines"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Snow rugby",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Two miles",
+   "aliases": [
+    "2 miles",
+    "2 miles run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Women's lacrosse",
+   "aliases": [
+    "lacrosse for women"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "100 metres freestyle",
+   "aliases": [
+    "100 m freestyle"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "100-yard dash",
+   "aliases": [
+    "100 yd",
+    "100 yard",
+    "100 yards",
+    "100-yard run",
+    "100 yards run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Audax",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bullseye shooting",
+   "aliases": [
+    "Range-Shooting"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Folkrace",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Freeflying",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "German ju-jutsu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "High-speed telegraphy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ISSF 10 meter air pistol",
+   "aliases": [
+    "10 metre air pistol"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "ISSF 50 meter pistol",
+   "aliases": [
+    "50 metre pistol"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Intercrosse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Llargues",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Marathon mountain bike race",
+   "aliases": [
+    "cross-country marathon",
+    "marathon by mountain bike",
+    "Marathon mountain bike races",
+    "cross-country cycling marathon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Off-road racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pigeon shooting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pursuit racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Run archery",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Special figures",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Track time trial",
+   "aliases": [
+    "1 km time trial",
+    "500 m time trial"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "200 metres hurdles",
+   "aliases": [
+    "200 m hurdles",
+    "200 metre hurdle",
+    "200 meter hurdles",
+    "200 meters hurdles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "5K run",
+   "aliases": [
+    "5K",
+    "5 Kilometres run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "600 metres",
+   "aliases": [
+    "600 m",
+    "600 meter",
+    "600 metre",
+    "600 meters",
+    "600-metre run",
+    "600 metres run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Canopy piloting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Enduro mountain biking",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Escala i corda",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Field lacrosse",
+   "aliases": [
+    "men's lacrosse"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "ISSF 25 meter standard pistol",
+   "aliases": [
+    "25 metre standard pistol"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Leonese wrestling",
+   "aliases": [
+    "Leonese aluche"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Malakhra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Marathon swimming",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Motorcycle stunt riding",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "One-pocket",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Raspall",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rink bandy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rugby tens",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Toe wrestling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Top Fuel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Track racing",
+   "aliases": [
+    "track motorcycle racing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "2026 FIM Women's Circuit Racing World Championship",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "2026 Sportbike World Championship",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "300 metres hurdles",
+   "aliases": [
+    "300 m hurdles",
+    "300 metre hurdle",
+    "300 meter hurdles",
+    "300 metre hurdles",
+    "300 meters hurdles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "6 day race",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Board track racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bodyflight",
+   "aliases": [
+    "bodyflying"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cross-country eliminator",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dual slalom",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Galotxa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Galotxetes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ISSF Olympic skeet",
+   "aliases": [
+    "olympic skeet"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ice skating marathon",
+   "aliases": [
+    "marathon speed skating"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Land windsurfing",
+   "aliases": [
+    "dirt windsurfing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Long-distance swimming",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Marathon race walk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mixed 4 × 400 metres relay",
+   "aliases": [
+    "mixed 4x4",
+    "mixed-gender 4x4",
+    "mixed 4x400m relay",
+    "4x400 Metres Relay Mixed",
+    "mixed-gender 4 × 400 metres relay"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Naban",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schleuderball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Steer wrestling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Three-ball",
+   "aliases": [
+    "3-ball"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Women's pentathlon",
+   "aliases": [
+    "women's indoor pentathlon",
+    "women's outdoor pentathlon",
+    "women's track and field pentathlon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "2024 FIM Women's Circuit Racing World Championship",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "2025 FIM Women's Circuit Racing World Championship",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "55 metres",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Biathlon orienteering",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Calf roping",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cestoball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Compak Sporting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Competition combined climbing",
+   "aliases": [
+    "combined climbing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Danish pin billiards",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ecua-volley",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flatland BMX",
+   "aliases": [
+    "flatland"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "ISSF 25 meter center-fire pistol",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ISSF 25 meter rapid fire pistol",
+   "aliases": [
+    "25 metre rapid fire pistol"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "ISSF 50 meter rifle three positions",
+   "aliases": [
+    "50 metre rifle three positions"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ice cross downhill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mixed doubles",
+   "aliases": [
+    "mixed pairs"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Motorcycle drag racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Octathlon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Steel Challenge",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Steinstossen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Street skateboarding",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Swingolf",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Throwball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Windfoiling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "10 meter running target",
+   "aliases": [
+    "10 metre running target"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "15K run",
+   "aliases": [
+    "15-kilometre run",
+    "15 kilometres run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "200 metres straight",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "2000 metres steeplechase",
+   "aliases": [
+    "2000 m steeplechase",
+    "2000 meter steeplechase",
+    "2000 metre steeplechase",
+    "2000 meters steeplechase"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "2027 FIM Women's Circuit Racing World Championship",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "20K run",
+   "aliases": [
+    "20-metre run",
+    "20 metres run",
+    "20-kilometer run",
+    "20 kilometres road run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "300 m rifle prone",
+   "aliases": [
+    "300 metre rifle prone"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "300 m rifle three positions",
+   "aliases": [
+    "300 metre rifle three positions"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "300 m standard rifle",
+   "aliases": [
+    "300 metre standard rifle"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "3D archery",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "American Flat Track",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Competition lead climbing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eton fives",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Half marathon race walk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ISSF 25 meter pistol",
+   "aliases": [
+    "25 metre pistol"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "ISSF 50 meter rifle prone",
+   "aliases": [
+    "50 metre rifle prone"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jetsprint",
+   "aliases": [
+    "jet sprint racing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Junior tennis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kortebaanschaatsen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Marathons at the World Athletics Championships",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mixed terrain cycle touring",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "One-cushion billiards",
+   "aliases": [
+    "Cushion caroms"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Quarter marathon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sporting clays",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Three positions",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "WCMX",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Winchester College football",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "10-mile run",
+   "aliases": [
+    "10 mile",
+    "10 miles run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "100 meter running deer",
+   "aliases": [
+    "Running deer match",
+    "100 metre running deer",
+    "Running deer competition"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "200-metre individual medley",
+   "aliases": [
+    "200 metres individual medley"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "440-yard dash",
+   "aliases": [
+    "440 dash",
+    "440 yards"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "50 meter running target",
+   "aliases": [
+    "50 metre running target"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "500 metres",
+   "aliases": [
+    "500-m run",
+    "500 meters",
+    "500-meter run",
+    "500 metres run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "5000 metres at the World Athletics Championships",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "5000 metres race walk",
+   "aliases": [
+    "5000 m track walk"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "55 metres hurdles",
+   "aliases": [
+    "55 m hurdles",
+    "55 metre hurdle",
+    "55 meter hurdles",
+    "55 metre hurdles",
+    "55 meters hurdles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Balkline",
+   "aliases": [
+    "Balkline 8.2",
+    "Balkline 10.2",
+    "Balkline 12.2",
+    "Balkline 13.2",
+    "Balkline 14.1",
+    "Balkline 14.2"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bolo palma",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Competition speed climbing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Desert racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Double mini trampoline",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Double trap",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Freestyle skydiving",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Funny Car",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Half-pipe skiing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Inline figure skating",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Paddleboard Yoga",
+   "aliases": [
+    "SUP yoga"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pelota purépecha",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Skûtsjesilen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Softball throw",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Straight rail",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "T38",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tempo race",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Throws pentathlon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Valencian frontó",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "20,000 metres race walk",
+   "aliases": [
+    "20,000 m track walk"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "200 metres at the World Athletics Championships",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "2019 World Pool Masters",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "2022 IBA Women's World Boxing Championships – Featherweight",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "25K run",
+   "aliases": [
+    "25-kilometre run",
+    "25 kilometres run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "3000 metres race walk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "4 × 100 metres relay at the World Athletics Championships",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "4 × 400 metres relay at European Championships",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "4 × 400 metres relay at the World Athletics Championships",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "400 metres at the World Athletics Championships",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "400 metres hurdles at the World Athletics Championships",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "800 metres at the World Athletics Championships",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "9-man",
+   "aliases": [
+    "9 man volleyball"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Angleball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Audio Darts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Austus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Balloon",
+   "aliases": [
+    "Baloun",
+    "Balloon-ball"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Battle Riot",
+   "aliases": [
+    "MLW Battle Riot"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Blue",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Boston game",
+   "aliases": [
+    "Boston rules"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bovine sports",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Buschball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Canoe orienteering",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Carveboarding",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Classic pentathlon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "College lacrosse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Competition bouldering",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Competitive barrel rolling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Deaf climbers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Deaf tennis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dinghy racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Discus throw at the World Athletics Championships",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Distance medley relay",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "FIK BFG Fana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fell running",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fenerbahçe S.K.",
+   "aliases": [
+    "Fenerbahçe Swimming"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Field shooting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flickerball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flying rings",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Four skating",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Foxy boxing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Francophone Scrabble",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Frog jumping contest",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Goat tying",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Grenhopp and mellanhopp",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "High jump at the World Athletics Championships",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "High power rifle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Humguti",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hydroplane racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "IJscolf",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ITHF table hockey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Inshore powerboat racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Instinctive shooting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kegel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kelly pool",
+   "aliases": [
+    "pea pool",
+    "pill pool"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kermesse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lacrosse sixes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Limbo",
+   "aliases": [
+    "Limbo-Skating"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Men's sports",
+   "aliases": [
+    "men sports",
+    "men's sport"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Minkey",
+   "aliases": [
+    "mini hockey"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mixed 4 × 100 metres relay",
+   "aliases": [
+    "mixed 4x1",
+    "mixed 4x100",
+    "mixed gender 4x100",
+    "mixed 4x100 metres relay",
+    "mixed 4 × 100 meters relay"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Muzzleloading",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nadan panthu kali",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Neppis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Old division football",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pacoa jara",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Phygital sport",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pickup truck racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pigeon sport",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pole bending",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pole vault at the World Athletics Championships",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pram race",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pro Modified",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pro Stock Motorcycle",
+   "aliases": [
+    "Pro Stock Bike"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pro stock",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rossall hockey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "SEA Games sports",
+   "aliases": [
+    "Southeast Asian Games sports"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "SRA-shooting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shotgun",
+   "aliases": [
+    "shotgun sports",
+    "shotgun shooting sports"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shuttle hurdle relay",
+   "aliases": [
+    "SHR",
+    "shuttle relay",
+    "shuttle hurdles relay"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Single-bamboo drifting",
+   "aliases": [
+    "duzhu drifting"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Slackwire",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Snookball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Snooker 900",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Snowmobile skipping",
+   "aliases": [
+    "snowmobile watercross"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Speed skydiving",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Speedcabling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sprinting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Steer riding",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stone put",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Taistelupetankki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tombstoning",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Trugo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Turbo Tennis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vintage base ball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Walking netball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Winter guard",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Working cow horse",
+   "aliases": [
+    "reined cow horse"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "XCO",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "10 meter running target mixed",
+   "aliases": [
+    "10 metre running target mixed"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "10,000 metres race walk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "100 kilometres race walk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "2024–25 Odra Opole season",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "3 miles",
+   "aliases": [
+    "3 miles run",
+    "three miles run"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "300 meter army rifle",
+   "aliases": [
+    "300 metre army rifle"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "3200 meters",
+   "aliases": [
+    "3200 metres"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "4 × mile relay",
+   "aliases": [
+    "4 × 1 mile",
+    "4 x 1 mile",
+    "4xmile relay"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "50 meter running target mixed",
+   "aliases": [
+    "50 metre running target mixed"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "60-yard dash",
+   "aliases": [
+    "60 yards"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "AFLX",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Acrobatics and tumbling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "American darts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arctic sports",
+   "aliases": [
+    "Arctic sport"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Autosolo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Balkline and straight rail",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Banger rally",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bar bending",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blind and low vision tennis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Buckjumping",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Canadian doubles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Canoeing 200m",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Carpet bowls",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Choctaw stickball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dally ribbon roping",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dongola racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Downside ball game",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dueball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Egham Regatta",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Electric light cricket",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Five stand",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Foot hockey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Freestyle fixed gear",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fullbore target rifle",
+   "aliases": [
+    "TR"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "GAA rounders",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gallery Rifle Shooting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gran Fondo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ground billiards",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "High school basketball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Horse showmanship",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Illegal sports",
+   "aliases": [
+    "illegal sport"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Indian Relay",
+   "aliases": [
+    "Indian Relay racing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Indian rodeo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Indoor freestyle skydiving",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lausatök",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Low hurdles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Masters Australian football",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mid-West Cup",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mile walk",
+   "aliases": [
+    "one mile walk",
+    "one mile race walk"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Motorkhana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "One-on-one",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pingpongo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Production car racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Professional gridiron football",
+   "aliases": [
+    "professional football"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Quidditch",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Radio-controlled aerobatics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "River bugging",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sandsurfing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Smallbore rifle shooting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Snowmobile racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sock wrestling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Softball cricket",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Springboard diving",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sprint medley relay",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Steer roping",
+   "aliases": [
+    "steer jerking,"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stunt",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Super sporting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Waka hurdling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wall Street Poker",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wingo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Winter duathlon",
+   "aliases": [],
+   "rank": 7
   }
- ]
+ ],
+ "deep": 678
 }

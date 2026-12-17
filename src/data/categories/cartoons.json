@@ -1,8 +1,8 @@
 {
  "id": "cartoons",
  "prompt": "Name a cartoon",
- "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-12",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
+ "built": "2026-12-17",
  "answers": [
   {
    "name": "SpongeBob SquarePants",
@@ -796,8 +796,8 @@
   {
    "name": "Love, Death & Robots",
    "aliases": [
-    "LD+R",
     "Love Death Robots",
+    "Love Death + Robots",
     "Love, Death and Robtos"
    ],
    "rank": 1
@@ -2524,8 +2524,7 @@
    "name": "Peg + Cat",
    "aliases": [
     "Peg et Chat",
-    "Peg and Cat",
-    "Peg Plus Cat"
+    "Peg and Cat"
    ],
    "rank": 2
   },
@@ -3407,6 +3406,19 @@
    "name": "Bubble Guppies",
    "aliases": [
     "Bubble Puppy"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mickey Mouse Clubhouse+",
+   "aliases": [
+    "A Goofy Clubhouse",
+    "Clubhouse Carnival",
+    "Minnie Mouse Clubhouse",
+    "Martian Mickey's Clubhouse",
+    "Mickey Mouse Clubhouse 2.0",
+    "Mickey and Pluto Go Camping",
+    "Donald's Clubhouse Sleepover"
    ],
    "rank": 3
   },
@@ -4377,7 +4389,7 @@
     "The Batman Strikes",
     "Bring on the Batman"
    ],
-   "rank": 3
+   "rank": 4
   },
   {
    "name": "Wander Over Yonder",
@@ -5289,7 +5301,8 @@
   {
    "name": "Zootopia+",
    "aliases": [
-    "ZootopiaPlus"
+    "Zoomania+",
+    "Zootropolis+"
    ],
    "rank": 4
   },
@@ -6502,7 +6515,7 @@
   {
    "name": "Batfink",
    "aliases": [],
-   "rank": 4
+   "rank": 5
   },
   {
    "name": "Shadow Raiders",
@@ -7395,7 +7408,6 @@
    "name": "Duckman",
    "aliases": [
     "Ajax Duckman",
-    "Duckman private dick",
     "Eric Tiberius Duckman"
    ],
    "rank": 5
@@ -8641,7 +8653,7 @@
   {
    "name": "Super Drags",
    "aliases": [],
-   "rank": 5
+   "rank": 6
   },
   {
    "name": "Storm Hawks",
@@ -10729,7 +10741,7 @@
     "Shinbi's Haunted House",
     "Sinbi The Haunted House"
    ],
-   "rank": 6
+   "rank": 7
   },
   {
    "name": "Alma's Way",
@@ -12802,9 +12814,1890 @@
    "rank": 7
   },
   {
+   "name": "Wylde Pak",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Gaslight District",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Abadas",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Manu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "SOS Fairy Manu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shiva",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ultraforce",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wild Instinct",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "BASToF Lemon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "BabyRiki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Captain Biceps",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ChaeChaepong Kimchipong",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Charlie's Climbing Tree",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cinderella Chef",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crafty Kids Club",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dino Boy in the Lost Valley",
+   "aliases": [
+    "Dino Boy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Donald's Quack Attack",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Familia Telerín",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Gladiator Academy",
    "aliases": [],
    "rank": 7
+  },
+  {
+   "name": "Halo: The Fall of Reach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hello Kitty: Super Style!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Home Things",
+   "aliases": [
+    "Homes Things"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jim and Judy in Teleland",
+   "aliases": [
+    "Bob and Betty in Adventureland"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joe the Little Boom Boom",
+   "aliases": [
+    "Joe chez les abeilles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jól á leið til jarðar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lascars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Miaunel and Balanel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nalong",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Night Hood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Potlach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Prezzemolo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Santo Bugito",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sauerkraut",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sons of Butcher",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spirou et Fantasio",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tasty Time with ZeFronk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Bizarre Stories of Professor Zarbi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Fantastic Voyages of Sinbad the Sailor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Hydronauts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Podcats",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Toothbrush Family",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The World of Tosh",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Troll Tales",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wil Cwac Cwac",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zoé Kézako",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Agrippine",
+   "aliases": [
+    "Agrippina",
+    "Agrippine – Young and Beautiful"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ajang.com",
+   "aliases": [
+    "A-Jang Dot Com"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Al-Rawi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Algeria, History and Civilization",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Animanimals",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Archibald le Magi-chien",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arjun – Prince of Bali",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Astro and the Space Mutts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bad Exorcist",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Barnyard Commandos",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bastions",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Big-Headed Kid and Small-Headed Father",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Boo & Me",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Builder Brothers Dream Factory",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cantinflas Show",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Captain Fathom",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chorlton and the Wheelies",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "City Hunters",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Donald Duck Presents",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dorothy the Dinosaur",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dragons et Princesses",
+   "aliases": [
+    "Dragons and Princesses",
+    "Shepherdesses and Dragons"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dyatlows",
+   "aliases": [
+    "Dyatlovy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "El Chapulín y los Colorado",
+   "aliases": [
+    "Los Colorado"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "El tonno",
+   "aliases": [
+    "Tonno"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eloise: The Animated Series",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Emily",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fire Beadman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fred the Caveman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gattu Battu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Go Player",
+   "aliases": [
+    "Chess Player"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gopal Bhar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hip-Hip and Hurrah",
+   "aliases": [
+    "Hip-Hip and Hurra"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Il mondo di Stefi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Inspector Mergou",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kangaroo Creek Gang",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Klutter!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Le Piaf",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lego Bionicle: The Journey to One",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lego One Piece",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Let's Go Pocoyo",
+   "aliases": [
+    "third season of Pocoyo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lilybuds",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Little Brown Bear",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Little Hosna",
+   "aliases": [
+    "Hosna Kuchulu",
+    "Hosna Koochooloo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lotte reis lõunamaale",
+   "aliases": [
+    "Lotte Goes South",
+    "Lotte Journey South"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Maca & Roni",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Marias barn",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Masters of the Universe: Revolution",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Miffy's Adventures Big and Small",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Misi mókus kalandjai",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Monchhichis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mot",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nick Carter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nussa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pandamonium",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Piggsburg Pigs!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pinkfong Wonderstar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Revisioned: Tomb Raider",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rickety Rocket",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rimba's Island",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ripley's Believe It or Not!: The Animated Series",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sayed Android",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shuke and Beita",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Skyhawks",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Space Stars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sprookjesboom",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Starveillance",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stories from My Childhood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tarzan and the Super 7",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Adventures of Bernie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Adventures of Chico and Guapo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Beach Crew",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Enchanted World of Brambly Hedge",
+   "aliases": [
+    "Brambly Hedge"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Funny Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Gnoufs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Porky Pig Show",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Power Team",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Return of Dogtanian",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Secret Railroad",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Tex Avery Show",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Three-Body Problem",
+   "aliases": [
+    "The Three-Body Animation"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Wombles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Three Delivery",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Titch",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Titipo Titipo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tom and Jerry Special Shorts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Turn off the Light!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Valley of the Dinosaurs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vampires, Pirates & Aliens",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Villa Dulce",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Xombie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yogi Bear & Friends",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Action Pack",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alien Racers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Apollo Gauntlet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Astroblast!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Baahubali: The Lost Legends",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bantul the Great",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Barimba",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Battle Kitty",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Big Sister, Little Brother",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Billy the Krill",
+   "aliases": [
+    "Billy the Krill, the legend of the Antarctica"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bionic Max",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Black Rubber Shoes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blazing Team: Masters of Yo Kwon Do",
+   "aliases": [
+    "Blazing Team"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bondi Band",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Brad Neely's Harg Nallin' Sclopio Peepio",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Brady's Beasts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bubáci a hastrmani",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bugs 'n' Daffy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bugsbot Ignition",
+   "aliases": [
+    "Bugspot Ignition"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bugsted",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bujji & Bhairava",
+   "aliases": [
+    "Bujji and Bharaiva"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "C Bear and Jamal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Camp WWE",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Captain Pugwash",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Century Sonny",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chapi Chapo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Charlie's Colorforms City",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chikoo Aur Bunty",
+   "aliases": [
+    "Chiko"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chilly Beach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chuparsky University",
+   "aliases": [
+    "Chuparskyi University"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ciné si",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "City Island",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cnex",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cocco Bill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "D'Myna Leagues",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "DC Nation Shorts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "DJ & the Fro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Danger & Eggs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Daniel Spellbound",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Darkstalkers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Detention",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Devil May Care",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dex Hamilton: Alien Entomologist",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dino Girl Gauko",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dinosaur Baby Holy Heroes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Domo TV",
+   "aliases": [
+    "Domo-kun"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Doomsday Brothers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Doug Unplugs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dějiny udatného českého národa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "El Pequeño Héroe y El Tesoro de la Luz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ella Bella Bingo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Erky Perky",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fennec",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fired on Mars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Frankenstein Jr. and The Impossibles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Friday: The Animated Series",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Friends and Heroes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Full English",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Garage Club",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Generation O!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gideon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Glumpers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Goblin Hill",
+   "aliases": [
+    "Monster Hill",
+    "Why did you come to the goblin hill?"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Guardian Fairy Michel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gēmusetto",
+   "aliases": [
+    "Gemusetto Machu Picchu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Halvseint",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Happy Family",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Happy Heroes",
+   "aliases": [
+    "Happy Friends"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hey Joel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hey Monie!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hoppity Hooper",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hot Streets",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hot Wheels",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "House of Cosbys",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "House of Rock",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Human Kind Of",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Am the Greatest: The Adventures of Muhammad Ali",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Il Baracchino",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jefferson Anderson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jelly, Ben & Pogo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jo Kilat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Johnny Cypher in Dimension Zero",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jurassic War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kayko and Kokosh",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lavender Castle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lazor Wulf",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Linus the Lionhearted",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Los Lopeggs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Los Peques",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ludwig",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Magic Boy Kitchener",
+   "aliases": [
+    "Fugui the Little Magic Cook"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Masameer County",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Max Steel Turbo Missions",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Metal Cardbot",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Metalheads",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mia's Magic Playground",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mickey's Mouse Tracks",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Microscopic Milton",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Middle School Moguls",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Miś Kudłatek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mongo Wrestling Alliance",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mother Goose and Grimm",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Motown Magic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nico",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nogalo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Novators",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Oni: Thunder God's Tale",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Out There",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Papadog",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Phantom Investigators",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Philbert Frog",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pigeon Boy",
+   "aliases": [
+    "Pigeon Man"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Planet Cosmo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Prep & Landing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pretzel and the Puppies",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Princess Power",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Project G.e.e.K.e.R.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Puffins",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Purno de Purno",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Q. T. Hush",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Recorded by Arizal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ridley Jones",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ring Raiders",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Robo Story",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rocket & Groot",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rod Rocket",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rude Dog and the Dweebs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Scooby's Mystery Funhouse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Scruffy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sergeant Stripes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shape Island",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shorties Watchin' Shorties",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Siegfried & Roy: Masters of the Impossible",
+   "aliases": [
+    "Masters of the Impossible"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sky Dancers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Soul Quest Overdrive",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Space Angel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Space Mouse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Space Nova",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spirit Rangers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Staines Down Drains",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Starship Regulars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stillwater",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stretch Armstrong and the Flex Fighters",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Strip Law",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Summer Memories",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Super Dave: Daredevil for Hire",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Supernatural Academy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Suraj: The Rising Star",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sydney Sailboat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "TV Funhouse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ten Year Old Tom",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tender Touches",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Terminator Salvation: The Machinima Series",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Testament: The Bible in Animation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Adventures of Abney & Teal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Adventures of Figaro Pho",
+   "aliases": [
+    "The New Adventures of Figaro Pho"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Adventures of Sam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Adventures of Superboy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Adventures of Tenali Raman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The All-New Super Friends Hour",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Blobs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Bravest Knight",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Care Bears Family",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Chosen Adventures",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Dick & Paula Celebrity Special",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Dreaming Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Drinky Crow Show",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Gingerbread Man",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Hanna-Barbera New Cartoon Series",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Hardy Boys",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Haunted House Special: Joseon Exorcism Annals",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Heroes",
+   "aliases": [
+    "The Champions"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Idhun Chronicles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Ink and Paint Club",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Insensitive Princess",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Lampies",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Legend of Calamity Jane",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Legend of Zeta & Ozz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Little Clowns of Happytown",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Magic Key",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Merrie Melodies Show",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The New 3 Stooges",
+   "aliases": [
+    "The New Three Stooges"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Nutty Squirrels Present",
+   "aliases": [
+    "Nutty Dream Land"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Puppy's Further Adventures",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Ricky Gervais Show",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Ripping Friends",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Strange Adventures of Koziolek Matolek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Strange Chores",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The World's Greatest SuperFriends",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Wrong Coast",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Zimmer Twins",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "This Just In!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Thor & Loki: Blood Brothers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tig n' Seek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tigtone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Time Traveler Luke",
+   "aliases": [
+    "TTL",
+    "Time Travel Luke"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Titan Maximum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tom Terrific",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ToonHeads",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tooter Turtle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Totally Tooned In",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tottie: The Story of a Doll's House",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Triple Z",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Trollkins",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Twelve Forever",
+   "aliases": [
+    "12 Forever"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Unsupervised",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "VH1 ILL-ustrated",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vary Peri",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Virtual Hero",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vytor: The Starfire Champion",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Weather Hunters",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Welsh & Shedar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "What's New, Mr. Magoo?",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wibbly Pig",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wicked Willie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Winky Dink and You",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wishenpoof!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Work It Out Wombats!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Xyber 9: New Dawn",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yellow Jacket: The Beach Crazy Cyclist",
+   "aliases": [
+    "Head In The Handlebars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yoko",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zazoo U",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zevo-3",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zoe and Charlie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ZuZu & the Supernuffs",
+   "aliases": [],
+   "rank": 7
   }
- ]
+ ],
+ "deep": 2000
 }

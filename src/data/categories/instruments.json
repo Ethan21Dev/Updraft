@@ -1,8 +1,8 @@
 {
  "id": "instruments",
  "prompt": "Name a musical instrument",
- "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-12",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
+ "built": "2026-12-17",
  "answers": [
   {
    "name": "Violin",
@@ -15297,6 +15297,2715 @@
    "name": "Eo",
    "aliases": [],
    "rank": 7
+  },
+  {
+   "name": "Adjalin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ajayu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Armeeposaune",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bachîn",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bhankora",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Buki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cekuntrung",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Charlie Christian pickup",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Clarinet family",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Daguangxian",
+   "aliases": [
+    "guangxian",
+    "daguanxian",
+    "datongxian"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Damaha",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Datong",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Diaulos",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Duitara",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ESP Eclipse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ESP Kirk Hammett",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ESP Tom Araya",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ekwe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fender White Steel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gaita sanabresa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gandingan a Kayo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guitarra panzona",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hammered chordophone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Huiringua",
+   "aliases": [
+    "kiringua",
+    "quiringua",
+    "cuiringua",
+    "kuiringua"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ibanez RG Prestige",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "K'lông pút",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kalimba",
+   "aliases": [
+    "Hugh Tracey kalimba"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kalumbu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kalyuka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Karawasi",
+   "aliases": [
+    "Krawasi",
+    "Krawasie"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kaʻekeʻeke",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Klaxon",
+   "aliases": [
+    "claxon",
+    "Klaxon horn"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kong mong",
+   "aliases": [
+    "kong ming"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Korg EA-1",
+   "aliases": [
+    "Korg Electribe A",
+    "Korg Electribe EA-1"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kovalevskaya Top",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kozobas",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Leona",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Litungu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Luogu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Manjur",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Masacalla",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Musette bechonnet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Music Man Bongo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Music Man Sterling",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Niutuiqin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Njarka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nogo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Näverlapp",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Octavist",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Organetto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Panchamukha vadyam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pandereta plenera",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Phách",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Salamiyyah",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Salterio",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Samsung Galaxy Buds",
+   "aliases": [
+    "Galaxy Buds"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Schweizer Sackpfeife",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Song loan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spitzharfe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "T'rưng",
+   "aliases": [
+    "dan t'rung"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Taarija",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tamborita calentana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Triola",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Träskofiol",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vintage V100MRPGM Lemon Drop",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vox Mando-Guitar",
+   "aliases": [
+    "mando-guitar"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wireless headphone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yngwie Malmsteen Stratocaster",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Đàn brố",
+   "aliases": [
+    "bro"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Đàn goong",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Đàn hồ",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Đàn tam thập lục",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "80-string koto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ARP Avatar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ARP Pro Soloist",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ARP Quadra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aeolodion",
+   "aliases": [
+    "aeolodicon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "African fiddle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ahenk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alapini veena and ekatantri veena",
+   "aliases": [
+    "ālāpiṇī vīṇā, eka-tantrī vīṇā",
+    "Alpini vina and eka-tantri vina"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alexander violin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Altec Lansing Duplex",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alto sarrusophone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Amakondere",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Amazon Echo Buds",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Amberola",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anasazi flute",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Angular harp",
+   "aliases": [
+    "angular harps"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Array mbira",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Askomandoura",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Assamese musical instruments",
+   "aliases": [
+    "Assamese musical instrument"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Autophone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Auxetophone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aṣíkò",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bamboo clapper",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bandolón",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Banjeaurine",
+   "aliases": [
+    "banjorine"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Banjolin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Baritone sarrusophone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Barrel drum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Basel drum",
+   "aliases": [
+    "Basle drum",
+    "Basler drum"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bass sarrusophone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bedon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bell cymbal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Belleplates",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Belloneon",
+   "aliases": [
+    "bellonion"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Benju",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Benta",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Binayo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blown idiophone",
+   "aliases": [
+    "blown idiophones"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bobre",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bond Electraglide",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Border pipes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bose SoundLink",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Boss SP-303",
+   "aliases": [
+    "Roland SP-303"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Botija",
+   "aliases": [
+    "botijuela"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bourdon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bousine",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Box bass",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Brahms guitar",
+   "aliases": [
+    "cello-guitar"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Brinquinho",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Brommtopp",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bülban",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "C soprano saxophone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Caramusa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cascahuilla",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Catalan shawm",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Catá",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cetra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chabrette",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chadagan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Charvel Surfcaster",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chemnitzer concertina",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chinlili",
+   "aliases": [
+    "Chinlilo,"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chitrali sitar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chompi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Choor",
+   "aliases": [
+    "shoor"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chord organ",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Clay drum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Clonewheel organ",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Combolin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Conical drum",
+   "aliases": [
+    "conical drums"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Conn-O-Sax",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Contrabass sarrusophone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cornettino",
+   "aliases": [
+    "corñio"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cornish bagpipes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crash/ride cymbal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cross-stringing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crotal bell",
+   "aliases": [
+    "crotal",
+    "pellet bell",
+    "rumble bell",
+    "harness bell",
+    "rumbler bell"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Crowdy-crawn",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Culoepuya",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cyberarts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cylinder-back mandolin",
+   "aliases": [
+    "cylinder-back"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cythara",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cảnh",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Daboll trumpet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dead bell",
+   "aliases": [
+    "lych bell",
+    "mort bell",
+    "death bell",
+    "passing bell",
+    "skellet bell"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dean Soltero",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Detuner",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dhaa",
+   "aliases": [
+    "Dha"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Direct-drive turntable",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Directional microphone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Directly struck membranophones",
+   "aliases": [
+    "directly struck drums",
+    "drums struck directly"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Division viol",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Diwas",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Doedelzak",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dolceola",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Drum Buddy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Duet concertina",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dūdas",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "E-mu SP-1200",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "EMS Synthi 100",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "EMS Synthi AKS",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ES-Les Paul",
+   "aliases": [
+    "Gibson ES-Les Paul",
+    "Epiphone ES-Les Paul"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "ESP Jeff Hanneman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ESP LTD SC-607B",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ESP RZK Series",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ESP Viper",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eight-string bass guitar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Electric mandolin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Electrocardiophone",
+   "aliases": [
+    "cardiophone"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Electrostatic pickup",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "English concertina",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ensaasi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Epiphone Coronet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Epiphone Crestwood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Epiphone Jack Casady Signature Bass",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Epiphone Joe Pass Emperor II",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Erikundi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Esterilla",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "EyeHarp",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Federal Signal 3T22/2T22",
+   "aliases": [
+    "3T22",
+    "Federal 3T22",
+    "Federal Signal 3T22"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Federal Signal STH-10",
+   "aliases": [
+    "STH-10"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fender Cabronita Telecaster",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fender J5 Telecaster",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fender Precision Bass Lyte",
+   "aliases": [
+    "Precision Bass Lyte"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fender Stratocaster XII",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fender Zone Bass",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Feu de joie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fiddlesticks",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fish drum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flat-top guitar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Floghera",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flugabone",
+   "aliases": [
+    "flugelbone"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Footed drum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Frame zither",
+   "aliases": [
+    "frame zithers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gaita de saco",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ganurags",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Generalized keyboard",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gibson Chet Atkins SST",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gibson Country Western",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gibson ES-100",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gibson ES-140",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gibson ES-165",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gibson L Series",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gibson Modernistic Series",
+   "aliases": [
+    "Gibson Modernistic"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gittith",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Glass marimba",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gourd mouth organ",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Great Irish warpipes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ground zither",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gubguba",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guitalin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guitarra de canya",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guitarra séptima",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guitarrón argentino",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guitorgan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gumbass",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gumbe",
+   "aliases": [
+    "gumbé drum"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gunjac",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Habbān",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hagström Jimmy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hagström Viking",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Harmoneon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Headless guitar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Heavy metal guitar",
+   "aliases": [
+    "metal guitar"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Heckel-clarina",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hegelung",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Here One",
+   "aliases": [
+    "Here One Wireless Smart Earbuds"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hirtenschalmei",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Holztrompete",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hornophone",
+   "aliases": [
+    "hornaphone"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Huluhu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Huluqin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Härjedalspipa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ibanez AS73",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ibanez Apex",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ibanez GR",
+   "aliases": [
+    "Ibanez GR series",
+    "Ibanez Ghostrider series"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ibanez Musician Bass",
+   "aliases": [
+    "Ibanez MC",
+    "Ibanez Musician",
+    "Ibanez Musician MC"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ikoro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ilimba",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Inline chromatic harp",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Istarski mih",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jackson Y2KV",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jadagan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "James Burton Telecaster",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Janzi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jhyali",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jiaohu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jim Root Telecaster",
+   "aliases": [
+    "Jim Root Fender Telecaster"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kafir harp",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kaisatsuko",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Karamuza",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Karantouzeni",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Karnal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kei",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kent",
+   "aliases": [
+    "Kent guitars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kezaixian",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Khin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Khuuchir",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kingri",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kinnari veena",
+   "aliases": [
+    "Kinnari vina"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kiringi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Klaxophone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Klong song na",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Klong thap",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kokra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kologo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kongahyan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Korean drum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Korean wind chime",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Korg Electribe EM-1",
+   "aliases": [
+    "Korg EM-1",
+    "Electribe M",
+    "Electribe EM-1",
+    "Korg Electribe M"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Korg Electribe R",
+   "aliases": [
+    "ER-1",
+    "Korg ER-1",
+    "Electribe R",
+    "Electribe ER-1",
+    "Korg Electribe ER-1"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Korg Mini Pops",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Korg Minilogue",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Korg Monologue",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Korg Nautilus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Korg Trident",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kuhlohorn",
+   "aliases": [
+    "Kuhlo flugelhorn"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kèn đám ma",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lalitsa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lamzdeliai",
+   "aliases": [
+    "lamzdelis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Laruan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Leadpipe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lincolnshire bagpipes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "LinnDrum Midistudio",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Liujiaoxian",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Livenka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Livika",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lone worker monitoring",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Luntang",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Machete",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maestro FZ-1 Fuzz-Tone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maguhu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maktoum",
+   "aliases": [
+    "maktoom"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mangtong",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mashak",
+   "aliases": [
+    "masak",
+    "mashak bin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Megatar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Memotron",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Miburi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mihbaj",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Minipiano",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Minteki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Misa Kitara",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Monowave",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moog Grandmother",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moog Guitar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moog Mother-32",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moog Opus 3",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moog Rogue",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moog Sonic Six",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moog Sub 37",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moog Werkstatt-Ø1",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mute cornett",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Müsa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "N'vike",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Naqara",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Naqus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nares-jux",
+   "aliases": [
+    "naresyuk",
+    "nars-juh",
+    "naras-yux"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ndzendze",
+   "aliases": [
+    "dzendze"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nodo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nord Piano",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "North Drums",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nunun",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nuzhe",
+   "aliases": [
+    "nüzhə"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Oberheim DSX",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Octavin",
+   "aliases": [
+    "oktavin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Omele",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Omubanda",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Omukuli",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Oterfløyte",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Oudola",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "PH Grand Piano",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Paidi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Palendag",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Palitos",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pamiri rubab",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pandero jarocho",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Parabolic loudspeaker",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pararayki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pedal clavichord",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Phagotum",
+   "aliases": [
+    "phagotus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Philomel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Phonofiddle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Piccolo heckelphone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pifana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pinaka veena",
+   "aliases": [
+    "Pinak",
+    "pināka vīnā",
+    "Pinaki vina"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Piston",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Piva",
+   "aliases": [
+    "piva emiliana"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Plants used as musical instruments",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Podorythmie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Puvama",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pyzhatka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Quinticlave",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Radiodrum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ralé-poussé",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ranat kaeo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ravanne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Realistic Concertmate MG-1",
+   "aliases": [
+    "Moog Concertmate MG-1"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Redoba",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Resonator ukulele",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Riddle drum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ring modulator",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ring of bells",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ring-repique",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Robb Wave Organ",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roland MC-09",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roland MC-4 Microcomposer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roland R-5",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roland SP-606",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roland SP-808",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roland V-Synth",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rot phumphuang",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rotte",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rumbler siren",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Russian bassoon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sallaneh",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Samponha",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sanctuary knocker",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sanhu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sardonyx",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Scottish tenor drum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Seeburg 1000",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Seraphine",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shak-shak",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shyuvr",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sifung",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Silent alarm",
+   "aliases": [
+    "still alarm"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Simple system flute",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sitarla",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Siter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Slim Phatty",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Socavon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Solid State Logic SL 4000",
+   "aliases": [
+    "SSL 4000",
+    "SSL 4000E"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Soprano sarrusophone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sorahi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sordun",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sounding stone",
+   "aliases": [
+    "musical stone"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Souravli",
+   "aliases": [
+    "suravli"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Spinettone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stagemaster",
+   "aliases": [
+    "Squier Stagemaster"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Steinway Vertegrand",
+   "aliases": [
+    "Vertegrand"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stritch",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sub-great bass recorder",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Subu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Swedish cowhorn",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Synare",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Säkkipilli",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "T'yngryng",
+   "aliases": [
+    "tyngryn"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tamalin",
+   "aliases": [
+    "tamale"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tamboo bamboo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Taonga pūoro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tar shehnai",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tarhu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tarpa",
+   "aliases": [
+    "tarpu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Teenage Engineering OP-1",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tembor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tenor cornett",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tenor sarrusophone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tenoroon",
+   "aliases": [
+    "tenor bassoon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tetzilacatl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Thanjavur veena",
+   "aliases": [
+    "Thanjavur Veenai"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Strat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tiexianzai",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Timbrel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Timbrh",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tiorbino",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tiqin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Titti",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tochacatl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tokari",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Toubeleki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Traditional Cambodian musical instruments",
+   "aliases": [
+    "Cambodian musical instrument",
+    "traditional Cambodian musical instrument"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Traditional French musical instruments",
+   "aliases": [
+    "French musical instrument",
+    "traditional French musical instrument"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Treble voice",
+   "aliases": [
+    "child's voice"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tricordia",
+   "aliases": [
+    "tricordio",
+    "trichordia"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tripflare",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tritantri veena",
+   "aliases": [
+    "tritantri vina"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Triveni veena",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Trombonium",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tsintsila",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tuhu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tulum-zurna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tungna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Turkish musical instruments",
+   "aliases": [
+    "Turkish musical instrument"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "UE ROLL",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Udaka vadya",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ugal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ugandan traditional musical instruments",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ugly stick",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Uhadi musical bow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ulla",
+   "aliases": [
+    "unla"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Univox 'Lectra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Univox Hi-Flier",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Unpitched percussion instrument",
+   "aliases": [
+    "untuned percussion instrument"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Uruttu chenda",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vaccine",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Variophon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Veekku chenda",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Venue",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vest frottoir",
+   "aliases": [
+    "frottoir"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vibratosax",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Viola amarantina",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Viola beiroa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Viola braguesa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Viola de Queluz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Viola toeira",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Violinzither",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Violí de bufa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vistalite Drums",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Volca Beats",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vox Maris",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Welsh bagpipes",
+   "aliases": [
+    "Welsh bagpipe"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Whirly tube",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wood scraper block",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Xiqin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Xirula",
+   "aliases": [
+    "txirula"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Xylosynth",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yamaha CP88-73",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yamaha CS-15",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yamaha PortaSound",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yamaha RX-5",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yamaha SY85",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yaogu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yelatáj chos woley",
+   "aliases": [
+    "yelataj chas woley"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Zerbaghali",
+   "aliases": [
+    "zerbghali"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Zhangu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Đàn đá",
+   "aliases": [],
+   "rank": 7
   }
- ]
+ ],
+ "deep": 2000
 }

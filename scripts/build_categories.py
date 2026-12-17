@@ -36,7 +36,7 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 USER_AGENT = (
@@ -58,6 +58,8 @@ OUT_DIR = Path(__file__).resolve().parent.parent / "src" / "data" / "categories"
 BAND_SHARES = (0.06, 0.09, 0.12, 0.15, 0.18, 0.20, 0.20)
 
 MAX_ALIASES = 15
+# The deep tail keeps fewer, to keep each category's file small.
+TAIL_ALIASES = 6
 
 
 @dataclass
@@ -130,6 +132,16 @@ class CategorySpec:
     redirect_share: float = 1.0
     # A pattern cut from a name to make a short alias: "Mount Everest" -> "Everest".
     short_form: str = ""
+    # A deep tail: up to `deep_pool` more Wikidata items (from `deep_where`, or
+    # `wd_where` when that's blank) with at least `deep_min_links` sitelinks,
+    # added after the ranked list as rank 7. Niche answers players know count,
+    # while the ranks of the main list stay as they were. Tail items need no
+    # page views or article lengths, only Wikidata, so they're cheap. They pass
+    # `include`/`exclude` (or `deep_include` when set) like any candidate.
+    deep_where: str = ""
+    deep_min_links: int = 2
+    deep_pool: int = 0
+    deep_include: str | None = None
 
 
 # Big, long-running shows that "Name a TV show" adds by hand.
@@ -425,6 +437,15 @@ CATEGORIES: list[CategorySpec] = [
             "Golden Retriever": ["Golden"],
             "Dachshund": ["Doxie", "Wiener dog", "Weiner dog", "Sausage dog", "Wiener"],
             "Australian Shepherd": ["Aussie"],
+            # Breeds people call by their first word alone.
+            "Catahoula Leopard Dog": ["Catahoula"],
+            "Bergamasco Shepherd Dog": ["Bergamasco"],
+            "Kangal Shepherd Dog": ["Kangal", "Anatolian Shepherd", "Anatolian"],
+            "Romanian Mioritic Shepherd Dog": ["Mioritic"],
+            "Bernese Mountain Dog": ["Bernese", "Berner"],
+            "Rhodesian Ridgeback": ["Ridgeback"],
+            "Cavalier King Charles Spaniel": ["Cavalier"],
+            "Staffordshire Bull Terrier": ["Staffy", "Staffie"],
         },
     ),
     CategorySpec(
@@ -638,6 +659,13 @@ WORLD_NAMESAKES = [
     "Cambridge", "Oxford", "Bristol", "Plymouth", "Halifax", "Victoria", "Kingston", "Belgrade", "Smyrna",
 ]
 
+# Namesakes that are well-known US cities in their own right ("Birmingham" for
+# a US city means Alabama), so they still count there.
+US_NAMESAKES_KEPT = {
+    "Birmingham", "Toledo", "Alexandria", "Cambridge", "Odessa", "Manchester", "Vancouver", "Naples", "Athens",
+    "Bethlehem", "Troy", "Victoria", "Lebanon", "Syracuse", "Plymouth", "Kingston", "York", "Smyrna",
+}
+
 WD_CATEGORIES: list[CategorySpec] = [
     # Sports
     wd("nfl_players", "Name an NFL player",
@@ -688,7 +716,9 @@ WD_CATEGORIES: list[CategorySpec] = [
     wd("movies_2010s", "Name a movie from the 2010s", decade(2010), wd_pool=3000, strict_aliases=True),
     wd("animated_movies", "Name an animated movie",
        "{ VALUES ?c { wd:Q202866 wd:Q29168811 wd:Q20650540 } ?item wdt:P31 ?c } UNION { ?item wdt:P31 wd:Q11424 ; wdt:P136 wd:Q202866 }",
-       wd_pool=2500, strict_aliases=True),
+       wd_pool=2500, strict_aliases=True,
+       # Animated films Wikidata files only as films.
+       titles=["The Iron Giant", "The Mitchells vs. the Machines", "Who Framed Roger Rabbit", "Cool World"]),
     wd("horror_movies", "Name a horror movie", "?item wdt:P31 wd:Q11424 ; wdt:P136 wd:Q200092 .", wd_pool=3000,
        strict_aliases=True),
     wd("anime", "Name an anime", "VALUES ?c { wd:Q63952888 wd:Q1107 } ?item wdt:P31 ?c .", wd_pool=1500,
@@ -716,6 +746,8 @@ WD_CATEGORIES: list[CategorySpec] = [
     wd("gods", "Name a god or goddess", "?item wdt:P31/wdt:P279* wd:Q178885 .", wd_pool=3000,
        extra_aliases={"Zeus": ["Jupiter"]}),
     wd("wars", "Name a war", "?item wdt:P31/wdt:P279? wd:Q198 .", wd_pool=1500, min_answers=500,
+       # Wikidata files the Emu War as a military operation, a class too broad to take whole.
+       titles=["Emu War"],
        extra_aliases={"World War II": ["WW2", "WWII", "Second World War"], "World War I": ["WW1", "WWI", "First World War", "Great War"]}),
     wd("instruments", "Name a musical instrument", "?item wdt:P279+ wd:Q34379 .", wd_pool=2200,
        include=r".", blank_title=r".",
@@ -738,14 +770,14 @@ WD_CATEGORIES: list[CategorySpec] = [
     wd("mountains", "Name a mountain", "?item wdt:P31 wd:Q8502 .", wd_min_links=10, wd_pool=2500,
        short_form=r"^(Mount|Mt\.?|Monte|Mont)\s+", comma_name=True),
     wd("islands", "Name an island", "VALUES ?c { wd:Q23442 wd:Q112099 } ?item wdt:P31 ?c .", wd_min_links=10, wd_pool=2500,
-       short_form=r"\s+Island$|^Isle of\s+", comma_name=True,
+       short_form=r"\s+Islands?$|^Isle of\s+", comma_name=True,
        titles=['Sicily', 'Tasmania', 'Manhattan', 'Sardinia', 'Corsica', 'Hawaii (island)', 'Maui', 'Oahu', 'Puerto Rico', 'Iceland', 'Great Britain', 'Cuba', 'Jamaica', 'Sri Lanka', 'Taiwan', 'Java', 'Sumatra', 'Honshu', 'Hokkaido']),
     wd("volcanoes", "Name a volcano", "?item wdt:P31/wdt:P279* wd:Q8072 .", wd_pool=1300,
        short_form=r"^(Mount|Mt\.?)\s+|\s+Volcano$", comma_name=True,
        titles=['Krakatoa', 'Mount Vesuvius', 'Mount St. Helens', 'Mount Fuji', 'Eyjafjallajökull', 'Mount Pinatubo']),
     wd("us_cities", "Name a US city",
        "{ ?item wdt:P31 wd:Q1093829 } UNION { ?item wdt:P31/wdt:P279 wd:Q1093829 }",
-       wd_pool=4000, limit=2500, comma_name=True, reject=WORLD_NAMESAKES,
+       wd_pool=4000, limit=2500, comma_name=True, reject=[c for c in WORLD_NAMESAKES if c not in US_NAMESAKES_KEPT],
        extra_aliases={"New York City": ["NYC", "New York"], "Los Angeles": ["LA"], "Washington, D.C.": ["DC", "Washington DC"],
                       "Las Vegas": ["Vegas"], "Philadelphia": ["Philly"], "San Francisco": ["San Fran", "SF"]},
        titles=['Chicago', 'Los Angeles', 'Phoenix, Arizona', 'San Diego', 'San Antonio', 'Austin, Texas', 'Denver', 'Miami', 'Las Vegas', 'Nashville, Tennessee', 'Portland, Oregon', 'Honolulu', 'Anchorage, Alaska', 'Orlando, Florida', 'Memphis, Tennessee']),
@@ -758,20 +790,138 @@ WD_CATEGORIES: list[CategorySpec] = [
                       "Netherlands": ["Holland"], "United Arab Emirates": ["UAE"], "Vatican City": ["Vatican"]}),
     # Food and things
     wd("cheeses", "Name a cheese", "{ ?item wdt:P279+ wd:Q10943 } UNION { ?item wdt:P31/wdt:P279* wd:Q10943 }",
-       wd_pool=700, min_answers=300, redirect_share=1.0, short_form=r"\s+cheese$"),
+       wd_pool=700, min_answers=300, redirect_share=1.0, short_form=r"\s+cheese$",
+       titles=["Halloumi", "Labneh"], extra_aliases={"Monterey Jack": ["Pepper jack", "Jack cheese"]}),
     wd("restaurant_chains", "Name a restaurant chain", "VALUES ?c { wd:Q18509232 wd:Q18534542 wd:Q18654742 wd:Q76212517 } ?item wdt:P31 ?c .",
        wd_pool=800, min_answers=150, redirect_share=1.0,
        extra_aliases={"McDonald's": ["McDonalds", "Mickey D's"], "Kentucky Fried Chicken": ["KFC"]}),
     wd("chemical_elements", "Name a chemical element", "?item wdt:P31 wd:Q11344 ; wdt:P1086 ?z . FILTER(?z <= 118)",
        wd_min_links=1, wd_pool=200, min_answers=110, redirect_share=1.0),
     wd("car_brands", "Name a car brand", "?item wdt:P31 wd:Q786820 .", wd_pool=1700, redirect_share=1.0,
-       short_form=r"\s+(Motor Company|Motor Corporation|Motors|Automobiles|Cars|Motor Co\.|AG|S\.p\.A\.|Group)$",
+       short_form=r"\s+(Motor Company|Motor Corporation|Motors|Automobiles|Automobili|Automotive|Cars|Motor Co\.|AG|S\.p\.A\.|Group)$",
        extra_aliases={"Mercedes-Benz": ["Mercedes", "Benz"], "Volkswagen": ["VW"], "Chevrolet": ["Chevy"],
                       "Bayerische Motoren Werke": ["BMW"]},
        titles=['Mercedes-Benz', 'Tesla, Inc.', 'Rivian', 'Lucid Motors', 'Polestar']),
 ]
 
 CATEGORIES += WD_CATEGORIES
+
+# The deep tail of each prompt (see `deep_pool`): niche answers past the ranked
+# list, so a player's obscure but right answer counts. A blank where reuses the
+# category's own `wd_where`. Closed sets (countries, elements) need none.
+_FILMS = "VALUES ?fc { wd:Q11424 wd:Q24869 wd:Q29168811 wd:Q202866 wd:Q20650540 } ?item wdt:P31 ?fc ; wdt:P577 ?d . "
+
+
+def _decade(start: int) -> str:
+    return _FILMS + f'FILTER(?d >= "{start}-01-01T00:00:00Z"^^xsd:dateTime && ?d < "{start + 10}-01-01T00:00:00Z"^^xsd:dateTime)'
+
+
+NOT_VILLAIN = r"^(?!.*villain)"
+US_STATE_NAMES = [
+    "Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", "Connecticut", "Delaware", "Florida", "Georgia",
+    "Hawaii", "Idaho", "Illinois", "Indiana", "Iowa", "Kansas", "Kentucky", "Louisiana", "Maine", "Maryland",
+    "Massachusetts", "Michigan", "Minnesota", "Mississippi", "Missouri", "Montana", "Nebraska", "Nevada", "New Hampshire",
+    "New Jersey", "New Mexico", "New York", "North Carolina", "North Dakota", "Ohio", "Oklahoma", "Oregon", "Pennsylvania",
+    "Rhode Island", "South Carolina", "South Dakota", "Tennessee", "Texas", "Utah", "Vermont", "Virginia", "Washington",
+    "West Virginia", "Wisconsin", "Wyoming",
+]
+DEEP: dict[str, dict] = {
+    # Prompts built from Wikipedia lists
+    "tv_stars": dict(deep_where="VALUES ?job { wd:Q10798782 wd:Q947873 } ?item wdt:P106 ?job .", deep_min_links=10, deep_pool=9000),
+    "bands": dict(deep_where="VALUES ?c { wd:Q215380 wd:Q5741069 wd:Q641066 wd:Q216337 } ?item wdt:P31 ?c .", deep_min_links=3, deep_pool=10000),
+    "nba_players": dict(deep_where="?item wdt:P106 wd:Q3665646 ; wdt:P54 ?team . ?team wdt:P118 wd:Q155223 .", deep_pool=6000),
+    "tv_shows": dict(deep_where="VALUES ?c { wd:Q5398426 wd:Q15416 wd:Q1259759 wd:Q526877 } ?item wdt:P31 ?c .", deep_min_links=4, deep_pool=10000),
+    "world_cities": dict(
+        deep_where="VALUES ?c { wd:Q515 wd:Q1549591 wd:Q5119 wd:Q3957 wd:Q200250 wd:Q1637706 } ?item wdt:P31 ?c . MINUS { ?item wdt:P17 wd:Q30 }",
+        deep_min_links=8, deep_pool=10000),
+    "dog_breeds": dict(deep_where="?item wdt:P31 wd:Q39367 .", deep_min_links=1, deep_pool=2000),
+    "movies_1990s": dict(deep_where=_decade(1990), deep_min_links=4, deep_pool=8000),
+    "video_games": dict(deep_where="?item wdt:P31 wd:Q7889 .", deep_min_links=6, deep_pool=10000),
+    "singers": dict(deep_where="VALUES ?job { wd:Q177220 wd:Q488205 } ?item wdt:P106 ?job .", deep_min_links=8, deep_pool=10000),
+    "dinosaurs": dict(deep_where="?item wdt:P171+ wd:Q430 ; wdt:P105 wd:Q34740 .", deep_pool=6000,
+                      # Birds are dinosaurs too, but not what the prompt means.
+                      deep_include=r"^(?!.*\b(birds?|avian|avialan)\b).*(dinosaur|reptile|theropod|sauropod|ornithopod|ceratops)"),
+    "scientists": dict(
+        deep_where="VALUES ?job { wd:Q901 wd:Q169470 wd:Q593644 wd:Q864503 wd:Q170790 wd:Q11063 wd:Q520549 wd:Q2374149 "
+                   "wd:Q350979 wd:Q82594 } ?item wdt:P106 ?job .",
+        deep_min_links=8, deep_pool=10000),
+    # Prompts built from Wikidata
+    "nfl_players": dict(deep_pool=8000),
+    "mlb_players": dict(deep_pool=8000),
+    # Newer players often have no league of their own, only their teams'.
+    "nhl_players": dict(deep_where="?item wdt:P106 wd:Q11774891 ; wdt:P54 ?team . ?team wdt:P118 wd:Q1215892 .", deep_pool=7000),
+    "soccer_players": dict(deep_min_links=20, deep_pool=10000),
+    "tennis_players": dict(deep_min_links=3, deep_pool=6000),
+    "boxers": dict(deep_min_links=3, deep_pool=6000),
+    "wrestlers": dict(deep_pool=6000),
+    "f1_drivers": dict(deep_min_links=1, deep_pool=3000),
+    "sports": dict(deep_where="VALUES ?c { wd:Q349 wd:Q31629 wd:Q2312410 wd:Q43767805 wd:Q216048 } ?item wdt:P31 ?c .",
+                   deep_min_links=1, deep_pool=4000),
+    "soccer_clubs": dict(
+        deep_where="{ VALUES ?c { wd:Q476028 wd:Q103229495 } ?item wdt:P31 ?c } UNION { ?item wdt:P31 wd:Q847017 ; wdt:P641 wd:Q2736 }",
+        deep_min_links=4, deep_pool=9000),
+    "rappers": dict(deep_pool=8000),
+    # Every tail item already has comedian as a job; many are described only as actors.
+    "comedians": dict(deep_pool=7000, deep_include=""),
+    "movie_stars": dict(deep_where="?item wdt:P106 wd:Q33999 .", deep_min_links=20, deep_pool=9000),
+    "film_directors": dict(deep_min_links=5, deep_pool=8000),
+    "youtubers": dict(deep_min_links=1, deep_pool=4000),
+    "songs": dict(deep_min_links=3, deep_pool=10000),
+    "albums": dict(deep_min_links=3, deep_pool=8000),
+    "movies_1980s": dict(deep_where=_decade(1980), deep_min_links=4, deep_pool=8000),
+    "movies_2000s": dict(deep_where=_decade(2000), deep_min_links=4, deep_pool=8000),
+    "movies_2010s": dict(deep_where=_decade(2010), deep_min_links=4, deep_pool=8000),
+    "animated_movies": dict(deep_pool=6000),
+    "horror_movies": dict(deep_pool=6000),
+    "anime": dict(deep_where="VALUES ?c { wd:Q63952888 wd:Q1107 wd:Q21198342 wd:Q20650540 wd:Q220898 wd:Q113687694 } ?item wdt:P31 ?c .",
+                  deep_pool=6000),
+    "cartoons": dict(deep_where="VALUES ?c { wd:Q117467246 wd:Q581714 } ?item wdt:P31 ?c .", deep_pool=6000),
+    # Heroes, and members of a superhero team (Wikidata files many heroes, like
+    # Squirrel Girl, only as comics characters, alongside the villains).
+    "superheroes": dict(
+        deep_where="{ ?item wdt:P31 wd:Q188784 } UNION { ?item wdt:P106 wd:Q188784 } "
+                   "UNION { ?item wdt:P463 ?team . ?team wdt:P31 wd:Q15720567 }",
+        deep_min_links=2, deep_pool=3000, deep_include=NOT_VILLAIN,
+        # Villains and supporting cast who once joined a hero team.
+        skip_titles=["Doctor Doom", "Poison Ivy", "Doctor Octopus", "Sabretooth", "Amanda Waller", "Mercy Graves",
+                     "Andreas von Strucker", "Henry Peter Gyrich", "Veranke", "Lady Shiva", "Cheshire", "Floronic Man",
+                     "Madelyne Pryor", "Brainiac 8", "Silver Samurai", "Maria Hill", "Steve Trevor", "Moira MacTaggert",
+                     "Dum Dum Dugan", "Flash Thompson", "Larry Lance", "Snapper Carr", "Felicity Smoak", "Sue Dibny",
+                     "Kenuichio Harada", "Inza Cramer", "Thomas Kalmaku", "Abigail Brand", "Drusilla", "Madison Jeffries"]),
+    "nintendo_games": dict(
+        deep_where="VALUES ?c { wd:Q7889 wd:Q7058673 } ?item wdt:P31 ?c . { ?item wdt:P123 wd:Q8093 } UNION { ?item wdt:P178 wd:Q8093 }",
+        deep_min_links=1, deep_pool=3000),
+    "board_games": dict(deep_where="VALUES ?c { wd:Q131436 wd:Q3244175 wd:Q1150710 } ?item wdt:P31 ?c .", deep_min_links=1, deep_pool=4000,
+                        deep_include=r"^(?!.*(role-playing|video game|card game|collectible))"),
+    "authors": dict(deep_min_links=6, deep_pool=10000),
+    "painters": dict(deep_min_links=5, deep_pool=8000),
+    "books": dict(deep_where="VALUES ?c { wd:Q7725634 wd:Q8261 wd:Q571 } ?item wdt:P31 ?c .", deep_min_links=3, deep_pool=8000),
+    "paintings": dict(deep_min_links=2, deep_pool=5000),
+    "gods": dict(deep_min_links=2, deep_pool=6000),
+    "wars": dict(deep_min_links=1, deep_pool=4000),
+    "instruments": dict(deep_min_links=2, deep_pool=4000),
+    "programming_languages": dict(deep_min_links=1, deep_pool=3000),
+    "birds": dict(deep_min_links=6, deep_pool=8000),
+    "mammals": dict(deep_min_links=6, deep_pool=8000),
+    "horse_breeds": dict(deep_min_links=1, deep_pool=2000),
+    "rivers": dict(deep_where="VALUES ?c { wd:Q4022 wd:Q47521 } ?item wdt:P31 ?c .", deep_min_links=5, deep_pool=9000),
+    "mountains": dict(deep_min_links=4, deep_pool=9000),
+    "islands": dict(deep_where="VALUES ?c { wd:Q23442 wd:Q112099 wd:Q33837 wd:Q1402592 } ?item wdt:P31 ?c .",
+                    deep_min_links=4, deep_pool=9000),
+    "volcanoes": dict(deep_min_links=1, deep_pool=4000),
+    # Small towns named after a state ("Oregon, Ohio") would let a state pass as a city.
+    "us_cities": dict(deep_min_links=2, deep_pool=9000, skip_titles=US_STATE_NAMES),
+    "cheeses": dict(deep_min_links=1, deep_pool=3000),
+    "restaurant_chains": dict(
+        deep_where="{ VALUES ?c { wd:Q18509232 wd:Q18534542 wd:Q18654742 wd:Q76212517 } ?item wdt:P31 ?c } "
+                   "UNION { VALUES ?ind { wd:Q1196486 wd:Q11707 } ?item wdt:P452 ?ind }",
+        deep_min_links=1, deep_pool=4000),
+    "car_brands": dict(
+        deep_where="{ VALUES ?c { wd:Q786820 wd:Q10429667 } ?item wdt:P31 ?c } UNION { ?item wdt:P31 wd:Q431289 ; wdt:P1056 wd:Q1420 } "
+                   "UNION { ?item wdt:P31 wd:Q431289 ; wdt:P452 wd:Q190117 }",
+        deep_min_links=1, deep_pool=4000),
+}
+CATEGORIES = [replace(c, **DEEP.get(c.id, {})) for c in CATEGORIES]
 
 # ---------------------------------------------------------------- HTTP
 
@@ -871,8 +1021,9 @@ def sparql(query: str, retries: int = 8) -> list[dict]:
         )
         try:
             with urllib.request.urlopen(req, timeout=90) as resp:
-                rows = json.load(resp)["results"]["bindings"]
-        except (urllib.error.URLError, TimeoutError) as exc:
+                # Wikidata labels can hold raw control characters.
+                rows = json.loads(resp.read().decode("utf-8"), strict=False)["results"]["bindings"]
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
             print(f"    Wikidata busy ({exc}); retrying", file=sys.stderr)
             time.sleep(10 * (attempt + 1))
             continue
@@ -1371,30 +1522,96 @@ def restore_extra_aliases(rows: list[Row], extra: dict[str, list[str]]) -> None:
             r.aliases.insert(0, a)
 
 
-def to_category_json(spec: CategorySpec, rows: list[Row]) -> dict:
+def to_category_json(spec: CategorySpec, rows: list[Row], tail: list[Row] | None = None) -> dict:
     rows = sorted(rows, key=lambda r: (-r.score, r.name))
+    tail = tail or []
     ranks = assign_ranks(len(rows))
     reject = list(spec.reject)
     if spec.reject_countries:
-        answer_keys = {key(n) for r in rows for n in [r.name, *r.aliases]}
+        answer_keys = {key(n) for r in rows + tail for n in [r.name, *r.aliases]}
         reject += [c for c in country_names() if key(c) not in answer_keys]
-    extra = {"reject": sorted(set(reject), key=str.lower)} if reject else {}
+    extra: dict = {"reject": sorted(set(reject), key=str.lower)} if reject else {}
+    main = sorted(
+        [{"name": r.name, "aliases": r.aliases, "rank": rank} for r, rank in zip(rows, ranks)]
+        + [
+            {"name": name, "aliases": aliases, "rank": rank}
+            for name, (rank, aliases) in spec.extra_answers.items()
+            if key(name) not in {key(r.name) for r in rows}
+        ],
+        key=lambda a: a["rank"],
+    )
+    main_keys = {key(a["name"]) for a in main}
+    deep = [{"name": r.name, "aliases": r.aliases, "rank": 7} for r in tail if key(r.name) not in main_keys]
+    if deep:
+        # Answers from this index on are the deep tail: the game allows them
+        # one typo fewer, so a misspelled famous name can't land on one.
+        extra["deep"] = len(main)
     return {
         "id": spec.id,
         "prompt": spec.prompt,
-        "source": "English Wikipedia lists, page views (last 60 days) and language counts",
+        "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
         "built": time.strftime("%Y-%m-%d"),
-        "answers": sorted(
-            [{"name": r.name, "aliases": r.aliases, "rank": rank} for r, rank in zip(rows, ranks)]
-            + [
-                {"name": name, "aliases": aliases, "rank": rank}
-                for name, (rank, aliases) in spec.extra_answers.items()
-                if key(name) not in {key(r.name) for r in rows}
-            ],
-            key=lambda a: a["rank"],
-        ),
+        "answers": main + deep,
         **extra,
     }
+
+
+def deep_tail(spec: CategorySpec, core: list[Row]) -> list[Row]:
+    """Niche answers past the ranked list, most sitelinks first (see `deep_pool`).
+
+    A tail answer never takes a name or alias from the ranked list, and keeps an
+    alias only when no other tail answer shares it. People get their surname
+    alone only when nobody else in either list has it.
+    """
+    if not spec.deep_pool:
+        return []
+    sub = replace(
+        spec,
+        wd_where=spec.deep_where or spec.wd_where,
+        wd_min_links=spec.deep_min_links,
+        wd_pool=spec.deep_pool,
+        include=spec.include if spec.deep_include is None else spec.deep_include,
+    )
+    core_titles = {r.title for r in core}
+    pages = [p for p in wikidata_items(sub) if p["title"] not in core_titles and fits(p, sub)]
+    taken = {key(r.name) for r in core} | {key(a) for r in core for a in r.aliases}
+    rows = [
+        r
+        for r in make_rows([(p["title"], float(SITELINKS.get(p["title"], 0))) for p in pages], spec.deep_pool,
+                           spec.comma_name, spec.alias_drop)
+        if key(r.name) not in taken and r.name not in spec.skip_titles
+    ]
+    for r in rows:
+        preferred: list[str] = []
+        if spec.short_form:
+            short = re.sub(spec.short_form, "", r.name).strip()
+            if short and short != r.name:
+                preferred.append(short)
+        if spec.alias_drop:
+            preferred.append(re.sub(spec.alias_drop, "", r.name, flags=re.I).strip())
+        if clean_label(r.title) != r.name:
+            preferred.append(clean_label(r.title))
+        set_aliases(r, WD_ALIASES.get(r.title, []), preferred, spec.strict_aliases)
+        r.aliases = r.aliases[:TAIL_ALIASES]
+    tail_names = {key(r.name) for r in rows}
+    count: dict[str, int] = {}
+    for r in rows:
+        for a in r.aliases:
+            count[key(a)] = count.get(key(a), 0) + 1
+    for r in rows:
+        r.aliases = [a for a in r.aliases if key(a) not in taken | tail_names and count[key(a)] == 1]
+    if spec.people:
+        holders: dict[str, int] = {}
+        for r in core + rows:
+            s = surname(r.name)
+            if s:
+                holders[key(s)] = holders.get(key(s), 0) + 1
+        used = taken | tail_names | set(count)
+        for r in rows:
+            s = surname(r.name)
+            if s and holders[key(s)] == 1 and key(s) not in used:
+                r.aliases.append(s)
+    return rows
 
 
 def build(spec: CategorySpec) -> tuple[dict, list[dict]]:
@@ -1445,7 +1662,10 @@ def build(spec: CategorySpec) -> tuple[dict, list[dict]]:
         set_aliases(r, redirects.get(r.title, []) + WD_ALIASES.get(r.title, []), preferred, spec.strict_aliases)
     finish_aliases(rows, spec.people)
     restore_extra_aliases(rows, spec.extra_aliases)
-    data = to_category_json(spec, rows)
+    tail = deep_tail(spec, rows)
+    if tail:
+        print(f"[{spec.id}] deep tail: {len(tail)} more answers")
+    data = to_category_json(spec, rows, tail)
     if len(data["answers"]) < spec.min_answers:
         raise RuntimeError(f"only {len(data['answers'])} answers (need {spec.min_answers})")
     rejected = [{"title": p["title"], "desc": shortdesc(p)} for p in pages if p["title"] not in seen and not fits(p, spec)]

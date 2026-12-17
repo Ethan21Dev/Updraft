@@ -1,8 +1,8 @@
 {
  "id": "f1_drivers",
  "prompt": "Name a Formula 1 driver",
- "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-12",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
+ "built": "2026-12-17",
  "answers": [
   {
    "name": "Lewis Hamilton",
@@ -7742,6 +7742,33 @@
     "Elder"
    ],
    "rank": 7
+  },
+  {
+   "name": "Bob Cleberg",
+   "aliases": [
+    "Cleberg"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bruce Jacobi",
+   "aliases": [
+    "Jacobi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Geoff Richardson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roy Sherman",
+   "aliases": [
+    "Sherman"
+   ],
+   "rank": 7
   }
- ]
+ ],
+ "deep": 979
 }

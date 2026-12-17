@@ -1,8 +1,8 @@
 {
  "id": "wars",
  "prompt": "Name a war",
- "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-12",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
+ "built": "2026-12-17",
  "answers": [
   {
    "name": "Russo-Ukrainian war",
@@ -188,26 +188,6 @@
    "rank": 1
   },
   {
-   "name": "World War II",
-   "aliases": [
-    "WW2",
-    "WWII",
-    "Second World War",
-    "IIWW",
-    "WW11",
-    "WWTWO",
-    "Axis War",
-    "War World 2",
-    "2 World War",
-    "WorldWarTwo",
-    "Greater War",
-    "Great War 2",
-    "World War ll",
-    "World War 11"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Iran–Iraq War",
    "aliases": [
     "Imposed War",
@@ -224,6 +204,26 @@
     "Saddam's Qadissiyah",
     "Saddām's Qādisiyyah",
     "1980 Middle East War"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "World War II",
+   "aliases": [
+    "WW2",
+    "WWII",
+    "Second World War",
+    "IIWW",
+    "WW11",
+    "WWTWO",
+    "Axis War",
+    "War World 2",
+    "2 World War",
+    "WorldWarTwo",
+    "Greater War",
+    "Great War 2",
+    "World War ll",
+    "World War 11"
    ],
    "rank": 1
   },
@@ -430,26 +430,6 @@
    "rank": 1
   },
   {
-   "name": "Second Sino-Japanese War",
-   "aliases": [
-    "Kàngrì",
-    "Kang Zhan",
-    "Oil embargo",
-    "WW2 in China",
-    "Anti-Fascist War",
-    "Anti-Japanese War",
-    "War of Resistance",
-    "Shōwa–Chinese War",
-    "Sino-Japanese War II",
-    "2nd Sino-Japanese war",
-    "Second Sino-Japan War",
-    "China in World War II",
-    "World War II in China",
-    "Second China-Japan War"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Six-Day War",
    "aliases": [
     "6DW",
@@ -471,23 +451,22 @@
    "rank": 1
   },
   {
-   "name": "Falklands War",
+   "name": "Second Sino-Japanese War",
    "aliases": [
-    "Malvinas War",
-    "Falkland war",
-    "Thatcher's War",
-    "Malvinas Crisis",
-    "Falklands Crisis",
-    "Falkland Conflict",
-    "Malvinas Conflict",
-    "Falklands Conflict",
-    "Falklands Campaign",
-    "South Atlantic War",
-    "Guerra de Malvinas",
-    "Operation Corporate",
-    "Anglo-Argentine War",
-    "Falkland Islands War",
-    "Falklands Task Force"
+    "Kàngrì",
+    "Kang Zhan",
+    "Oil embargo",
+    "WW2 in China",
+    "Anti-Fascist War",
+    "Anti-Japanese War",
+    "War of Resistance",
+    "Shōwa–Chinese War",
+    "Sino-Japanese War II",
+    "North China Incident",
+    "2nd Sino-Japanese war",
+    "Second Sino-Japan War",
+    "China in World War II",
+    "World War II in China"
    ],
    "rank": 1
   },
@@ -509,6 +488,27 @@
     "Dispute of Kashmir",
     "Conflict in Kashmir",
     "Kashmir controversy"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Falklands War",
+   "aliases": [
+    "Malvinas War",
+    "Falkland war",
+    "Thatcher's War",
+    "Malvinas Crisis",
+    "Falklands Crisis",
+    "Falkland Conflict",
+    "Malvinas Conflict",
+    "Falklands Conflict",
+    "Falklands Campaign",
+    "South Atlantic War",
+    "Guerra de Malvinas",
+    "Operation Corporate",
+    "Anglo-Argentine War",
+    "Falkland Islands War",
+    "Falklands Task Force"
    ],
    "rank": 1
   },
@@ -615,27 +615,6 @@
    "rank": 1
   },
   {
-   "name": "War of 1812",
-   "aliases": [
-    "1812 war",
-    "War of 1811",
-    "1812, War of",
-    "The war 1812",
-    "Mr. Madison's War",
-    "Invasion of Canada",
-    "Anglo–American War",
-    "British-American War",
-    "American War of 1812",
-    "2nd Independence War",
-    "Canadian-American War",
-    "American War of 1812-15",
-    "Anglo-American War of 1812",
-    "Second American Revolution",
-    "American War of 1812 to 1815"
-   ],
-   "rank": 1
-  },
-  {
    "name": "2006 Lebanon War",
    "aliases": [
     "July war",
@@ -653,6 +632,27 @@
     "2006 Lebanese War",
     "2006 Israel crisis",
     "Second Lebanon War"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "War of 1812",
+   "aliases": [
+    "1812 war",
+    "War of 1811",
+    "1812, War of",
+    "The war 1812",
+    "Mr. Madison's War",
+    "Invasion of Canada",
+    "Anglo–American War",
+    "British-American War",
+    "American War of 1812",
+    "2nd Independence War",
+    "Canadian-American War",
+    "American War of 1812-15",
+    "Anglo-American War of 1812",
+    "Second American Revolution",
+    "American War of 1812 to 1815"
    ],
    "rank": 1
   },
@@ -841,27 +841,6 @@
    "rank": 1
   },
   {
-   "name": "Chinese Civil War",
-   "aliases": [
-    "Red Chinese",
-    "Guógòng Nèizhàn",
-    "1949 Revolution",
-    "China Civil War",
-    "Chinese civl war",
-    "China's civil war",
-    "Chinese cival war",
-    "Kuo Kung Nei Chan",
-    "Civil War of China",
-    "Revolution of 1949",
-    "Chinese Revolution",
-    "Ten-Year Civil War",
-    "Ten Year's Civil War",
-    "KMT-CPC United Fronts",
-    "First Chinese Civil War"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Russian Civil War",
    "aliases": [
     "Russia Civil War",
@@ -887,6 +866,27 @@
     "Pearl River Campaign",
     "First Anglo-Chinese War",
     "First Opium War, First Anglo-Chinese War"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Chinese Civil War",
+   "aliases": [
+    "Red Chinese",
+    "Guógòng Nèizhàn",
+    "1949 Revolution",
+    "China Civil War",
+    "Chinese civl war",
+    "China's civil war",
+    "Chinese cival war",
+    "Kuo Kung Nei Chan",
+    "Civil War of China",
+    "Revolution of 1949",
+    "Chinese Revolution",
+    "Ten-Year Civil War",
+    "Ten Year's Civil War",
+    "KMT-CPC United Fronts",
+    "First Chinese Civil War"
    ],
    "rank": 1
   },
@@ -1016,22 +1016,6 @@
    "rank": 1
   },
   {
-   "name": "Seven Years' War",
-   "aliases": [
-    "7 year war",
-    "7 years war",
-    "Seven yars war",
-    "Choiseul War Plan",
-    "War of Seven Years",
-    "Choiseul's War Plan",
-    "British Amphibious Descents",
-    "Great Britain in the Seven Years war",
-    "Great Britain during the Seven Years War",
-    "European theater of the Seven Years' War"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Reconquista",
    "aliases": [
     "Recoquista",
@@ -1049,6 +1033,22 @@
     "Fall of Islamic Spain",
     "Reconquista of Granada",
     "Rise of Catholic Spain"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Seven Years' War",
+   "aliases": [
+    "7 year war",
+    "7 years war",
+    "Seven yars war",
+    "Choiseul War Plan",
+    "War of Seven Years",
+    "Choiseul's War Plan",
+    "British Amphibious Descents",
+    "Great Britain in the Seven Years war",
+    "Great Britain during the Seven Years War",
+    "European theater of the Seven Years' War"
    ],
    "rank": 1
   },
@@ -1260,6 +1260,21 @@
    "rank": 1
   },
   {
+   "name": "Greco-Turkish War",
+   "aliases": [
+    "Asia Minor Disaster",
+    "Asia Minor Campaign",
+    "Minor Asia Catastrophe",
+    "Asia Minor Catastrophe",
+    "Second Greco-Turkish War",
+    "Greek invasion of Anatolia",
+    "War in Asia Minor, 1919-1922",
+    "Greco-Turkish War of 1919–22",
+    "Greco–Turkish War of 1919–1922"
+   ],
+   "rank": 1
+  },
+  {
    "name": "India–Pakistan war of 1971",
    "aliases": [
     "71 war",
@@ -1275,21 +1290,6 @@
     "Pakistani War of 1971",
     "Atgram Complex Battle",
     "East Pakistan Invasion"
-   ],
-   "rank": 1
-  },
-  {
-   "name": "Greco-Turkish War",
-   "aliases": [
-    "Asia Minor Disaster",
-    "Asia Minor Campaign",
-    "Minor Asia Catastrophe",
-    "Asia Minor Catastrophe",
-    "Second Greco-Turkish War",
-    "Greek invasion of Anatolia",
-    "War in Asia Minor, 1919-1922",
-    "Greco-Turkish War of 1919–22",
-    "Greco–Turkish War of 1919–1922"
    ],
    "rank": 1
   },
@@ -1313,23 +1313,15 @@
    "rank": 1
   },
   {
-   "name": "Mali War",
+   "name": "First Balkan War",
    "aliases": [
-    "War in Mali",
-    "Mali Crisis",
-    "Bamba attack",
-    "Mali conflict",
-    "Mali civil war",
-    "North Mali War",
-    "War in the Mali",
-    "Malian Civil War",
-    "Conflict in Mali",
-    "Azawad insurgency",
-    "Northern Mali War",
-    "2013 Mali conflict",
-    "North Mali conflict",
-    "Northern Mali Conflict",
-    "Insurgency in the Azawad"
+    "1BW",
+    "Epirus front",
+    "Durres County",
+    "1st balkan war",
+    "First Balkans War",
+    "Serbian-Turkish War",
+    "Montenegrin-Turkish war"
    ],
    "rank": 1
   },
@@ -1375,14 +1367,23 @@
    "rank": 1
   },
   {
-   "name": "First Crusade",
+   "name": "Mali War",
    "aliases": [
-    "1st Crusade",
-    "First Crusades",
-    "First Crusaders",
-    "Crusade of 1095",
-    "Crusade of 1096",
-    "Princes' Crusade"
+    "War in Mali",
+    "Mali Crisis",
+    "Bamba attack",
+    "Mali conflict",
+    "Mali civil war",
+    "North Mali War",
+    "War in the Mali",
+    "Malian Civil War",
+    "Conflict in Mali",
+    "Azawad insurgency",
+    "Northern Mali War",
+    "2013 Mali conflict",
+    "North Mali conflict",
+    "Northern Mali Conflict",
+    "Insurgency in the Azawad"
    ],
    "rank": 1
   },
@@ -1408,15 +1409,14 @@
    "rank": 1
   },
   {
-   "name": "First Balkan War",
+   "name": "First Crusade",
    "aliases": [
-    "1BW",
-    "Epirus front",
-    "Durres County",
-    "1st balkan war",
-    "First Balkans War",
-    "Serbian-Turkish War",
-    "Montenegrin-Turkish war"
+    "1st Crusade",
+    "First Crusades",
+    "First Crusaders",
+    "Crusade of 1095",
+    "Crusade of 1096",
+    "Princes' Crusade"
    ],
    "rank": 1
   },
@@ -1608,6 +1608,26 @@
    "rank": 2
   },
   {
+   "name": "1982 Lebanon War",
+   "aliases": [
+    "1982 War",
+    "First lebanon war",
+    "Peace for Galilee",
+    "Operation Gallilee",
+    "Lebanon War of 1982",
+    "Operation Big Pines",
+    "Lebanese War of 1982",
+    "Peace for the Galilee",
+    "1982 Lebanon campaign",
+    "1982 Lebanon conflict",
+    "1982 Peace for Galilee",
+    "1982 Invasion of Lebanon",
+    "Operation Peace in Galilee",
+    "Operation Peace for Galilee"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Irish War of Independence",
    "aliases": [
     "Tan War",
@@ -1625,26 +1645,6 @@
     "Irish war of independance",
     "War of Irish Independence",
     "Irish War for Independence"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "1982 Lebanon War",
-   "aliases": [
-    "1982 War",
-    "First lebanon war",
-    "Peace for Galilee",
-    "Operation Gallilee",
-    "Lebanon War of 1982",
-    "Operation Big Pines",
-    "Lebanese War of 1982",
-    "Peace for the Galilee",
-    "1982 Lebanon campaign",
-    "1982 Lebanon conflict",
-    "1982 Peace for Galilee",
-    "1982 Invasion of Lebanon",
-    "Operation Peace in Galilee",
-    "Operation Peace for Galilee"
    ],
    "rank": 2
   },
@@ -1670,25 +1670,6 @@
    "rank": 2
   },
   {
-   "name": "Imjin War",
-   "aliases": [
-    "Ymjin War",
-    "Imjin Wars",
-    "Yimjin War",
-    "Imjinwaeran",
-    "War of 1592",
-    "Pottery war",
-    "War of Imjin",
-    "Ceramic Wars",
-    "Teabowl Wars",
-    "Im jin we ran",
-    "Imchin Waeran",
-    "Jeongyoojaeran",
-    "Korean campaign"
-   ],
-   "rank": 2
-  },
-  {
    "name": "Bangladesh Liberation War",
    "aliases": [
     "Muktijuddho",
@@ -1706,6 +1687,25 @@
     "Creation of Bangladesh",
     "Bangladesh War of 1971",
     "Pak Bangladesh War 1971"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Imjin War",
+   "aliases": [
+    "Ymjin War",
+    "Imjin Wars",
+    "Yimjin War",
+    "Imjinwaeran",
+    "War of 1592",
+    "Pottery war",
+    "War of Imjin",
+    "Ceramic Wars",
+    "Teabowl Wars",
+    "Im jin we ran",
+    "Imchin Waeran",
+    "Jeongyoojaeran",
+    "Korean campaign"
    ],
    "rank": 2
   },
@@ -1823,6 +1823,25 @@
    "rank": 2
   },
   {
+   "name": "Greco-Persian Wars",
+   "aliases": [
+    "Persian Wars",
+    "Sack of Athens",
+    "Siege of Sestos",
+    "Persian invasions",
+    "Greco-Persian War",
+    "Persian-Greco War",
+    "Persian-Greek Wars",
+    "Siege of Byzantium",
+    "Graeco-Persian Wars",
+    "Persian sack of Athens",
+    "Siege of the Acropolis",
+    "Persian invasion of Greece",
+    "Persian invasions of Greece"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Croat–Bosniak War",
    "aliases": [
     "Croat-Muslim War",
@@ -1848,25 +1867,6 @@
     "Civil conflict in Guatemala",
     "Guatemalan Civil War & Genocide of Mayans",
     "Israel's role in the Guatemalan Civil War"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Greco-Persian Wars",
-   "aliases": [
-    "Persian Wars",
-    "Sack of Athens",
-    "Siege of Sestos",
-    "Persian invasions",
-    "Greco-Persian War",
-    "Persian-Greco War",
-    "Persian-Greek Wars",
-    "Siege of Byzantium",
-    "Graeco-Persian Wars",
-    "Persian sack of Athens",
-    "Siege of the Acropolis",
-    "Persian invasion of Greece",
-    "Persian invasions of Greece"
    ],
    "rank": 2
   },
@@ -1944,6 +1944,25 @@
    "rank": 2
   },
   {
+   "name": "First Chechen War",
+   "aliases": [
+    "1st chechen war",
+    "War in Chechnya",
+    "First Chechnya War",
+    "Chechen separatism",
+    "Vyacheslav Izmailov",
+    "Yeltsin–Dudayev war",
+    "First Chechen Campaign",
+    "First Russian-Chechen War",
+    "Boris Yeltsin's war in Chechnya",
+    "Dzhokhar Dudayev's war with Russia",
+    "War crimes in the First Chechen War",
+    "Boris Yeltsin intervention in Chechnya",
+    "Boris Yeltsin's intervention in Chechnya"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Spanish American wars of independence",
    "aliases": [
     "South American independence",
@@ -1955,20 +1974,6 @@
     "Hispanic American War of Independence",
     "Independence wars of Hispanic America",
     "Hispanic American Wars of Independence"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "First Chechen War",
-   "aliases": [
-    "1st chechen war",
-    "War in Chechnya",
-    "First Chechnya War",
-    "Chechen separatism",
-    "Vyacheslav Izmailov",
-    "First Chechen Campaign",
-    "First Russian-Chechen War",
-    "War crimes in the First Chechen War"
    ],
    "rank": 2
   },
@@ -1989,26 +1994,6 @@
    "rank": 2
   },
   {
-   "name": "War of the Spanish Succession",
-   "aliases": [
-    "Marlborough's Wars",
-    "Spanish Succesion War",
-    "Spanish Succession War",
-    "War of Spain Succession",
-    "Spanish War of Sucession",
-    "War of Spanish Succesion",
-    "Spanish War of Succession",
-    "War of Spanish Succession",
-    "War of Spainish Succession",
-    "Wars of Spanish Succession",
-    "Guerra de Sucesión Española",
-    "War of the Spanish Sucsession",
-    "War of the Spainish Succession",
-    "Wars of the Spanish succession"
-   ],
-   "rank": 2
-  },
-  {
    "name": "Nine Years' War",
    "aliases": [
     "9 Years War",
@@ -2025,6 +2010,26 @@
     "War of the English Succession",
     "War of the Palatine Succession",
     "War of the Palatinian Succession"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "War of the Spanish Succession",
+   "aliases": [
+    "Marlborough's Wars",
+    "Spanish Succesion War",
+    "Spanish Succession War",
+    "War of Spain Succession",
+    "Spanish War of Sucession",
+    "War of Spanish Succesion",
+    "Spanish War of Succession",
+    "War of Spanish Succession",
+    "War of Spainish Succession",
+    "Wars of Spanish Succession",
+    "Guerra de Sucesión Española",
+    "War of the Spanish Sucsession",
+    "War of the Spainish Succession",
+    "Wars of the Spanish succession"
    ],
    "rank": 2
   },
@@ -2203,23 +2208,6 @@
    "rank": 2
   },
   {
-   "name": "Gallic Wars",
-   "aliases": [
-    "Gallic War",
-    "Bello Gallico",
-    "Helvetian War",
-    "Gallic genocide",
-    "Conquest of Gaul",
-    "Roman conquest of Gaul",
-    "Roman invasion of Gaul",
-    "Caesar's conquest of Gaul",
-    "Caesar's victories in Gaul",
-    "Julius Caesar's conquest of Gaul",
-    "Julius Caesar and the war in Gaul"
-   ],
-   "rank": 2
-  },
-  {
    "name": "American Indian Wars",
    "aliases": [
     "Indian wars",
@@ -2246,6 +2234,23 @@
    "rank": 2
   },
   {
+   "name": "Gallic Wars",
+   "aliases": [
+    "Gallic War",
+    "Bello Gallico",
+    "Helvetian War",
+    "Gallic genocide",
+    "Conquest of Gaul",
+    "Roman conquest of Gaul",
+    "Roman invasion of Gaul",
+    "Caesar's conquest of Gaul",
+    "Caesar's victories in Gaul",
+    "Julius Caesar's conquest of Gaul",
+    "Julius Caesar and the war in Gaul"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Portuguese Colonial War",
    "aliases": [
     "African War",
@@ -2265,6 +2270,7 @@
     "Third Lebanon War",
     "2024 Jounieh airstrike",
     "Israel-Lebanon war 2024",
+    "Netanyahu–Nasrallah war",
     "2024 invasion of Lebanon",
     "2024 Israel-Hezbollah war",
     "2024 Sahel Alma airstrike",
@@ -2272,7 +2278,8 @@
     "2024 Israeli raid in Lebanon",
     "2024 Israeli invasion of Lebanon",
     "Israeli occupation of Southern Lebanon",
-    "2024 Israeli ground operation in Lebanon"
+    "2024 Israeli ground operation in Lebanon",
+    "Benjamin Netanyahu's 2024 invasion of Lebanon"
    ],
    "rank": 2
   },
@@ -2299,6 +2306,16 @@
     "Secret Wars in Laos",
     "Pathet Lao insurgency",
     "The secret war on laos, history"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Third Crusade",
+   "aliases": [
+    "3rd Crusade",
+    "Kings crusade",
+    "Crusade of 1189",
+    "Cruzada de reyes"
    ],
    "rank": 2
   },
@@ -2346,16 +2363,6 @@
     "Bolivian-Paraguayan War",
     "Lake Pitiantuta incident",
     "Pitiantuta Lake incident"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Third Crusade",
-   "aliases": [
-    "3rd Crusade",
-    "Kings crusade",
-    "Crusade of 1189",
-    "Cruzada de reyes"
    ],
    "rank": 2
   },
@@ -2421,6 +2428,20 @@
    "rank": 2
   },
   {
+   "name": "Uganda–Tanzania War",
+   "aliases": [
+    "Kagera War",
+    "Tanzania Uganda War",
+    "1979 Liberation War",
+    "Uganda Liberation War",
+    "Ugandan Tanzanian War",
+    "Tanzanian Ugandan War",
+    "Northern Uganda campaign",
+    "Northern Ugandan campaign"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Sino-Vietnamese War",
    "aliases": [
     "ICW III",
@@ -2437,20 +2458,6 @@
     "Sino-Vietnamese border conflict",
     "China's 1979 invasion of Vietnam",
     "Ino-Vietnamese border war of 1979"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Uganda–Tanzania War",
-   "aliases": [
-    "Kagera War",
-    "Tanzania Uganda War",
-    "1979 Liberation War",
-    "Uganda Liberation War",
-    "Ugandan Tanzanian War",
-    "Tanzanian Ugandan War",
-    "Northern Uganda campaign",
-    "Northern Ugandan campaign"
    ],
    "rank": 2
   },
@@ -2539,6 +2546,20 @@
    "rank": 2
   },
   {
+   "name": "Second Punic War",
+   "aliases": [
+    "2nd Punic War",
+    "Hannibalic War",
+    "2nd Carthaginian War",
+    "The Carthaginian War",
+    "Second Carthaginian War",
+    "The War Against Hannibal",
+    "Second Punic War in Hispania",
+    "Hannibal's invasion of Italy"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Central African Republic Civil War",
    "aliases": [
     "CAR Civil War",
@@ -2550,20 +2571,6 @@
     "2012-13 Central African Republic conflict",
     "2012–2013 Central African Republic conflict",
     "2012–2013 Central African Republic rebellion"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Second Punic War",
-   "aliases": [
-    "2nd Punic War",
-    "Hannibalic War",
-    "2nd Carthaginian War",
-    "The Carthaginian War",
-    "Second Carthaginian War",
-    "The War Against Hannibal",
-    "Second Punic War in Hispania",
-    "Hannibal's invasion of Italy"
    ],
    "rank": 2
   },
@@ -2645,6 +2652,17 @@
    "rank": 2
   },
   {
+   "name": "Boshin War",
+   "aliases": [
+    "Boshin",
+    "Boshin Sensō",
+    "Japanese Civil War",
+    "Japanese Revolution",
+    "War of the Year of the Dragon"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Malayan Emergency",
    "aliases": [
     "Darurat",
@@ -2666,13 +2684,11 @@
    "rank": 2
   },
   {
-   "name": "Boshin War",
+   "name": "Eighth Crusade",
    "aliases": [
-    "Boshin",
-    "Boshin Sensō",
-    "Japanese Civil War",
-    "Japanese Revolution",
-    "War of the Year of the Dragon"
+    "8th Crusade",
+    "Tunis Crusade",
+    "Tunisian Crusade"
    ],
    "rank": 2
   },
@@ -2694,11 +2710,22 @@
    "rank": 2
   },
   {
-   "name": "Eighth Crusade",
+   "name": "French and Indian War",
    "aliases": [
-    "8th Crusade",
-    "Tunis Crusade",
-    "Tunisian Crusade"
+    "British Conquest",
+    "Sixth Indian War",
+    "French and Indian",
+    "French-indian war",
+    "Franco indian war",
+    "French Indiana War",
+    "War of the Conquest",
+    "Surrender of Montreal",
+    "Guerre de la conquete",
+    "4th intercolonial war",
+    "Indian and French War",
+    "French and Indiana War",
+    "Great War for the Empire",
+    "Fourth Intercolonial War"
    ],
    "rank": 2
   },
@@ -2716,26 +2743,6 @@
     "Florida Seminole Wars",
     "Battle of Big Cypress",
     "1818 invasion of Florida"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "French and Indian War",
-   "aliases": [
-    "British Conquest",
-    "Sixth Indian War",
-    "French and Indian",
-    "French-indian war",
-    "Franco indian war",
-    "French Indiana War",
-    "War of the Conquest",
-    "Surrender of Montreal",
-    "Guerre de la conquete",
-    "4th intercolonial war",
-    "Indian and French War",
-    "French and Indiana War",
-    "Great War for the Empire",
-    "Fourth Intercolonial War"
    ],
    "rank": 2
   },
@@ -2960,6 +2967,14 @@
    "rank": 2
   },
   {
+   "name": "Sixth Crusade",
+   "aliases": [
+    "6th Crusade",
+    "Crusade of Frederick II"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Algerian Civil War",
    "aliases": [
     "Black Decade",
@@ -2980,14 +2995,6 @@
     "Ukrainian-Polish War",
     "Ukrainian-Polish War in Galicia",
     "Ukrainian-Polish War in Galicia, 1918–19"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Sixth Crusade",
-   "aliases": [
-    "6th Crusade",
-    "Crusade of Frederick II"
    ],
    "rank": 2
   },
@@ -3156,19 +3163,6 @@
    "rank": 2
   },
   {
-   "name": "Black September",
-   "aliases": [
-    "Aylul Aswad",
-    "Jordan Civil War",
-    "Jordanian Civil War",
-    "1970 Jordanian civil war",
-    "Black september in jordan",
-    "Jordanian-Palestinian War",
-    "Palestinian exodus from Jordan"
-   ],
-   "rank": 2
-  },
-  {
    "name": "War in Somalia",
    "aliases": [
     "The Minute War",
@@ -3184,6 +3178,31 @@
     "Ethiopian intervention in Somalia",
     "2006 Ethiopian invasion of Somalia",
     "2007 Islamic Courts Union insurgency"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Caesar's civil war",
+   "aliases": [
+    "Caesar pompey war",
+    "Caesar's civil wars",
+    "Great Roman Civil War",
+    "Pompey in the civil war",
+    "Caesarian Mutiny of 47 BC",
+    "Julius Caesar's civil war"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Black September",
+   "aliases": [
+    "Aylul Aswad",
+    "Jordan Civil War",
+    "Jordanian Civil War",
+    "1970 Jordanian civil war",
+    "Black september in jordan",
+    "Jordanian-Palestinian War",
+    "Palestinian exodus from Jordan"
    ],
    "rank": 2
   },
@@ -3204,18 +3223,6 @@
     "Afghanistan War of Independence",
     "Afghan invasion of British India",
     "1919 Afghanistan War of Independence"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Caesar's civil war",
-   "aliases": [
-    "Caesar pompey war",
-    "Caesar's civil wars",
-    "Great Roman Civil War",
-    "Pompey in the civil war",
-    "Caesarian Mutiny of 47 BC",
-    "Julius Caesar's civil war"
    ],
    "rank": 2
   },
@@ -3271,11 +3278,6 @@
    "rank": 2
   },
   {
-   "name": "Anglo-Spanish War",
-   "aliases": [],
-   "rank": 2
-  },
-  {
    "name": "Social War",
    "aliases": [
     "Marsic War",
@@ -3285,6 +3287,11 @@
     "War of the Allies",
     "Social War of 91-87 BCE"
    ],
+   "rank": 2
+  },
+  {
+   "name": "Anglo-Spanish War",
+   "aliases": [],
    "rank": 2
   },
   {
@@ -3334,6 +3341,21 @@
    "rank": 2
   },
   {
+   "name": "Sino-Soviet border conflict",
+   "aliases": [
+    "Zhenbao War",
+    "Damansky War",
+    "Sino-Soviet conflict",
+    "Ussuri River Skirmish",
+    "Zhenbao Island incident",
+    "Battle of Zhenbao Island",
+    "Battle of Damansky Island",
+    "Sino-Soviet border clashes",
+    "Sino-Soviet border conflict, 1969"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Anglo-Nepalese War",
    "aliases": [
     "Nepal War",
@@ -3348,21 +3370,6 @@
     "Anglo-Nepal War of 1814",
     "Anglo-Nepal War 1814 AD",
     "Causes of the Anglo-Nepalese War"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Sino-Soviet border conflict",
-   "aliases": [
-    "Zhenbao War",
-    "Damansky War",
-    "Sino-Soviet conflict",
-    "Ussuri River Skirmish",
-    "Zhenbao Island incident",
-    "Battle of Zhenbao Island",
-    "Battle of Damansky Island",
-    "Sino-Soviet border clashes",
-    "Sino-Soviet border conflict, 1969"
    ],
    "rank": 2
   },
@@ -3423,23 +3430,6 @@
    "rank": 2
   },
   {
-   "name": "Anglo-Zulu War",
-   "aliases": [
-    "Zulu War",
-    "Zoeloeoorlog",
-    "Zulu War of 1879",
-    "South Africa 1879",
-    "Izimpi ze-Anglo-Zulu",
-    "Ultimatum to the Zulu",
-    "Anglo-Zulu War of 1879",
-    "Ultimatum to the Zulus",
-    "Impi yamaNgisi namaZulu",
-    "British ultimatum to the Zulus",
-    "British ultimatum to the Zulu king"
-   ],
-   "rank": 2
-  },
-  {
    "name": "Second Sudanese Civil War",
    "aliases": [
     "Bashirist–SPLA war",
@@ -3449,6 +3439,24 @@
     "Civil war in southern Sudan",
     "Bashirist Sudanese Civil War",
     "Impact of the Second Sudanese Civil War"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Anglo-Zulu War",
+   "aliases": [
+    "Zulu War",
+    "Zoeloeoorlog",
+    "Zulu War of 1879",
+    "South Africa 1879",
+    "Izimpi ze-Anglo-Zulu",
+    "Invasion of Zululand",
+    "Ultimatum to the Zulu",
+    "Anglo-Zulu War of 1879",
+    "Ultimatum to the Zulus",
+    "Impi yamaNgisi namaZulu",
+    "British ultimatum to the Zulus",
+    "British ultimatum to the Zulu king"
    ],
    "rank": 2
   },
@@ -3482,21 +3490,6 @@
    "rank": 3
   },
   {
-   "name": "Second Opium War",
-   "aliases": [
-    "Arrow War",
-    "Arrow Incident",
-    "Third China War",
-    "Second China War",
-    "Second opimum war",
-    "Second Anglo-Chinese War",
-    "Looting of the Summer Palace",
-    "Anglo-French invasion of China",
-    "Anglo-French expedition to China"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Transnistrian War",
    "aliases": [
     "Dniester War",
@@ -3510,6 +3503,21 @@
     "Moldovan-Russian War",
     "1992 Transnistrian War ceasefire agreement",
     "Foreign involvement in the Transnistria War"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Second Opium War",
+   "aliases": [
+    "Arrow War",
+    "Arrow Incident",
+    "Third China War",
+    "Second China War",
+    "Second opimum war",
+    "Second Anglo-Chinese War",
+    "Looting of the Summer Palace",
+    "Anglo-French invasion of China",
+    "Anglo-French expedition to China"
    ],
    "rank": 3
   },
@@ -3760,7 +3768,10 @@
   },
   {
    "name": "Italian Civil War",
-   "aliases": [],
+   "aliases": [
+    "Italian reunification",
+    "Reunification of Italy"
+   ],
    "rank": 3
   },
   {
@@ -3796,20 +3807,6 @@
    "rank": 3
   },
   {
-   "name": "First Anglo-Dutch War",
-   "aliases": [
-    "First Dutch war",
-    "Engelse Oorlogen",
-    "First English War",
-    "1st Anglo-Dutch War",
-    "Eerste Engelse Oorlog",
-    "Cromwellian–Dutch War",
-    "Eerste Engelse Zeeoorlog",
-    "Eerste Engels-Nederlandse Oorlog"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Great Turkish War",
    "aliases": [
     "Vienna War",
@@ -3822,6 +3819,20 @@
     "Second Ottoman Campaign",
     "Ottoman-Holy League Wars",
     "Seventh Austro-Turkish War"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "First Anglo-Dutch War",
+   "aliases": [
+    "First Dutch war",
+    "Engelse Oorlogen",
+    "First English War",
+    "1st Anglo-Dutch War",
+    "Eerste Engelse Oorlog",
+    "Cromwellian–Dutch War",
+    "Eerste Engelse Zeeoorlog",
+    "Eerste Engels-Nederlandse Oorlog"
    ],
    "rank": 3
   },
@@ -4047,6 +4058,21 @@
    "rank": 3
   },
   {
+   "name": "Rif War",
+   "aliases": [
+    "Rif Wars",
+    "Riff War",
+    "Riffian War",
+    "Third Rif War",
+    "Riff Conflict",
+    "War of Melilla",
+    "Riffian Rebellion",
+    "Riffian insurgency",
+    "Second Moroccan War"
+   ],
+   "rank": 3
+  },
+  {
    "name": "New Zealand Wars",
    "aliases": [
     "NZ Wars",
@@ -4066,30 +4092,15 @@
    "rank": 3
   },
   {
-   "name": "Rif War",
+   "name": "Silesian Wars",
    "aliases": [
-    "Rif Wars",
-    "Riff War",
-    "Riffian War",
-    "Third Rif War",
-    "Riff Conflict",
-    "War of Melilla",
-    "Riffian Rebellion",
-    "Riffian insurgency",
-    "Second Moroccan War"
+    "Silesian War"
    ],
    "rank": 3
   },
   {
    "name": "Corinthian War",
    "aliases": [],
-   "rank": 3
-  },
-  {
-   "name": "Silesian Wars",
-   "aliases": [
-    "Silesian War"
-   ],
    "rank": 3
   },
   {
@@ -4146,17 +4157,17 @@
    "rank": 3
   },
   {
-   "name": "Vandalic War",
-   "aliases": [
-    "Byzantine conquest of North Africa"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Third Punic War",
    "aliases": [
     "3rd punic war",
     "Tertium Bellum Punicum"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Vandalic War",
+   "aliases": [
+    "Byzantine conquest of North Africa"
    ],
    "rank": 3
   },
@@ -4267,6 +4278,14 @@
    "rank": 3
   },
   {
+   "name": "Turkish invasion of Armenia",
+   "aliases": [
+    "Turkish-Armenian War",
+    "Kemalist Turkish invasion of Armenia"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Morean War",
    "aliases": [
     "Morea War",
@@ -4279,14 +4298,6 @@
     "Siege of Navarino",
     "Sixth Ottoman-Venetian War",
     "Action of September 1st, 1697"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Turkish invasion of Armenia",
-   "aliases": [
-    "Turkish-Armenian War",
-    "Kemalist Turkish invasion of Armenia"
    ],
    "rank": 3
   },
@@ -4375,6 +4386,21 @@
    "rank": 3
   },
   {
+   "name": "South Lebanon conflict",
+   "aliases": [
+    "1982-2000 Lebanon War",
+    "South Lebanon insurgency",
+    "Israeli withdrawal from Lebanon",
+    "1982-2000 South Lebanon conflict",
+    "1985-2000 South Lebanon conflict",
+    "South Lebanon Conflict 1985-2000",
+    "Security Zone in Lebanon Campaign",
+    "Security Zone Conflict in Lebanon",
+    "Israel's withdrawal from Lebanon in 2000"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Jacobite rising of 1745",
    "aliases": [
     "The 45",
@@ -4392,21 +4418,6 @@
     "Bliadhna Theàrlaich",
     "1745 Jacobite Rising",
     "Jacobite rising 1745"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "South Lebanon conflict",
-   "aliases": [
-    "1982-2000 Lebanon War",
-    "South Lebanon insurgency",
-    "Israeli withdrawal from Lebanon",
-    "1982-2000 South Lebanon conflict",
-    "1985-2000 South Lebanon conflict",
-    "South Lebanon Conflict 1985-2000",
-    "Security Zone in Lebanon Campaign",
-    "Security Zone Conflict in Lebanon",
-    "Israel's withdrawal from Lebanon in 2000"
    ],
    "rank": 3
   },
@@ -4652,15 +4663,6 @@
    "rank": 3
   },
   {
-   "name": "Overland Campaign",
-   "aliases": [
-    "Wilderness campaign",
-    "Grant's Overland Campaign",
-    "The Wilderness and Spotsylvania"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Russo-Turkish War",
    "aliases": [
     "Battle of Bakhchisaray",
@@ -4678,12 +4680,41 @@
    "rank": 3
   },
   {
+   "name": "Overland Campaign",
+   "aliases": [
+    "Wilderness campaign",
+    "Grant's Overland Campaign",
+    "The Wilderness and Spotsylvania"
+   ],
+   "rank": 3
+  },
+  {
    "name": "First Barbary War",
    "aliases": [
     "Tripolitan War",
     "Barbary Coast War",
     "Shores of Tripoli",
     "First Barbary Pirate War"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Eighty Years' War",
+   "aliases": [
+    "Resurgence",
+    "80-year war",
+    "80 years war",
+    "Eighty Year War",
+    "Dutch revolution",
+    "Hispano-Dutch War",
+    "Dutch independence",
+    "Tachtigjarige Oorlog",
+    "Dutch Independence War",
+    "Dutch War of Independence",
+    "Revolt of the Netherlands",
+    "War for Dutch Independence",
+    "Revolution of the Low Countries",
+    "Netherlands' War of Independence"
    ],
    "rank": 3
   },
@@ -4711,26 +4742,6 @@
     "Italian War of 1521-26",
     "Treaty of Hampton Court",
     "First Hapsburg-Valois War"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Eighty Years' War",
-   "aliases": [
-    "Resurgence",
-    "80-year war",
-    "80 years war",
-    "Eighty Year War",
-    "Dutch revolution",
-    "Hispano-Dutch War",
-    "Dutch independence",
-    "Tachtigjarige Oorlog",
-    "Dutch Independence War",
-    "Dutch War of Independence",
-    "Revolt of the Netherlands",
-    "War for Dutch Independence",
-    "Revolution of the Low Countries",
-    "Netherlands' War of Independence"
    ],
    "rank": 3
   },
@@ -4850,20 +4861,6 @@
    "rank": 3
   },
   {
-   "name": "Roman–Seleucid war",
-   "aliases": [
-    "Syrian War",
-    "Seleucid War",
-    "Antiochene war",
-    "Roman-Syrian War",
-    "War of Antiochus",
-    "War of Antiochos",
-    "War with Antiochus",
-    "Roman war against Antiochus III"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Pontiac's War",
    "aliases": [
     "Pontiac Uprising",
@@ -4878,6 +4875,20 @@
     "Conspiracy of Pontiac",
     "Pontiac's Confederacy",
     "Pontiac-Guyasuta  Wars"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Roman–Seleucid war",
+   "aliases": [
+    "Syrian War",
+    "Seleucid War",
+    "Antiochene war",
+    "Roman-Syrian War",
+    "War of Antiochus",
+    "War of Antiochos",
+    "War with Antiochus",
+    "Roman war against Antiochus III"
    ],
    "rank": 3
   },
@@ -4936,6 +4947,13 @@
    "rank": 3
   },
   {
+   "name": "Siamese–Vietnamese War",
+   "aliases": [
+    "Siamese–Vietnamese War of 1841–1845"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Armeno-Georgian War",
    "aliases": [
     "Battle of Hairum",
@@ -4949,13 +4967,6 @@
     "Battle of Bolnis–Khachen",
     "Second Battle of Sadakhlo",
     "Georgian-Armenian war 1918"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Siamese–Vietnamese War",
-   "aliases": [
-    "Siamese–Vietnamese War of 1841–1845"
    ],
    "rank": 3
   },
@@ -5003,12 +5014,12 @@
     "Mlanjeni's War",
     "Sixth Xhosa War",
     "Fifth Xhosa War",
+    "Ninth Xhosa War",
     "Fourth Xhosa War",
     "9th Frontier War",
     "Seventh Xhosa War",
     "Cape Frontier Wars",
-    "Sixth Frontier War",
-    "Iimfazwe zamaXhosa"
+    "Sixth Frontier War"
    ],
    "rank": 3
   },
@@ -5025,15 +5036,6 @@
     "Siege of Valência de Alcântara",
     "Portuguese War of Independence",
     "Guerra de Restauracion portuguesa"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "War of the First Coalition",
-   "aliases": [
-    "First coalition",
-    "First Coallition",
-    "War of the 1st coalition"
    ],
    "rank": 3
   },
@@ -5064,6 +5066,15 @@
     "Diponegoro War",
     "Great Java War",
     "Java War of 1825-1830"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "War of the First Coalition",
+   "aliases": [
+    "First coalition",
+    "First Coallition",
+    "War of the 1st coalition"
    ],
    "rank": 3
   },
@@ -5277,13 +5288,8 @@
    "rank": 3
   },
   {
-   "name": "Caucasian War",
-   "aliases": [
-    "Caucasus War",
-    "Caucasian Wars",
-    "Colonisation of Caucasus",
-    "Russian invasion of the Caucasus"
-   ],
+   "name": "Opium Wars",
+   "aliases": [],
    "rank": 3
   },
   {
@@ -5316,8 +5322,20 @@
    "rank": 3
   },
   {
-   "name": "Opium Wars",
-   "aliases": [],
+   "name": "World War II in Albania",
+   "aliases": [
+    "WW2 in Albania",
+    "Albania in ww2",
+    "Albanian resistance",
+    "Albania in World War II",
+    "Albania during World War II",
+    "Albanian resistance movement",
+    "Albanian resistance during WWII",
+    "National Liberation War in Albania",
+    "Albanian resistance in World War II",
+    "Albanian resistance of World War II",
+    "Albanian resistance during World War II"
+   ],
    "rank": 3
   },
   {
@@ -5332,19 +5350,12 @@
    "rank": 3
   },
   {
-   "name": "World War II in Albania",
+   "name": "Caucasian War",
    "aliases": [
-    "WW2 in Albania",
-    "Albania in ww2",
-    "Albanian resistance",
-    "Albania in World War II",
-    "Albania during World War II",
-    "Albanian resistance movement",
-    "Albanian resistance during WWII",
-    "National Liberation War in Albania",
-    "Albanian resistance in World War II",
-    "Albanian resistance of World War II",
-    "Albanian resistance during World War II"
+    "Caucasus War",
+    "Caucasian Wars",
+    "Colonisation of Caucasus",
+    "Russian invasion of the Caucasus"
    ],
    "rank": 3
   },
@@ -5393,12 +5404,12 @@
    "rank": 3
   },
   {
-   "name": "Russo-Persian War",
+   "name": "Lord's Resistance Army insurgency",
    "aliases": [
-    "First Russo-Iranian War",
-    "Russo-Persian War, 1804-13",
-    "Russo-Persian War of 1804–13",
-    "Russo-Persian War of 1804–1813"
+    "LRA insurgency",
+    "Night Commuters",
+    "Acholiland insurgency",
+    "Second Ugandan Civil War"
    ],
    "rank": 3
   },
@@ -5408,16 +5419,6 @@
     "Siege of Naxos",
     "First Persian War",
     "Mardonius's campaign"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Lord's Resistance Army insurgency",
-   "aliases": [
-    "LRA insurgency",
-    "Night Commuters",
-    "Acholiland insurgency",
-    "Second Ugandan Civil War"
    ],
    "rank": 3
   },
@@ -5439,20 +5440,6 @@
    "rank": 3
   },
   {
-   "name": "Italian War of 1494–1495",
-   "aliases": [
-    "Siege of Naples",
-    "League of Venice",
-    "First Italian War",
-    "Siege of Florence",
-    "Holy League of 1495",
-    "Italian War of 1494-98",
-    "Italian War of 1494-1498",
-    "Charles VIII's Italian War"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Northern Seven Years' War",
    "aliases": [
     "First Livonian War",
@@ -5463,6 +5450,20 @@
     "Seven Years' War with Sweden",
     "Scandinavian Seven Years' War",
     "Seven Years War in Scandinavia"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Italian War of 1494–1495",
+   "aliases": [
+    "Siege of Naples",
+    "League of Venice",
+    "First Italian War",
+    "Siege of Florence",
+    "Holy League of 1495",
+    "Italian War of 1494-98",
+    "Italian War of 1494-1498",
+    "Charles VIII's Italian War"
    ],
    "rank": 3
   },
@@ -5495,9 +5496,30 @@
    "rank": 3
   },
   {
+   "name": "Russo-Persian War",
+   "aliases": [
+    "First Russo-Iranian War",
+    "Russo-Persian War, 1804-13",
+    "Russo-Persian War of 1804–13",
+    "Russo-Persian War of 1804–1813"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Barbary Wars",
    "aliases": [
     "Barbary War"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Livonian Crusade",
+   "aliases": [
+    "Estonian Crusade",
+    "Crusade of Livonia",
+    "Conquest of Estonia",
+    "Teutonic-Estonian War",
+    "Estonia's ancient fight for freedom"
    ],
    "rank": 3
   },
@@ -5516,33 +5538,15 @@
    "rank": 3
   },
   {
-   "name": "Livonian Crusade",
-   "aliases": [
-    "Estonian Crusade",
-    "Crusade of Livonia",
-    "Conquest of Estonia",
-    "Teutonic-Estonian War",
-    "Estonia's ancient fight for freedom"
-   ],
-   "rank": 3
-  },
-  {
    "name": "First Silesian War",
    "aliases": [],
    "rank": 3
   },
   {
-   "name": "Sino-Burmese War",
+   "name": "Dano-Swedish War",
    "aliases": [
-    "Qing–Burmese Wars",
-    "Sino–Burmese Wars",
-    "Shan Nobles' plot",
-    "Siege of Kengtung",
-    "Siege of Kaungton",
-    "Chinese–Burmese War",
-    "Qing Invasions of Burma",
-    "Burmese invasion of Manipur",
-    "Myanmar Campaign of the Qing Dynasty"
+    "Dano-Swedish War of 1808–09",
+    "Dano-Swedish War of 1808–1809"
    ],
    "rank": 3
   },
@@ -5552,14 +5556,6 @@
     "War Devolution",
     "War of the Devolution",
     "War of the Queen's Rights"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Dano-Swedish War",
-   "aliases": [
-    "Dano-Swedish War of 1808–09",
-    "Dano-Swedish War of 1808–1809"
    ],
    "rank": 4
   },
@@ -5596,6 +5592,21 @@
    "rank": 4
   },
   {
+   "name": "Sino-Burmese War",
+   "aliases": [
+    "Qing–Burmese Wars",
+    "Sino–Burmese Wars",
+    "Shan Nobles' plot",
+    "Siege of Kengtung",
+    "Siege of Kaungton",
+    "Chinese–Burmese War",
+    "Qing Invasions of Burma",
+    "Burmese invasion of Manipur",
+    "Myanmar Campaign of the Qing Dynasty"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Dutch–Portuguese War",
    "aliases": [
     "Spice War",
@@ -5604,6 +5615,14 @@
     "Portuguese-Dutch War",
     "Action of 23 March 1654",
     "Guerra Luso-Neerlandesa"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sand War",
+   "aliases": [
+    "Sands War",
+    "Algerian-Moroccan War"
    ],
    "rank": 4
   },
@@ -5622,14 +5641,6 @@
     "Gempei civil war",
     "Genpei Civil War",
     "Jishō-Juei no ran"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Sand War",
-   "aliases": [
-    "Sands War",
-    "Algerian-Moroccan War"
    ],
    "rank": 4
   },
@@ -5692,6 +5703,15 @@
     "Battle of Abidjan",
     "2nd Ivorian Civil War",
     "Second Ivoirian Civil War"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Emu War",
+   "aliases": [
+    "Great Emu War",
+    "Battle of Campion",
+    "Gwynydd Purves Wynne-Aubrey Meredith"
    ],
    "rank": 4
   },
@@ -5766,6 +5786,18 @@
    "rank": 4
   },
   {
+   "name": "First Liberian Civil War",
+   "aliases": [
+    "Banjul IV Agreement",
+    "Banjul III Agreement",
+    "Cotonou Peace Agreement",
+    "Liberia's first civil war",
+    "Yamoussoukro IV Peace Agreement",
+    "Akosombo clarification agreement"
+   ],
+   "rank": 4
+  },
+  {
    "name": "First Schleswig War",
    "aliases": [
     "Treårskrigen",
@@ -5779,34 +5811,10 @@
    "rank": 4
   },
   {
-   "name": "First Liberian Civil War",
-   "aliases": [
-    "Banjul IV Agreement",
-    "Banjul III Agreement",
-    "Cotonou Peace Agreement",
-    "Liberia's first civil war",
-    "Yamoussoukro IV Peace Agreement",
-    "Akosombo clarification agreement"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Cleomenean War",
    "aliases": [
     "Cleomenic War",
     "Battle of Ladoceia"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Toledo War",
-   "aliases": [
-    "Toledo Strip",
-    "Toledo Strip War",
-    "Ohio-Michigan War",
-    "Michigan-Ohio War",
-    "Frostbitten Convention",
-    "Michigan-Ohio border dispute"
    ],
    "rank": 4
   },
@@ -5831,6 +5839,18 @@
     "Cruzada Libertadora",
     "Invasión brasileña de 1864",
     "Brazilian invasion of Uruguay"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Toledo War",
+   "aliases": [
+    "Toledo Strip",
+    "Toledo Strip War",
+    "Ohio-Michigan War",
+    "Michigan-Ohio War",
+    "Frostbitten Convention",
+    "Michigan-Ohio border dispute"
    ],
    "rank": 4
   },
@@ -5918,6 +5938,16 @@
    "rank": 4
   },
   {
+   "name": "Cherokee–American wars",
+   "aliases": [
+    "Chickamauga Wars",
+    "Second Cherokee War",
+    "Cherokee War of 1776",
+    "Grand Council on Muscle Shoals"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Cenepa War",
    "aliases": [
     "Alto-Cenepa War",
@@ -5930,19 +5960,16 @@
    "rank": 4
   },
   {
-   "name": "Cherokee–American wars",
+   "name": "Texas–Indian wars",
    "aliases": [
-    "Chickamauga Wars",
-    "Second Cherokee War",
-    "Cherokee War of 1776",
-    "Grand Council on Muscle Shoals"
+    "Warren Wagontrain Raid"
    ],
    "rank": 4
   },
   {
-   "name": "Texas–Indian wars",
+   "name": "First Macedonian War",
    "aliases": [
-    "Warren Wagontrain Raid"
+    "First Macedonic War"
    ],
    "rank": 4
   },
@@ -5956,13 +5983,6 @@
     "Colombian Independence War",
     "Independence of New Granada",
     "Colombian Declaration of Independence"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "First Macedonian War",
-   "aliases": [
-    "First Macedonic War"
    ],
    "rank": 4
   },
@@ -5982,18 +6002,18 @@
    "rank": 4
   },
   {
-   "name": "First War of Scottish Independence",
-   "aliases": [
-    "First Scottish War of Independence",
-    "The First Wars of Scottish Independence"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Banana Wars",
    "aliases": [
     "Guerras bananeras",
     "Guerras de las bananas"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "First War of Scottish Independence",
+   "aliases": [
+    "First Scottish War of Independence",
+    "The First Wars of Scottish Independence"
    ],
    "rank": 4
   },
@@ -6043,6 +6063,20 @@
    "rank": 4
   },
   {
+   "name": "Kazakh–Dzungar Wars",
+   "aliases": [
+    "Kazakh–Oirat Wars",
+    "Kazakh–Dzungar War",
+    "Dzungar-Kyrgyz wars",
+    "Oirat–Khalkha–Kazakh Wars",
+    "Fourth Kazakh–Dzungar War",
+    "Oirat War of Independence",
+    "Kalmyks campaign against Kazakhs",
+    "Dzungar campaign against Kazakh Khanate"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Australian frontier wars",
    "aliases": [
     "Frontier Wars",
@@ -6060,20 +6094,6 @@
     "Southern Front",
     "Cilicia Campaign",
     "France-Turkish War"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Kazakh–Dzungar Wars",
-   "aliases": [
-    "Kazakh–Oirat Wars",
-    "Kazakh–Dzungar War",
-    "Dzungar-Kyrgyz wars",
-    "Oirat–Khalkha–Kazakh Wars",
-    "Fourth Kazakh–Dzungar War",
-    "Oirat War of Independence",
-    "Kalmyks campaign against Kazakhs",
-    "Dzungar campaign against Kazakh Khanate"
    ],
    "rank": 4
   },
@@ -6101,6 +6121,22 @@
    "rank": 4
   },
   {
+   "name": "Peruvian War of Independence",
+   "aliases": [
+    "Peru independence",
+    "Peru's independence",
+    "Independence of peru",
+    "Emancipation of Peru",
+    "Emancipación del Perú",
+    "Independencia del Perú",
+    "War of Independence of Peru",
+    "War of the Peruvian Revolution",
+    "Wars of the Peruvian Revolution",
+    "Guerra de la Independencia del Perú"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Anglo-French War",
    "aliases": [
     "War of 1778",
@@ -6118,22 +6154,6 @@
     "Anglofrench war 1779 1783",
     "AngloFrench War of 1778–83",
     "ANGLOFRENCH WAR. 1778-1783"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Peruvian War of Independence",
-   "aliases": [
-    "Peru independence",
-    "Peru's independence",
-    "Independence of peru",
-    "Emancipation of Peru",
-    "Emancipación del Perú",
-    "Independencia del Perú",
-    "War of Independence of Peru",
-    "War of the Peruvian Revolution",
-    "Wars of the Peruvian Revolution",
-    "Guerra de la Independencia del Perú"
    ],
    "rank": 4
   },
@@ -6255,20 +6275,20 @@
    "rank": 4
   },
   {
-   "name": "Shaba I",
-   "aliases": [
-    "Shaba 1",
-    "First Shaba War"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Marcomannic Wars",
    "aliases": [
     "Marcomannic War",
     "First Marcomannic War",
     "Third Marcomannic War",
     "Second Marcomannic War"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Shaba I",
+   "aliases": [
+    "Shaba 1",
+    "First Shaba War"
    ],
    "rank": 4
   },
@@ -6290,19 +6310,6 @@
     "Great Abbasid Civil War",
     "Fourth Muslim Civil War",
     "Fourth Islamic Civil War"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Soviet–Japanese border conflicts",
-   "aliases": [
-    "Soviet-Japanese clash",
-    "Soviet attack on Japan",
-    "Soviet-Japanese Border Wars",
-    "Soviet-Japanese War of 1939",
-    "Russo-Japanese border clashes",
-    "Soviet-Japanese border conflict",
-    "Soviet-Japanese border incidents"
    ],
    "rank": 4
   },
@@ -6333,21 +6340,21 @@
    "rank": 4
   },
   {
-   "name": "Austrian Civil War",
-   "aliases": [
-    "Koxfoho war",
-    "Austrian February Uprising",
-    "Österreichischer Bürgerkrieg"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Lithuanian Wars of Independence",
    "aliases": [
     "Freedom wars of Lithuania",
     "Lithuanian Independence Wars",
     "Lithuanian Freedom Struggles",
     "Lithuanian War of Independence"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Austrian Civil War",
+   "aliases": [
+    "Koxfoho war",
+    "Austrian February Uprising",
+    "Österreichischer Bürgerkrieg"
    ],
    "rank": 4
   },
@@ -6388,13 +6395,6 @@
    "rank": 4
   },
   {
-   "name": "Hundred Years' Croatian–Ottoman War",
-   "aliases": [
-    "Hundred Years' Western-Balkan War"
-   ],
-   "rank": 4
-  },
-  {
    "name": "1958 Lebanon crisis",
    "aliases": [
     "Lebanon Crisis",
@@ -6413,6 +6413,13 @@
    "aliases": [
     "Kanonbåtkrigen",
     "Kanonbådskrigen"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hundred Years' Croatian–Ottoman War",
+   "aliases": [
+    "Hundred Years' Western-Balkan War"
    ],
    "rank": 4
   },
@@ -6448,17 +6455,17 @@
    "rank": 4
   },
   {
-   "name": "Western Sahara War",
-   "aliases": [
-    "Morocco-Polisario war"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Fantastic War",
    "aliases": [
     "Spanish-Portuguese War, 1761-1763",
     "Spanish–Portuguese War of 1762–1763"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Western Sahara War",
+   "aliases": [
+    "Morocco-Polisario war"
    ],
    "rank": 4
   },
@@ -6518,6 +6525,19 @@
    "rank": 4
   },
   {
+   "name": "Soviet–Japanese border conflicts",
+   "aliases": [
+    "Soviet-Japanese clash",
+    "Soviet attack on Japan",
+    "Soviet-Japanese Border Wars",
+    "Soviet-Japanese War of 1939",
+    "Russo-Japanese border clashes",
+    "Soviet-Japanese border conflict",
+    "Soviet-Japanese border incidents"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Roman–Parthian War of 58–63",
    "aliases": [
     "Battle of Rhandeia",
@@ -6552,10 +6572,10 @@
    "rank": 4
   },
   {
-   "name": "1964 Ethiopian–Somali Border War",
+   "name": "Roman–Etruscan Wars",
    "aliases": [
-    "1964 Ethiopian–Somali War",
-    "Ethiopian–Somali border dispute"
+    "Siege of Rome",
+    "Etruscan wars"
    ],
    "rank": 4
   },
@@ -6570,9 +6590,10 @@
    "rank": 4
   },
   {
-   "name": "Second War of Scottish Independence",
+   "name": "1964 Ethiopian–Somali Border War",
    "aliases": [
-    "Anglo-Scottish War of Succession"
+    "1964 Ethiopian–Somali War",
+    "Ethiopian–Somali border dispute"
    ],
    "rank": 4
   },
@@ -6584,30 +6605,6 @@
     "Guerra de Reforma",
     "War of the Reform",
     "Mexican War of the Reform"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "French Revolutionary and Napoleonic Wars",
-   "aliases": [
-    "Coalition Wars",
-    "Great French War",
-    "Wars of the Coalition",
-    "Wars of the Coalitions",
-    "French & Napoleonic Wars",
-    "Revolutionary and Napoleonic Wars",
-    "Wars of the Revolution and the Empire"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Bolivian War of Independence",
-   "aliases": [
-    "Bolivian Independence War",
-    "Republican Campaign in Bolivia",
-    "War of the Bolivian Revolution",
-    "Wars of the Bolivian Revolution",
-    "Guerra de la Independencia de Bolivia"
    ],
    "rank": 4
   },
@@ -6627,23 +6624,34 @@
    "rank": 4
   },
   {
-   "name": "The Fronde",
+   "name": "Second War of Scottish Independence",
    "aliases": [
-    "Frondes",
-    "Fronder",
-    "Fronders",
-    "Frondeur",
-    "Frondeurs",
-    "La Fronde",
-    "First Fronde",
-    "French fronde",
-    "Second Fronde",
-    "Fronde rebellion",
-    "War of the Fronde",
-    "Fronde insurrection",
-    "Parlementary Fronde",
-    "Parliamentary Fronde",
-    "Fronde of the Princes"
+    "Anglo-Scottish War of Succession"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bolivian War of Independence",
+   "aliases": [
+    "Bolivian Independence War",
+    "Republican Campaign in Bolivia",
+    "War of the Bolivian Revolution",
+    "Wars of the Bolivian Revolution",
+    "Guerra de la Independencia de Bolivia"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Armenian–Azerbaijani war",
+   "aliases": [
+    "Jomardli genocide",
+    "Battle of Zangezur",
+    "Armenia azerbaijan war",
+    "Armenian-Azeri war 1918",
+    "Armenian azerbaijan war",
+    "First Armenian–Azerbaijani war",
+    "Armenia azerbaijan war 1918-1920",
+    "Armenian–Azerbaijani war of 1918–1920"
    ],
    "rank": 4
   },
@@ -6674,16 +6682,15 @@
    "rank": 4
   },
   {
-   "name": "Armenian–Azerbaijani war",
+   "name": "French Revolutionary and Napoleonic Wars",
    "aliases": [
-    "Jomardli genocide",
-    "Battle of Zangezur",
-    "Armenia azerbaijan war",
-    "Armenian-Azeri war 1918",
-    "Armenian azerbaijan war",
-    "First Armenian–Azerbaijani war",
-    "Armenia azerbaijan war 1918-1920",
-    "Armenian–Azerbaijani war of 1918–1920"
+    "Coalition Wars",
+    "Great French War",
+    "Wars of the Coalition",
+    "Wars of the Coalitions",
+    "French & Napoleonic Wars",
+    "Revolutionary and Napoleonic Wars",
+    "Wars of the Revolution and the Empire"
    ],
    "rank": 4
   },
@@ -6695,6 +6702,27 @@
     "Han-Chu contention",
     "Contention of Chu and Han",
     "Transition from Qin to Han"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "The Fronde",
+   "aliases": [
+    "Frondes",
+    "Fronder",
+    "Fronders",
+    "Frondeur",
+    "Frondeurs",
+    "La Fronde",
+    "First Fronde",
+    "French fronde",
+    "Second Fronde",
+    "Fronde rebellion",
+    "War of the Fronde",
+    "Fronde insurrection",
+    "Parlementary Fronde",
+    "Parliamentary Fronde",
+    "Fronde of the Princes"
    ],
    "rank": 4
   },
@@ -6747,6 +6775,13 @@
    "rank": 4
   },
   {
+   "name": "La Violencia",
+   "aliases": [
+    "Conflict"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Iraqi civil war",
    "aliases": [
     "Civil war in Iraq",
@@ -6754,13 +6789,6 @@
     "Sectarian violence in Iraq",
     "2006-2007 civil war in Iraq",
     "Iraqi Civil War of 2006–2008"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "La Violencia",
-   "aliases": [
-    "Conflict"
    ],
    "rank": 4
   },
@@ -6782,14 +6810,6 @@
    "rank": 4
   },
   {
-   "name": "Roman–Etruscan Wars",
-   "aliases": [
-    "Siege of Rome",
-    "Etruscan wars"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Byzantine–Bulgarian war of 913–927",
    "aliases": [
     "Fourth Bulgarian–Byzantine War"
@@ -6797,9 +6817,31 @@
    "rank": 4
   },
   {
+   "name": "Hungarian–Ottoman Wars",
+   "aliases": [
+    "Hungaro-Turkish Wars",
+    "Ottoman–Hungarian war",
+    "Ottoman-Hungarian Wars",
+    "osmansko-uherské války"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Second French War of Religion",
    "aliases": [
     "Second War of Religion"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Polish–Ottoman War",
+   "aliases": [
+    "Ottoman-Polish War",
+    "2nd Polish-Ottoman War",
+    "Ottoman-Commonwealth War",
+    "Commonwealth-Ottoman War",
+    "Second Polish–Ottoman War",
+    "Polish–Ottoman War of 1672–1676"
    ],
    "rank": 4
   },
@@ -6820,12 +6862,14 @@
    "rank": 4
   },
   {
-   "name": "Hungarian–Ottoman Wars",
+   "name": "Indochina wars",
    "aliases": [
-    "Hungaro-Turkish Wars",
-    "Ottoman–Hungarian war",
-    "Ottoman-Hungarian Wars",
-    "osmansko-uherské války"
+    "Indochinan wars",
+    "War in Indochina",
+    "Wars of Indochina",
+    "Indochina conflict",
+    "Indochina War Trilogy",
+    "Indochina War of 1940-1941"
    ],
    "rank": 4
   },
@@ -6840,57 +6884,11 @@
    "rank": 4
   },
   {
-   "name": "Polish–Ottoman War",
-   "aliases": [
-    "Ottoman-Polish War",
-    "2nd Polish-Ottoman War",
-    "Ottoman-Commonwealth War",
-    "Commonwealth-Ottoman War",
-    "Second Polish–Ottoman War",
-    "Polish–Ottoman War of 1672–1676"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Indochina wars",
-   "aliases": [
-    "Indochinan wars",
-    "War in Indochina",
-    "Wars of Indochina",
-    "Indochina conflict",
-    "Indochina War Trilogy",
-    "Indochina War of 1940-1941"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Agacher Strip War",
    "aliases": [
     "Christmas War",
     "Agacher Strip",
     "Agacher Strip Wars"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Syrian Wars",
-   "aliases": [
-    "Laodicean War",
-    "Third Syrian War",
-    "Fifth Syrian War",
-    "Sixth Syrian War",
-    "Second Syrian War",
-    "Fourth Syrian War"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Hundred Years' War, 1337–1360",
-   "aliases": [
-    "Edwardian War",
-    "Edwardian Phase",
-    "Edwardian Era War",
-    "Edwardian phase of the Hundred Years' War"
    ],
    "rank": 4
   },
@@ -6912,6 +6910,16 @@
    "rank": 4
   },
   {
+   "name": "Hundred Years' War, 1337–1360",
+   "aliases": [
+    "Edwardian War",
+    "Edwardian Phase",
+    "Edwardian Era War",
+    "Edwardian phase of the Hundred Years' War"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Bishops' Wars",
    "aliases": [
     "Bishop War",
@@ -6919,6 +6927,18 @@
     "Bishop Wars",
     "First bishops war",
     "Second Bishops' War"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Syrian Wars",
+   "aliases": [
+    "Laodicean War",
+    "Third Syrian War",
+    "Fifth Syrian War",
+    "Sixth Syrian War",
+    "Second Syrian War",
+    "Fourth Syrian War"
    ],
    "rank": 4
   },
@@ -6936,6 +6956,17 @@
    "aliases": [
     "Parthian roman wars",
     "Rome's war against Parthia"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Fenian raids",
+   "aliases": [
+    "Fenian Raid",
+    "Pembina raid",
+    "Pigeon Hill Raid",
+    "Battle of Pigeon Hill",
+    "Campobello Island Raid"
    ],
    "rank": 4
   },
@@ -6959,17 +6990,6 @@
    "rank": 4
   },
   {
-   "name": "Fenian raids",
-   "aliases": [
-    "Fenian Raid",
-    "Pembina raid",
-    "Pigeon Hill Raid",
-    "Battle of Pigeon Hill",
-    "Campobello Island Raid"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Fourth Anglo-Dutch War",
    "aliases": [
     "Fourth Dutch War",
@@ -6987,6 +7007,19 @@
    "rank": 4
   },
   {
+   "name": "2007 Lebanon conflict",
+   "aliases": [
+    "Tripoli war",
+    "Insurgency in Lebanon",
+    "Siege of Nahr al-Bared",
+    "Siege of Nahr el-Bared",
+    "Battle of Nahr al-Bared",
+    "Battle of Nahr el-Bared",
+    "2007 North Lebanon conflict"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Herero uprising",
    "aliases": [
     "Herero War",
@@ -7000,19 +7033,6 @@
     "Herero and Namaqua Wars",
     "Herero and Namaqua Uprising",
     "German-Herero conflict 1904-1907"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "2007 Lebanon conflict",
-   "aliases": [
-    "Tripoli war",
-    "Insurgency in Lebanon",
-    "Siege of Nahr al-Bared",
-    "Siege of Nahr el-Bared",
-    "Battle of Nahr al-Bared",
-    "Battle of Nahr el-Bared",
-    "2007 North Lebanon conflict"
    ],
    "rank": 4
   },
@@ -7111,6 +7131,11 @@
    "rank": 4
   },
   {
+   "name": "First Messenian War",
+   "aliases": [],
+   "rank": 4
+  },
+  {
    "name": "Roman–Volscian wars",
    "aliases": [
     "Volscian Wars"
@@ -7118,15 +7143,15 @@
    "rank": 4
   },
   {
-   "name": "First Messenian War",
-   "aliases": [],
-   "rank": 4
-  },
-  {
    "name": "Jiang Wei's Northern Expeditions",
    "aliases": [
     "Northern Expeditions of Jiang Wei"
    ],
+   "rank": 4
+  },
+  {
+   "name": "Lelantine War",
+   "aliases": [],
    "rank": 4
   },
   {
@@ -7144,8 +7169,13 @@
    "rank": 4
   },
   {
-   "name": "Lelantine War",
-   "aliases": [],
+   "name": "First Anglo-Maratha War",
+   "aliases": [
+    "First Maratha War",
+    "Treaty of Wadgaon",
+    "Treaty of Purandar",
+    "First Mahratta War"
+   ],
    "rank": 4
   },
   {
@@ -7165,16 +7195,6 @@
    "name": "First French War of Religion",
    "aliases": [
     "First War of Religion"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "First Anglo-Maratha War",
-   "aliases": [
-    "First Maratha War",
-    "Treaty of Wadgaon",
-    "Treaty of Purandar",
-    "First Mahratta War"
    ],
    "rank": 4
   },
@@ -7209,11 +7229,15 @@
    "rank": 4
   },
   {
-   "name": "Second English Civil War",
+   "name": "Menelik's Conquests",
    "aliases": [
-    "2nd Civil War",
-    "Second Civil War",
-    "2nd English Civil War"
+    "Agar Maqnat",
+    "Ager Maqnat",
+    "Menelik's Conquest",
+    "Battle of Guté Dili",
+    "Menelik's Invasions",
+    "Menelik's Expansions",
+    "Menelik II's conquests"
    ],
    "rank": 4
   },
@@ -7233,24 +7257,21 @@
    "rank": 4
   },
   {
-   "name": "Menelik's Conquests",
+   "name": "Second English Civil War",
    "aliases": [
-    "Agar Maqnat",
-    "Ager Maqnat",
-    "Menelik's Conquest",
-    "Menelik's Invasions",
-    "Menelik's Expansions",
-    "Menelik II's conquests"
+    "2nd Civil War",
+    "Second Civil War",
+    "2nd English Civil War"
    ],
    "rank": 4
   },
   {
-   "name": "Apache Wars",
+   "name": "Prussian invasion of Holland",
    "aliases": [],
    "rank": 4
   },
   {
-   "name": "Prussian invasion of Holland",
+   "name": "Apache Wars",
    "aliases": [],
    "rank": 4
   },
@@ -7333,29 +7354,12 @@
    "rank": 4
   },
   {
-   "name": "War of the Quadruple Alliance",
-   "aliases": [
-    "Treaty of London",
-    "War of Quadruple Alliance",
-    "Spanish invasion of Britain"
-   ],
-   "rank": 4
-  },
-  {
    "name": "2012–2013 escalation of the Syrian civil war",
    "aliases": [
     "Syria war, 2013",
     "escalation of the Syrian civil war",
     "2012-13 escalation of the Syrian Civil War",
     "Syrian Civil War, November 2012 – March 2013"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Toyota War",
-   "aliases": [
-    "Toyota wars",
-    "Great Toyota War"
    ],
    "rank": 4
   },
@@ -7371,6 +7375,23 @@
     "Dintwa tsa Aforikaborwa",
     "Iimfazwe zaseMzantsi Afrika",
     "Izimpi zaseNingizimu Afrika"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Toyota War",
+   "aliases": [
+    "Toyota wars",
+    "Great Toyota War"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "War of the Quadruple Alliance",
+   "aliases": [
+    "Treaty of London",
+    "War of Quadruple Alliance",
+    "Spanish invasion of Britain"
    ],
    "rank": 4
   },
@@ -7418,20 +7439,20 @@
    "rank": 4
   },
   {
-   "name": "Savoyard crusade",
-   "aliases": [
-    "Crusade of 1366",
-    "Reconquest of Gallipoli"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Basuto Gun War",
    "aliases": [
     "Gun War",
     "Lesotho Gun War",
     "Basotho Gun War",
     "Basutoland Gun War"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Savoyard crusade",
+   "aliases": [
+    "Crusade of 1366",
+    "Reconquest of Gallipoli"
    ],
    "rank": 4
   },
@@ -7447,27 +7468,9 @@
    "rank": 4
   },
   {
-   "name": "Vlora War",
-   "aliases": [
-    "Battle of vlore",
-    "Battle of Vlora"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Venetian–Genoese Wars",
    "aliases": [
     "Venetian-Genoese War"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Bulgarian–Ottoman wars",
-   "aliases": [
-    "Bulgarian–Ottoman War",
-    "First Bulgarian–Ottoman War",
-    "Ottoman conquest of Bulgaria",
-    "Second Bulgarian–Ottoman War"
    ],
    "rank": 4
   },
@@ -7489,13 +7492,20 @@
    "rank": 4
   },
   {
-   "name": "Austro-Turkish War",
+   "name": "Vlora War",
    "aliases": [
-    "8th Austro-Turkish War",
-    "Eighth Austro-Turkish War",
-    "Austro-Turkish War of 1716-18",
-    "Austro–Turkish War of 1716–1718",
-    "Habsburg–Ottoman war of 1716–1718"
+    "Battle of vlore",
+    "Battle of Vlora"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Bulgarian–Ottoman wars",
+   "aliases": [
+    "Bulgarian–Ottoman War",
+    "First Bulgarian–Ottoman War",
+    "Ottoman conquest of Bulgaria",
+    "Second Bulgarian–Ottoman War"
    ],
    "rank": 4
   },
@@ -7511,10 +7521,28 @@
    "rank": 4
   },
   {
+   "name": "Austro-Turkish War",
+   "aliases": [
+    "8th Austro-Turkish War",
+    "Eighth Austro-Turkish War",
+    "Austro-Turkish War of 1716-18",
+    "Austro–Turkish War of 1716–1718",
+    "Habsburg–Ottoman war of 1716–1718"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Chouannerie",
    "aliases": [
     "Chouans",
     "Petite Chouannerie"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Venezuelan independence",
+   "aliases": [
+    "Independence of Venezuela"
    ],
    "rank": 4
   },
@@ -7527,29 +7555,10 @@
    "rank": 4
   },
   {
-   "name": "Venezuelan independence",
-   "aliases": [
-    "Independence of Venezuela"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Portuguese campaigns of pacification and occupation",
    "aliases": [
     "Campaigns of Pacification and Occupation",
     "Marques Geraldes's campaign against Musa Molo"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Sicilian Wars",
-   "aliases": [
-    "Greek-Punic wars",
-    "Greco–Punic Wars",
-    "Third Sicilian War",
-    "Second Sicilian War",
-    "Carthaginian Sicily",
-    "Seventh Sicilian War"
    ],
    "rank": 4
   },
@@ -7565,6 +7574,18 @@
   {
    "name": "Ottoman–Safavid War",
    "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Sicilian Wars",
+   "aliases": [
+    "Greek-Punic wars",
+    "Greco–Punic Wars",
+    "Third Sicilian War",
+    "Second Sicilian War",
+    "Carthaginian Sicily",
+    "Seventh Sicilian War"
+   ],
    "rank": 4
   },
   {
@@ -7595,13 +7616,21 @@
    "rank": 4
   },
   {
+   "name": "Civil wars of the Tetrarchy",
+   "aliases": [],
+   "rank": 4
+  },
+  {
    "name": "Pemmican War",
    "aliases": [],
    "rank": 4
   },
   {
-   "name": "Civil wars of the Tetrarchy",
-   "aliases": [],
+   "name": "Third Fitna",
+   "aliases": [
+    "Third Muslim Civil War",
+    "Third Islamic Civil War"
+   ],
    "rank": 4
   },
   {
@@ -7615,14 +7644,6 @@
     "Mantuan War of Succession",
     "War of Mantuan Succession",
     "War of Succession of Mantua"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Third Fitna",
-   "aliases": [
-    "Third Muslim Civil War",
-    "Third Islamic Civil War"
    ],
    "rank": 4
   },
@@ -7651,11 +7672,6 @@
    "rank": 5
   },
   {
-   "name": "Afghan–Sikh Wars",
-   "aliases": [],
-   "rank": 5
-  },
-  {
    "name": "Nez Perce War",
    "aliases": [
     "Nez Percé Wars",
@@ -7663,6 +7679,11 @@
     "Nez Perce Campaign",
     "Flight of the Nez Perce"
    ],
+   "rank": 5
+  },
+  {
+   "name": "Afghan–Sikh Wars",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -7682,19 +7703,19 @@
    "rank": 5
   },
   {
+   "name": "Tatarbunary Uprising",
+   "aliases": [
+    "Tatarbunar Uprising",
+    "Tatar-Bunar incident"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Castellammarese War",
    "aliases": [
     "Castellammarse War",
     "Castellamarese war",
     "Castellemmarese War"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Tatarbunary Uprising",
-   "aliases": [
-    "Tatarbunar Uprising",
-    "Tatar-Bunar incident"
    ],
    "rank": 5
   },
@@ -7762,6 +7783,16 @@
    "rank": 5
   },
   {
+   "name": "War of the League of Cognac",
+   "aliases": [
+    "Cognac League",
+    "League of Cognac",
+    "Peace of Barcelona",
+    "Holy League of Cognac"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Operation Grapes of Wrath",
    "aliases": [
     "April Agression",
@@ -7774,16 +7805,6 @@
     "Nabatiyeh attack on house",
     "1996 Israel-Lebanon conflict",
     "1996 Israeli-Lebanese conflict"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "War of the League of Cognac",
-   "aliases": [
-    "Cognac League",
-    "League of Cognac",
-    "Peace of Barcelona",
-    "Holy League of Cognac"
    ],
    "rank": 5
   },
@@ -7844,11 +7865,6 @@
    "rank": 5
   },
   {
-   "name": "Armagnac–Burgundian Civil War",
-   "aliases": [],
-   "rank": 5
-  },
-  {
    "name": "French and Indian Wars",
    "aliases": [
     "Intercolonial Wars"
@@ -7861,6 +7877,13 @@
    "rank": 5
   },
   {
+   "name": "Mexican Dirty War",
+   "aliases": [
+    "Dirty War"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Insurgency in Chad",
    "aliases": [
     "Insurgency in Northern Chad"
@@ -7868,10 +7891,8 @@
    "rank": 5
   },
   {
-   "name": "Mexican Dirty War",
-   "aliases": [
-    "Dirty War"
-   ],
+   "name": "Armagnac–Burgundian Civil War",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -7888,6 +7909,15 @@
     "Mutina war",
     "Post-Caesarian civil war",
     "Octavian's march on Rome"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Eelam War IV",
+   "aliases": [
+    "Fourth Eelam War",
+    "Battle of nandikadal",
+    "Final stages of the Sri Lankan Civil War"
    ],
    "rank": 5
   },
@@ -7938,15 +7968,6 @@
    "rank": 5
   },
   {
-   "name": "Eelam War IV",
-   "aliases": [
-    "Fourth Eelam War",
-    "Battle of nandikadal",
-    "Final stages of the Sri Lankan Civil War"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Aroostook War",
    "aliases": [
     "Aroostock War",
@@ -7963,15 +7984,6 @@
    "rank": 5
   },
   {
-   "name": "Wendish Crusade",
-   "aliases": [
-    "Wendic Crusade",
-    "Wendenkreuzzug",
-    "First Northern Crusade"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Latin War",
    "aliases": [
     "Second Latin War"
@@ -7979,14 +7991,11 @@
    "rank": 5
   },
   {
-   "name": "Ifni War",
+   "name": "Wendish Crusade",
    "aliases": [
-    "Infi War",
-    "Guerra Ignorada",
-    "Opération Ouragan",
-    "Battle of Edchera",
-    "Francoist–Moroccan War",
-    "1957 Invasion of Spanish Sahara"
+    "Wendic Crusade",
+    "Wendenkreuzzug",
+    "First Northern Crusade"
    ],
    "rank": 5
   },
@@ -8002,10 +8011,14 @@
    "rank": 5
   },
   {
-   "name": "Third Italian War of Independence",
+   "name": "Ifni War",
    "aliases": [
-    "Third Italian Independence War",
-    "Third War of Italian Independence"
+    "Infi War",
+    "Guerra Ignorada",
+    "Opération Ouragan",
+    "Battle of Edchera",
+    "Francoist–Moroccan War",
+    "1957 Invasion of Spanish Sahara"
    ],
    "rank": 5
   },
@@ -8027,6 +8040,14 @@
     "Mughal Empire–Maratha Empire wars",
     "Maratha Empire-Mughal Empire wars",
     "Mughal Empire–Maratha Confederacy wars"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Third Italian War of Independence",
+   "aliases": [
+    "Third Italian Independence War",
+    "Third War of Italian Independence"
    ],
    "rank": 5
   },
@@ -8151,19 +8172,6 @@
    "rank": 5
   },
   {
-   "name": "Swedish–Norwegian War",
-   "aliases": [
-    "Norwegian-Swedish War",
-    "Campaign against Norway",
-    "Swedish-Norwegian War 1814",
-    "Norwegian-Swedish War of 1814",
-    "Norwegian War of Independence",
-    "Swedish–Norwegian War of 1814",
-    "Swedish campaign against Norway"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Lowry War",
    "aliases": [
     "Lowrie War"
@@ -8222,13 +8230,6 @@
    "rank": 5
   },
   {
-   "name": "Musket Wars",
-   "aliases": [
-    "Te Amiowhenua"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Dogra–Tibetan war",
    "aliases": [
     "Dogra War",
@@ -8247,6 +8248,13 @@
    "aliases": [
     "Parthian Campaign",
     "Trajan's Parthian War"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Musket Wars",
+   "aliases": [
+    "Te Amiowhenua"
    ],
    "rank": 5
   },
@@ -8295,6 +8303,19 @@
    "name": "Seleucid–Parthian Wars",
    "aliases": [
     "Seleucid Parthian war"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Swedish–Norwegian War",
+   "aliases": [
+    "Norwegian-Swedish War",
+    "Campaign against Norway",
+    "Swedish-Norwegian War 1814",
+    "Norwegian-Swedish War of 1814",
+    "Norwegian War of Independence",
+    "Swedish–Norwegian War of 1814",
+    "Swedish campaign against Norway"
    ],
    "rank": 5
   },
@@ -8354,15 +8375,6 @@
    "rank": 5
   },
   {
-   "name": "War of the Pyrenees",
-   "aliases": [
-    "Convention War",
-    "War of Roussillon",
-    "War of the Convention"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Central Plains War",
    "aliases": [
     "Zhōngyúan Dàzhàn",
@@ -8372,6 +8384,15 @@
     "Battle of Central Plains",
     "War of the Central Plains",
     "Battle of the Central Plains"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "War of the Pyrenees",
+   "aliases": [
+    "Convention War",
+    "War of Roussillon",
+    "War of the Convention"
    ],
    "rank": 5
   },
@@ -8400,23 +8421,6 @@
    "rank": 5
   },
   {
-   "name": "Neapolitan War",
-   "aliases": [
-    "Naepolitan War",
-    "Battle of Massa",
-    "Austro-Neapolitan War",
-    "Austro-Napoleonic War"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Invasion of Ryukyu",
-   "aliases": [
-    "Japanese invasion of Ryukyu"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Italian Wars of 1499–1504",
    "aliases": [
     "Treaty of Lyon",
@@ -8432,10 +8436,27 @@
    "rank": 5
   },
   {
+   "name": "Neapolitan War",
+   "aliases": [
+    "Naepolitan War",
+    "Battle of Massa",
+    "Austro-Neapolitan War",
+    "Austro-Napoleonic War"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Mokrani Revolt",
    "aliases": [
     "Kabyle Revolt",
     "Kabiliye Conflict"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Invasion of Ryukyu",
+   "aliases": [
+    "Japanese invasion of Ryukyu"
    ],
    "rank": 5
   },
@@ -8457,17 +8478,17 @@
    "rank": 5
   },
   {
-   "name": "Byzantine–Bulgarian war of 894–896",
-   "aliases": [
-    "Third Bulgarian–Byzantine War"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Second Zhili–Fengtian War",
    "aliases": [
     "Second Zhifeng War",
     "Second Chihli-Fengtien War"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Byzantine–Bulgarian war of 894–896",
+   "aliases": [
+    "Third Bulgarian–Byzantine War"
    ],
    "rank": 5
   },
@@ -8505,16 +8526,6 @@
    "rank": 5
   },
   {
-   "name": "Polish–Czechoslovak War",
-   "aliases": [
-    "Seven-day war",
-    "Czechoslovak-Polish war",
-    "Poland-Czechoslovakia war",
-    "Czechoslovak invasion of Poland"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Royalist War",
    "aliases": [
     "Realistic War",
@@ -8522,6 +8533,16 @@
     "Civil war of 1822–1823",
     "War of the Urgel Regency",
     "Spanish civil war of 1822–1823"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Polish–Czechoslovak War",
+   "aliases": [
+    "Seven-day war",
+    "Czechoslovak-Polish war",
+    "Poland-Czechoslovakia war",
+    "Czechoslovak invasion of Poland"
    ],
    "rank": 5
   },
@@ -8618,52 +8639,10 @@
    "rank": 5
   },
   {
-   "name": "Byzantine–Sasanian War of 572–591",
-   "aliases": [
-    "Roman-Persian War of 572-591",
-    "Byzantine–Sassanid War of 572–591"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Arab invasion of Armenia",
-   "aliases": [
-    "Arab conquest of armenia",
-    "Muslim conquest of Armenia",
-    "Islamic conquest of Armenia"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Second Herat War",
-   "aliases": [
-    "Siege of Herat"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Swedish invasion of Brandenburg",
    "aliases": [
     "Swedish invasion of 1674–75",
     "Swedish invasion of 1674/1675"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Polish–Swedish War",
-   "aliases": [
-    "Polish-Sweden War",
-    "Swedish-Polish War",
-    "Polish-Swedish War of 1625-1629",
-    "Polish–Swedish War of 1626–1629"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Cantabrian Wars",
-   "aliases": [
-    "Cantabrian war",
-    "Asturcantabrian wars"
    ],
    "rank": 5
   },
@@ -8683,6 +8662,48 @@
    "rank": 5
   },
   {
+   "name": "Byzantine–Sasanian War of 572–591",
+   "aliases": [
+    "Roman-Persian War of 572-591",
+    "Byzantine–Sassanid War of 572–591"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Arab invasion of Armenia",
+   "aliases": [
+    "Arab conquest of armenia",
+    "Muslim conquest of Armenia",
+    "Islamic conquest of Armenia"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Cantabrian Wars",
+   "aliases": [
+    "Cantabrian war",
+    "Asturcantabrian wars"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Polish–Swedish War",
+   "aliases": [
+    "Polish-Sweden War",
+    "Swedish-Polish War",
+    "Polish-Swedish War of 1625-1629",
+    "Polish–Swedish War of 1626–1629"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Second Herat War",
+   "aliases": [
+    "Siege of Herat"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Early insurgency phase of the Syrian civil war",
    "aliases": [
     "Syrian Insurgency"
@@ -8692,9 +8713,13 @@
   {
    "name": "Second Barbary War",
    "aliases": [
-    "Algerine War",
-    "U.S.–Algerian War"
+    "Algerine War"
    ],
+   "rank": 5
+  },
+  {
+   "name": "1893 Franco-Siamese crisis",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -8707,11 +8732,6 @@
    "rank": 5
   },
   {
-   "name": "1893 Franco-Siamese crisis",
-   "aliases": [],
-   "rank": 5
-  },
-  {
    "name": "Trunajaya rebellion",
    "aliases": [
     "Trunajaya uprising"
@@ -8719,17 +8739,12 @@
    "rank": 5
   },
   {
-   "name": "Second Anglo-Maratha War",
+   "name": "Portuguese conquest of the Banda Oriental",
    "aliases": [],
    "rank": 5
   },
   {
    "name": "Carnatic wars",
-   "aliases": [],
-   "rank": 5
-  },
-  {
-   "name": "Portuguese conquest of the Banda Oriental",
    "aliases": [],
    "rank": 5
   },
@@ -8746,8 +8761,11 @@
    "rank": 5
   },
   {
-   "name": "Ottoman Interregnum",
-   "aliases": [],
+   "name": "War of the Aggrieved",
+   "aliases": [
+    "War of the Agraviados",
+    "War of the Malcontents"
+   ],
    "rank": 5
   },
   {
@@ -8756,11 +8774,8 @@
    "rank": 5
   },
   {
-   "name": "War of the Aggrieved",
-   "aliases": [
-    "War of the Agraviados",
-    "War of the Malcontents"
-   ],
+   "name": "Ottoman Interregnum",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -8776,10 +8791,8 @@
    "rank": 5
   },
   {
-   "name": "Lusitanian Wars",
-   "aliases": [
-    "Lusitanian War"
-   ],
+   "name": "Konbaung–Hanthawaddy War",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -8791,7 +8804,14 @@
    "rank": 5
   },
   {
-   "name": "Konbaung–Hanthawaddy War",
+   "name": "Lusitanian Wars",
+   "aliases": [
+    "Lusitanian War"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Finnish–Novgorodian wars",
    "aliases": [],
    "rank": 5
   },
@@ -8800,11 +8820,6 @@
    "aliases": [
     "Revolution of 1891"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Finnish–Novgorodian wars",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -8828,6 +8843,19 @@
    "rank": 5
   },
   {
+   "name": "First Central American Civil War",
+   "aliases": [
+    "First Federal War",
+    "Federal War of 1826–1829"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Chichimeca War",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Avar–Byzantine wars",
    "aliases": [
     "Byzantine-Avar wars"
@@ -8840,16 +8868,8 @@
    "rank": 5
   },
   {
-   "name": "Chichimeca War",
+   "name": "Byzantine–Hungarian War",
    "aliases": [],
-   "rank": 5
-  },
-  {
-   "name": "First Central American Civil War",
-   "aliases": [
-    "First Federal War",
-    "Federal War of 1826–1829"
-   ],
    "rank": 5
   },
   {
@@ -8857,11 +8877,6 @@
    "aliases": [
     "Muscovite-Lithuanian War of 1500-1503"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Byzantine–Hungarian War",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -8908,15 +8923,15 @@
    "rank": 5
   },
   {
+   "name": "Crusade of 1197",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Goryeo–Khitan War",
    "aliases": [
     "Khitan invasions of Korea"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Crusade of 1197",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -8947,6 +8962,11 @@
    "rank": 5
   },
   {
+   "name": "Anglo-Powhatan Wars",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Central African Bush War",
    "aliases": [
     "Central African Republic Bush War"
@@ -8954,15 +8974,8 @@
    "rank": 5
   },
   {
-   "name": "Anglo-Powhatan Wars",
+   "name": "Goguryeo–Wei War",
    "aliases": [],
-   "rank": 5
-  },
-  {
-   "name": "Sino-Tibetan War of 1930–1932",
-   "aliases": [
-    "Sino–Tibetan War"
-   ],
    "rank": 5
   },
   {
@@ -8974,8 +8987,10 @@
    "rank": 5
   },
   {
-   "name": "Goguryeo–Wei War",
-   "aliases": [],
+   "name": "Sino-Tibetan War of 1930–1932",
+   "aliases": [
+    "Sino–Tibetan War"
+   ],
    "rank": 5
   },
   {
@@ -9017,16 +9032,16 @@
    "rank": 5
   },
   {
+   "name": "Sioux Wars",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Antony's Atropatene campaign",
    "aliases": [
     "Antony's Parthian War",
     "Mark Antony's Parthian War"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Sioux Wars",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -9045,7 +9060,7 @@
    "rank": 5
   },
   {
-   "name": "1918–1920 Georgian–Ossetian conflict",
+   "name": "King George's War",
    "aliases": [],
    "rank": 5
   },
@@ -9055,7 +9070,12 @@
    "rank": 5
   },
   {
-   "name": "King George's War",
+   "name": "1918–1920 Georgian–Ossetian conflict",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Colorado War",
    "aliases": [],
    "rank": 5
   },
@@ -9065,31 +9085,9 @@
    "rank": 5
   },
   {
-   "name": "Ottoman–Persian Wars",
-   "aliases": [],
-   "rank": 5
-  },
-  {
    "name": "Knights' War",
    "aliases": [
     "Knights' Revolt"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Colorado War",
-   "aliases": [],
-   "rank": 5
-  },
-  {
-   "name": "Actions in Inner Mongolia",
-   "aliases": [],
-   "rank": 5
-  },
-  {
-   "name": "Acre War",
-   "aliases": [
-    "Acrean Revolution"
    ],
    "rank": 5
   },
@@ -9102,14 +9100,24 @@
    "rank": 5
   },
   {
+   "name": "Ottoman–Persian Wars",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Actions in Inner Mongolia",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Bulgarian–Serbian wars",
    "aliases": [],
    "rank": 5
   },
   {
-   "name": "Hungarian–Czechoslovak War",
+   "name": "Acre War",
    "aliases": [
-    "Hungarian-Czechoslovak-România War"
+    "Acrean Revolution"
    ],
    "rank": 5
   },
@@ -9117,6 +9125,13 @@
    "name": "Federalist Revolution",
    "aliases": [
     "Federalist Riograndense Revolution"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Hungarian–Czechoslovak War",
+   "aliases": [
+    "Hungarian-Czechoslovak-România War"
    ],
    "rank": 5
   },
@@ -9137,6 +9152,13 @@
    "rank": 5
   },
   {
+   "name": "Char Bouba war",
+   "aliases": [
+    "Mauritanian thirty years' war"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Ming conquest of Đại Ngu",
    "aliases": [
     "Ming–Hồ War"
@@ -9146,13 +9168,6 @@
   {
    "name": "Republic of the Congo Civil War",
    "aliases": [],
-   "rank": 5
-  },
-  {
-   "name": "Char Bouba war",
-   "aliases": [
-    "Mauritanian thirty years' war"
-   ],
    "rank": 5
   },
   {
@@ -9166,17 +9181,22 @@
    "rank": 5
   },
   {
+   "name": "Second Anglo-Maratha War",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Italo-Ethiopian War of 1887–1889",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Afaqi Khoja revolts",
    "aliases": [
     "Revolt of Jahangir Khoja",
     "Holy War of Jahangir Khoja",
     "Uprising of Jahangir Khoja"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Italo-Ethiopian War of 1887–1889",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -9244,6 +9264,11 @@
    "rank": 5
   },
   {
+   "name": "Insurgency in Ingushetia",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Pastry War",
    "aliases": [
     "First Franco-Mexican War",
@@ -9263,11 +9288,6 @@
    "aliases": [
     "Falso Paquisha War"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Insurgency in Ingushetia",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -9310,6 +9330,13 @@
    "rank": 5
   },
   {
+   "name": "Victorio's War",
+   "aliases": [
+    "Victorio Campaign"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Umma–Lagash war",
    "aliases": [
     "War between Lagash and Umma"
@@ -9317,9 +9344,9 @@
    "rank": 5
   },
   {
-   "name": "Victorio's War",
+   "name": "War against Sigismund",
    "aliases": [
-    "Victorio Campaign"
+    "War of Deposition against Sigismund"
    ],
    "rank": 5
   },
@@ -9332,23 +9359,9 @@
    "rank": 5
   },
   {
-   "name": "War against Sigismund",
-   "aliases": [
-    "War of Deposition against Sigismund"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Georgian civil war of 1463–1490",
    "aliases": [
     "War of the Georgian Triumvirate"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Sasanian civil war of 589–591",
-   "aliases": [
-    "Rebellion of Bahram Chobin"
    ],
    "rank": 5
   },
@@ -9357,6 +9370,13 @@
    "aliases": [
     "War of the Two Peters",
     "Castilian-Aragonese War"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Sasanian civil war of 589–591",
+   "aliases": [
+    "Rebellion of Bahram Chobin"
    ],
    "rank": 5
   },
@@ -9376,17 +9396,17 @@
    "rank": 5
   },
   {
-   "name": "Intra-Bosnian Muslim War",
-   "aliases": [
-    "Internal Bosniak conflict in Bosnian Krajina"
-   ],
-   "rank": 5
-  },
-  {
    "name": "October 9 Revolution",
    "aliases": [
     "Revolution of October 9",
     "Independence of Guayaquil"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Intra-Bosnian Muslim War",
+   "aliases": [
+    "Internal Bosniak conflict in Bosnian Krajina"
    ],
    "rank": 5
   },
@@ -9397,11 +9417,6 @@
   },
   {
    "name": "Tuscarora War",
-   "aliases": [],
-   "rank": 5
-  },
-  {
-   "name": "Avar Wars",
    "aliases": [],
    "rank": 5
   },
@@ -9418,6 +9433,11 @@
     "Umayyad conquest of Sindh",
     "Islamic conquest of Sindh"
    ],
+   "rank": 5
+  },
+  {
+   "name": "Avar Wars",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -9473,12 +9493,17 @@
    "rank": 5
   },
   {
+   "name": "Djiboutian Civil War",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Klang War",
    "aliases": [],
    "rank": 5
   },
   {
-   "name": "Djiboutian Civil War",
+   "name": "Russian–Kumyk Wars",
    "aliases": [],
    "rank": 5
   },
@@ -9489,11 +9514,6 @@
   },
   {
    "name": "Franco-Tahitian War",
-   "aliases": [],
-   "rank": 5
-  },
-  {
-   "name": "Russian–Kumyk Wars",
    "aliases": [],
    "rank": 5
   },
@@ -9525,13 +9545,6 @@
    "rank": 5
   },
   {
-   "name": "Stedinger Crusade",
-   "aliases": [
-    "Crusade against the Stedinger"
-   ],
-   "rank": 5
-  },
-  {
    "name": "South Yemeni crisis",
    "aliases": [
     "South Yemen crisis"
@@ -9544,12 +9557,14 @@
    "rank": 5
   },
   {
-   "name": "Jacobite rising of 1689",
-   "aliases": [],
-   "rank": 6
+   "name": "Stedinger Crusade",
+   "aliases": [
+    "Crusade against the Stedinger"
+   ],
+   "rank": 5
   },
   {
-   "name": "Anglo-Scottish Wars",
+   "name": "Jacobite rising of 1689",
    "aliases": [],
    "rank": 6
   },
@@ -9564,15 +9579,15 @@
    "rank": 6
   },
   {
+   "name": "Anglo-Scottish Wars",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Mad War",
    "aliases": [
     "War of the Public Weal"
    ],
-   "rank": 6
-  },
-  {
-   "name": "War of the South",
-   "aliases": [],
    "rank": 6
   },
   {
@@ -9581,12 +9596,17 @@
    "rank": 6
   },
   {
-   "name": "Travancore–Dutch War",
+   "name": "War of the South",
    "aliases": [],
    "rank": 6
   },
   {
    "name": "Anarchy at Samarra",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Travancore–Dutch War",
    "aliases": [],
    "rank": 6
   },
@@ -9610,16 +9630,16 @@
    "rank": 6
   },
   {
-   "name": "Scythian campaign of Darius I",
+   "name": "Montenegrin–Ottoman War",
    "aliases": [
-    "European Scythian campaign of Darius I"
+    "Montenegrin–Ottoman War of 1876–78"
    ],
    "rank": 6
   },
   {
-   "name": "Montenegrin–Ottoman War",
+   "name": "Scythian campaign of Darius I",
    "aliases": [
-    "Montenegrin–Ottoman War of 1876–78"
+    "European Scythian campaign of Darius I"
    ],
    "rank": 6
   },
@@ -9712,10 +9732,27 @@
    "rank": 6
   },
   {
+   "name": "Anti-terrorist Operation Zone",
+   "aliases": [
+    "ATO",
+    "war in Donbass",
+    "military conflict in Donbass",
+    "Ukrainian Anti-Terrorist Operation",
+    "Anti-Terrorist Operation in Ukraine",
+    "Antiteroristichna Operatsia na Skhodi Ukraini"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Byzantine–Moorish wars",
    "aliases": [
     "Moorish Wars"
    ],
+   "rank": 6
+  },
+  {
+   "name": "Mughal–Safavid war",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -9726,12 +9763,12 @@
    "rank": 6
   },
   {
-   "name": "Mughal–Safavid war",
+   "name": "Galicia–Volhynia Wars",
    "aliases": [],
    "rank": 6
   },
   {
-   "name": "Galicia–Volhynia Wars",
+   "name": "Lao–Siamese War",
    "aliases": [],
    "rank": 6
   },
@@ -9740,11 +9777,6 @@
    "aliases": [
     "Second Burmese War"
    ],
-   "rank": 6
-  },
-  {
-   "name": "Lao–Siamese War",
-   "aliases": [],
    "rank": 6
   },
   {
@@ -9769,15 +9801,8 @@
    "rank": 6
   },
   {
-   "name": "Anti-terrorist Operation Zone",
-   "aliases": [
-    "ATO",
-    "war in Donbass",
-    "military conflict in Donbass",
-    "Ukrainian Anti-Terrorist Operation",
-    "Anti-Terrorist Operation in Ukraine",
-    "Antiteroristichna Operatsia na Skhodi Ukraini"
-   ],
+   "name": "Saintonge War",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -9786,7 +9811,7 @@
    "rank": 6
   },
   {
-   "name": "Saintonge War",
+   "name": "Frisian–Frankish wars",
    "aliases": [],
    "rank": 6
   },
@@ -9799,11 +9824,6 @@
   },
   {
    "name": "Sasanian civil war of 628–632",
-   "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "Frisian–Frankish wars",
    "aliases": [],
    "rank": 6
   },
@@ -9954,6 +9974,13 @@
    "rank": 6
   },
   {
+   "name": "Eumeralla Wars",
+   "aliases": [
+    "Eumerella Wars"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Bengal War",
    "aliases": [],
    "rank": 6
@@ -9961,13 +9988,6 @@
   {
    "name": "War of the Reunions",
    "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "Eumeralla Wars",
-   "aliases": [
-    "Eumerella Wars"
-   ],
    "rank": 6
   },
   {
@@ -10145,16 +10165,16 @@
    "rank": 6
   },
   {
-   "name": "Fall of Mokha",
+   "name": "Franco-Hova Wars",
    "aliases": [
-    "Fall of Mocha"
+    "Franco-Malagasy Wars"
    ],
    "rank": 6
   },
   {
-   "name": "Franco-Hova Wars",
+   "name": "Fall of Mokha",
    "aliases": [
-    "Franco-Malagasy Wars"
+    "Fall of Mocha"
    ],
    "rank": 6
   },
@@ -10167,12 +10187,12 @@
    "rank": 6
   },
   {
-   "name": "First Serbian–Ottoman War",
+   "name": "Second Yemenite War",
    "aliases": [],
    "rank": 6
   },
   {
-   "name": "Second Yemenite War",
+   "name": "First Serbian–Ottoman War",
    "aliases": [],
    "rank": 6
   },
@@ -10199,6 +10219,11 @@
    "rank": 6
   },
   {
+   "name": "Samian War",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Barbary Crusade",
    "aliases": [
     "Mahdian Crusade"
@@ -10206,8 +10231,10 @@
    "rank": 6
   },
   {
-   "name": "Samian War",
-   "aliases": [],
+   "name": "Sardinian–Catalan war",
+   "aliases": [
+    "Sardinian–Aragonese War"
+   ],
    "rank": 6
   },
   {
@@ -10219,13 +10246,6 @@
    "name": "War of the League of the Indies",
    "aliases": [
     "War of the confederated kings of India"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Sardinian–Catalan war",
-   "aliases": [
-    "Sardinian–Aragonese War"
    ],
    "rank": 6
   },
@@ -10268,7 +10288,7 @@
    "rank": 6
   },
   {
-   "name": "Despenser War",
+   "name": "Scottish–Norwegian War",
    "aliases": [],
    "rank": 6
   },
@@ -10278,12 +10298,12 @@
    "rank": 6
   },
   {
-   "name": "Babylonian War",
+   "name": "Despenser War",
    "aliases": [],
    "rank": 6
   },
   {
-   "name": "Portuguese–Safavid wars",
+   "name": "Babylonian War",
    "aliases": [],
    "rank": 6
   },
@@ -10293,16 +10313,21 @@
    "rank": 6
   },
   {
-   "name": "Anti-Rent War",
-   "aliases": [
-    "Helderberg War."
-   ],
+   "name": "Portuguese–Safavid wars",
+   "aliases": [],
    "rank": 6
   },
   {
    "name": "Iquicha War of 1825–1828",
    "aliases": [
     "First Iquicha War"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Anti-Rent War",
+   "aliases": [
+    "Helderberg War."
    ],
    "rank": 6
   },
@@ -10331,11 +10356,6 @@
    "aliases": [
     "Castille War"
    ],
-   "rank": 6
-  },
-  {
-   "name": "Scottish–Norwegian War",
-   "aliases": [],
    "rank": 6
   },
   {
@@ -10374,15 +10394,15 @@
    "rank": 6
   },
   {
+   "name": "Haw wars",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Chiang-Gui War",
    "aliases": [
     "Chiang-Gui Wars"
    ],
-   "rank": 6
-  },
-  {
-   "name": "Haw wars",
-   "aliases": [],
    "rank": 6
   },
   {
@@ -10439,7 +10459,7 @@
    "rank": 6
   },
   {
-   "name": "Al-Wadiah War",
+   "name": "Roman–Aequian wars",
    "aliases": [],
    "rank": 6
   },
@@ -10451,17 +10471,17 @@
    "rank": 6
   },
   {
-   "name": "Roman–Aequian wars",
-   "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "War of Saint Sabas",
+   "name": "Al-Wadiah War",
    "aliases": [],
    "rank": 6
   },
   {
    "name": "War of Ferrara",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "War of Saint Sabas",
    "aliases": [],
    "rank": 6
   },
@@ -10528,6 +10548,11 @@
    "rank": 6
   },
   {
+   "name": "Hafidiya",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Little War",
    "aliases": [
     "Guerra Chiquita"
@@ -10535,17 +10560,12 @@
    "rank": 6
   },
   {
-   "name": "Hafidiya",
+   "name": "Ecuadorian–Colombian War",
    "aliases": [],
    "rank": 6
   },
   {
    "name": "Moravian Margrave Wars",
-   "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "Ecuadorian–Colombian War",
    "aliases": [],
    "rank": 6
   },
@@ -10570,16 +10590,16 @@
    "rank": 6
   },
   {
-   "name": "Luso-Leonese War",
+   "name": "Free State–Basotho Wars",
    "aliases": [
-    "Luso–Leonese War of 1130–1137"
+    "Free State–Basotho War"
    ],
    "rank": 6
   },
   {
-   "name": "Free State–Basotho Wars",
+   "name": "Luso-Leonese War",
    "aliases": [
-    "Free State–Basotho War"
+    "Luso–Leonese War of 1130–1137"
    ],
    "rank": 6
   },
@@ -10598,14 +10618,12 @@
    "rank": 6
   },
   {
-   "name": "Russian conquest of Bukhara",
-   "aliases": [
-    "Russo-Bukharan War"
-   ],
+   "name": "Persian–Uzbek wars",
+   "aliases": [],
    "rank": 6
   },
   {
-   "name": "Persian–Uzbek wars",
+   "name": "Habsburg–Ottoman war of 1529–1533",
    "aliases": [],
    "rank": 6
   },
@@ -10615,8 +10633,10 @@
    "rank": 6
   },
   {
-   "name": "Habsburg–Ottoman war of 1529–1533",
-   "aliases": [],
+   "name": "Russian conquest of Bukhara",
+   "aliases": [
+    "Russo-Bukharan War"
+   ],
    "rank": 6
   },
   {
@@ -10659,11 +10679,6 @@
    "rank": 6
   },
   {
-   "name": "First Franco-Dahomean War",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Dano-Hanseatic War",
    "aliases": [
     "Dano-Hanseatic War of 1426–1435"
@@ -10672,6 +10687,11 @@
   },
   {
    "name": "Bulgarian–Serbian wars of 917–924",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "First Franco-Dahomean War",
    "aliases": [],
    "rank": 6
   },
@@ -10701,12 +10721,12 @@
    "rank": 6
   },
   {
-   "name": "Isaurian War",
+   "name": "Moldavian campaign",
    "aliases": [],
    "rank": 6
   },
   {
-   "name": "Moldavian campaign",
+   "name": "Isaurian War",
    "aliases": [],
    "rank": 6
   },
@@ -10753,13 +10773,6 @@
    "rank": 6
   },
   {
-   "name": "Fijar Wars",
-   "aliases": [
-    "Harb al-fijar"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Bruneian Civil War of 1660",
    "aliases": [],
    "rank": 6
@@ -10770,6 +10783,13 @@
    "rank": 6
   },
   {
+   "name": "Fijar Wars",
+   "aliases": [
+    "Harb al-fijar"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Nepal–Tibet War",
    "aliases": [
     "Nepalese-Tibetan War"
@@ -10777,16 +10797,16 @@
    "rank": 6
   },
   {
-   "name": "Tibet–Ladakh–Mughal war",
+   "name": "Trajan's Second Dacian War",
    "aliases": [
-    "Tibet-Ladakh-Mughal War of 1679-1684"
+    "Second Dacian War"
    ],
    "rank": 6
   },
   {
-   "name": "Trajan's Second Dacian War",
+   "name": "Tibet–Ladakh–Mughal war",
    "aliases": [
-    "Second Dacian War"
+    "Tibet-Ladakh-Mughal War of 1679-1684"
    ],
    "rank": 6
   },
@@ -10817,6 +10837,11 @@
    "rank": 6
   },
   {
+   "name": "Hungarian campaign of 1527–1528",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "1904 Sasun uprising",
    "aliases": [
     "Sasun Uprising"
@@ -10824,7 +10849,7 @@
    "rank": 6
   },
   {
-   "name": "Hungarian campaign of 1527–1528",
+   "name": "Qinghai–Tibet War",
    "aliases": [],
    "rank": 6
   },
@@ -10834,17 +10859,12 @@
    "rank": 6
   },
   {
-   "name": "Qinghai–Tibet War",
+   "name": "Mataram conquest of Surabaya",
    "aliases": [],
    "rank": 6
   },
   {
    "name": "Old Zurich War",
-   "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "Mataram conquest of Surabaya",
    "aliases": [],
    "rank": 6
   },
@@ -10864,6 +10884,11 @@
    "rank": 6
   },
   {
+   "name": "Toungoo–Hanthawaddy War",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Kaidu–Kublai war",
    "aliases": [],
    "rank": 6
@@ -10874,20 +10899,15 @@
    "rank": 6
   },
   {
-   "name": "Toungoo–Hanthawaddy War",
-   "aliases": [],
+   "name": "First Honduran Civil War",
+   "aliases": [
+    "Revolution of 19"
+   ],
    "rank": 6
   },
   {
    "name": "Acadian Civil War",
    "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "First Honduran Civil War",
-   "aliases": [
-    "Revolution of 19"
-   ],
    "rank": 6
   },
   {
@@ -10908,15 +10928,20 @@
    "rank": 6
   },
   {
+   "name": "Trajan's First Dacian War",
+   "aliases": [
+    "First Dacian War"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Syro-Ephraimite War",
    "aliases": [],
    "rank": 6
   },
   {
-   "name": "Trajan's First Dacian War",
-   "aliases": [
-    "First Dacian War"
-   ],
+   "name": "Ghost Dance War",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -10928,11 +10953,6 @@
   },
   {
    "name": "Tripolitanian civil war",
-   "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "Ghost Dance War",
    "aliases": [],
    "rank": 6
   },
@@ -10974,12 +10994,12 @@
    "rank": 6
   },
   {
-   "name": "Independence of Paraguay",
+   "name": "Crow War",
    "aliases": [],
    "rank": 6
   },
   {
-   "name": "Crow War",
+   "name": "Independence of Paraguay",
    "aliases": [],
    "rank": 6
   },
@@ -11007,12 +11027,12 @@
    "rank": 6
   },
   {
-   "name": "Franco-Savoyard War",
+   "name": "Cambodian–Spanish War",
    "aliases": [],
    "rank": 6
   },
   {
-   "name": "Cambodian–Spanish War",
+   "name": "Franco-Savoyard War",
    "aliases": [],
    "rank": 6
   },
@@ -11113,12 +11133,12 @@
    "rank": 6
   },
   {
-   "name": "Croatian–Bulgarian wars",
+   "name": "Ming–Kotte War",
    "aliases": [],
    "rank": 7
   },
   {
-   "name": "Ming–Kotte War",
+   "name": "Croatian–Bulgarian wars",
    "aliases": [],
    "rank": 7
   },
@@ -11137,15 +11157,15 @@
    "rank": 7
   },
   {
-   "name": "First Yemenite War",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Barrios' War of Reunification",
    "aliases": [
     "Intentona de Barrios"
    ],
+   "rank": 7
+  },
+  {
+   "name": "First Yemenite War",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -11192,12 +11212,12 @@
    "rank": 7
   },
   {
-   "name": "First War of Kappel",
+   "name": "Zhili–Anhui War",
    "aliases": [],
    "rank": 7
   },
   {
-   "name": "Zhili–Anhui War",
+   "name": "First War of Kappel",
    "aliases": [],
    "rank": 7
   },
@@ -11239,17 +11259,17 @@
    "rank": 7
   },
   {
+   "name": "Yemeni–Ottoman conflicts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Dzungar conquest of Altishahr",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "First Rohilla War",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Yemeni–Ottoman conflicts",
    "aliases": [],
    "rank": 7
   },
@@ -11308,11 +11328,6 @@
    "rank": 7
   },
   {
-   "name": "Paraguay campaign",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "War in Ningxia",
    "aliases": [
     "Sun Dianying Campaign"
@@ -11320,7 +11335,7 @@
    "rank": 7
   },
   {
-   "name": "2021 Tripura riots",
+   "name": "Paraguay campaign",
    "aliases": [],
    "rank": 7
   },
@@ -11329,6 +11344,11 @@
    "aliases": [
     "First conflict in the Goryeo–Khitan Wars"
    ],
+   "rank": 7
+  },
+  {
+   "name": "2021 Tripura riots",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -11352,6 +11372,11 @@
    "rank": 7
   },
   {
+   "name": "First War of Villmergen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Gosannen War",
    "aliases": [
     "Later Three-Year War",
@@ -11365,17 +11390,17 @@
    "rank": 7
   },
   {
-   "name": "First War of Villmergen",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Mainz Diocesan Feud",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Kazakh War of Independence",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Souliote War",
    "aliases": [],
    "rank": 7
   },
@@ -11392,7 +11417,7 @@
    "rank": 7
   },
   {
-   "name": "Souliote War",
+   "name": "Maghrebi war",
    "aliases": [],
    "rank": 7
   },
@@ -11402,11 +11427,6 @@
     "Danish–Algerian War",
     "War between Denmark-Norway and Algiers"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Maghrebi war",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -11567,17 +11587,17 @@
    "rank": 7
   },
   {
-   "name": "Kuwaiti–Rashidi war",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "War of Curzola",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Puget Sound War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kuwaiti–Rashidi war",
    "aliases": [],
    "rank": 7
   },
@@ -11619,12 +11639,12 @@
    "rank": 7
   },
   {
-   "name": "Cossack uprisings",
+   "name": "Boeotian War",
    "aliases": [],
    "rank": 7
   },
   {
-   "name": "Boeotian War",
+   "name": "Cossack uprisings",
    "aliases": [],
    "rank": 7
   },
@@ -11634,15 +11654,15 @@
    "rank": 7
   },
   {
-   "name": "Valtellina War",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Roman–Dalmatian wars",
    "aliases": [
     "Roman-Dalmatae Wars"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Valtellina War",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -11878,12 +11898,12 @@
    "rank": 7
   },
   {
-   "name": "Magadha–Vajji war",
+   "name": "Carian War",
    "aliases": [],
    "rank": 7
   },
   {
-   "name": "Carian War",
+   "name": "Magadha–Vajji war",
    "aliases": [],
    "rank": 7
   },
@@ -11936,15 +11956,15 @@
    "rank": 7
   },
   {
-   "name": "Phyle Campaign",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Qays–Yaman war",
    "aliases": [
     "War of the Watermelon"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Phyle Campaign",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -12049,12 +12069,12 @@
    "rank": 7
   },
   {
-   "name": "Frankish War",
+   "name": "Second Samnite War",
    "aliases": [],
    "rank": 7
   },
   {
-   "name": "Second Samnite War",
+   "name": "Frankish War",
    "aliases": [],
    "rank": 7
   },
@@ -12127,15 +12147,15 @@
    "rank": 7
   },
   {
-   "name": "Second Carib War",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Rebellion of the Seimeni and Dorobanți",
    "aliases": [
     "Rebellion of the Seimens and Home Guard"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Second Carib War",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -12361,6 +12381,11 @@
    "rank": 7
   },
   {
+   "name": "Wilhelminer War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Roman civil war of 425",
    "aliases": [],
    "rank": 7
@@ -12379,11 +12404,6 @@
   },
   {
    "name": "Æthelwold's Revolt",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Wilhelminer War",
    "aliases": [],
    "rank": 7
   },
@@ -12672,6 +12692,2212 @@
    "name": "Second Anglo–Powhatan War",
    "aliases": [],
    "rank": 7
+  },
+  {
+   "name": "Pahang Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cumbok affair",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First 'Ndrangheta war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Koplik War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1174–1177 Suzdalian war of succession",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1952 raid on Beit Jala",
+   "aliases": [
+    "1952 Beit Jala Raid"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "1961 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1972 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aetius campaign in the Alps",
+   "aliases": [
+    "Raetian war of 430",
+    "Aetius campaign in Raetia of 430"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alps Campaign",
+   "aliases": [
+    "War of the Alps"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Armeno-Sasanian Wars of 363–371",
+   "aliases": [
+    "Armeno-Sassanid War of 363–371"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Babylonian–Assyrian War of 1235 BCE",
+   "aliases": [
+    "Babylonian–Assyrian War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bahmani–Vijayanagara War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Barasa–Ubaidat War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Byzantine–Serbian wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Coeur d'Alene War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Conflicts between the Regency of Algiers and Morocco",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cophen campaign",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dutch–Barbary war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ecuadorian Civil War of 1932",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eighty Years' War, 1572–1576",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eighty Years' War, 1576–1579",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eighty Years' War, 1579–1588",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eighty Years' War, 1621–1648",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First Fernandine War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First Russo-Kazan war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fox Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Franco-Gothic War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Franco-Roman War of 486",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "French–Tripolitania War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Genoese–Mongol Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gothic war against Aegidius",
+   "aliases": [
+    "Gothic War of 461–476"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hammadid–Zirid War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Han–Liu War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Igala–Benin War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Igbo–Igala wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Infighting in the Sinaloa Cartel",
+   "aliases": [
+    "Crisis de seguridad en Sinaloa de 2024"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "JNIM–ISSP war",
+   "aliases": [
+    "JNIM-ISGS War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jayakarta War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jementah Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jerusalemite Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Johor–Jambi wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Karakhanid–Samanid wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kazakh raids into Russia",
+   "aliases": [
+    "Kazakh–Russian War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Khmer–Cham wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kongsi Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kuremsa War",
+   "aliases": [
+    "Kuremsin's campaign"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Last Feud",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lê–Mạc War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mainz-Hessian War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Malaboch War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ochomogo War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Omani Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Peruvian Civil War of 1856–1858",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Peruvian Civil War of 1867",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Peruvian Civil War of 1884–1885",
+   "aliases": [
+    "Cáceres-Iglesias War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Portuguese–Safavid War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Posey War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Regreg War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rus'-Byzantine War of 970–971",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Scaliger War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "South Sulawesi expeditions of 1905",
+   "aliases": [
+    "Gowa War",
+    "Third Bone War",
+    "South Sulawesi expedition"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sui–Early Lý War",
+   "aliases": [
+    "Sui–Lý War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Swedish–Algerian war of 1791–1792",
+   "aliases": [
+    "Swedish–Algerian War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tavoy campaign",
+   "aliases": [
+    "Burmese–Siamese War of 1787"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tondo War",
+   "aliases": [
+    "Bruneian-Tundun War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Triangle of Death",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vandal–Frankish war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Venezuelan civil wars",
+   "aliases": [
+    "Venezuelan civil war"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vietnamese Civil War of 1789–1802",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of Milan against Como",
+   "aliases": [
+    "Milan Como War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "War of the Outlaws",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Welsh rebellions against English rule",
+   "aliases": [
+    "Anglo-Welsh Wars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Zayyanid–Almohad wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1920–1922 Jabal al-Gharbi civil war",
+   "aliases": [
+    "1920 Jabal al-Gharbi Civil War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "1959 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1960 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1962 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1963 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1964 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1966 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1967 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1968 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1969 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1970 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1971 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1973 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1974 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1975 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Adalite Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Adil Shahi–Portuguese conflicts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Afghan–Maratha War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Albanian Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Almohad–Ayyubid war of 1187–1188",
+   "aliases": [
+    "Abu Rakwa's revolt"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Anglo-Algerian War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anglo-Yemeni War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Angolan Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Appeal War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aq Qoyunlu–Mamluk War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aramaization of Assyria",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aro-Ibibio Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aulikara−Hunnic War",
+   "aliases": [
+    "Aulikara-Hunnic War of 515"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Avignon–Comtat Venaissin War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ayutthaya–Lan Na War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ayyubid-Georgian war",
+   "aliases": [
+    "Georgian–Ayyubid wars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bald Hills War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bannock War of 1895",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Banten–Dutch war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bathurst War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Battle of Afips",
+   "aliases": [
+    "Kuban War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Battle of Liantai",
+   "aliases": [
+    "Wei-Xianbei War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Battle of Lubusz",
+   "aliases": [
+    "First War for Lebus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bengal–Kamata War",
+   "aliases": [
+    "Bengal Sultanate–Kamata Kingdom War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bosporan Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bosporan wars of expansion",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Buffalo Hunters' War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Burke Civil War",
+   "aliases": [
+    "de Burgh Civil War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Byzantine–Georgian war",
+   "aliases": [
+    "Byzantine–Georgian War of 1028–1030"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Byzantine–Norman war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Byzantine–Seljuk War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Byzantine–Serbian War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Calchaquí Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Capture of New Amsterdam",
+   "aliases": [
+    "Fall of New Amsterdam",
+    "Surrender of New Amsterdam",
+    "Capitulation of New Amsterdam"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Castilian–Leonese War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cizre-Mosul War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Conflict between Willem Leyel and Bernt Pessart",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Corsair War",
+   "aliases": [
+    "English expedition to Algiers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Crimean–Circassian war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crusade against Francesco Ordelaffi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crusade against the Hohenstaufen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crusades against Christians",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dano-Dutch colonial conflict on the Gold Coast",
+   "aliases": [
+    "Dano-Dutch War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dano-Mughal War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dutch–Algerian War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dutch–Moroccan War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dutch–Selangor war",
+   "aliases": [
+    "One Night War",
+    "Perang Satu Malam"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "East Frisian-Gueldrian War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eighty Years' War, 1566–1572",
+   "aliases": [
+    "early Eighty Years' War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eighty Years' War, 1599–1609",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First Abenaki War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First Archipelago Expedition",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First Florentine–Milanese War",
+   "aliases": [
+    "First Milano–Florentine War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "First Franco-Visigothic war",
+   "aliases": [
+    "Franco-Visigothic War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "First Luso-Malabarese War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First Mandingo War",
+   "aliases": [
+    "First Mandigo War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "First Münster War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First Portuguese–Ovimbundu War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First Scutari–Berat War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First phase of the War of the Sicilian Vespers",
+   "aliases": [
+    "First War of Sicily",
+    "1282–1294 Sicilian War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Franco-German war of 978–980",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ga–Fante War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Georgian civil war of 1623–1658",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guerrilla phase of the Second Chechen War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gupta–Saka Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gutiérrez–Magee Expedition",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hattusili's Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Henning–Tahy conflict",
+   "aliases": [
+    "Henning-Tahy Wars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hindu Shahi–Saffarid wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hittite Wars of Survival",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Honduran–Salvadoran War of 1871",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hungarian–Ottoman War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Häme War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Iapygian–Tarentine wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Indo-Pakistani air war of 1965",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Italian pacification campaigns in Somalia",
+   "aliases": [
+    "Italian Somali Wars",
+    "Pacification of Somalia"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Justinian's wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kandyan–Dutch war",
+   "aliases": [
+    "Kandyan–Dutch War of 1764–1766"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kanishka's war with Parthia",
+   "aliases": [
+    "Parthian–Kushan War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Khwarazmian–Georgian wars",
+   "aliases": [
+    "Khwarazmian campaigns in Georgia",
+    "Jalal al-Din's invasions of Georgia"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kiriji War",
+   "aliases": [
+    "Ekiti parapo",
+    "Yoruba Civil War",
+    "The World’s Longest Civil War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kolongongo War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Later Liang–Jin War",
+   "aliases": [
+    "Jin–Later Liang War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Liberal Revolution of 1854",
+   "aliases": [
+    "Arequipa Revolution of 1854"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Liberian–Grebo War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lithuanian–Bermontian War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Luso-Adil Shahi War",
+   "aliases": [
+    "Luso–Bijapuri War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Luso-Maratha War",
+   "aliases": [
+    "Maratha–Portuguese War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lydian–Milesian War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Madurai–Mysore Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Magadha-Kosala War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Makassar War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maratha–Mysore War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mataram–Srivijayan wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mačva War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "McGowan's War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Milan–Lodi War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Milwaukee Bridge War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mohave War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mourning war",
+   "aliases": [
+    "Mourning Wars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mugbamugba War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mughal–Afghan Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mughal–Rajput wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Naning War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "North–South War of the Lushai Hills",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Omani–Portuguese conflicts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Padas Damit War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pandyan Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Patriot War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Persian–Afghan Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Persian–Dutch War",
+   "aliases": [
+    "Zand-Dutch War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Peruvian Civil War of 1865",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Polonnaruwa–Pagan War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portuguese–Castilian war of 1250–1253",
+   "aliases": [
+    "Portuguese–Castillian War of 1250–1253"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Qatari–Abu Dhabi War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rebellion of Harald Bluetooth",
+   "aliases": [
+    "German–Danish War of 974"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Red River Bridge War",
+   "aliases": [
+    "Texas–Oklahoma war"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Roman-Sardinian Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roman–Greek wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rögnvald Kali's Crusade",
+   "aliases": [
+    "Norwegian Crusade"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Saka–Satavahana Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Salt War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sasanian–Kidarite wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Second Calchaquí War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Second Münster War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Second Rohilla War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Second Scutari-Berat War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shammar–Obaidi war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shunga–Greek War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Siamese–Patani War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Soninke–Marabout wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "South Sudanese wars of independence",
+   "aliases": [
+    "War of Secession in South Sudan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Spanish War of Euric",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spanish–Ottoman Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Succession of Henry IV of France",
+   "aliases": [
+    "Henry IV of France's succession"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Swedish–Tripolitanian war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tellumpoccoe War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Transylvanian campaign into Poland",
+   "aliases": [
+    "March of Anton Zhdanovych's Corps"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Two-Liu War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Uruguayan intrastate war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Uyunid-Ayyashid war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vijayanagara Civil War",
+   "aliases": [
+    "Vijayanagar Civil War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "War between the Argentine Confederation and the state of Buenos Aires",
+   "aliases": [
+    "Argentine Unification War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "War in Gotland",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War in Vietnam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of Comacchio",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of Deposition against King Hans",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of Elimination",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of Hum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of L'Aquila",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of Mosul",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of the Castle of Love",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of the Oxen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of the Peters",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wars in the Caucasus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yavapai War",
+   "aliases": [
+    "Tonto War",
+    "Apache War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "1955 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1956 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1957 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1958 in the Vietnam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Abbasid—Georgian wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aboh-Anam War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Achaemenid Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Albanian-Epirote War",
+   "aliases": [
+    "Albanian-Epirote War of 1381-1384"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Albanian-Epirote War of 1359",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Amur campaign",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anglo-Bruneian War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Apostate War",
+   "aliases": [
+    "Bruneian–Sulu War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aquitanian War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ava–Hanthawaddy War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Azov War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bahmani–Vijayanagar War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bakhchisarai War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Battle of Lëkurës",
+   "aliases": [
+    "Lëkurës War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Battle of Pshada River",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Battle of the Border",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bellum Dardanicum",
+   "aliases": [
+    "Dardanian War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bosnian–Serbian War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bosporan–Heracleote War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bruneian Civil War of 1826",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Byzantine–Pecheneg War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "California Indian Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cattle War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Choctaw Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chowanoc War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Circassian–Georgian wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Circassian–Golden Horde War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Civil war in Pomerelia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Claim of William Clito",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Coree War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crusade against Requena",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crusade against the Colonna family",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crusades after the fall of Acre, 1291–1399",
+   "aliases": [
+    "Crusades after Acre of 1291–1399"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dakota–Ojibwe War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dano-German War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dardanian-Celtic War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Domitian's Wars against the Chatti",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "East Cape War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Egba-Dahomey War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Elean War",
+   "aliases": [
+    "Spartan-Elean War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Epirote-Macedonian War of 289 BC",
+   "aliases": [
+    "Epirote-Macedonian War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "First English Civil War, 1642",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First Pergamene-Bithynian War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First Scutari-Ottoman War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First Tikal–Calakmul War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "First war against Swantopolk II",
+   "aliases": [
+    "First war against Swietopelk II"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Florentine–Milanese Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fourth Scutari-Berat War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gauda–Gupta War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Georgian–Shaddadid wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "German–Hungarian War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ghaznavid–Hindu Shahi Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Golconda Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guerrilla phase of the Irish Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hafsid–Banu Ghaniya war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hafsid–Daouaouïda war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hafsid–Zayyanid war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Haka–Lusei War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hepthalite–Kidarite Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Herati Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Himyarite-Axumite war of 270-272",
+   "aliases": [
+    "Himyarite-Axumite War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Honduran-Salvadoran War of 1845",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Honduran–Guatemalan War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hualapai War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Huéscar-Danish War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Inal campaign to Abkhazia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Indo–Pakistani air war of 1971",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ituri war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jaunpur–Bhojpur War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Judean Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kabardian Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kake War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kalkadoon Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kazakh-Nogai War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kazakh–Uzbek War",
+   "aliases": [
+    "Kazakh-Tashkent War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kexholm War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kumeyaay–Mexican War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ladejarl-Fairhair succession wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Logan's War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maiana Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Malespín's War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Malian-Songhai Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Manipuri–Burmese wars of 1717 to 1749",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mataram–Blambangan wars",
+   "aliases": [
+    "Mataram-Blambangan War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mewar–Malwa conflicts",
+   "aliases": [
+    "Mewar-Malwa Wars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mohawk Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moldavian–Horde Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moldavian–Wallachian War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mountain war of 1915-1918",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mughal war of succession",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Murder of Stanislaus of Szczepanów",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mysore–Bijapur War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Narragansett-Montaukett War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Navarro-Castilian war of 1378–1379",
+   "aliases": [
+    "Navarro-Castilian war"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ngāti Maru–Ngati Tūwharetoa War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ngāti Raukawa–Ngāti Kahu-pungapunga War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ngāti Tama–Ngāti Tūwharetoa War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ngāti Tūwharetoa–Ngāti Whitikaupeka War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nicaean–Seljuk war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nicaraguan-Salvadoran War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ontario Biker War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ottoman-Crimean Invasion of Circassia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ottoman-Qajar War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ottoman–Bosnian conflicts",
+   "aliases": [
+    "Ottoman-Bosnian wars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pergamene-Bithynian Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Portuguese–Adil Shahi War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pyatigorsk War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rabih War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Riau War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rind-Lashari War",
+   "aliases": [
+    "Baloch Civil Wars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Roman–Bosporan War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roman–Dardanian wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Salvadoran campaign of 1832",
+   "aliases": [
+    "Salvadoran Rebellion of 1832"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sealers' War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Second Mandingo War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Second Saudi–Rashidi War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Second Scutari-Ottoman War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Second Tikal–Calakmul War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Seljuk-Artuqid-Burid war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shah Mir–Lohara War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shaykh Haydar's Caucasian campaign",
+   "aliases": [
+    "Safavid–Circassian war"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sino-Indian wars and conflicts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Soninke-Marabout War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spanish-Karankawa War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sten Bielke's war against Novgorod",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sten Sture's war against the Totts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sui–Turkic war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Swedish Civil War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Tarratine Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Third Mandingo War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Third Scutari-Berat War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Third Scutari-Ottoman War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Third Tikal–Calakmul War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Thopia expansionist Wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tibetan wars of al-Ma'mun",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tintic War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tirgatao's war",
+   "aliases": [
+    "Bosporan-Sindian War"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tott's Russian wars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Toungoo–Ava War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Toungoo–Mrauk-U War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tragedy of the Siskiwit",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tule River War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tumbuka–Ngoni war",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tūhoe–Ngāti Tūwharetoa War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Uckermark War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ullal–Portuguese conflicts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "United Kingdom during the Turkish War of Independence",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War for Brest",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of Te Kupenga",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of the Bar Confederation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of the Breton Succession, 1341–1343",
+   "aliases": [
+    "Breton Civil War, 1341–1343"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "War of the Donkey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of the Goldsmith's Daughter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of the South Danube",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "War of the flags",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Willem Leyel's war on Golconda",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yanina–Ottoman War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yuma War",
+   "aliases": [],
+   "rank": 7
   }
- ]
+ ],
+ "deep": 1361
 }

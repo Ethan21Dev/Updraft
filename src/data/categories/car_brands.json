@@ -1,8 +1,8 @@
 {
  "id": "car_brands",
  "prompt": "Name a car brand",
- "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-12",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
+ "built": "2026-12-17",
  "answers": [
   {
    "name": "Tesla, Inc.",
@@ -1659,6 +1659,7 @@
   {
    "name": "Rimac Automobili",
    "aliases": [
+    "Rimac",
     "Rimac Auto",
     "Rimac Concept S",
     "Rimac Automobile",
@@ -3608,6 +3609,7 @@
   {
    "name": "Valmet Automotive",
    "aliases": [
+    "Valmet",
     "Saab-Valmet",
     "Valmet Automotive Oy"
    ],
@@ -3721,6 +3723,7 @@
   {
    "name": "Coda Automotive",
    "aliases": [
+    "Coda",
     "Coda Energy",
     "Coda Holdings"
    ],
@@ -4555,6 +4558,7 @@
   {
    "name": "Piëch Automotive",
    "aliases": [
+    "Piëch",
     "Piëch GT",
     "Piëch Mk0",
     "Mark Zero GT",
@@ -4629,6 +4633,7 @@
   {
    "name": "SG Automotive",
    "aliases": [
+    "SG",
     "Huanghai Auto",
     "Shuguang Automotive",
     "Liaoning Shuguang Automotive Group"
@@ -4701,6 +4706,7 @@
   {
    "name": "Bandini Automobili",
    "aliases": [
+    "Bandini",
     "Bandini GT",
     "Bandini cars",
     "Cars bandini",
@@ -4714,8 +4720,7 @@
     "Bandini Saloncino",
     "Bandini s.p. 1000",
     "Bandini formula 3",
-    "Bandini 1000 turbo",
-    "Bandini 1100 siluro"
+    "Bandini 1000 turbo"
    ],
    "rank": 3
   },
@@ -5029,7 +5034,9 @@
   },
   {
    "name": "David Brown Automotive",
-   "aliases": [],
+   "aliases": [
+    "David Brown"
+   ],
    "rank": 4
   },
   {
@@ -5426,7 +5433,9 @@
   },
   {
    "name": "Giannini Automobili",
-   "aliases": [],
+   "aliases": [
+    "Giannini"
+   ],
    "rank": 4
   },
   {
@@ -5643,6 +5652,7 @@
   {
    "name": "Mosler Automotive",
    "aliases": [
+    "Mosler",
     "Consulier",
     "Consulier Industries"
    ],
@@ -6733,6 +6743,7 @@
   {
    "name": "Bright Automotive",
    "aliases": [
+    "Bright",
     "Bright eSolutions"
    ],
    "rank": 4
@@ -7481,7 +7492,9 @@
   },
   {
    "name": "Enfield Automotive",
-   "aliases": [],
+   "aliases": [
+    "Enfield"
+   ],
    "rank": 5
   },
   {
@@ -7529,7 +7542,9 @@
   },
   {
    "name": "Brabham Automotive",
-   "aliases": [],
+   "aliases": [
+    "Brabham"
+   ],
    "rank": 5
   },
   {
@@ -8472,7 +8487,9 @@
   },
   {
    "name": "Bluebird Automotive",
-   "aliases": [],
+   "aliases": [
+    "Bluebird"
+   ],
    "rank": 5
   },
   {
@@ -10286,6 +10303,7 @@
   {
    "name": "Weichai (Chongqing) Automotive",
    "aliases": [
+    "Weichai (Chongqing)",
     "Weichai Auto",
     "Weichai (Chongqing) Automotive Co., Ltd."
    ],
@@ -10379,6 +10397,7 @@
   {
    "name": "Soar Automotive",
    "aliases": [
+    "Soar",
     "Qingdao SOAR Automotive Group"
    ],
    "rank": 6
@@ -10550,7 +10569,9 @@
   },
   {
    "name": "Ceirano Fabbrica Automobili",
-   "aliases": [],
+   "aliases": [
+    "Ceirano Fabbrica"
+   ],
    "rank": 6
   },
   {
@@ -11129,6 +11150,7 @@
   {
    "name": "Laffite Automobili",
    "aliases": [
+    "Laffite",
     "Laffite LM1",
     "Laffite Atrax",
     "Laffite Barchetta"
@@ -11990,7 +12012,9 @@
   },
   {
    "name": "Equus Automotive",
-   "aliases": [],
+   "aliases": [
+    "Equus"
+   ],
    "rank": 7
   },
   {
@@ -12631,6 +12655,3243 @@
    "name": "Maison Parisienne",
    "aliases": [],
    "rank": 7
+  },
+  {
+   "name": "Vespa",
+   "aliases": [
+    "Piaggio Vespa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lada",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Acura",
+   "aliases": [
+    "Acura brand"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "KTM",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hummer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maybach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pontiac",
+   "aliases": [
+    "Pontiac cars",
+    "Pontiac automobiles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Infiniti",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mini",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "GMC",
+   "aliases": [
+    "GMC vehicles",
+    "GMC automobiles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Setra",
+   "aliases": [
+    "Daimler Buses"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dunlop Tyres",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hispano-Suiza",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Minsk Automobile Plant",
+   "aliases": [
+    "MAZ",
+    "Minski Autamabilny Zavod",
+    "Minsky Avtomobilny Zavod"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Scion",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Neoplan",
+   "aliases": [
+    "Neoplan Bus GmbH"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Plymouth",
+   "aliases": [
+    "Plymouth vehicles",
+    "Plymouth automobiles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Talbot",
+   "aliases": [
+    "Talbot automobiles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wartburg",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "GAZ Volga",
+   "aliases": [
+    "Volga"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Edsel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lambretta",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roewe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "BMW Motorrad",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "DeSoto",
+   "aliases": [
+    "De Soto automobiles",
+    "DeSoto Motor Corporation"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "FSO Polonez",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alfa Romeo Tonale",
+   "aliases": [
+    "Dodge Hornet"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Praga",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alta Car and Engineering Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "BMW i",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Geo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Haval",
+   "aliases": [
+    "GWM Haval"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "AITO",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dino",
+   "aliases": [
+    "Ferrari Dino"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "FSC Żuk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ZAZ Zaporozhets",
+   "aliases": [
+    "Zaporozhets"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "FSO Warszawa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arcfox",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Baojun",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Imperial",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Toyota Gazoo Racing",
+   "aliases": [
+    "GR",
+    "TGR",
+    "Toyota GR",
+    "Gazoo Racing",
+    "Toyota Racing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "FSO Syrena",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fiat Professional",
+   "aliases": [
+    "Fiat LCV",
+    "Fiat Veicoli Commerciali",
+    "Fiat Light Commercial Vehicles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rambler",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ZSD Nysa",
+   "aliases": [
+    "Nysa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "BMW Dixi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Busscar",
+   "aliases": [
+    "Carrocerias Nielson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jetta",
+   "aliases": [
+    "Jetta brand",
+    "Jetta car brand"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rieju",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Deepal",
+   "aliases": [
+    "Shenlan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fangchengbao",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Frazer Nash",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Geely Geometry",
+   "aliases": [
+    "Geome",
+    "Geometry",
+    "Geely Geome"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mercedes-EQ",
+   "aliases": [
+    "Mercedes-Benz EQ"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "FSR Tarpan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "HiPhi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Landwind",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Luxeed",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mathis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Street and Racing Technology",
+   "aliases": [
+    "SRT"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Acadian",
+   "aliases": [
+    "Acadian brand",
+    "Acadian vehicles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tank",
+   "aliases": [
+    "GWM Tank"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zhiguli",
+   "aliases": [
+    "Jiguli",
+    "Lada Riva",
+    "Lada Nova",
+    "Lada Signet"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aeolus",
+   "aliases": [
+    "Fengshen",
+    "Dongfeng Aeolus",
+    "Dongfeng Fengshen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ebro trucks",
+   "aliases": [
+    "Ebro Ecopower"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Everus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ioniq",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maextro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rudge-Whitworth",
+   "aliases": [
+    "Rudge"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Trojan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Viking",
+   "aliases": [
+    "Viking General Motors"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Asüna",
+   "aliases": [
+    "Asuna vehicles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Merkur",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Panther Westwinds",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "SWM Motors",
+   "aliases": [
+    "SWM",
+    "Speedy Working Motors"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Scout Motors",
+   "aliases": [
+    "Scout"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stelato",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Artega Automobile",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Attica",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Authi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Autozam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Railton",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rising Auto",
+   "aliases": [
+    "Roewe R"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "STP",
+   "aliases": [
+    "STP brand",
+    "STP motor oil"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Buick Gran Sport",
+   "aliases": [
+    "Buick GS"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eunos",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fargo Trucks",
+   "aliases": [
+    "Fargo vehicles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Firefly",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fuldamobil",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Onvo",
+   "aliases": [
+    "On Voyage"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Riich",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sehol",
+   "aliases": [
+    "Sol"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Siam Di Tella",
+   "aliases": [
+    "Siam"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Terraplane",
+   "aliases": [
+    "Hudson Terraplane"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "WiLL",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aero Minor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Avia Vehicles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dorcen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Elizalde",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "HiPhi X",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hyptec",
+   "aliases": [
+    "Hyper"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lexus F",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Meteor",
+   "aliases": [
+    "Meteor vehicles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ranz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "BrightDrop",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ceer Motors",
+   "aliases": [
+    "Ceer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Citroën Racing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "DEXRON",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eucort",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Farus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ford Raptor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "GN",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Iden",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ji Yue",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nevo",
+   "aliases": [
+    "Qiyuan",
+    "Changan Nevo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pope-Waverley",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Volkswagen R",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zhidou",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ɛ̃fini",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Balkania",
+   "aliases": [
+    "Mahindra Hellas A.E."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Beijing Auto",
+   "aliases": [
+    "Beijing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eric-Campbell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Erskine",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Estonia Race Cars",
+   "aliases": [
+    "Estonia Race",
+    "Estonia"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "GMC Denali",
+   "aliases": [
+    "Denali GMC"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hispano Alemán",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Huasong",
+   "aliases": [
+    "Brilliance Huasong"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Iris",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Linghui",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Metrocab",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Passport",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rytecraft",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "SAIC",
+   "aliases": [
+    "Shangjie"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Swift Motor Company",
+   "aliases": [
+    "Swift"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aeroford",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Albert",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anglada",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arnott",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bean Cars",
+   "aliases": [
+    "Bean"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Blackhawk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blériot-Whippet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Calcott Brothers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Coventry Premier",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "El Fénix",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Elaris",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Friend",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hammer-Sommer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Motor Manufacturing Company",
+   "aliases": [
+    "M.M.C. vehicles"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Motorcraft",
+   "aliases": [
+    "Ford Motorcraft"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Otro Ford",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pearson & Cox",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Piper Cars",
+   "aliases": [
+    "Piper"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Premier Motorcycles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rely",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Safir Engineering",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Streamline Cars",
+   "aliases": [
+    "Streamline",
+    "Burney"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tiny",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Unipower GT",
+   "aliases": [
+    "Unipower"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Whitlock",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yale",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yudo Auto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aero Car",
+   "aliases": [
+    "Aero Car Engineering",
+    "Aero Car Engineering Company Ltd."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aistaland",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Allen Kingston",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Angus-Sanderson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ashton-Evans",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "BSA cars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Carden",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chongqing Kuayue Automobile Co., Ltd",
+   "aliases": [
+    "Kuayue",
+    "Changan Kuayue"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cluley",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cooper",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cross Lander 244X",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dawson Car Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dellow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dodo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Enka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Envoy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Epicland",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eric Longden",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Grahame-White",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Huajing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "James and Browne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lecoy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Oppermann Automobiles",
+   "aliases": [
+    "Oppermann"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pilot Cars Limited",
+   "aliases": [
+    "Pilot",
+    "Pilot Cars",
+    "Pilot Motors",
+    "Pilot Motor Cars",
+    "Pilot Motor & Friction Cars",
+    "Pilot Works and Friction Cars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rugby",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sbarro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Selex Competition",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "T-Type",
+   "aliases": [
+    "Buick T-Type"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tamplin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vale Special",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wigan-Barlow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Windsor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Automobile Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A.D. Meiselbach Motor Wagon Co.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A.M.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "AK Hellas",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Abendroth & Root Manufacturing Co",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Abingdon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Adem",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aerts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ageron",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ajams",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ajax Motor Vehicle Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ajax Motors Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Al Haj FAW Motors",
+   "aliases": [
+    "Al Haj FAW"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alamagny",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Albatross",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aletra",
+   "aliases": [
+    "PT Aletra Mobil Nusantara"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alexandra",
+   "aliases": [
+    "Phoenix Carriage Company"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "All-British Car Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Allard-Latour",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Allwyn Cyclecars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alphi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alvechurch",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Amati Cars",
+   "aliases": [
+    "Amati"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "American Waltham",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anderheggen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anger Engineering Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arawak Motors",
+   "aliases": [
+    "Arawak"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Arbel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arden",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ardent",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Argon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ariane",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Armstrong",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arzac",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Asdomobil",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Asquith Brothers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Athmac",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Auburn Motor Chassis Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Australis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Auto Cub",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Automobiles Hotchkiss",
+   "aliases": [
+    "Hotchkiss"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Autotrix",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ayax",
+   "aliases": [
+    "Ayax S.A."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "BPD",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Baker & Dale",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bako Motors",
+   "aliases": [
+    "Bako"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Balkan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bantam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Battery Manufacturing Association",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Beacon Motors",
+   "aliases": [
+    "Beacon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Beijing Henrey Automobile Technology",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bendix",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Biddle-Murray Manufacturing Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Billings-Burns",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Borderel-Cail",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bound",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bradwell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bravia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Broadway",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Brockmore Classic Replicas",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bullet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bush",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Butterosi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "C.AR",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "C.V.R.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "CFB",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "CVI",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cambro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Canadian Motor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Carlette",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Charlon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chevrolet Performance",
+   "aliases": [
+    "GM Performance"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chevron Engineering",
+   "aliases": [
+    "Chevron Engineering Ltd"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chota",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Christchurch-Campbell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Citroën Argentina",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Clinton",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cognet de Seynes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Colonial Motors",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Colt Runabout",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Columbus Motor Vehicle Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cortland Cart & Carriage Company",
+   "aliases": [
+    "Hatfield Motor Company"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Corwin Manufacturing Company",
+   "aliases": [
+    "Vaughn Machine Company"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Courier Car Co",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Couverchel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cuautitlán Assembly",
+   "aliases": [
+    "Ford Mexico",
+    "Ford Izcalli",
+    "Planta Ford Mexico",
+    "Planta Ford Cuautitlan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cumbria Motors",
+   "aliases": [
+    "Cumbria"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dallison",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "David & Bourgeois",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "De Motte Motor Car Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "De Sanzy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "De Vaux",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Debora",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Delta Motor Corporation",
+   "aliases": [
+    "Delta"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Detroit",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dewcar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Diana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Diatto-Clément",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dile",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dinap",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Diva",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "E.N.V. Motor Syndicate",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "EVgo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Econoom",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Edismith",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ehrhardt",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ekstromer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Electricar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Elgé",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Enfield-Allday",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Enova Systems",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Enranger",
+   "aliases": [
+    "Weichai Enranger"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eshelman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Espenlaub",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eureka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "FSO Syrena in Kutno",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fiat Ireland",
+   "aliases": [
+    "FCA Ireland",
+    "Stellantis Ireland",
+    "Fiat Chrysler Automobiles Ireland"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fletcher Boats",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ford Motor Company of Southern Africa",
+   "aliases": [
+    "Ford South Africa",
+    "Ford of South Africa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ford Vietnam",
+   "aliases": [
+    "Ford of Vietnam",
+    "Ford Vietnam Limited"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Friedman Automobile Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gasi Motorradwagen Gesellschaft mbH",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Geering",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "General Vehicle Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Giad Auto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gibbons",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gitane GT",
+   "aliases": [
+    "Gitane"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gordon Newey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Great Eagle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guerraz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "HB",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "HCE",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hatfield Motor Vehicle Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Heron Plastics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hill & Stanier",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hollier",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Honda Manufacturing of Indiana",
+   "aliases": [
+    "Indiana Auto Plant"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Honda de México",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hoover Cyclecar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hugh Kennedy & Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "IENA",
+   "aliases": [
+    "Tommasi & Rizzi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ilinga",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Induco",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ionna",
+   "aliases": [
+    "IONNA LLC"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Isuzu Malaysia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Isuzu Vietnam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Izaro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "J. H. Dawson Machinery Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "JSW Motors",
+   "aliases": [
+    "JSW"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jacob Boes & Co.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Janémian",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jappic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jean-Bart",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jouffret",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jouvie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "JuneYao Auto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kauffman Motor Vehicle Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Keller",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kersting-Modellbauwerkstätten",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kessler Motor Company",
+   "aliases": [
+    "Kessler"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Komet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "LAD",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "LT",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "La Confortable",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "La Roulette",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lambert",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lammas Limited",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Land Rover Aqaba Assembly Plant",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Larrabee-Deyo Motor Truck Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Laurence-Jackson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Le Dauphin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Le Favori",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Le Piaf",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Le Roitelet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "LeRoy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "LeSEE",
+   "aliases": [
+    "LeEco"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Leach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lems",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lester Solus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "London Motors",
+   "aliases": [
+    "London"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lost Cause Motors",
+   "aliases": [
+    "Lost Cause"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lucar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Madoz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mahindra Renault",
+   "aliases": [
+    "Mahindra Renault Limited"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mania Spyder",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Marbais and Lasnier",
+   "aliases": [
+    "Marbais et Lasnier"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Marca-Tre-Spade",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Marlborough",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Marlborough-Thomas",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Martin-Spéciale",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maryland Steamer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maytag-Mason Motor Company",
+   "aliases": [
+    "Maytag-Mason"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Meeussen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Miller",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Minari Engineering",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moskvitch",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Motor Traction",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Munro Vehicles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Murray Motor Car Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mutel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nardini",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "New Era",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Niagara Automobile Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nielson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nissan Ireland",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Norsk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Owen Thomas",
+   "aliases": [
+    "Owen Thomas Car Company"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "PDA",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pak-Age-Car",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Palladium Autocars",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pantelemidis-TITAN",
+   "aliases": [
+    "Pantelemidis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pelland Engineering",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Perry",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Peugeot-Croizat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Phelps Motor Vehicle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Phianna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pichon-Parat",
+   "aliases": [
+    "Pichon et Parat"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Piggins",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pilgrim",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Plage i Laśkiewicz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Podeus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pope-Robinson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Porter Motor Company",
+   "aliases": [
+    "Porter"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Prescott Automobile Manufacturing Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Princess",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Prod'homme",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Projecta",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Quo Vadis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "R/T",
+   "aliases": [
+    "Road/Track"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ralph Gilbert & Son",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rational",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rayfield",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Read",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Reading Steamer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rebour",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Redpath Motor Vehicle Company",
+   "aliases": [
+    "Redpath"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Regal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Regas Automobile Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Renault India",
+   "aliases": [
+    "Renault India Private Limited"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Renault Nissan Automotive India",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Reyonnah",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Robertson",
+   "aliases": [
+    "James Robertson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Robie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rodgers & Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rootes Australia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roper-Corbet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roussel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rouxel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saginaw",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Santler",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Savage GT",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schaum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Seidel-Arop",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Self",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sera",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sharp",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sibley",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Silva-Coroner",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Simplic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Single Center",
+   "aliases": [
+    "ingle Center Buggy Company"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sirron Cars",
+   "aliases": [
+    "Sirron"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Skopak",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Smith and Mabley",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Soules",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Special Vehicle Team",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spex Design Corporation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Springfield Automobile Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stabilia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Standard Electric",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Star Motor Car Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "States",
+   "aliases": [
+    "States cyclecar"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Steel Swallow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stellantis Argentina",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stellantis France",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Storey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Super Car",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tata Motors Passenger Vehicles",
+   "aliases": [
+    "TELCO",
+    "Tata Cars",
+    "Tata Motors",
+    "Tata Engineering and Locomotive Company"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The British Four-wheel Drive Tractor Lorry Super Engineering Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tiffany",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Timoney Technology Limited of Ireland",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Triver",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tropical",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Turinelli & Pezza",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "United Australian Automobile Industries",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Utopian",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vapomobile",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Varley-Woods",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vee Gee",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vehicle Equipment Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Victor Motors",
+   "aliases": [
+    "Victor"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vim Motor Truck Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Virus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Volkswagen of South Africa",
+   "aliases": [
+    "Volkswagen South Africa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "W.W.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Warren-Lambert",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Weez",
+   "aliases": [
+    "Eon Motors"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Weigel Motors",
+   "aliases": [
+    "Weigel"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Western Wheel Works",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wilbrook",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Xtra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "YEC",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yank",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yaxa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yenko Chevrolet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zendik",
+   "aliases": [
+    "Zendik Cars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "AS Type A2",
+   "aliases": [
+    "A. S."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Academy of Robotics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alpena Motor Car Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alsace",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alternative Cars",
+   "aliases": [
+    "Alternative",
+    "Alternative Cars Limited"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Amalgamated",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anahuac",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "ArBenz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Argus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ascot",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Auto-Trail",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Automodello",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Automotor Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "BIOMOT",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Batten",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bryan Steam Car",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bukh & Gry",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bushbury Electric",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Charles Lucas Engineering",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cochotte",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cooperation Manufacturing Plant Aguascalientes",
+   "aliases": [
+    "Compas Mexico"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Crescent",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Daimler India Commercial Vehicles",
+   "aliases": [
+    "Daimler India Commercial Vehicles Pvt. Ltd."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Damaizin & Pujos",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "De Vaux Continental",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Delta Veicoli Speciali",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Detroit-Oxford",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Driggs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Edford",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Electric Car Corporation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Elemental Motor Company",
+   "aliases": [
+    "Elemental",
+    "Elemental Cars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Enders",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Faulkner-Blanchard",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fuso Trucks America",
+   "aliases": [
+    "Mitsubishi Fuso Truck of America, Inc."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "General Motors New Zealand",
+   "aliases": [
+    "GM New Zealand",
+    "Holden New Zealand"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gyroscope",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hackney",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Henry-Dubray",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hi-Tech Automotive",
+   "aliases": [
+    "Hi-Tech"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hindustan Motors factory, Uttarpara",
+   "aliases": [
+    "Hindmotor factory"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Humber",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hédéa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kondor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "La Dawri",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lad's Car",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lahaussois",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Leading Edge Sports Car Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Leata",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Leblanc",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Leon Paulet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lyons Motor Car",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Margaria",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mastraggelis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Naptholette",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "OSVehicle Tabby",
+   "aliases": [
+    "TABBY"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ogren",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Paragon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Parry Auto Company",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Payze",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Quinby",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Railsbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ravailler",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Richmond",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rollo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ros",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ryknield Motor Company",
+   "aliases": [
+    "Ryknield"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Saab Aero",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sablatnig-Beuchelt",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sauber",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shad-Wyck",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shay Motors Corporation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Signet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Skene",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Skirrow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Societe d'Exploitation et d'Application des Brevet",
+   "aliases": [
+    "SEAB"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Spaulding",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Speedex",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stevens Vehicles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stuart",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sun",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Toward & Philipson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Trumbull",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vermont",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "VinaMazda",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Westfalia-Werke",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "X",
+   "aliases": [],
+   "rank": 7
   }
- ]
+ ],
+ "deep": 1632
 }

@@ -1,8 +1,8 @@
 {
  "id": "nintendo_games",
  "prompt": "Name a Nintendo game",
- "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-12",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
+ "built": "2026-12-17",
  "answers": [
   {
    "name": "Pokémon Go",
@@ -11,6 +11,7 @@
     "Pokeman GO",
     "Pokemongo.com",
     "Pokémon Go Plus",
+    "Pokémon GO Plus +",
     "Pokémon Go in Syria",
     "Pokemon go frappucino",
     "Pokémon GO Battle League"
@@ -123,7 +124,8 @@
     "Mario Kart Switch",
     "Mario Cart 8 Deluxe",
     "Mario Kart 8 Booster Course Pass",
-    "Mario Kart 8 Deluxe – Booster Course Pass"
+    "Mario Kart 8 Deluxe – Booster Course Pass",
+    "Mario Kart 8 Deluxe + Booster Course Pass"
    ],
    "rank": 1
   },
@@ -1248,7 +1250,8 @@
     "Super Mario All-Stars Switch Online",
     "Super Mario All Stars Limited Edition",
     "Super Mario Collection Special Package",
-    "Super Mario All-Stars/Super Mario World"
+    "Super Mario All-Stars/Super Mario World",
+    "Super Mario All-Stars + Super Mario World"
    ],
    "rank": 2
   },
@@ -1511,6 +1514,7 @@
    "name": "Tokyo Mirage Sessions ♯FE",
    "aliases": [
     "Tokyo Mirage Sessions",
+    "Tokyo Mirage Sessions #FE",
     "Tokyo Mirage Sessions ♯FE Encore"
    ],
    "rank": 2
@@ -1703,7 +1707,6 @@
    "aliases": [
     "Animal Forest+",
     "Animal Crossing 1",
-    "Animal Forest plus",
     "Animal Crossing GBA",
     "Animal Forest e plus",
     "Animal Crossing GameCube"
@@ -2275,6 +2278,7 @@
   {
    "name": "The Legend of Zelda: A Link to the Past and Four Swords",
    "aliases": [
+    "Four Swords",
     "Zelda Four Swords",
     "A Link to the Past and Four Swords",
     "Triforce of the Gods and Four Swords"
@@ -2730,6 +2734,7 @@
    "name": "The Legend of Zelda: Four Swords Adventures",
    "aliases": [
     "LOZFSA",
+    "Four Swords+",
     "2004 Four Swords",
     "4 Swords Adventures",
     "Four Swords Adventure",
@@ -3003,7 +3008,8 @@
    "name": "Bowser's Fury",
    "aliases": [
     "Fury World",
-    "Fury Bowser"
+    "Fury Bowser",
+    "+ Bowser's Fury"
    ],
    "rank": 4
   },
@@ -4530,6 +4536,7 @@
     "Dawn of Souls",
     "Final Fantasy 1-2",
     "Final Fantasy I.II",
+    "Final Fantasy I+II",
     "Final Fantasy 1 & 2",
     "Final Fantasy I & II",
     "Final Fantasy Advance",
@@ -7075,6 +7082,638 @@
    "name": "Domo-kun no Fushigi Terebi",
    "aliases": [],
    "rank": 7
+  },
+  {
+   "name": "Mario Kart",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fire Emblem",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon",
+   "aliases": [
+    "Pokemon core series"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kirby",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fatal Frame",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rayman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mother",
+   "aliases": [
+    "Mother series",
+    "Mother video game series"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Mystery Dungeon",
+   "aliases": [
+    "Pokemon Mystery Dungeon series"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Professor Layton",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wars",
+   "aliases": [
+    "Nintendo Wars"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Inazuma Eleven",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "WarioWare",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "DSiWare",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Xeno",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Trauma Center",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mario Artist",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cooking Mama",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bit Generations",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chibi-Robo!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Super Mario Advance",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Motoko-chan no Wonder Kitchen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nakayama Miho no Tokimeki High School",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Legend of Zelda LCD games",
+   "aliases": [
+    "LCD games from The Legend of Zelda series"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "3D Classics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "AR Games",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aquia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "BS Super Mario USA Power Challenge",
+   "aliases": [
+    "BS Super Mario USA"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Base 10",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bird & Beans",
+   "aliases": [
+    "Bird"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bound High!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Boxlife",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cubello",
+   "aliases": [
+    "Cubeleo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dillon's Dead-Heat Breakers",
+   "aliases": [
+    "The Dead Heat Breakers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Disney Magical World 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dragon Hopper",
+   "aliases": [
+    "D-Hopper"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Echo Delta",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eco Shooter: Plant 530",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Famicom Detective Club: The Girl Who Stands Behind",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Head On N",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Heli Fire",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kakurenbo Battle Monster Tactics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kersploosh!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ketzal's Corridors",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kurikin Nano Island Story",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Legend of Golfer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Magnetic Soccer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Make 10: A Journey of Numbers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mawashite Tsunageru Touch Panic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "My Nintendo Picross: The Legend of Zelda: Twilight Princess",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "NBA Courtside 2002",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nintendo PowerFest '94",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "PictureBook Games: The Royal Bluff",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Black",
+   "aliases": [
+    "Pokémon Black Version"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Black 2",
+   "aliases": [
+    "Pokémon Black Version 2"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Diamond",
+   "aliases": [
+    "Pokémon Diamond Version"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon HeartGold",
+   "aliases": [
+    "Pokémon HeartGold Version"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Mystery Dungeon: Blue Rescue Team",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Mystery Dungeon: Red Rescue Team",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Pearl",
+   "aliases": [
+    "Pokémon Pearl Version"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Shield",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon SoulSilver",
+   "aliases": [
+    "Pokémon SoulSilver Version"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Sword",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon White",
+   "aliases": [
+    "Pokémon White Version"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon White 2",
+   "aliases": [
+    "Pokémon White Version 2"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon X",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Y",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Precipice",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Project Giant Robot",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Project H.A.M.M.E.R.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rock N' Roll Climber",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rocko's Modern Life: Spunky's Dangerous Day",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rotohex",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rotozoa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sakura Samurai: Art of the Sword",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Snowpack Park",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Space Launcher",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sparkle Snapshots",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Super International Cricket",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Super Pinball: Behind the Mask",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Super Play Action Football",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tetrisphere",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Legend of the Quiz Tournament of Champions",
+   "aliases": [
+    "Densetsu no Quiz Ou Ketteisen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "ThruSpace",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Top Gear Rally",
+   "aliases": [
+    "Top Gear Rally SP"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wii Message Board",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Xenoblade Chronicles X: Definitive Edition",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zengage",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Art Academy: Home Studio",
+   "aliases": [
+    "Home Studio Art Academy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Brain Age Express: Arts & Letters",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Brain Age Express: Sudoku",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Doc Louis's Punch-Out!!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fire Emblem Fates: Birthright",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fire Emblem Fates: Conquest",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kirby Fighters Deluxe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Link 'n' Launch",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Luigi's Hammer Toss",
+   "aliases": [
+    "Luigi's Hammer Toss Game"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mario Artist: Paint Studio",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mario Artist: Talent Studio",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Metal Torrent",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Monkey Magic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Penguins & Friends: Hey! That's My Fish!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Photos with Animal Crossing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "PictureBook Games: Pop-Up Pursuit",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pinball Pulse: The Ancients Beckon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Brilliant Diamond",
+   "aliases": [
+    "Brilliant Diamond"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Scarlet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Shining Pearl",
+   "aliases": [
+    "Shining Pearl"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon Violet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon video games",
+   "aliases": [
+    "Pokémon games"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Power Soukoban",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sound Fantasy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spin Six",
+   "aliases": [
+    "Spin 6"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stage Debut",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Legend of Zelda: Link's Awakening DX",
+   "aliases": [
+    "Link's Awakening DX",
+    "1998 Link's Awakening DX"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
+   "aliases": [],
+   "rank": 7
   }
- ]
+ ],
+ "deep": 855
 }

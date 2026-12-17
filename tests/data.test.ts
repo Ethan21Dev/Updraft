@@ -37,6 +37,13 @@ describe('category files', () => {
         expect(ranks).toEqual([...ranks].sort((a, b) => a - b));
       });
 
+      it('keeps its deep tail at rank 7, after the ranked list', () => {
+        if (cat.deep === undefined) return;
+        expect(cat.deep).toBeGreaterThan(0);
+        expect(cat.deep).toBeLessThan(cat.answers.length);
+        expect(cat.answers.slice(cat.deep).every((a) => a.rank === 7)).toBe(true);
+      });
+
       it('has unique, non-empty names', () => {
         const keys = cat.answers.map((a) => normalize(a.name));
         expect(keys.every((k) => k.length > 0)).toBe(true);

@@ -1,8 +1,8 @@
 {
  "id": "dinosaurs",
  "prompt": "Name a dinosaur",
- "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-11",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
+ "built": "2026-12-17",
  "answers": [
   {
    "name": "Tyrannosaurus",
@@ -110,7 +110,6 @@
     "Archioptryx",
     "Archaeornis",
     "Archeopteryx",
-    "Archæopteryx",
     "Archaeoptryx",
     "Griphosaurus",
     "Archaeoptrix",
@@ -118,7 +117,8 @@
     "Archyopterix",
     "Archaeopterix",
     "Jurassic bird",
-    "Archaeopteryxes"
+    "Archaeopteryxes",
+    "A. lithographica"
    ],
    "rank": 1
   },
@@ -1202,7 +1202,6 @@
     "Laelaps",
     "Laelaps cristatus",
     "Lælaps aquilunguis",
-    "Laelaps aquilunguis",
     "Laelaps trihedrodon",
     "Dryptosaurus aquilungus",
     "Dryptosaurus aquilunguis",
@@ -12198,6 +12197,420 @@
    "name": "Portellsaurus",
    "aliases": [],
    "rank": 7
+  },
+  {
+   "name": "Cetiosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dacentrurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cedarosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jeholornis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aepisaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maraapunisaurus",
+   "aliases": [
+    "Amphicoelias fragillimus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bellusaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Caenagnathasia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gargoyleosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Datousaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dravidosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hungarosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tapuiasaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pawpawsaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Proa valdearinnoensis",
+   "aliases": [
+    "Proa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bicentenaria",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ohmdenosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Silvisaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bihariosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chondrosteosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jixiangornis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nurosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pakisaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sanpasaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bashunosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Damalasaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bayosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kunmingosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ponerosteus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vitakrisaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Beipiaognathus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Changdusaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cratonavis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dachongosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Otogosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Silutitan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tanystrosuchus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yunxianosaurus",
+   "aliases": [
+    "Yunxiansaurus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Balochisaurus",
+   "aliases": [
+    "Balochi lizard"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Caieiria",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Claorhynchus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eugongbusaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hortalotarsus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kompsornis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Krzyzanowskisaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Marisaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Orosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pteropelyx",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sulaimanisaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Teihivenator",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chienkosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fulengia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gigantoscelus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Heilongjiangosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Khetranisaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lancanjiangosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Megacervixosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ngexisaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ornithotarsus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Oshanosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spheroolithus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yibinosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eoplophysis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hanwulosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kaririavis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mengciusornis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mifunesaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Neimengornis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Omosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Andhrasaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aristosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cairanoolithus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ferganastegos",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jiangzhousaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saldamosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sinopeltosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vividavenatrix",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Didanodon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fendusaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Polyodontosaurus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Siamodracon",
+   "aliases": [],
+   "rank": 7
   }
- ]
+ ],
+ "deep": 1500
 }

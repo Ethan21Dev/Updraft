@@ -1,8 +1,8 @@
 {
  "id": "volcanoes",
  "prompt": "Name a volcano",
- "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-12",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
+ "built": "2026-12-17",
  "answers": [
   {
    "name": "Mount Ararat",
@@ -9279,6 +9279,721 @@
     "Oumurodashi"
    ],
    "rank": 7
+  },
+  {
+   "name": "Tronador",
+   "aliases": [
+    "Cerro Tronador",
+    "Volcan Tronador"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Apagado",
+   "aliases": [
+    "Hualiaque"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Palomo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Barrier",
+   "aliases": [
+    "Barrier Volcano"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Melimoyu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Banc Capel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bordeira",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Clark Seamount",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cobb Seamount",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Condor Seamount",
+   "aliases": [
+    "Condor-Terra"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Crater Hill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dillon Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dos Crateres",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dzau",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "East Diamante",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "El Rojo Norte",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Geomunoreum",
+   "aliases": [
+    "Jeju Seonheul-ri Geomun Oreum"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hargy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hofsjökull volcanic system",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jebel e Ghurab",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lac des Vents volcanic complex",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lampang volcanic belt",
+   "aliases": [
+    "Phu Khao Fai Doi Pha Khok Hin Fu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Leitin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lenox Crater",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lone Butte",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Los Frailes ignimbrite plateau",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Los Humeros",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maquinna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maroa Caldera",
+   "aliases": [
+    "Maroa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Maungataketake",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maungaturoto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "McLennan Hills",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mess Lake Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Milbanke Sound Group",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mount Rowan",
+   "aliases": [
+    "Rowan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mount Young",
+   "aliases": [
+    "Young"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mulyeongari Oreum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Neza e Sultan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Niuatahi",
+   "aliases": [
+    "Volcano O"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Old Caves Crater",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Olokuʻi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Prindle Volcano",
+   "aliases": [
+    "Prindle"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Purchas Hill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Reykjanes volcanic system",
+   "aliases": [
+    "Reykjanes"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "San Quintín Volcanic Field",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Siete Luminarias",
+   "aliases": [
+    "Seven Luminaries",
+    "Siete Luminarias Natural Monument"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Snippaker Creek Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spiral Butte",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stóra-Eldborg undir Geitahlíð",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tagoro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tanada Peak",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tarahi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Te Pou Hawaiki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Te Puke",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tore",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tower Hill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Volcano F",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Volcanoes in the Philippines",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "West Molokaʻi Volcano",
+   "aliases": [
+    "West Molokaʻi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wondangbong",
+   "aliases": [
+    "Mangoreum",
+    "Samyangbong",
+    "Samyang Peak",
+    "Wendangoreum",
+    "Wondang Peak",
+    "Samyangbong Peak"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ōrākei Basin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Back River volcanic complex",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Banks Peninsula Volcano",
+   "aliases": [
+    "Banks Peninsula"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Barujari cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Boyadag Mud Volcano",
+   "aliases": [
+    "Boyadag Mud"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Carrizozo Malpais",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Casa Colorada",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cerro Tilarán",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cerro Torta",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chato Aislado",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chillahuita",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "China Hat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cinder Cliff",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Coleman Seamount",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cone Glacier Volcano",
+   "aliases": [
+    "Cone Glacier"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Davis Lake volcanic field",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Diamond Valley Cinder Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Door Point Volcano",
+   "aliases": [
+    "Door Point"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dunedin Volcano",
+   "aliases": [
+    "Dunedin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "East Mata",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "El Pedregal Volcano",
+   "aliases": [
+    "El Pedregal"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Farallon Negro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Grafton Volcano",
+   "aliases": [
+    "Grafton"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hampton Park",
+   "aliases": [
+    "Hampton Park, New Zealand"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Icefall Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Iskut Canyon Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jasper Seamount",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kerimasi",
+   "aliases": [
+    "Kerimasi volcano"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Khulugayshi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Klastline Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lauca",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lavic Lake volcanic field",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lazufre",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Leyva Canyon Volcano",
+   "aliases": [
+    "Leyva Canyon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Little Eagle Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Machmell River Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Midnight Volcano",
+   "aliases": [
+    "Midnight"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Moraine Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mount Napak",
+   "aliases": [
+    "Napak"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ngualla",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pago",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pipkin",
+   "aliases": [
+    "Malpais Crate"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pukekiwiriki",
+   "aliases": [
+    "Red Hill"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rainbow Mountain",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Red Rock",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rungapapa Knoll",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "San Jerónimo volcano",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schriebers Meadow Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sifton Range volcanic complex",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sleet Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Source Hill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Spectrum Dome",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Storm Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sugarloaf Peak",
+   "aliases": [
+    "Sugarloaf"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Taupo Bank",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Thaw Hill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Saucer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Titan Ridge Volcano",
+   "aliases": [
+    "Titan Ridge",
+    "Central Bismarck Sea Volcano"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Topo Volcano",
+   "aliases": [
+    "Topo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Triplex Cones",
+   "aliases": [
+    "Triplex Cone"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Twin Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Upper Becker Creek Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vance Seamounts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Walkout Creek Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Watson Lake Cone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Whakatāne Seamount",
+   "aliases": [
+    "Whakatāne Volcano"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Āliamanu Crater",
+   "aliases": [
+    "North Crater",
+    "Leilono Crater"
+   ],
+   "rank": 7
   }
- ]
+ ],
+ "deep": 1214
 }

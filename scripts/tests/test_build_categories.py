@@ -230,5 +230,61 @@ class Output(unittest.TestCase):
         self.assertEqual(len(set(bc.AFRICA)), 54)
 
 
+class DeepTailTests(unittest.TestCase):
+    def setUp(self):
+        self._items = bc.wikidata_items
+        self.pages = [
+            ("Ann Leeds (golfer)", 9, "golfer", ["Ann Leeds", "Big Ann"]),
+            ("Bo Ott", 4, "golfer", ["The Bomber", "Jo Ott"]),
+            ("Cy Ott", 3, "golfer", ["The Bomber"]),
+            ("Dee Ray", 7, "chef", []),
+            ("Tiger Woods", 99, "golfer", []),
+        ]
+        for title, links, _, alts in self.pages:
+            bc.SITELINKS[title] = links
+            bc.WD_ALIASES[title] = alts
+        bc.wikidata_items = lambda spec: [
+            {"title": t, "pageprops": {"wikibase-shortdesc": d}} for t, _, d, _ in self.pages
+        ]
+
+    def tearDown(self):
+        bc.wikidata_items = self._items
+
+    def spec(self, **kw):
+        base = dict(id="golfers", prompt="Name a golfer", include="golf", wd_where="?item wdt:P106 wd:Q1 .",
+                    deep_pool=100, people=True)
+        base.update(kw)
+        return bc.CategorySpec(**base)
+
+    def test_off_without_a_pool(self):
+        self.assertEqual(bc.deep_tail(self.spec(deep_pool=0), []), [])
+
+    def test_tail_skips_the_ranked_list_and_the_filter(self):
+        core = [bc.Row(name="Tiger Woods", aliases=["Woods", "Big Ann"], title="Tiger Woods")]
+        tail = bc.deep_tail(self.spec(), core)
+        names = [r.name for r in tail]
+        # Most sitelinks first; the chef fails the filter; the ranked answer isn't repeated.
+        self.assertEqual(names, ["Ann Leeds", "Bo Ott", "Cy Ott"])
+        by_name = {r.name: r for r in tail}
+        # An alias the ranked list holds, or two tail answers share, goes; surnames
+        # count only when nobody else has them.
+        self.assertNotIn("Big Ann", by_name["Ann Leeds"].aliases)
+        self.assertNotIn("The Bomber", by_name["Bo Ott"].aliases + by_name["Cy Ott"].aliases)
+        self.assertIn("Leeds", by_name["Ann Leeds"].aliases)
+        self.assertNotIn("Ott", by_name["Bo Ott"].aliases)
+
+    def test_deep_include_overrides_the_filter(self):
+        names = [r.name for r in bc.deep_tail(self.spec(deep_include="chef"), [])]
+        self.assertEqual(names, ["Dee Ray"])
+
+    def test_tail_lands_after_the_ranked_list_at_rank_7(self):
+        spec = self.spec()
+        core = [bc.Row(name=f"Player {i}", aliases=[], title=f"Player {i}", score=float(100 - i)) for i in range(14)]
+        data = bc.to_category_json(spec, core, bc.deep_tail(spec, core))
+        self.assertEqual(data["deep"], 14)
+        self.assertEqual([a["rank"] for a in data["answers"][14:]], [7] * 4)
+        self.assertEqual(data["answers"][0]["rank"], 1)
+
+
 if __name__ == "__main__":
     unittest.main()

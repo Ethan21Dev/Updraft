@@ -20,4 +20,11 @@ export interface Category {
    * never count, even as a typo of something else.
    */
   reject?: string[];
+  /**
+   * Answers from this index on are a deep tail of niche answers, all rank 7.
+   * They count when typed right, but their names get one typo fewer than the
+   * main list and their aliases none, so a misspelled famous name can't land
+   * on an obscure one.
+   */
+  deep?: number;
 }

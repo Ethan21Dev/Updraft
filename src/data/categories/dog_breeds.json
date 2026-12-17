@@ -1,8 +1,8 @@
 {
  "id": "dog_breeds",
  "prompt": "Name a dog breed",
- "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-12",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
+ "built": "2026-12-17",
  "answers": [
   {
    "name": "German Shepherd",
@@ -134,12 +134,10 @@
   {
    "name": "Shih Tzu",
    "aliases": [
-    "Shitzu",
-    "Shitsu",
+    "Shi Tzu",
     "Schitzu",
+    "Shi Tsu",
     "Shihtsu",
-    "Shit tzu",
-    "Shit Zoo",
     "Shiht tzu",
     "Shih Tsoo",
     "Shih Tzus",
@@ -315,6 +313,8 @@
   {
    "name": "Bernese Mountain Dog",
    "aliases": [
+    "Bernese",
+    "Berner",
     "Bernese Mountain",
     "Bouvier Bernois",
     "Berner Sennenhund",
@@ -494,6 +494,7 @@
   {
    "name": "Cavalier King Charles Spaniel",
    "aliases": [
+    "Cavalier",
     "Cavalier spaniel",
     "Cavalier KC Spaniel",
     "Cavalier King Charles",
@@ -605,6 +606,7 @@
   {
    "name": "Rhodesian Ridgeback",
    "aliases": [
+    "Ridgeback",
     "African Lion Dog",
     "African Lionhound",
     "Rodesian Ridgeback",
@@ -973,8 +975,10 @@
   {
    "name": "Kangal Shepherd Dog",
    "aliases": [
-    "Kangal Shepherd",
     "Kangal",
+    "Anatolian Shepherd",
+    "Anatolian",
+    "Kangal Shepherd",
     "Kangal dog",
     "Turkish Dog",
     "Coban Köpegi",
@@ -985,9 +989,7 @@
     "Sivas Kangal Dog",
     "Anatolian Shepard",
     "Anatolian karabas",
-    "Anatolian Mastiff",
-    "Anatolian Shepherd",
-    "Anatolian karabash"
+    "Anatolian Mastiff"
    ],
    "rank": 2
   },
@@ -1607,6 +1609,7 @@
   {
    "name": "Catahoula Leopard Dog",
    "aliases": [
+    "Catahoula",
     "Catahoula Leopard",
     "Catahoula cur",
     "Catahoula hound",
@@ -2511,6 +2514,7 @@
   {
    "name": "Bergamasco Shepherd Dog",
    "aliases": [
+    "Bergamasco",
     "Bergamasco Shepherd",
     "Bergamasco Sheepdog",
     "Cane da pastore Bergamasco"
@@ -3737,8 +3741,8 @@
   {
    "name": "Romanian Mioritic Shepherd Dog",
    "aliases": [
-    "Romanian Mioritic Shepherd",
-    "Mioritic"
+    "Mioritic",
+    "Romanian Mioritic Shepherd"
    ],
    "rank": 5
   },
@@ -5954,6 +5958,172 @@
    "name": "Chorkie",
    "aliases": [],
    "rank": 7
+  },
+  {
+   "name": "Welsh Corgi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sulimov",
+   "aliases": [
+    "Sulimov dog"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Segugio Italiano",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bakharwal",
+   "aliases": [
+    "Bakharwal dog"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shiloh Shepherd dog",
+   "aliases": [
+    "Shiloh Shepherd"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Griffon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Qurdbasar",
+   "aliases": [
+    "Azerbaijan wolfhound"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Czech Mountain Dog",
+   "aliases": [
+    "Czech Mountain",
+    "Český horský pes",
+    "Bohemian Mountain Dog",
+    "Tschechischer Berghund"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ecuadorian Hairless Dog",
+   "aliases": [
+    "Ecuadorian Hairless"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cão do Barrocal Algarvio",
+   "aliases": [
+    "Barrocal Algarvio",
+    "Algarvian Barrocal Dog"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dogo Sardesco",
+   "aliases": [
+    "Dogo Sardo",
+    "Sardinian Dogo",
+    "Sardinian Mastiff"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Podengo Galego",
+   "aliases": [
+    "galicianpodenco",
+    "podenco gallego",
+    "Galician Warren Hound"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kawakami Inu",
+   "aliases": [
+    "Kawakami Ken"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bulgae",
+   "aliases": [
+    "Korean fire dog",
+    "Korean flame dog"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Boca-preta sertanejo",
+   "aliases": [
+    "Sertanejo Dog",
+    "Brazilian Cowboy dog",
+    "Brazilian Black-mouth Dog"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Guicho",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Königsberger Paukenhund",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Meitei Hui",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Carea Castellano Manchego",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rare dog breed",
+   "aliases": [
+    "Rare breed"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Beaglier",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Beskydský bundáš",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gerberian Shepsky",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Illyrian",
+   "aliases": [
+    "Illyrian dog",
+    "Illyrian Shepherd"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Poochon",
+   "aliases": [],
+   "rank": 7
   }
- ]
+ ],
+ "deep": 681
 }

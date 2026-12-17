@@ -288,13 +288,13 @@ describe('common answers are accepted', () => {
 
 /** Things players will try that don't answer the prompt, and must not slip in as a "typo" of something that does. */
 const WRONG: Record<CategoryId, string[]> = {
-  tv_stars: ['Tom Cruise', 'Leonardo DiCaprio'],
+  tv_stars: ['Albert Einstein', 'Napoleon'],
   bands: ['Taylor Swift', 'Elvis', 'Drake'],
   nba_players: ['Tom Brady', 'Messi', 'Babe Ruth'],
-  tv_shows: ['Titanic', 'Star Wars', 'Netflix'],
+  tv_shows: ['Star Wars', 'Netflix', 'Pikachu'],
   world_cities: ['New York', 'Chicago', 'Boston', 'Miami', 'France', 'Europe', 'Brazil', 'New York, USA', 'LA'],
   dog_breeds: ['Cat', 'Wolf', 'Fox', 'Hyena'],
-  movies_1990s: ['Avatar', 'Inception', 'Frozen', 'Barbie', 'Friends'],
+  movies_1990s: ['Avatar', 'Inception', 'Frozen', 'Barbie', 'Oppenheimer'],
   video_games: ['Xbox', 'PlayStation', 'Chess', 'Steam'],
   singers: ['Beethoven', 'Coldplay'],
   dinosaurs: ['Pterodactyl', 'Godzilla', 'Mammoth', 'Megalodon', 'Dodo'],

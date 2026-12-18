@@ -286,5 +286,66 @@ class DeepTailTests(unittest.TestCase):
         self.assertEqual(data["answers"][0]["rank"], 1)
 
 
+class FamousInTail(unittest.TestCase):
+    """A famous name that only reached the deep tail gets the rank its fame earns."""
+
+    def setUp(self):
+        self._links, self._titles, self._lengths = dict(bc.SITELINKS), bc.candidates_from_titles, bc.fetch_lengths
+        self.core = [bc.Row(name=f"Player {i}", aliases=[], title=f"Player {i}") for i in range(100)]
+        self.titles = [r.title for r in self.core]
+        # Player 0 is best known: most bytes and most languages.
+        self.fame = {t: 1000 - 10 * i for i, t in enumerate(self.titles)}
+        self.langs = {t: 100 - i for i, t in enumerate(self.titles)}
+        scores = bc.fame_scores(self.titles, self.fame, self.langs)
+        for r in self.core:
+            r.score = scores[r.title]
+        self.descs = {t: "American professional wrestler" for t in self.titles}
+        tail_desc = {"Star": "Mexican professional wrestler (born 1974)", "Boxer": "American boxer",
+                     "Nobody": "American professional wrestler", "Mid": "Professional wrestler"}
+        bc.SITELINKS.update({"Star": 100, "Boxer": 120, "Nobody": 5, "Mid": 60})
+        bc.candidates_from_titles = lambda ts, warn=True: [
+            {"title": t, "pageprops": {"wikibase-shortdesc": tail_desc[t]}} for t in ts]
+        bc.fetch_lengths = lambda ts: {"Star": 2000, "Boxer": 5000, "Nobody": 900, "Mid": 500}
+        self.tail = [bc.Row(name=t, aliases=[], title=t, score=0.0) for t in ["Boxer", "Star", "Mid", "Nobody"]]
+
+    def tearDown(self):
+        bc.SITELINKS.clear()
+        bc.SITELINKS.update(self._links)
+        bc.candidates_from_titles, bc.fetch_lengths = self._titles, self._lengths
+
+    def found(self):
+        spec = bc.CategorySpec(id="w", prompt="Name a wrestler", fame="length")
+        return {r.name: rank for r, rank in bc.famous_in_tail(spec, self.core, self.tail, self.titles,
+                                                              self.fame, self.langs, self.descs)}
+
+    def test_only_famous_names_of_the_right_kind_move(self):
+        found = self.found()
+        # The star outranks everyone; the boxer is someone else's answer; the
+        # niche name stays at rank 7.
+        self.assertEqual(found["Star"], 1)
+        self.assertNotIn("Boxer", found)
+        self.assertNotIn("Nobody", found)
+        self.assertIn(found["Mid"], range(2, 7))
+
+    def test_moved_names_leave_the_tail(self):
+        spec = bc.CategorySpec(id="w", prompt="Name a wrestler", fame="length")
+        promoted = bc.famous_in_tail(spec, self.core, self.tail, self.titles, self.fame, self.langs, self.descs)
+        data = bc.to_category_json(spec, self.core, self.tail, promoted)
+        names = [a["name"] for a in data["answers"]]
+        self.assertEqual(len(names), len(set(names)))
+        self.assertEqual(data["deep"], 100 + len(promoted))
+        self.assertLess(names.index("Star"), data["deep"])
+        self.assertGreater(names.index("Boxer"), data["deep"] - 1)
+        ranks = [a["rank"] for a in data["answers"][: data["deep"]]]
+        self.assertEqual(ranks, sorted(ranks))
+
+    def test_desc_head(self):
+        self.assertEqual(bc.desc_head("American professional wrestler (born 1974)"), "wrestler")
+        self.assertEqual(bc.desc_head("City in Brazil"), "city")
+        self.assertEqual(bc.desc_head("Painting by Leonardo da Vinci"), "painting")
+        self.assertEqual(bc.desc_head("English rock bands"), "band")
+        self.assertEqual(bc.desc_head(""), "")
+
+
 if __name__ == "__main__":
     unittest.main()

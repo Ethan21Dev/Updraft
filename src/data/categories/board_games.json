@@ -404,6 +404,16 @@
    "rank": 1
   },
   {
+   "name": "Nim",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Liubo",
+   "aliases": [],
+   "rank": 1
+  },
+  {
    "name": "Arkham Horror",
    "aliases": [
     "Kingsport Horror"
@@ -772,6 +782,36 @@
    "aliases": [
     "Descent"
    ],
+   "rank": 2
+  },
+  {
+   "name": "Boggle",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Citadels",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Hive",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Qwirkle",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Saboteur",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Necromunda",
+   "aliases": [],
    "rank": 2
   },
   {
@@ -1240,6 +1280,16 @@
   },
   {
    "name": "3D tic-tac-toe",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Azul",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Kingdomino",
    "aliases": [],
    "rank": 3
   },
@@ -1805,6 +1855,16 @@
   },
   {
    "name": "Wallenstein",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Dots",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Cashflow 101",
    "aliases": [],
    "rank": 4
   },
@@ -2404,6 +2464,16 @@
   },
   {
    "name": "Kensington",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Kim's Game",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Pop-up Pirate",
    "aliases": [],
    "rank": 5
   },
@@ -3086,6 +3156,21 @@
    "rank": 6
   },
   {
+   "name": "Chicken Cha Cha Cha",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Armenian draughts",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Mr. Bucket",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Key Largo",
    "aliases": [],
    "rank": 7
@@ -3733,46 +3818,11 @@
    "rank": 7
   },
   {
-   "name": "Nim",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Warhammer",
    "aliases": [
     "Warhammer Fantasy",
     "Warhammer Fantasy Battle"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Boggle",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Citadels",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Liubo",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Azul",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Dots",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Hive",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -3783,37 +3833,7 @@
    "rank": 7
   },
   {
-   "name": "Kim's Game",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Kingdomino",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Pop-up Pirate",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Qwirkle",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Saboteur",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Battlefleet Gothic",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Chicken Cha Cha Cha",
    "aliases": [],
    "rank": 7
   },
@@ -3823,22 +3843,7 @@
    "rank": 7
   },
   {
-   "name": "Necromunda",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Armenian draughts",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Reversed Front",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Cashflow 101",
    "aliases": [],
    "rank": 7
   },
@@ -3849,11 +3854,6 @@
   },
   {
    "name": "Malifaux",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Mr. Bucket",
    "aliases": [],
    "rank": 7
   },
@@ -10613,5 +10613,5 @@
    "rank": 7
   }
  ],
- "deep": 599
+ "deep": 616
 }

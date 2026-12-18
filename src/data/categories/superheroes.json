@@ -421,6 +421,16 @@
    "rank": 1
   },
   {
+   "name": "Namor",
+   "aliases": [
+    "King Namor",
+    "Prince Namor",
+    "Namor McKenzie",
+    "Namor the Sub-Mariner"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Barry Allen",
    "aliases": [
     "Barry Allen / Flash",
@@ -922,6 +932,35 @@
   },
   {
    "name": "Black Bolt",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Hank Pym",
+   "aliases": [
+    "Henry Pym",
+    "Henry \"Hank\" Pym",
+    "Henry Jonathan Pym"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Falcon",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Rocket Raccoon",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Wanda Maximoff",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Mockingbird",
    "aliases": [],
    "rank": 2
   },
@@ -1484,6 +1523,62 @@
   {
    "name": "Captain Atom",
    "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Professor X",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "War Machine",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Gamora",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Drax the Destroyer",
+   "aliases": [
+    "Drax"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Michelangelo",
+   "aliases": [
+    "Michaelangelo"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Monica Rambeau",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Daisy Johnson",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Ghost Rider",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Captain Britain",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Wizard Shazam",
+   "aliases": [
+    "The Wizard"
+   ],
    "rank": 3
   },
   {
@@ -2083,6 +2178,46 @@
   },
   {
    "name": "Shade",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Mantis",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Swordsman",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Sersi",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Northstar",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Vulcan",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Longshot",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Anole",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Noh-Varr",
    "aliases": [],
    "rank": 4
   },
@@ -2756,6 +2891,66 @@
     "Silk Specter 2",
     "Silk Spectre 2"
    ],
+   "rank": 5
+  },
+  {
+   "name": "Dust",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Negasonic Teenage Warhead",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "3-D Man",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Gladiator",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Mercury",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Patriot",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Rockslide",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Surge",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Chamber",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Fantomex",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Hyperion",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Marrow",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -3491,6 +3686,16 @@
    "rank": 6
   },
   {
+   "name": "Jocasta",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Quasar",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Crimson Fox",
    "aliases": [],
    "rank": 7
@@ -4174,56 +4379,7 @@
    "rank": 7
   },
   {
-   "name": "Professor X",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Wasp",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "War Machine",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Hank Pym",
-   "aliases": [
-    "Henry Pym",
-    "Henry \"Hank\" Pym",
-    "Henry Jonathan Pym"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Falcon",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Gamora",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Namor",
-   "aliases": [
-    "King Namor",
-    "Prince Namor",
-    "Namor McKenzie",
-    "Namor the Sub-Mariner"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Rocket Raccoon",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Wanda Maximoff",
    "aliases": [],
    "rank": 7
   },
@@ -4237,13 +4393,6 @@
   {
    "name": "Leonardo",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Drax the Destroyer",
-   "aliases": [
-    "Drax"
-   ],
    "rank": 7
   },
   {
@@ -4269,33 +4418,6 @@
    "rank": 7
   },
   {
-   "name": "Mantis",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Michelangelo",
-   "aliases": [
-    "Michaelangelo"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Monica Rambeau",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Mockingbird",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Daisy Johnson",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Yondu",
    "aliases": [
     "Yondu Udonta"
@@ -4303,30 +4425,8 @@
    "rank": 7
   },
   {
-   "name": "Ghost Rider",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Squirrel Girl",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Captain Britain",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Swordsman",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Wizard Shazam",
-   "aliases": [
-    "The Wizard"
-   ],
    "rank": 7
   },
   {
@@ -4338,26 +4438,6 @@
    "rank": 7
   },
   {
-   "name": "Sersi",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Dust",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Negasonic Teenage Warhead",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "3-D Man",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Julia Carpenter",
    "aliases": [
     "Julia Cornwall Carpenter",
@@ -4366,92 +4446,12 @@
    "rank": 7
   },
   {
-   "name": "Northstar",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Vulcan",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Gladiator",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Longshot",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Jocasta",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Mercury",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Patriot",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Pixie",
    "aliases": [],
    "rank": 7
   },
   {
-   "name": "Quasar",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Rockslide",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Surge",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Wade Wilson",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Anole",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Chamber",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Fantomex",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Hyperion",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Marrow",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Noh-Varr",
    "aliases": [],
    "rank": 7
   },
@@ -5598,5 +5598,5 @@
    "rank": 7
   }
  ],
- "deep": 602
+ "deep": 640
 }

@@ -2576,6 +2576,11 @@
    "rank": 3
   },
   {
+   "name": "Professor Layton",
+   "aliases": [],
+   "rank": 3
+  },
+  {
    "name": "Professor Layton and the Unwound Future",
    "aliases": [
     "Unwound Future",
@@ -7131,11 +7136,6 @@
    "rank": 7
   },
   {
-   "name": "Professor Layton",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Wars",
    "aliases": [
     "Nintendo Wars"
@@ -7715,5 +7715,5 @@
    "rank": 7
   }
  ],
- "deep": 855
+ "deep": 856
 }

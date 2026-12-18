@@ -9319,6 +9319,28 @@
    "rank": 4
   },
   {
+   "name": "Tomáš Satoranský",
+   "aliases": [
+    "Satoranský"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Wenyen Gabriel",
+   "aliases": [
+    "Wenyen Makuac Gabriel",
+    "Gabriel"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Tom Chambers",
+   "aliases": [
+    "Thomas Doane Chambers"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Miles McBride",
    "aliases": [
     "Deuce McBride",
@@ -19731,13 +19753,6 @@
    "rank": 7
   },
   {
-   "name": "Tomáš Satoranský",
-   "aliases": [
-    "Satoranský"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Dave DeBusschere",
    "aliases": [
     "Big D",
@@ -19788,14 +19803,6 @@
    "name": "Kenny Rollins",
    "aliases": [
     "Kenneth Herman Rollins"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Wenyen Gabriel",
-   "aliases": [
-    "Wenyen Makuac Gabriel",
-    "Gabriel"
    ],
    "rank": 7
   },
@@ -19931,13 +19938,6 @@
    "name": "Quin Snyder",
    "aliases": [
     "Quin Price Snyder"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Tom Chambers",
-   "aliases": [
-    "Thomas Doane Chambers"
    ],
    "rank": 7
   },
@@ -35820,5 +35820,5 @@
    "rank": 7
   }
  ],
- "deep": 2500
+ "deep": 2503
 }

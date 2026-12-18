@@ -5092,6 +5092,14 @@
    "rank": 3
   },
   {
+   "name": "Munawar Faruqui",
+   "aliases": [
+    "Munawar Iqbal Faruqui",
+    "Faruqui"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Chloe Moriondo",
    "aliases": [
     "Kidzwithbugz",
@@ -14235,15 +14243,21 @@
    "rank": 7
   },
   {
+   "name": "Dude Perfect",
+   "aliases": [
+    "dp"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Stefan Putsila",
    "aliases": [],
    "rank": 7
   },
   {
-   "name": "Munawar Faruqui",
+   "name": "The Try Guys",
    "aliases": [
-    "Munawar Iqbal Faruqui",
-    "Faruqui"
+    "Guys"
    ],
    "rank": 7
   },
@@ -18394,11 +18408,6 @@
    "rank": 7
   },
   {
-   "name": "Dude Perfect",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Rhett & Link",
    "aliases": [],
    "rank": 7
@@ -18414,17 +18423,10 @@
    "rank": 7
   },
   {
-   "name": "The Try Guys",
-   "aliases": [
-    "Guys"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Yes Theory",
    "aliases": [],
    "rank": 7
   }
  ],
- "deep": 1523
+ "deep": 1524
 }

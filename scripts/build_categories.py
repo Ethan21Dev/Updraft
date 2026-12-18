@@ -59,6 +59,15 @@ OUT_DIR = Path(__file__).resolve().parent.parent / "src" / "data" / "categories"
 BAND_SHARES = (0.06, 0.09, 0.12, 0.15, 0.18, 0.20, 0.20)
 
 MAX_ALIASES = 15
+# Famous names that only reached the deep tail (a list page missed them, or
+# Wikidata files them oddly) would score rank 7 by mistake. Tail items with at
+# least the ranked list's median language count, up to this many per prompt,
+# are scored like the ranked list and take the rank they'd have there.
+PROMOTE_AT_MOST = 300
+# ... and only when its Wikipedia description names the same kind of thing as
+# at least this share of the ranked list's descriptions, so a celebrity who
+# once wrestled (Mike Tyson, "American boxer") stays where the tail put them.
+PROMOTE_HEAD_SHARE = 0.03
 # The deep tail keeps fewer, to keep each category's file small.
 TAIL_ALIASES = 9
 
@@ -1556,9 +1565,14 @@ def restore_extra_aliases(rows: list[Row], extra: dict[str, list[str]]) -> None:
             r.aliases.insert(0, a)
 
 
-def to_category_json(spec: CategorySpec, rows: list[Row], tail: list[Row] | None = None) -> dict:
+def to_category_json(
+    spec: CategorySpec, rows: list[Row], tail: list[Row] | None = None, promoted: list[tuple[Row, int]] | None = None
+) -> dict:
     rows = sorted(rows, key=lambda r: (-r.score, r.name))
     tail = tail or []
+    promoted = promoted or []
+    moved = {r.title for r, _ in promoted}
+    tail = [r for r in tail if r.title not in moved]
     ranks = assign_ranks(len(rows))
     reject = list(spec.reject)
     if spec.reject_countries:
@@ -1571,7 +1585,8 @@ def to_category_json(spec: CategorySpec, rows: list[Row], tail: list[Row] | None
             {"name": name, "aliases": aliases, "rank": rank}
             for name, (rank, aliases) in spec.extra_answers.items()
             if key(name) not in {key(r.name) for r in rows}
-        ],
+        ]
+        + [{"name": r.name, "aliases": r.aliases, "rank": rank} for r, rank in promoted],
         key=lambda a: a["rank"],
     )
     main_keys = {key(a["name"]) for a in main}
@@ -1711,6 +1726,79 @@ def deep_tail(spec: CategorySpec, core: list[Row]) -> list[Row]:
     return rows
 
 
+HEAD_CUT = re.compile(r"\(|,|;| (?:in|of|from|by|based|who|that|for|on|at|and|with|known|born|founded)\b", re.I)
+
+
+def desc_head(desc: str) -> str:
+    """The kind of thing a description names: "American professional wrestler
+    (born 1974)" gives "wrestler", "City in Brazil" gives "city"."""
+    words = re.findall(r"[a-z]+", HEAD_CUT.split(desc.lower(), maxsplit=1)[0])
+    if not words:
+        return ""
+    w = words[-1]
+    return w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w
+
+
+def famous_in_tail(
+    spec: CategorySpec,
+    core: list[Row],
+    tail: list[Row],
+    titles: list[str],
+    fame: dict[str, int],
+    languages: dict[str, int],
+    descs: dict[str, str],
+) -> list[tuple[Row, int]]:
+    """Tail answers that are as well known as the ranked list's ranks 1 to 6,
+    with the rank each would have there. The ranked list keeps its own ranks:
+    each one found sits with the ranked answer it scores just above."""
+    if not core or not tail:
+        return []
+    # Scored against every title the ranked list was scored against, so a
+    # tail answer's score means the same as a ranked answer's.
+    core_langs = sorted(float(languages.get(t, 0)) for t in titles)
+    core_fame = sorted(float(fame.get(t, 0)) for t in titles)
+    ranked_langs = sorted(float(languages.get(r.title, 0)) for r in core)
+    floor = ranked_langs[len(ranked_langs) // 2]
+    picks = [r for r in tail if SITELINKS.get(r.title, 0) - 1 >= floor]
+    picks = sorted(picks, key=lambda r: -SITELINKS.get(r.title, 0))[:PROMOTE_AT_MOST]
+    if not picks:
+        return []
+    heads: dict[str, int] = {}
+    for r in core:
+        h = desc_head(descs.get(r.title, ""))
+        if h:
+            heads[h] = heads.get(h, 0) + 1
+    usual = {h for h, n in heads.items() if n >= PROMOTE_HEAD_SHARE * len(core)}
+    tail_descs = {p["title"]: shortdesc(p) for p in candidates_from_titles([r.title for r in picks], warn=False)}
+    picks = [r for r in picks if desc_head(tail_descs.get(r.title, "")) in usual]
+    if not picks:
+        return []
+    titles = [r.title for r in picks]
+    their_fame = fetch_lengths(titles) if spec.fame == "length" else fetch_pageviews(titles, spec.pageview_days)
+    ranked = sorted(core, key=lambda r: (-r.score, r.name))
+    ranks = assign_ranks(len(ranked))
+    scores = [r.score for r in ranked]
+
+    def share_below(ordered: list[float], v: float) -> float:
+        # As percentiles() would give it if it had been one of the titles.
+        below = bisect.bisect_left(ordered, v)
+        equal = bisect.bisect_right(ordered, v) - below
+        return min(1.0, (below + equal / 2) / max(1, len(ordered)))
+
+    out: list[tuple[Row, int]] = []
+    for r in picks:
+        lang = float(SITELINKS.get(r.title, 0) - 1)
+        score = VIEWS_WEIGHT * share_below(core_fame, float(their_fame.get(r.title, 0))) + (
+            1 - VIEWS_WEIGHT
+        ) * share_below(core_langs, lang)
+        # Position among the ranked answers, best first: the first one it beats.
+        i = next((j for j, s2 in enumerate(scores) if score > s2), len(scores))
+        rank = ranks[min(i, len(ranks) - 1)]
+        if rank < 7:
+            out.append((Row(name=r.name, aliases=r.aliases, title=r.title, score=score), rank))
+    return out
+
+
 def build(spec: CategorySpec) -> tuple[dict, list[dict]]:
     print(f"[{spec.id}] gathering candidates…")
     # Hand-picked titles skip the description filter; list links must pass it.
@@ -1760,9 +1848,13 @@ def build(spec: CategorySpec) -> tuple[dict, list[dict]]:
     finish_aliases(rows, spec.people)
     restore_extra_aliases(rows, spec.extra_aliases)
     tail = deep_tail(spec, rows)
+    promoted: list[tuple[Row, int]] = []
     if tail:
-        print(f"[{spec.id}] deep tail: {len(tail)} more answers")
-    data = to_category_json(spec, rows, tail)
+        print(f"[{spec.id}] deep tail: {len(tail)} more answers; checking it for famous names…")
+        promoted = famous_in_tail(spec, rows, tail, titles, views, languages, {p['title']: shortdesc(p) for p in kept})
+        if promoted:
+            print(f"[{spec.id}] {len(promoted)} tail answers ranked: " + ", ".join(f"{r.name} {k}" for r, k in promoted[:8]))
+    data = to_category_json(spec, rows, tail, promoted)
     add_more_aliases(spec.id, data)
     if len(data["answers"]) < spec.min_answers:
         raise RuntimeError(f"only {len(data['answers'])} answers (need {spec.min_answers})")

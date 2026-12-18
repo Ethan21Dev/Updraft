@@ -359,3 +359,19 @@ describe('wrong answers are rejected', () => {
     });
   }
 });
+
+/** Famous names that once sat in a prompt's niche tail at rank 7; they must score like the famous names they are. */
+const FAMOUS: Array<[CategoryId, string]> = [
+  ['wrestlers', 'Rey Mysterio'], ['wrestlers', 'Seth Rollins'], ['tv_shows', 'Prison Break'],
+  ['tv_shows', 'Teletubbies'], ['world_cities', 'Aarhus'], ['movies_1990s', 'Léon: The Professional'],
+];
+
+describe('famous names are not scored as niche', () => {
+  for (const [id, name] of FAMOUS) {
+    it(`${id}: ${name}`, async () => {
+      const hit = AnswerMatcher.forCategory(await loadCategory(id)).match(name);
+      expect(hit?.answer.name).toBe(name);
+      expect(hit!.answer.rank).toBeLessThan(5);
+    });
+  }
+});

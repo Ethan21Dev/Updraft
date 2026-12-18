@@ -623,6 +623,11 @@
    "rank": 1
   },
   {
+   "name": "Shake Shack",
+   "aliases": [],
+   "rank": 1
+  },
+  {
    "name": "MrBeast Burger",
    "aliases": [
     "BeastBurger"
@@ -1206,6 +1211,11 @@
     "Benihana restaurant",
     "Benihanas Steakhouse"
    ],
+   "rank": 2
+  },
+  {
+   "name": "Argo Tea",
+   "aliases": [],
    "rank": 2
   },
   {
@@ -1884,6 +1894,59 @@
     "Pinkberry, Inc",
     "Hyekyung \"Shelly\" Hwang"
    ],
+   "rank": 3
+  },
+  {
+   "name": "Firehouse Subs",
+   "aliases": [
+    "firehouse",
+    "Firehouse sub shop",
+    "Firehouse sandwiches"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Golden Corral",
+   "aliases": [
+    "Golden Corral Buffet"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "L&L Hawaiian Barbecue",
+   "aliases": [
+    "L&L",
+    "L&L Drive-Inn",
+    "L&L Hawaiian BBQ",
+    "L&L Franchise, Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Metro",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "The Wendy's Company",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Horn & Hardart",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Landry's",
+   "aliases": [
+    "Landry's Inc."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Trader Vic's",
+   "aliases": [],
    "rank": 3
   },
   {
@@ -2637,6 +2700,58 @@
    "aliases": [
     "Hodadies"
    ],
+   "rank": 4
+  },
+  {
+   "name": "Paul",
+   "aliases": [
+    "Paul bakery",
+    "Paul Coffee Shop",
+    "Boulangeries Paul SAS"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Sushiro",
+   "aliases": [
+    "Akindo Sushiro"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "California Fried Chicken",
+   "aliases": [
+    "CFC"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ziferblat",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Carrols Restaurant Group",
+   "aliases": [
+    "Carrols Restaurant Group, Inc."
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Ground Round",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Intelligentsia Coffee & Tea",
+   "aliases": [
+    "Intelligentsia Coffee"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "La Couronne",
+   "aliases": [],
    "rank": 4
   },
   {
@@ -3441,6 +3556,72 @@
   {
    "name": "Hawksmoor",
    "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "East Dawning",
+   "aliases": [
+    "Dongfang Jibai"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Kilimanjaro",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Marble Slab Creamery",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "McCormick & Schmick's",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Steers",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Van Houtte",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "D'Angelo Grilled Sandwiches",
+   "aliases": [
+    "D'Angelo Sandwich Shops"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ivan Ramen",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Newk's Eatery",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tutti Frutti Frozen Yogurt",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Village Inn",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Xiabu Xiabu",
+   "aliases": [
+    "xiabu.com"
+   ],
    "rank": 5
   },
   {
@@ -4275,6 +4456,75 @@
    "rank": 6
   },
   {
+   "name": "Świdnicka Cellar",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Café Neo",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Kudu",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Eddie Rocket's",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Coffee Time",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Giraffas",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Groupe Valentine Inc.",
+   "aliases": [
+    "Valentine"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "MaggieMoo's Ice Cream and Treatery",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ngan Lung Restaurant",
+   "aliases": [
+    "Ngan Lung Restaurant Limited"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Port of Subs",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Spur Corporation",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tantalizers",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Tastee-Freez",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Roladin",
    "aliases": [
     "Roladin Bakery & Café"
@@ -5049,46 +5299,11 @@
    "rank": 7
   },
   {
-   "name": "Shake Shack",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Paul",
-   "aliases": [
-    "Paul bakery",
-    "Paul Coffee Shop",
-    "Boulangeries Paul SAS"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Sushiro",
-   "aliases": [
-    "Akindo Sushiro"
-   ],
-   "rank": 7
-  },
-  {
    "name": "AmRest",
    "aliases": [
     "Amrest SE",
     "AMREST HOLDINGS SE"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Firehouse Subs",
-   "aliases": [
-    "firehouse",
-    "Firehouse sub shop",
-    "Firehouse sandwiches"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Argo Tea",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -5113,58 +5328,7 @@
    "rank": 7
   },
   {
-   "name": "East Dawning",
-   "aliases": [
-    "Dongfang Jibai"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Golden Corral",
-   "aliases": [
-    "Golden Corral Buffet"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "L&L Hawaiian Barbecue",
-   "aliases": [
-    "L&L",
-    "L&L Drive-Inn",
-    "L&L Hawaiian BBQ",
-    "L&L Franchise, Inc."
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Świdnicka Cellar",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Brioche Dorée",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Café Neo",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "California Fried Chicken",
-   "aliases": [
-    "CFC"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Kilimanjaro",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Kudu",
    "aliases": [],
    "rank": 7
   },
@@ -5181,34 +5345,12 @@
    "rank": 7
   },
   {
-   "name": "Metro",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Pumper Nic",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Red Mango",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Ziferblat",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Carrols Restaurant Group",
-   "aliases": [
-    "Carrols Restaurant Group, Inc."
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Eddie Rocket's",
    "aliases": [],
    "rank": 7
   },
@@ -5223,16 +5365,6 @@
    "rank": 7
   },
   {
-   "name": "Marble Slab Creamery",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "McCormick & Schmick's",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Recipe Unlimited",
    "aliases": [
     "Cara Operations",
@@ -5241,22 +5373,7 @@
    "rank": 7
   },
   {
-   "name": "Steers",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Teany",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "The Wendy's Company",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Van Houtte",
    "aliases": [],
    "rank": 7
   },
@@ -5271,37 +5388,8 @@
    "rank": 7
   },
   {
-   "name": "Coffee Time",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "D'Angelo Grilled Sandwiches",
-   "aliases": [
-    "D'Angelo Sandwich Shops"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Dulce Café",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Giraffas",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Ground Round",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Groupe Valentine Inc.",
-   "aliases": [
-    "Valentine"
-   ],
    "rank": 7
   },
   {
@@ -5310,38 +5398,9 @@
    "rank": 7
   },
   {
-   "name": "Horn & Hardart",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Intelligentsia Coffee & Tea",
-   "aliases": [
-    "Intelligentsia Coffee"
-   ],
-   "rank": 7
-  },
-  {
    "name": "International Meal Company",
    "aliases": [
     "IMC"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ivan Ramen",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "La Couronne",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Landry's",
-   "aliases": [
-    "Landry's Inc."
    ],
    "rank": 7
   },
@@ -5353,11 +5412,6 @@
    "rank": 7
   },
   {
-   "name": "MaggieMoo's Ice Cream and Treatery",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "McDonald's Pakistan",
    "aliases": [
     "Pakistan McDonald's"
@@ -5365,63 +5419,9 @@
    "rank": 7
   },
   {
-   "name": "Newk's Eatery",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Ngan Lung Restaurant",
-   "aliases": [
-    "Ngan Lung Restaurant Limited"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Port of Subs",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Spur Corporation",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "TTFB Company Limited",
    "aliases": [
     "TTFB Restaurant Group"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Tantalizers",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Tastee-Freez",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Trader Vic's",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Tutti Frutti Frozen Yogurt",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Village Inn",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Xiabu Xiabu",
-   "aliases": [
-    "xiabu.com"
    ],
    "rank": 7
   },
@@ -10551,5 +10551,5 @@
    "rank": 7
   }
  ],
- "deep": 600
+ "deep": 643
 }

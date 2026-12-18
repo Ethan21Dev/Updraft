@@ -2333,6 +2333,26 @@
    "rank": 1
   },
   {
+   "name": "Caribbean",
+   "aliases": [
+    "Caribe",
+    "Caribbean region"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Senkaku Islands",
+   "aliases": [
+    "Senkaku",
+    "Diaoyu Dao",
+    "Diaoyu Islands",
+    "Pinnacle Islands",
+    "Tiaoyutai Islands",
+    "Tiauyutai Islands"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Maui",
    "aliases": [
     "Mowee",
@@ -4829,6 +4849,29 @@
     "Kalydon",
     "Spinolonga",
     "Spinalonga, Crete"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bora Bora",
+   "aliases": [
+    "Bora Bora, French Polynesia"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Arctic Archipelago",
+   "aliases": [
+    "Canadian Arctic Archipelago"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Banda Islands",
+   "aliases": [
+    "Banda",
+    "Banda Isles",
+    "Banda-eilanden"
    ],
    "rank": 2
   },
@@ -7464,6 +7507,46 @@
     "Baag",
     "Pag Island",
     "Island of Pag"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Scattered Islands in the Indian Ocean",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Commander Islands",
+   "aliases": [
+    "Commander",
+    "Komndor Islands",
+    "Komandorski Islands",
+    "Komandorskie Islands"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "ABC islands",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Palm Islands",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Sulu Archipelago",
+   "aliases": [
+    "Sooloo",
+    "Sulu Islands"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Amami Islands",
+   "aliases": [
+    "Amami"
    ],
    "rank": 3
   },
@@ -10587,6 +10670,97 @@
    "rank": 4
   },
   {
+   "name": "Borkum",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Diomede Islands",
+   "aliases": [
+    "Diomede",
+    "Gvozdev Islands"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Windward Islands",
+   "aliases": [
+    "Windward",
+    "South-East Caribbean"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Diego Ramírez Islands",
+   "aliases": [
+    "Diego Ramírez"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "North Frisian Islands",
+   "aliases": [
+    "North Frisian"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yaeyama Islands",
+   "aliases": [
+    "Yaeyama"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Yeonpyeongdo",
+   "aliases": [
+    "Yeonpyeong"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Pakri Islands",
+   "aliases": [
+    "Pakri"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Palagruža",
+   "aliases": [
+    "Pelagosa"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Khuriya Muriya Islands",
+   "aliases": [
+    "Khuriya Muriya",
+    "Kuria Muria",
+    "Kuriya Muriya",
+    "Khoriya Moriya",
+    "Al Khuriya Muriya Islands"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Daitō Islands",
+   "aliases": [
+    "Daitō"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Northwestern Hawaiian Islands",
+   "aliases": [
+    "Northwestern Hawaiian",
+    "Northwest Islands",
+    "Leeward Hawaiian Islands",
+    "Northwest Hawaiian Islands"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Yerba Buena Island",
    "aliases": [
     "Yerba Buena",
@@ -13583,6 +13757,52 @@
    "rank": 5
   },
   {
+   "name": "Alexander Archipelago",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Vegaøyan",
+   "aliases": [
+    "Vega Islands",
+    "Vega Archipelago"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Okinawa Islands",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Miyako Islands",
+   "aliases": [
+    "Miyako Retto"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Palmerston Island",
+   "aliases": [
+    "Palmerston",
+    "Auarua Island",
+    "Palmerston Atoll"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ofu-Olosega",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Tokara Islands",
+   "aliases": [
+    "Tokara"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Paradise Island",
    "aliases": [],
    "rank": 6
@@ -16361,6 +16581,13 @@
    "rank": 6
   },
   {
+   "name": "Lyakhovsky Islands",
+   "aliases": [
+    "Lyakhovsky"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Kayoa",
    "aliases": [
     "Ngailo",
@@ -19074,14 +19301,6 @@
    "rank": 7
   },
   {
-   "name": "Caribbean",
-   "aliases": [
-    "Caribe",
-    "Caribbean region"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Balearic Islands",
    "aliases": [
     "Balearic",
@@ -19477,20 +19696,6 @@
    "rank": 7
   },
   {
-   "name": "Bora Bora",
-   "aliases": [
-    "Bora Bora, French Polynesia"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Arctic Archipelago",
-   "aliases": [
-    "Canadian Arctic Archipelago"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Dodecanese",
    "aliases": [],
    "rank": 7
@@ -19627,11 +19832,6 @@
    "rank": 7
   },
   {
-   "name": "Borkum",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Caroline Islands",
    "aliases": [
     "Carolinas",
@@ -19642,14 +19842,6 @@
     "Chickpea Islands",
     "Islas de los Reyes",
     "Isles of the Kings"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Diomede Islands",
-   "aliases": [
-    "Diomede",
-    "Gvozdev Islands"
    ],
    "rank": 7
   },
@@ -19673,11 +19865,6 @@
    "rank": 7
   },
   {
-   "name": "Scattered Islands in the Indian Ocean",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Vestmannaeyjar",
    "aliases": [
     "Vestmann Islands"
@@ -19695,18 +19882,6 @@
     "Mascarene",
     "Mascarenes",
     "Mascarenhas Archipelago"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Senkaku Islands",
-   "aliases": [
-    "Senkaku",
-    "Diaoyu Dao",
-    "Diaoyu Islands",
-    "Pinnacle Islands",
-    "Tiaoyutai Islands",
-    "Tiauyutai Islands"
    ],
    "rank": 7
   },
@@ -19742,16 +19917,6 @@
     "Pelagian",
     "Pelagie",
     "Pelagies"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Commander Islands",
-   "aliases": [
-    "Commander",
-    "Komndor Islands",
-    "Komandorski Islands",
-    "Komandorskie Islands"
    ],
    "rank": 7
   },
@@ -19867,14 +20032,6 @@
    "rank": 7
   },
   {
-   "name": "Windward Islands",
-   "aliases": [
-    "Windward",
-    "South-East Caribbean"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Auckland Islands",
    "aliases": [
     "Motu Maha",
@@ -19974,11 +20131,6 @@
    "rank": 7
   },
   {
-   "name": "Alexander Archipelago",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Antipodes Islands",
    "aliases": [
     "Antipodes Island Group"
@@ -20008,11 +20160,6 @@
    "rank": 7
   },
   {
-   "name": "ABC islands",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "East Frisian Islands",
    "aliases": [
     "East Frisian"
@@ -20030,28 +20177,6 @@
    "name": "Matsu Islands",
    "aliases": [
     "Matsu"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Palm Islands",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Sulu Archipelago",
-   "aliases": [
-    "Sooloo",
-    "Sulu Islands"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Banda Islands",
-   "aliases": [
-    "Banda",
-    "Banda Isles",
-    "Banda-eilanden"
    ],
    "rank": 7
   },
@@ -20236,13 +20361,6 @@
    "rank": 7
   },
   {
-   "name": "Diego Ramírez Islands",
-   "aliases": [
-    "Diego Ramírez"
-   ],
-   "rank": 7
-  },
-  {
    "name": "New Zealand Subantarctic Islands",
    "aliases": [
     "New Zealand Subantarctic"
@@ -20283,24 +20401,9 @@
    "rank": 7
   },
   {
-   "name": "North Frisian Islands",
-   "aliases": [
-    "North Frisian"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Torres Strait Islands",
    "aliases": [
     "Torres Strait"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Vegaøyan",
-   "aliases": [
-    "Vega Islands",
-    "Vega Archipelago"
    ],
    "rank": 7
   },
@@ -20329,13 +20432,6 @@
    "rank": 7
   },
   {
-   "name": "Yaeyama Islands",
-   "aliases": [
-    "Yaeyama"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Abaco Islands",
    "aliases": [
     "Abaco",
@@ -20357,11 +20453,6 @@
    "aliases": [
     "La Maddalena archipelago"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Okinawa Islands",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -20400,29 +20491,8 @@
    "rank": 7
   },
   {
-   "name": "Lyakhovsky Islands",
-   "aliases": [
-    "Lyakhovsky"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Miyako Islands",
-   "aliases": [
-    "Miyako Retto"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Palm Jumeirah",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Yeonpyeongdo",
-   "aliases": [
-    "Yeonpyeong"
-   ],
    "rank": 7
   },
   {
@@ -20449,13 +20519,6 @@
    "name": "Vavaʻu",
    "aliases": [
     "Vavaʻu group"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Amami Islands",
-   "aliases": [
-    "Amami"
    ],
    "rank": 7
   },
@@ -20653,13 +20716,6 @@
    "rank": 7
   },
   {
-   "name": "Pakri Islands",
-   "aliases": [
-    "Pakri"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Rock Islands",
    "aliases": [
     "Rock",
@@ -20711,15 +20767,6 @@
    "name": "Habomai Islands",
    "aliases": [
     "Habomai"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Palmerston Island",
-   "aliases": [
-    "Palmerston",
-    "Auarua Island",
-    "Palmerston Atoll"
    ],
    "rank": 7
   },
@@ -20786,13 +20833,6 @@
    "rank": 7
   },
   {
-   "name": "Palagruža",
-   "aliases": [
-    "Pelagosa"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Pityusic Islands",
    "aliases": [
     "Pityusic",
@@ -20846,17 +20886,6 @@
    "rank": 7
   },
   {
-   "name": "Khuriya Muriya Islands",
-   "aliases": [
-    "Khuriya Muriya",
-    "Kuria Muria",
-    "Kuriya Muriya",
-    "Khoriya Moriya",
-    "Al Khuriya Muriya Islands"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Nanpō Islands",
    "aliases": [
     "Nanpō",
@@ -20880,13 +20909,6 @@
    "aliases": [
     "Sangi Islands",
     "Sangihe Eilanden"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Daitō Islands",
-   "aliases": [
-    "Daitō"
    ],
    "rank": 7
   },
@@ -20996,21 +21018,6 @@
    "rank": 7
   },
   {
-   "name": "Northwestern Hawaiian Islands",
-   "aliases": [
-    "Northwestern Hawaiian",
-    "Northwest Islands",
-    "Leeward Hawaiian Islands",
-    "Northwest Hawaiian Islands"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ofu-Olosega",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Pratas Islands",
    "aliases": [
     "Dongsha Islands",
@@ -21030,13 +21037,6 @@
   {
    "name": "San Juan Islands",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Tokara Islands",
-   "aliases": [
-    "Tokara"
-   ],
    "rank": 7
   },
   {
@@ -62237,5 +62237,5 @@
    "rank": 7
   }
  ],
- "deep": 2000
+ "deep": 2031
 }

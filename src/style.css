@@ -1,4 +1,22 @@
 /* Updraft: chunky retro pixel look. Fonts are bundled (OFL); all art is drawn in balloon.ts. */
+
+/* Pixelify Sans draws 1, 5 and 7 in ways that read oddly at small sizes, so body
+   text borrows Silkscreen's plainer pixel digits. */
+@font-face {
+  font-family: 'Updraft Digits';
+  src: url('../node_modules/@fontsource/silkscreen/files/silkscreen-latin-400-normal.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0030-0039;
+}
+/* Silkscreen Bold's 4 reads like a letter, so pixel headings take the regular 4. */
+@font-face {
+  font-family: 'Updraft Four';
+  src: url('../node_modules/@fontsource/silkscreen/files/silkscreen-latin-400-normal.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0034;
+}
 :root {
   /* Light sky-blue theme: light panels, mid-blue edges, dark blue ink. */
   --page-top: #e2f4ff;
@@ -19,10 +37,13 @@
   --gold: #ffd23f;
   --gold-ink: #9a6a00;
   --mint-ink: #23803a;
-  --pixel: 'Silkscreen', 'Courier New', monospace;
-  font-family: 'Pixelify Sans', ui-rounded, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --pixel: 'Updraft Four', 'Silkscreen', 'Courier New', monospace;
+  font-family: 'Updraft Digits', 'Pixelify Sans', ui-rounded, system-ui, -apple-system, 'Segoe UI', sans-serif;
   color: var(--ink);
   -webkit-text-size-adjust: 100%;
+  /* Pixelify's kerning tucks letters into each other (Ty, uT, Wa): space them evenly. */
+  font-kerning: none;
+  letter-spacing: 0.02em;
 }
 
 * { box-sizing: border-box; }
@@ -266,6 +287,8 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--gold); outl
   pointer-events: none;
 }
 .start .balloon.idle { top: 64%; --balloon-h: 112px; }
+/* Keep the sun clear of the title on the start screen. */
+.start-sky .sun { top: 48%; }
 .title-block { position: relative; z-index: 6; margin-top: 22px; text-align: center; }
 .title {
   font-size: clamp(2.4rem, 12.5vw, 4rem);
@@ -344,13 +367,23 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--gold); outl
 .timer.low { background: var(--pink); color: var(--edge); box-shadow: inset 0 0 0 2px var(--pink-dark), 0 4px 0 var(--drop); animation: pulse 0.5s steps(2) infinite alternate; }
 @keyframes pulse { to { transform: scale(1.1); } }
 
-.timebar { height: 12px; border: 3px solid var(--edge); box-shadow: inset 0 0 0 2px var(--edge-soft); background: var(--panel); overflow: hidden; }
-.timebar .fill {
-  height: 100%;
-  background: repeating-linear-gradient(90deg, var(--gold) 0 10px, #e0a91a 10px 12px);
-  transform-origin: left;
-  transition: transform 0.1s linear;
+.timebar {
+  display: flex;
+  gap: 3px;
+  height: 28px;
+  padding: 4px;
+  border: 3px solid var(--edge);
+  box-shadow: inset 0 0 0 2px var(--edge-soft), 0 4px 0 var(--drop);
+  background: var(--panel);
 }
+/* One block per 2 seconds; blocks go out one at a time from the right. */
+.timebar .seg {
+  flex: 1;
+  background: var(--gold);
+  box-shadow: inset 0 3px 0 #fff3b0, inset 0 -3px 0 #e0a91a;
+}
+.timebar .seg.off { background: var(--panel-2); box-shadow: inset 0 0 0 2px var(--edge-soft); }
+.timebar.low .seg:not(.off) { background: var(--pink); box-shadow: inset 0 3px 0 #ffa3c3, inset 0 -3px 0 var(--pink-dark); }
 
 .count {
   margin: 0 0 -6px;
@@ -460,3 +493,6 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--gold); outl
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+.nowrap { white-space: nowrap; }
+/* Long one-word answers (and anything else typed) wrap instead of pushing the page sideways. */
+.chip, .feedback, .between, .results .best, .results .q, .hint-text { overflow-wrap: anywhere; }

@@ -9,7 +9,7 @@ import { isMuted, setMuted, sounds, unlockSound } from './sound';
 import { availableIds, loadCategory, type CategoryId } from './data/catalog';
 import { HINTS } from './data/hints';
 import { FEET_PER_RANK, MAX_RANK, PROMPTS_PER_ROUND, PromptDeck, Round, type GuessResult, type PromptScore, type PromptResult } from './ranking';
-import { Countdown, PROMPT_SECONDS } from './timer';
+import { blocksLeft, Countdown, PROMPT_SECONDS, TIME_BLOCKS } from './timer';
 import { copyText, feet, shareText } from './share';
 import { Dictation, recognizerClass, type DictationError } from './speech';
 
@@ -164,7 +164,7 @@ function showPrompt(): void {
           ${soundButton()}
         </div>
       </div>
-      <div class="timebar"><div class="fill" id="timefill"></div></div>
+      <div class="timebar" id="timebar" aria-hidden="true">${'<span class="seg"></span>'.repeat(TIME_BLOCKS)}</div>
       <p class="count">Prompt ${r.promptNumber} of ${r.categories.length}</p>
       <h2 class="prompt">${escapeHtml(p.category.prompt)}</h2>
       <div class="sky play-sky">
@@ -216,7 +216,8 @@ function showPrompt(): void {
   updateBalloon(true);
 
   const timerEl = app.querySelector<HTMLElement>('#timer')!;
-  const fillEl = app.querySelector<HTMLElement>('#timefill')!;
+  const barEl = app.querySelector<HTMLElement>('#timebar')!;
+  const segs = Array.from(barEl.children);
   countdown?.stop();
   countdown = new Countdown(PROMPT_SECONDS * 1000, {
     tickMs: 100,
@@ -224,11 +225,17 @@ function showPrompt(): void {
       if (timerEl.textContent !== String(s) && s <= 5 && s > 0) sounds.tick();
       timerEl.textContent = String(s);
       timerEl.classList.toggle('low', s <= 5);
-      fillEl.style.transform = `scaleX(${Math.min(1, ms / (PROMPT_SECONDS * 1000))})`;
+      showBlocks(barEl, segs, blocksLeft(ms), s <= 5);
     },
     onExpire: () => endPrompt('time'),
   });
   countdown.start();
+}
+
+/** Light the first `lit` blocks of the time bar; the rest have gone out. */
+function showBlocks(bar: HTMLElement, segs: Element[], lit: number, low: boolean): void {
+  segs.forEach((seg, i) => seg.classList.toggle('off', i >= lit));
+  bar.classList.toggle('low', low);
 }
 
 function handleGuess(result: GuessResult): void {
@@ -335,7 +342,8 @@ function endPrompt(how: PromptEnd): void {
   if (how === 'fastforward') {
     const timerEl = app.querySelector<HTMLElement>('#timer');
     if (timerEl) timerEl.textContent = '0';
-    app.querySelector<HTMLElement>('#timefill')?.style.setProperty('transform', 'scaleX(0)');
+    const barEl = app.querySelector<HTMLElement>('#timebar');
+    if (barEl) showBlocks(barEl, Array.from(barEl.children), 0, true);
   }
   if (!skipped) sounds.timeUp();
   showBetween(result, how);
@@ -389,7 +397,7 @@ function showRoundOver(): void {
         <div class="hills">${hillsSvg}</div>
       </div>
       <div class="panel">
-        <h1 class="final">You reached ${feet(r.altitude)}</h1>
+        <h1 class="final">You reached <span class="nowrap">${feet(r.altitude)}</span></h1>
         <ul class="results">${rows}</ul>
         <pre class="share-preview" aria-label="Your result to share">${escapeHtml(text)}</pre>
         <div class="end-actions">

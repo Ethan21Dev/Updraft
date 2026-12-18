@@ -1255,6 +1255,11 @@
    "rank": 2
   },
   {
+   "name": "Welsh Corgi",
+   "aliases": [],
+   "rank": 2
+  },
+  {
    "name": "Komondor",
    "aliases": [
     "Mop dog",
@@ -5960,11 +5965,6 @@
    "rank": 7
   },
   {
-   "name": "Welsh Corgi",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Sulimov",
    "aliases": [
     "Sulimov dog"
@@ -6125,5 +6125,5 @@
    "rank": 7
   }
  ],
- "deep": 681
+ "deep": 682
 }

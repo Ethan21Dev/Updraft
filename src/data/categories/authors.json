@@ -2250,6 +2250,16 @@
    "rank": 1
   },
   {
+   "name": "Stan Lee",
+   "aliases": [
+    "Neel Nats",
+    "S. T. Anley",
+    "Stanley Lieber",
+    "Stanley Martin Lieber"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Ethan Hawke",
    "aliases": [
     "Ethan Hawk",
@@ -8591,6 +8601,22 @@
    "rank": 3
   },
   {
+   "name": "Tove Jansson",
+   "aliases": [
+    "Tove Marika Jansson",
+    "Jansson"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Chelsea Clinton",
+   "aliases": [
+    "Chelsea Victoria Clinton",
+    "Clinton"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Rick Riordan",
    "aliases": [
     "Mythomagic",
@@ -12534,6 +12560,13 @@
    "rank": 4
   },
   {
+   "name": "Erich von Däniken",
+   "aliases": [
+    "Däniken"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Joanne Harris",
    "aliases": [
     "Malbry",
@@ -16254,6 +16287,19 @@
    "rank": 5
   },
   {
+   "name": "Philip Reeve",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "René Goscinny",
+   "aliases": [
+    "R. Goscinny",
+    "Goscinny"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Hovhannes Tumanyan",
    "aliases": [
     "Tumanyan"
@@ -19565,6 +19611,14 @@
    "name": "D. B. Weiss",
    "aliases": [
     "Daniel Brett Weiss"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Maurice Druon",
+   "aliases": [
+    "Maurice Samuel Roger Charles Druon",
+    "Druon"
    ],
    "rank": 6
   },
@@ -22910,29 +22964,11 @@
    "rank": 7
   },
   {
-   "name": "Stan Lee",
-   "aliases": [
-    "Neel Nats",
-    "S. T. Anley",
-    "Stanley Lieber",
-    "Stanley Martin Lieber"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Hannes Alfvén",
    "aliases": [
     "Olof Johannesson",
     "Hannes Olof Gosta Alfvén",
     "Alfvén"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Tove Jansson",
-   "aliases": [
-    "Tove Marika Jansson",
-    "Jansson"
    ],
    "rank": 7
   },
@@ -22967,48 +23003,12 @@
    "rank": 7
   },
   {
-   "name": "Philip Reeve",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "René Goscinny",
-   "aliases": [
-    "R. Goscinny",
-    "Goscinny"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Erich von Däniken",
-   "aliases": [
-    "Däniken"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Wilhelm Grimm",
    "aliases": [
     "Guglielmo Grimm",
     "Wilhelm Carl Grimm",
     "Wilhelm Karl Grimm",
     "Grimm"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Chelsea Clinton",
-   "aliases": [
-    "Chelsea Victoria Clinton",
-    "Clinton"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Maurice Druon",
-   "aliases": [
-    "Maurice Samuel Roger Charles Druon",
-    "Druon"
    ],
    "rank": 7
   },
@@ -68026,5 +68026,5 @@
    "rank": 7
   }
  ],
- "deep": 2000
+ "deep": 2007
 }

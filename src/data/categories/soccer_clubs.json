@@ -2027,6 +2027,15 @@
    "rank": 1
   },
   {
+   "name": "Boca Juniors",
+   "aliases": [
+    "CABJ",
+    "CA Boca Juniors",
+    "Club Atlético Boca Juniors"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Sydney FC",
    "aliases": [
     "The Cove",
@@ -7835,6 +7844,17 @@
     "AS Saint-Étienne II",
     "Association Sportive de Saint-Étienne",
     "Association sportive de Saint-Étienne Loire"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "San Lorenzo de Almagro",
+   "aliases": [
+    "CASLA",
+    "San Lorenzo",
+    "CA San Lorenzo",
+    "CA San Lorenzo de Almagro",
+    "Club Atlético San Lorenzo de Almagro"
    ],
    "rank": 3
   },
@@ -14737,6 +14757,11 @@
    "rank": 5
   },
   {
+   "name": "FC Erzgebirge Aue",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Red Bull Bragantino",
    "aliases": [
     "Bragantino",
@@ -17502,6 +17527,13 @@
    "rank": 6
   },
   {
+   "name": "Arsenal de Sarandí",
+   "aliases": [
+    "Arsenal Fútbol Club"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Europa F.C.",
    "aliases": [
     "College Europa F.C.",
@@ -20140,38 +20172,6 @@
    "name": "S.D. Aucas",
    "aliases": [
     "Sociedad Deportiva Aucas"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Boca Juniors",
-   "aliases": [
-    "CABJ",
-    "CA Boca Juniors",
-    "Club Atlético Boca Juniors"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "San Lorenzo de Almagro",
-   "aliases": [
-    "CASLA",
-    "San Lorenzo",
-    "CA San Lorenzo",
-    "CA San Lorenzo de Almagro",
-    "Club Atlético San Lorenzo de Almagro"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "FC Erzgebirge Aue",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Arsenal de Sarandí",
-   "aliases": [
-    "Arsenal Fútbol Club"
    ],
    "rank": 7
   },
@@ -61448,5 +61448,5 @@
    "rank": 7
   }
  ],
- "deep": 2000
+ "deep": 2004
 }

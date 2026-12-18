@@ -670,6 +670,25 @@
    "rank": 1
   },
   {
+   "name": "American football",
+   "aliases": [
+    "American rules football"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Snooker",
+   "aliases": [],
+   "rank": 1
+  },
+  {
+   "name": "Mahjong",
+   "aliases": [
+    "mahjongg"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Rowing",
    "aliases": [
     "Crew rowing",
@@ -1466,6 +1485,58 @@
     "Airsoft bazooka",
     "Backyard airsoft",
     "AHG airsoft grenades"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Aikido",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Gaelic football",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Paintball",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Rugby league",
+   "aliases": [
+    "rugby league football"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dressage",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Canadian football",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Chess boxing",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Cross country running",
+   "aliases": [
+    "cross country",
+    "cross country race"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Mountain biking",
+   "aliases": [
+    "all-mountain"
    ],
    "rank": 2
   },
@@ -2297,6 +2368,92 @@
     "Whitwater rafting",
     "Whitewater rafting"
    ],
+   "rank": 3
+  },
+  {
+   "name": "Trampolining",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Road bicycle racing",
+   "aliases": [
+    "road bike racing",
+    "road cycling race",
+    "road bicycle race",
+    "bicycle road race",
+    "road cycle racing",
+    "bicycle road cycling"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Show jumping",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Track cycling",
+   "aliases": [
+    "Track bike"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "3x3 basketball",
+   "aliases": [
+    "3x3"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Cyclo-cross",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Iaido",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Pole dance",
+   "aliases": [
+    "pole dancing"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Carom billiards",
+   "aliases": [
+    "carom",
+    "carambole billiards"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Keirin",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Jai alai",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Harness racing",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Stock car racing",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Sports car racing",
+   "aliases": [],
    "rank": 3
   },
   {
@@ -3256,6 +3413,92 @@
     "Dirt-track race cars",
     "dirt track automobile racing"
    ],
+   "rank": 4
+  },
+  {
+   "name": "Aerobics",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Open water swimming",
+   "aliases": [
+    "wild swimming"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Canoe slalom",
+   "aliases": [
+    "kayak slalom",
+    "whitewater slalom",
+    "canoe/kayak slalom"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Trail running",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Cycle ball",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Endurance riding",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Hillclimbing",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Tchoukball",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Rallycross",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Road running",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Kickball",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Greek wrestling",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Wheel gymnastics",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Practical shooting",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Speed climbing",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Straight pool",
+   "aliases": [],
    "rank": 4
   },
   {
@@ -4235,6 +4478,60 @@
    "rank": 5
   },
   {
+   "name": "BMX",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Beach handball",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Aerobic gymnastics",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Motorcycle trials",
+   "aliases": [
+    "trials",
+    "observed trials"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Ski cross",
+   "aliases": [
+    "Skiercross"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Supermoto",
+   "aliases": [
+    "supermotard"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Adventure racing",
+   "aliases": [
+    "expedition racing"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Silambam",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Skeet shooting",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Swamp football",
    "aliases": [
     "Swamp soccer",
@@ -5181,6 +5478,40 @@
    "rank": 6
   },
   {
+   "name": "Field handball",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Single scull",
+   "aliases": [
+    "single"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Beach rugby",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Ten-ball",
+   "aliases": [
+    "10-ball"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Canarian wrestling",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Hornussen",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Sand skiing",
    "aliases": [],
    "rank": 7
@@ -6029,24 +6360,7 @@
    "rank": 7
   },
   {
-   "name": "American football",
-   "aliases": [
-    "American rules football"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Running",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Aikido",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Snooker",
    "aliases": [],
    "rank": 7
   },
@@ -6104,13 +6418,6 @@
    "rank": 7
   },
   {
-   "name": "Mahjong",
-   "aliases": [
-    "mahjongg"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Rugby sevens",
    "aliases": [
     "rugby union sevens"
@@ -6125,23 +6432,6 @@
   {
    "name": "Race walking",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Gaelic football",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Paintball",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Rugby league",
-   "aliases": [
-    "rugby league football"
-   ],
    "rank": 7
   },
   {
@@ -6162,11 +6452,6 @@
     "karting",
     "racing kart"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Aerobics",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -6191,16 +6476,6 @@
    "rank": 7
   },
   {
-   "name": "Trampolining",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Dressage",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "400 metres",
    "aliases": [
     "400 m",
@@ -6214,25 +6489,8 @@
    "rank": 7
   },
   {
-   "name": "BMX",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Hurdling",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Road bicycle racing",
-   "aliases": [
-    "road bike racing",
-    "road cycling race",
-    "road bicycle race",
-    "bicycle road race",
-    "road cycle racing",
-    "bicycle road cycling"
-   ],
    "rank": 7
   },
   {
@@ -6242,11 +6500,6 @@
   },
   {
    "name": "Half marathon",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Show jumping",
    "aliases": [],
    "rank": 7
   },
@@ -6280,47 +6533,8 @@
    "rank": 7
   },
   {
-   "name": "Canadian football",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Foil",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Track cycling",
-   "aliases": [
-    "Track bike"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "3x3 basketball",
-   "aliases": [
-    "3x3"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Chess boxing",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Cross country running",
-   "aliases": [
-    "cross country",
-    "cross country race"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Mountain biking",
-   "aliases": [
-    "all-mountain"
-   ],
    "rank": 7
   },
   {
@@ -6328,11 +6542,6 @@
    "aliases": [
     "chess composition"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Cyclo-cross",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -6371,11 +6580,6 @@
    "rank": 7
   },
   {
-   "name": "Iaido",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Acrobatic gymnastics",
    "aliases": [],
    "rank": 7
@@ -6398,13 +6602,6 @@
    "name": "Giant slalom",
    "aliases": [
     "giant slalom skiing"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Pole dance",
-   "aliases": [
-    "pole dancing"
    ],
    "rank": 7
   },
@@ -6455,11 +6652,6 @@
    "rank": 7
   },
   {
-   "name": "Beach handball",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "MotoGP",
    "aliases": [],
    "rank": 7
@@ -6500,13 +6692,6 @@
   {
    "name": "Medley swimming",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Open water swimming",
-   "aliases": [
-    "wild swimming"
-   ],
    "rank": 7
   },
   {
@@ -6595,15 +6780,6 @@
    "rank": 7
   },
   {
-   "name": "Canoe slalom",
-   "aliases": [
-    "kayak slalom",
-    "whitewater slalom",
-    "canoe/kayak slalom"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Sabre",
    "aliases": [
     "sabre fencing"
@@ -6624,30 +6800,7 @@
    "rank": 7
   },
   {
-   "name": "Carom billiards",
-   "aliases": [
-    "carom",
-    "carambole billiards"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Caving",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Keirin",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Trail running",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Cycle ball",
    "aliases": [],
    "rank": 7
   },
@@ -6664,11 +6817,6 @@
     "three-day eventing",
     "equestrian eventing"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Jai alai",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -6693,11 +6841,6 @@
     "canoe racing",
     "kayak sprint"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Aerobic gymnastics",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -6739,17 +6882,7 @@
    "rank": 7
   },
   {
-   "name": "Endurance riding",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Finswimming",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Hillclimbing",
    "aliases": [],
    "rank": 7
   },
@@ -6765,16 +6898,6 @@
    "aliases": [
     "boardercross"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Field handball",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Harness racing",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -6805,27 +6928,7 @@
    "rank": 7
   },
   {
-   "name": "Motorcycle trials",
-   "aliases": [
-    "trials",
-    "observed trials"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ski cross",
-   "aliases": [
-    "Skiercross"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Steeplechase",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Tchoukball",
    "aliases": [],
    "rank": 7
   },
@@ -6851,16 +6954,6 @@
   },
   {
    "name": "Freestyle motocross",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Rallycross",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Road running",
    "aliases": [],
    "rank": 7
   },
@@ -6897,11 +6990,6 @@
   },
   {
    "name": "Stadion",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Stock car racing",
    "aliases": [],
    "rank": 7
   },
@@ -6945,22 +7033,8 @@
    "rank": 7
   },
   {
-   "name": "Single scull",
-   "aliases": [
-    "single"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Superbike racing",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Supermoto",
-   "aliases": [
-    "supermotard"
-   ],
    "rank": 7
   },
   {
@@ -6983,11 +7057,6 @@
    "rank": 7
   },
   {
-   "name": "Kickball",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Player",
    "aliases": [],
    "rank": 7
@@ -7001,23 +7070,6 @@
     "80 metre hurdles",
     "80 meters hurdles"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Adventure racing",
-   "aliases": [
-    "expedition racing"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Beach rugby",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Greek wrestling",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -7042,17 +7094,7 @@
    "rank": 7
   },
   {
-   "name": "Silambam",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Snowkiting",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Sports car racing",
    "aliases": [],
    "rank": 7
   },
@@ -7147,18 +7189,6 @@
    "rank": 7
   },
   {
-   "name": "Ten-ball",
-   "aliases": [
-    "10-ball"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Wheel gymnastics",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "2000 metres",
    "aliases": [
     "2000 m",
@@ -7176,32 +7206,12 @@
    "rank": 7
   },
   {
-   "name": "Canarian wrestling",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Long-track speed skating",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Points race",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Practical shooting",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Skeet shooting",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Speed climbing",
    "aliases": [],
    "rank": 7
   },
@@ -7216,17 +7226,7 @@
    "rank": 7
   },
   {
-   "name": "Hornussen",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Scratch race",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Straight pool",
    "aliases": [],
    "rank": 7
   },
@@ -9341,5 +9341,5 @@
    "rank": 7
   }
  ],
- "deep": 678
+ "deep": 735
 }

@@ -1937,6 +1937,21 @@
    "rank": 1
   },
   {
+   "name": "Zambezi",
+   "aliases": [
+    "Zambezi River"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Kaveri",
+   "aliases": [
+    "Cauvery",
+    "Kaveri River"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Vltava",
    "aliases": [
     "Moldau",
@@ -4212,6 +4227,38 @@
    "name": "Jefferson River",
    "aliases": [
     "Jefferson"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Arno",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Lech",
+   "aliases": [],
+   "rank": 2
+  },
+  {
+   "name": "Somme",
+   "aliases": [
+    "River Somme"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Soča",
+   "aliases": [
+    "Isonzo"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Ruzizi River",
+   "aliases": [
+    "Ruzizi",
+    "Rusizi"
    ],
    "rank": 2
   },
@@ -6911,6 +6958,37 @@
    "name": "Wiese",
    "aliases": [
     "Wisental, Germany"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Cuanza River",
+   "aliases": [
+    "Cuanza",
+    "Coanza River",
+    "Quanza River",
+    "Kwanza River"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Sanaga River",
+   "aliases": [
+    "Sanaga"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Pecos River",
+   "aliases": [
+    "Pecos"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Aude",
+   "aliases": [
+    "Aude River"
    ],
    "rank": 3
   },
@@ -9944,6 +10022,13 @@
    "rank": 4
   },
   {
+   "name": "Charente",
+   "aliases": [
+    "Carantonus"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Zbruch",
    "aliases": [
     "Zbrucz",
@@ -12857,6 +12942,52 @@
    "rank": 5
   },
   {
+   "name": "Vilaine",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Psou",
+   "aliases": [
+    "Psou River"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bouregreg",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Var",
+   "aliases": [
+    "Var River"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Vaga",
+   "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Besòs",
+   "aliases": [
+    "riu Besòs"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Gilgit River",
+   "aliases": [
+    "Gilgit",
+    "Ghizr River",
+    "Ghizer River",
+    "Ghizar River"
+   ],
+   "rank": 5
+  },
+  {
    "name": "River Orwell",
    "aliases": [
     "Orwell"
@@ -15530,6 +15661,26 @@
    "rank": 6
   },
   {
+   "name": "Muonionjoki",
+   "aliases": [
+    "Muonio älv",
+    "Muoniojoki",
+    "Muonioälven",
+    "Muonio River",
+    "Kätkäsuvanto"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Yarenga",
+   "aliases": [
+    "Erin",
+    "Yerin",
+    "Yarenga River"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Yemtsa",
    "aliases": [
     "Emtsa",
@@ -18147,156 +18298,14 @@
    "rank": 7
   },
   {
-   "name": "Zambezi",
-   "aliases": [
-    "Zambezi River"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Arno",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Kaveri",
-   "aliases": [
-    "Cauvery",
-    "Kaveri River"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Lech",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Somme",
-   "aliases": [
-    "River Somme"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Cuanza River",
-   "aliases": [
-    "Cuanza",
-    "Coanza River",
-    "Quanza River",
-    "Kwanza River"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Soča",
-   "aliases": [
-    "Isonzo"
-   ],
-   "rank": 7
-  },
-  {
    "name": "River Mersey",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Charente",
-   "aliases": [
-    "Carantonus"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ruzizi River",
-   "aliases": [
-    "Ruzizi",
-    "Rusizi"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Vilaine",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Sanaga River",
-   "aliases": [
-    "Sanaga"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Pecos River",
-   "aliases": [
-    "Pecos"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Psou",
-   "aliases": [
-    "Psou River"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Aude",
-   "aliases": [
-    "Aude River"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Bouregreg",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Var",
-   "aliases": [
-    "Var River"
-   ],
    "rank": 7
   },
   {
    "name": "Ter",
    "aliases": [
     "El Ter"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Vaga",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Besòs",
-   "aliases": [
-    "riu Besòs"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Muonionjoki",
-   "aliases": [
-    "Muonio älv",
-    "Muoniojoki",
-    "Muonioälven",
-    "Muonio River",
-    "Kätkäsuvanto"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Gilgit River",
-   "aliases": [
-    "Gilgit",
-    "Ghizr River",
-    "Ghizer River",
-    "Ghizar River"
    ],
    "rank": 7
   },
@@ -18312,15 +18321,6 @@
    "aliases": [
     "Syktyv",
     "Sysola River"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Yarenga",
-   "aliases": [
-    "Erin",
-    "Yerin",
-    "Yarenga River"
    ],
    "rank": 7
   },
@@ -66135,5 +66135,5 @@
    "rank": 7
   }
  ],
- "deep": 2000
+ "deep": 2021
 }

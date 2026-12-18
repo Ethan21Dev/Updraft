@@ -7561,6 +7561,14 @@
    "rank": 4
   },
   {
+   "name": "Arturo Rodríguez Jurado",
+   "aliases": [
+    "Arturo Rodríguez",
+    "Jurado"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Stoyka Krasteva",
    "aliases": [
     "Stoyka Petrova",
@@ -16024,14 +16032,6 @@
    "name": "Henryk Średnicki",
    "aliases": [
     "Średnicki"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Arturo Rodríguez Jurado",
-   "aliases": [
-    "Arturo Rodríguez",
-    "Jurado"
    ],
    "rank": 7
   },
@@ -55043,5 +55043,5 @@
    "rank": 7
   }
  ],
- "deep": 2000
+ "deep": 2001
 }

@@ -3281,6 +3281,14 @@
    "rank": 3
   },
   {
+   "name": "Tronador",
+   "aliases": [
+    "Cerro Tronador",
+    "Volcan Tronador"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Palea Kameni",
    "aliases": [
     "Palia Kameni",
@@ -4703,6 +4711,11 @@
   },
   {
    "name": "Tupan Patera",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Palomo",
    "aliases": [],
    "rank": 4
   },
@@ -6266,6 +6279,13 @@
    "rank": 5
   },
   {
+   "name": "Apagado",
+   "aliases": [
+    "Hualiaque"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Tanganasoga",
    "aliases": [
     "Tanganasoga volcano"
@@ -7810,6 +7830,13 @@
    "rank": 6
   },
   {
+   "name": "The Barrier",
+   "aliases": [
+    "Barrier Volcano"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Mount Shiribetsu",
    "aliases": [
     "Shiribetsu",
@@ -9282,33 +9309,6 @@
    "rank": 7
   },
   {
-   "name": "Tronador",
-   "aliases": [
-    "Cerro Tronador",
-    "Volcan Tronador"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Apagado",
-   "aliases": [
-    "Hualiaque"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Palomo",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "The Barrier",
-   "aliases": [
-    "Barrier Volcano"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Melimoyu",
    "aliases": [],
    "rank": 7
@@ -9997,5 +9997,5 @@
    "rank": 7
   }
  ],
- "deep": 1214
+ "deep": 1218
 }

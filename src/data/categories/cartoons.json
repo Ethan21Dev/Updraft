@@ -4383,6 +4383,11 @@
    "rank": 3
   },
   {
+   "name": "Wylde Pak",
+   "aliases": [],
+   "rank": 3
+  },
+  {
    "name": "The Batman",
    "aliases": [
     "The New Batman",
@@ -12814,11 +12819,6 @@
    "rank": 7
   },
   {
-   "name": "Wylde Pak",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "The Gaslight District",
    "aliases": [],
    "rank": 7
@@ -14699,5 +14699,5 @@
    "rank": 7
   }
  ],
- "deep": 2000
+ "deep": 2001
 }

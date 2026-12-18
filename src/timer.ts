@@ -75,3 +75,15 @@ export class Countdown {
 }
 
 export const PROMPT_SECONDS = 30;
+
+/** Blocks in the time bar; each one stands for PROMPT_SECONDS / TIME_BLOCKS seconds. */
+export const TIME_BLOCKS = 15;
+
+/**
+ * How many time-bar blocks are still lit. Blocks go out one at a time, and
+ * bonus time past the full bar keeps every block lit.
+ */
+export function blocksLeft(msLeft: number, totalMs = PROMPT_SECONDS * 1000, blocks = TIME_BLOCKS): number {
+  if (msLeft <= 0) return 0;
+  return Math.min(blocks, Math.ceil(msLeft / (totalMs / blocks)));
+}

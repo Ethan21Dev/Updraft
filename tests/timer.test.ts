@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { Countdown, PROMPT_SECONDS } from '../src/timer';
+import { Countdown, PROMPT_SECONDS, blocksLeft, TIME_BLOCKS } from '../src/timer';
 
 describe('Countdown', () => {
   beforeEach(() => {
@@ -85,5 +85,22 @@ describe('Countdown', () => {
 
   it('reports full time before it starts', () => {
     expect(new Countdown(30_000).secondsLeft()).toBe(30);
+  });
+});
+
+describe('blocksLeft', () => {
+  it('turns blocks off one at a time, one per 2 seconds', () => {
+    expect(TIME_BLOCKS).toBe(15);
+    expect(blocksLeft(30_000)).toBe(15);
+    expect(blocksLeft(28_001)).toBe(15);
+    expect(blocksLeft(28_000)).toBe(14);
+    expect(blocksLeft(3_000)).toBe(2);
+    expect(blocksLeft(1)).toBe(1);
+    expect(blocksLeft(0)).toBe(0);
+    expect(blocksLeft(-50)).toBe(0);
+  });
+
+  it('keeps the bar full while bonus time runs past 30 s', () => {
+    expect(blocksLeft(40_000)).toBe(15);
   });
 });

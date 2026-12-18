@@ -68,6 +68,22 @@ describe('game screens', () => {
     expect(text(app, '.results')).toContain('Nigersaurus');
   });
 
+  it('shows the time as 15 blocks that go out one at a time', async () => {
+    const app = await boot();
+    await play(app);
+    const lit = () => app.querySelectorAll('#timebar .seg:not(.off)').length;
+    expect(app.querySelectorAll('#timebar .seg')).toHaveLength(15);
+    expect(lit()).toBe(15);
+    vi.advanceTimersByTime(2_000);
+    expect(lit()).toBe(14);
+    vi.advanceTimersByTime(20_000);
+    expect(lit()).toBe(4);
+    expect(app.querySelector('#timebar')!.classList.contains('low')).toBe(false);
+    vi.advanceTimersByTime(4_000);
+    expect(lit()).toBe(2);
+    expect(app.querySelector('#timebar')!.classList.contains('low')).toBe(true);
+  });
+
   it('adds 5 s for an unknown answer, up to 10 s', async () => {
     const app = await boot();
     await play(app);
@@ -105,6 +121,7 @@ describe('game screens', () => {
     expect(text(app, '#between')).toContain('Nigersaurus');
     expect(text(app, '#timer')).toBe('0');
     expect(text(app, '#altitude')).toBe('600 ft');
+    expect(app.querySelectorAll('#timebar .seg:not(.off)')).toHaveLength(0);
     expect(app.querySelector<HTMLInputElement>('#guess')!.disabled).toBe(true);
     vi.advanceTimersByTime(2_000);
     expect(text(app, '.final')).toBe('You reached 600 ft');

@@ -247,21 +247,29 @@ describe('game screens', () => {
   });
 
   it('keeps "Suggest it" small, with no Send while reports are off', async () => {
-    const app = await boot();
-    await play(app);
-    answer(app, 'Fakeosaurus');
-    vi.advanceTimersByTime(40_000);
-    const open = app.querySelector<HTMLButtonElement>('#report-open')!;
-    expect(open.textContent).toBe("Niche answer didn't count? Suggest it");
-    const panel = app.querySelector<HTMLElement>('#report-panel')!;
-    expect(panel.hidden).toBe(true);
-    open.click();
-    expect(panel.hidden).toBe(false);
-    expect(open.getAttribute('aria-expanded')).toBe('true');
-    expect(text(app, '.report-list')).toContain('Fakeosaurus');
-    expect(text(app, '.report-list')).toContain('Name a dinosaur');
-    expect(app.querySelector('#report-send')).toBeNull();
-    expect(text(app, '#report-panel')).toContain("Sending isn't switched on yet.");
+    vi.doMock('../src/report', async (importOriginal) => ({
+      ...(await importOriginal<typeof import('../src/report')>()),
+      reportsOn: () => false,
+    }));
+    try {
+      const app = await boot();
+      await play(app);
+      answer(app, 'Fakeosaurus');
+      vi.advanceTimersByTime(40_000);
+      const open = app.querySelector<HTMLButtonElement>('#report-open')!;
+      expect(open.textContent).toBe("Niche answer didn't count? Suggest it");
+      const panel = app.querySelector<HTMLElement>('#report-panel')!;
+      expect(panel.hidden).toBe(true);
+      open.click();
+      expect(panel.hidden).toBe(false);
+      expect(open.getAttribute('aria-expanded')).toBe('true');
+      expect(text(app, '.report-list')).toContain('Fakeosaurus');
+      expect(text(app, '.report-list')).toContain('Name a dinosaur');
+      expect(app.querySelector('#report-send')).toBeNull();
+      expect(text(app, '#report-panel')).toContain("Sending isn't switched on yet.");
+    } finally {
+      vi.doUnmock('../src/report');
+    }
   });
 
   it('sends the ticked answers and a typed one once reports are on', async () => {

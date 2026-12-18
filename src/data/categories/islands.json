@@ -2,7 +2,7 @@
  "id": "islands",
  "prompt": "Name an island",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "United Kingdom",
@@ -419,27 +419,6 @@
    "rank": 1
   },
   {
-   "name": "Puerto Rico",
-   "aliases": [
-    "PRia",
-    "US-PR",
-    "Borikén",
-    "Boriquen",
-    "Borinquen",
-    "Portoriko",
-    "Portorico",
-    "Portarico",
-    "Rich Port",
-    "Pueta rico",
-    "Puetro Rico",
-    "Peurto Rico",
-    "Puertorican",
-    "Puerto Rica",
-    "Porto Rican"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Greenland",
    "aliases": [
     "Nunaat",
@@ -478,6 +457,27 @@
     "Republic of Trinidad and Tobago",
     "Dominion of Trinidad and Tobago",
     "Wildlife of Trinidad and Tobago"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Puerto Rico",
+   "aliases": [
+    "PRia",
+    "US-PR",
+    "Borikén",
+    "Boriquen",
+    "Borinquen",
+    "Portoriko",
+    "Portorico",
+    "Portarico",
+    "Rich Port",
+    "Pueta rico",
+    "Puetro Rico",
+    "Peurto Rico",
+    "Puertorican",
+    "Puerto Rica",
+    "Porto Rican"
    ],
    "rank": 1
   },
@@ -545,23 +545,19 @@
    "rank": 1
   },
   {
-   "name": "Ireland",
+   "name": "Sardinia",
    "aliases": [
-    "Erin",
-    "Eire",
-    "Ierne",
-    "Banba",
-    "Irland",
-    "Airlan",
-    "Fódhla",
-    "Irlanda",
-    "Airlann",
-    "Irleand",
-    "Irlande",
-    "Ivernia",
-    "Irlandia",
-    "Iwerddon",
-    "Hibernia"
+    "Sardic",
+    "Cerdeña",
+    "Sardigna",
+    "Sardegna",
+    "Sardenya",
+    "Cerdenya",
+    "Sardìnnia",
+    "Sardhigna",
+    "Sardinia, Italy",
+    "Sports in Sardinia",
+    "Sardinia in the Middle Ages"
    ],
    "rank": 1
   },
@@ -587,6 +583,27 @@
    "rank": 1
   },
   {
+   "name": "Ireland",
+   "aliases": [
+    "Erin",
+    "Eire",
+    "Ierne",
+    "Banba",
+    "Irland",
+    "Airlan",
+    "Fódhla",
+    "Irlanda",
+    "Airlann",
+    "Irleand",
+    "Irlande",
+    "Ivernia",
+    "Irlandia",
+    "Iwerddon",
+    "Hibernia"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Barbados",
    "aliases": [
     "bb",
@@ -608,19 +625,23 @@
    "rank": 1
   },
   {
-   "name": "Sardinia",
+   "name": "Sicily",
    "aliases": [
-    "Sardic",
-    "Cerdeña",
-    "Sardigna",
-    "Sardegna",
-    "Sardenya",
-    "Cerdenya",
-    "Sardìnnia",
-    "Sardhigna",
-    "Sardinia, Italy",
-    "Sports in Sardinia",
-    "Sardinia in the Middle Ages"
+    "Sicilia",
+    "Sicilly",
+    "Sikiley",
+    "Trinacrian",
+    "Sicily, Italy",
+    "Name of Sicily",
+    "Ports in Sicily",
+    "Island of Sicily",
+    "Tourism in Sicily",
+    "Regione Siciliana",
+    "Wildlife of Sicily",
+    "Ceramics in Sicily",
+    "Religion in Sicily",
+    "Flora and fauna of Sicily",
+    "Jewel of the Mediterranean"
    ],
    "rank": 1
   },
@@ -687,27 +708,6 @@
    "rank": 1
   },
   {
-   "name": "Sicily",
-   "aliases": [
-    "Sicilia",
-    "Sicilly",
-    "Sikiley",
-    "Trinacrian",
-    "Sicily, Italy",
-    "Name of Sicily",
-    "Ports in Sicily",
-    "Island of Sicily",
-    "Tourism in Sicily",
-    "Regione Siciliana",
-    "Wildlife of Sicily",
-    "Ceramics in Sicily",
-    "Religion in Sicily",
-    "Flora and fauna of Sicily",
-    "Jewel of the Mediterranean"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Kiribati",
    "aliases": [
     "ki",
@@ -746,6 +746,27 @@
     "Cape Verde Islands",
     "Name of Cape Verde",
     "Cabo Verde Islands"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Tasmania",
+   "aliases": [
+    "Tassie",
+    "Tazzie",
+    "AU-TAS",
+    "Tasmnaia",
+    "Trowunna",
+    "Trowenna",
+    "Tasmanian",
+    "Taswegian",
+    "Lutruwita",
+    "Tasmainia",
+    "Tasmanians",
+    "Apple Isle",
+    "Loetrouwitter",
+    "Tasmanian people",
+    "Tasmanian cuisine"
    ],
    "rank": 1
   },
@@ -811,27 +832,6 @@
    "rank": 1
   },
   {
-   "name": "Tasmania",
-   "aliases": [
-    "Tassie",
-    "Tazzie",
-    "AU-TAS",
-    "Tasmnaia",
-    "Trowunna",
-    "Trowenna",
-    "Tasmanian",
-    "Taswegian",
-    "Lutruwita",
-    "Tasmainia",
-    "Tasmanians",
-    "Apple Isle",
-    "Loetrouwitter",
-    "Tasmanian people",
-    "Tasmanian cuisine"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Easter Island",
    "aliases": [
     "Easter",
@@ -849,6 +849,24 @@
     "Te-Pito-O-Te-Henua",
     "Rapa Nui settlement",
     "Geology of Easter Island"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Aruba",
+   "aliases": [
+    "aw",
+    "Abu Aruba",
+    "Aruba, Aruba",
+    "Island of Aruba",
+    "San Nicolas Zuid",
+    "Country of Aruba",
+    "Religion in Aruba",
+    "San Nicolas Noord",
+    "Education in Aruba",
+    "Christianity in Aruba",
+    "20th century in Aruba",
+    "Administrative divisions of Aruba"
    ],
    "rank": 1
   },
@@ -895,20 +913,23 @@
    "rank": 1
   },
   {
-   "name": "Aruba",
+   "name": "Comoros",
    "aliases": [
-    "aw",
-    "Abu Aruba",
-    "Aruba, Aruba",
-    "Island of Aruba",
-    "San Nicolas Zuid",
-    "Country of Aruba",
-    "Religion in Aruba",
-    "San Nicolas Noord",
-    "Education in Aruba",
-    "Christianity in Aruba",
-    "20th century in Aruba",
-    "Administrative divisions of Aruba"
+    "km",
+    "Comores",
+    "Komoren",
+    "Comoro Isles",
+    "Juzur al-Qumur",
+    "Juzur al-Qamar",
+    "Union of Comoros",
+    "Comoros Republic",
+    "Udzima wa Komori",
+    "Comorian culture",
+    "Union des Comores",
+    "Massiwa ya komori",
+    "Law of the Comoros",
+    "ouvoimoja wakomori",
+    "Comorian literature"
    ],
    "rank": 1
   },
@@ -933,23 +954,19 @@
    "rank": 1
   },
   {
-   "name": "Comoros",
+   "name": "Antigua and Barbuda",
    "aliases": [
-    "km",
-    "Comores",
-    "Komoren",
-    "Comoro Isles",
-    "Juzur al-Qumur",
-    "Juzur al-Qamar",
-    "Union of Comoros",
-    "Comoros Republic",
-    "Udzima wa Komori",
-    "Comorian culture",
-    "Union des Comores",
-    "Massiwa ya komori",
-    "Law of the Comoros",
-    "ouvoimoja wakomori",
-    "Comorian literature"
+    "Antigua-Barbuda",
+    "Antiga and Barbuda",
+    "Wadadli and Waomoni",
+    "Waladli and Waomoni",
+    "Land of 365 Beaches",
+    "Aanteega an Baabyuuda",
+    "Antigua Barbuda Redonda",
+    "State of Antigua and Barbuda",
+    "Union of Antigua and Barbuda",
+    "Sports in Antigua and Barbuda",
+    "United Islands of Antigua and Barbuda"
    ],
    "rank": 1
   },
@@ -971,23 +988,6 @@
     "St Helena child abuse scandal",
     "Telecommunications in Saint Helena",
     "British Overseas Territory of Saint Helena"
-   ],
-   "rank": 1
-  },
-  {
-   "name": "Antigua and Barbuda",
-   "aliases": [
-    "Antigua-Barbuda",
-    "Antiga and Barbuda",
-    "Wadadli and Waomoni",
-    "Waladli and Waomoni",
-    "Land of 365 Beaches",
-    "Aanteega an Baabyuuda",
-    "Antigua Barbuda Redonda",
-    "State of Antigua and Barbuda",
-    "Union of Antigua and Barbuda",
-    "Sports in Antigua and Barbuda",
-    "United Islands of Antigua and Barbuda"
    ],
    "rank": 1
   },
@@ -1097,27 +1097,6 @@
    "rank": 1
   },
   {
-   "name": "Borneo",
-   "aliases": [
-    "Boreno",
-    "Bornean",
-    "Bornese",
-    "Borneans",
-    "Borneo flags",
-    "Pulau Borneo",
-    "Borneo Island",
-    "Island of Borneo",
-    "Kalimantan Borneo",
-    "Geology of Borneo",
-    "Kalimantan Island",
-    "Conservation in Borneo",
-    "Borneo in World War II",
-    "Indigenous peoples of Borneo",
-    "Conservation issues in Borneo"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Tonga",
    "aliases": [
     "to",
@@ -1135,6 +1114,27 @@
     "Healthcare in Tonga",
     "Pule'anga Fakatu'i'o",
     "Ethnic groups in Tonga"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Borneo",
+   "aliases": [
+    "Boreno",
+    "Bornean",
+    "Bornese",
+    "Borneans",
+    "Borneo flags",
+    "Pulau Borneo",
+    "Borneo Island",
+    "Island of Borneo",
+    "Kalimantan Borneo",
+    "Geology of Borneo",
+    "Kalimantan Island",
+    "Conservation in Borneo",
+    "Borneo in World War II",
+    "Indigenous peoples of Borneo",
+    "Conservation issues in Borneo"
    ],
    "rank": 1
   },
@@ -1265,27 +1265,6 @@
    "rank": 1
   },
   {
-   "name": "Niue",
-   "aliases": [
-    "nu",
-    "Nieu",
-    "Niueans",
-    "Niuē Fekai",
-    "Niue/People",
-    "Niue Island",
-    "WiFi nation",
-    "Sikhism in Niue",
-    "Kingdom of Niue",
-    "Tourism in Niue",
-    "Religion in Niue",
-    "Education in Niue",
-    "Niuean literature",
-    "Rock of Polynesia",
-    "Schooling in Niue"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Hokkaido",
    "aliases": [
     "JP-01",
@@ -1303,6 +1282,27 @@
     "Hokkaido region",
     "Hokkaido Island",
     "Hokkaidoo region"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Niue",
+   "aliases": [
+    "nu",
+    "Nieu",
+    "Niueans",
+    "Niuē Fekai",
+    "Niue/People",
+    "Niue Island",
+    "WiFi nation",
+    "Sikhism in Niue",
+    "Kingdom of Niue",
+    "Tourism in Niue",
+    "Religion in Niue",
+    "Education in Niue",
+    "Niuean literature",
+    "Rock of Polynesia",
+    "Schooling in Niue"
    ],
    "rank": 1
   },
@@ -1390,6 +1390,25 @@
    "rank": 1
   },
   {
+   "name": "Corsica",
+   "aliases": [
+    "FR-H",
+    "Corse",
+    "Cyrnus",
+    "Corsic",
+    "Cyrnos",
+    "Korsika",
+    "Corsega",
+    "La Corse",
+    "Corsica, France",
+    "Ecology of Corsica",
+    "Transportation in Corsica",
+    "Rail transport in Corsica",
+    "Territorial Collectivity of Corsica"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Ascension Island",
    "aliases": [
     "Ascension",
@@ -1446,25 +1465,6 @@
    "rank": 1
   },
   {
-   "name": "Corsica",
-   "aliases": [
-    "FR-H",
-    "Corse",
-    "Cyrnus",
-    "Corsic",
-    "Cyrnos",
-    "Korsika",
-    "Corsega",
-    "La Corse",
-    "Corsica, France",
-    "Ecology of Corsica",
-    "Transportation in Corsica",
-    "Rail transport in Corsica",
-    "Territorial Collectivity of Corsica"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Hispaniola",
    "aliases": [
     "Ispayola",
@@ -1478,26 +1478,6 @@
     "Haiti Island",
     "La Hispaniola",
     "Sant Domingue"
-   ],
-   "rank": 1
-  },
-  {
-   "name": "Cook Islands",
-   "aliases": [
-    "ck",
-    "Avaiki Nui",
-    "Cook Group",
-    "Country COK",
-    "Hervey Islands",
-    "Constitution Day",
-    "Cook Islands/Military",
-    "Name of the Cook Islands",
-    "Languages of Cook Islands",
-    "Fauna of the Cook Islands",
-    "People of the Cook Islands",
-    "Military of the Cook Islands",
-    "Wildlife of the Cook Islands",
-    "Districts of the Cook Islands"
    ],
    "rank": 1
   },
@@ -1539,6 +1519,26 @@
     "Medieval rhodes",
     "Island Of Rhodes",
     "Byzantine Rhodes"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Cook Islands",
+   "aliases": [
+    "ck",
+    "Avaiki Nui",
+    "Cook Group",
+    "Country COK",
+    "Hervey Islands",
+    "Constitution Day",
+    "Cook Islands/Military",
+    "Name of the Cook Islands",
+    "Languages of Cook Islands",
+    "Fauna of the Cook Islands",
+    "People of the Cook Islands",
+    "Military of the Cook Islands",
+    "Wildlife of the Cook Islands",
+    "Districts of the Cook Islands"
    ],
    "rank": 1
   },
@@ -1615,6 +1615,21 @@
    "rank": 1
   },
   {
+   "name": "Santorini",
+   "aliases": [
+    "Thira",
+    "Thera",
+    "Senturin",
+    "Santorin",
+    "Santorin Island",
+    "Santorini Greece",
+    "Ancient Santorini",
+    "2025 Santorini earthquakes",
+    "Ancient history of Santorini"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Great Britain",
    "aliases": [
     "Albion",
@@ -1631,21 +1646,6 @@
     "Grate Britain",
     "Great Brittain",
     "Breatainn Mhòr"
-   ],
-   "rank": 1
-  },
-  {
-   "name": "Santorini",
-   "aliases": [
-    "Thira",
-    "Thera",
-    "Senturin",
-    "Santorin",
-    "Santorin Island",
-    "Santorini Greece",
-    "Ancient Santorini",
-    "2025 Santorini earthquakes",
-    "Ancient history of Santorini"
    ],
    "rank": 1
   },
@@ -2248,6 +2248,15 @@
    "rank": 1
   },
   {
+   "name": "Lombok",
+   "aliases": [
+    "Pulau Lombok",
+    "Lombok island",
+    "Lombok, Indonesia"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Sumatra",
    "aliases": [
     "ID-SM",
@@ -2265,15 +2274,6 @@
     "Wildlife of Sumatra",
     "Railways in Sumatra",
     "Railroads in Sumatra"
-   ],
-   "rank": 1
-  },
-  {
-   "name": "Lombok",
-   "aliases": [
-    "Pulau Lombok",
-    "Lombok island",
-    "Lombok, Indonesia"
    ],
    "rank": 1
   },
@@ -2787,6 +2787,7 @@
     "Arran Island",
     "Corriecravie",
     "Arran Brewery",
+    "Eilean Arainn",
     "Island of Arran",
     "Arran, Scotland",
     "Scotland in miniature",
@@ -2973,19 +2974,6 @@
    "rank": 2
   },
   {
-   "name": "Isle of Mull",
-   "aliases": [
-    "Mull",
-    "Muile",
-    "Malaeus",
-    "Glenforsa",
-    "Island of Mull",
-    "Mull, Scotland",
-    "Isle of mull scotland"
-   ],
-   "rank": 2
-  },
-  {
    "name": "Honshu",
    "aliases": [
     "Honsyû",
@@ -3003,6 +2991,19 @@
     "Japan main island",
     "Main island Japan",
     "Japanese main island"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Isle of Mull",
+   "aliases": [
+    "Mull",
+    "Muile",
+    "Malaeus",
+    "Glenforsa",
+    "Island of Mull",
+    "Mull, Scotland",
+    "Isle of mull scotland"
    ],
    "rank": 2
   },
@@ -19134,7 +19135,10 @@
     "Svaldbard",
     "Spitsburgen",
     "Spitzburgen",
-    "Svalbard Island"
+    "Svalbard Island",
+    "Svalbard Islands",
+    "Svalbard Archipelago",
+    "Spitzbergen Archipelago"
    ],
    "rank": 7
   },
@@ -19179,7 +19183,10 @@
     "Enchanteds",
     "Gallapagos",
     "Inchanteds",
-    "Galapagoses"
+    "Galapagoses",
+    "Colon Islands",
+    "Gallapagos I.",
+    "I. Gallapagos"
    ],
    "rank": 7
   },
@@ -19191,7 +19198,10 @@
     "N.W.I.",
     "Antillen",
     "Dutch Antilles",
-    "Dutch Antillean"
+    "Dutch Antillean",
+    "Netherland Antilles",
+    "Nederlandse Antillen",
+    "Netherland Antillies"
    ],
    "rank": 7
   },
@@ -19215,7 +19225,9 @@
     "Moluccas",
     "Molucche",
     "Molukken",
-    "Spiceries"
+    "Spiceries",
+    "Ilhas Molucas",
+    "Islas Molucas"
    ],
    "rank": 7
   },
@@ -19263,7 +19275,10 @@
     "Hjaltland",
     "Schetland",
     "Schetlands",
-    "Shetland I."
+    "Shetland I.",
+    "Schetland I.",
+    "Shetland Islands",
+    "Isle of Shetland"
    ],
    "rank": 7
   },
@@ -19311,7 +19326,10 @@
     "Lucayans",
     "Caribbe I.",
     "Caribbe Isl.",
-    "Antilles Isles"
+    "Antilles Isles",
+    "Caraibe Islands",
+    "Caribbe Islands",
+    "Caribbean Isles"
    ],
    "rank": 7
   },
@@ -19341,7 +19359,9 @@
     "Mariannes",
     "the Marianas",
     "Ladrone Islands",
-    "Marianne Islands"
+    "Marianne Islands",
+    "Mariana Archipelago",
+    "Marianne Archipelago"
    ],
    "rank": 7
   },
@@ -19618,7 +19638,10 @@
     "Carolines",
     "Isles des Rois",
     "New Philippines",
-    "Nuevas Filipinas"
+    "Nuevas Filipinas",
+    "Chickpea Islands",
+    "Islas de los Reyes",
+    "Isles of the Kings"
    ],
    "rank": 7
   },
@@ -19663,9 +19686,7 @@
   },
   {
    "name": "Zanzibar Archipelago",
-   "aliases": [
-    "Spice Islands"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -19893,7 +19914,10 @@
     "Bonins",
     "Boninsima",
     "Boninshima",
-    "Ogasawaras"
+    "Ogasawaras",
+    "Bonin Isles",
+    "Ogasavara I.",
+    "Ogasawara I."
    ],
    "rank": 7
   },
@@ -19909,7 +19933,10 @@
     "Kajido",
     "Sambongdo",
     "Tok Island",
-    "Tok Islets"
+    "Tok Islets",
+    "Hornet Islands",
+    "Liancourt Islets",
+    "Liancourt Islands"
    ],
    "rank": 7
   },
@@ -20036,7 +20063,10 @@
     "Houko",
     "Pehoe",
     "Phîⁿ-ô͘",
-    "Ponghou"
+    "Ponghou",
+    "Houkotou",
+    "Phînn-ôo",
+    "Pescadores"
    ],
    "rank": 7
   },
@@ -20364,7 +20394,8 @@
     "Kei Islands",
     "Ewaf Islands",
     "Kai-Eilanden",
-    "Ewab-Eilanden"
+    "Ewab-Eilanden",
+    "Pulau-Pulau Kai"
    ],
    "rank": 7
   },
@@ -20540,7 +20571,8 @@
     "Tenimber Islands",
     "Tanimbar-eilanden",
     "Timorlaoet Eilanden",
-    "Tanimbar archipelago"
+    "Tanimbar archipelago",
+    "Tenimber archipelago"
    ],
    "rank": 7
   },
@@ -20706,7 +20738,10 @@
     "Les Saintes",
     "Saintes Islands",
     "Isles des Saintes",
-    "Les Saintes Islands"
+    "Les Saintes Islands",
+    "Fauna of Les Saintes",
+    "Flora of les Saintes",
+    "Les Saintes earthquake"
    ],
    "rank": 7
   },
@@ -21318,7 +21353,9 @@
     "Togean Islands",
     "Togian-eilanden",
     "Kepulauan Togian",
-    "Schildpad-eilanden"
+    "Schildpad-eilanden",
+    "Togean Archipelago",
+    "Togian Archipelago"
    ],
    "rank": 7
   },
@@ -21637,7 +21674,9 @@
     "Bachian",
     "Batchian",
     "Pulau Bacan",
-    "Bacan Island"
+    "Bacan Island",
+    "Batjan Island",
+    "Bacan (Batjan) island"
    ],
    "rank": 7
   },
@@ -21696,7 +21735,10 @@
     "Karimundjawa",
     "Karaman Group",
     "Karimunjawa Islands",
-    "Karimoendja-eilanden"
+    "Karimoendja-eilanden",
+    "Karimoendjawa-eilanden",
+    "Karimoendjowo-eilanden",
+    "Pulau-pulau Karimunjawa"
    ],
    "rank": 7
   },
@@ -22149,7 +22191,8 @@
     "Princes Island",
     "Prinsen-eiland",
     "Pulau Panaitan",
-    "Panaitan Island"
+    "Panaitan Island",
+    "Princess Island"
    ],
    "rank": 7
   },
@@ -22551,7 +22594,10 @@
     "Sangi",
     "Sanghir",
     "Pulau Sangir",
-    "Sangihe Island"
+    "Sangihe Island",
+    "Sangiru Island",
+    "Pulau Sangihe Besar",
+    "Sangihe Besar Island"
    ],
    "rank": 7
   },
@@ -22921,7 +22967,9 @@
     "Raja",
     "Palu Raja",
     "Raja Island",
-    "Pulau Palue"
+    "Pulau Palue",
+    "Roesa Radja",
+    "Rajah Island"
    ],
    "rank": 7
   },
@@ -23022,7 +23070,10 @@
     "Kauatka",
     "Kaniliak",
     "Kagilgun",
-    "Qagiigun"
+    "Qagiigun",
+    "Sitymkan",
+    "Tungulik",
+    "Kulyugayak"
    ],
    "rank": 7
   },
@@ -23878,7 +23929,10 @@
     "Nuhu Cut",
     "Nuhuchut",
     "Nuhutjut",
-    "Groot Kai"
+    "Groot Kai",
+    "Nuhu Yuut",
+    "Noehoetjoet",
+    "Nuhuyut Island"
    ],
    "rank": 7
   },
@@ -25331,7 +25385,8 @@
     "Lonthoir",
     "Groot Banda",
     "Banda Island",
-    "Pulau Banda Besar"
+    "Pulau Banda Besar",
+    "Banda Besar Island"
    ],
    "rank": 7
   },
@@ -26629,7 +26684,9 @@
     "Alou",
     "Ayau",
     "Jowl",
-    "Yowl"
+    "Yowl",
+    "Ajoe Islands",
+    "Ajoe-eilanden"
    ],
    "rank": 7
   },
@@ -26873,7 +26930,10 @@
     "Minneweis",
     "Minnewits",
     "Mulberry Island",
-    "New City Island"
+    "New City Island",
+    "Minefer's Island",
+    "Minneford Island",
+    "Great Mulberry Island"
    ],
    "rank": 7
   },
@@ -27047,7 +27107,10 @@
     "Manchonack",
     "Manchonots",
     "Mannhonake",
-    "Monchonock"
+    "Monchonock",
+    "Manchannock",
+    "Manchonacke",
+    "Mashongonoc"
    ],
    "rank": 7
   },
@@ -27082,7 +27145,9 @@
     "Gorong Islands",
     "Gorong-eilanden",
     "Kepulauan Gorom",
-    "Kepulauan Gorong"
+    "Kepulauan Gorong",
+    "Pulau Kepulauan Gorong",
+    "Kepulauan Gorong Island"
    ],
    "rank": 7
   },
@@ -27855,7 +27920,10 @@
     "I. Redonda",
     "I. Redondo",
     "R. Redonda",
-    "Redonda I."
+    "Redonda I.",
+    "Redondo I.",
+    "Redonda Is.",
+    "Redondo Is."
    ],
    "rank": 7
   },
@@ -29299,7 +29367,9 @@
     "Kei Kecil",
     "Klein Kai",
     "Klein Kei",
-    "Little Kei"
+    "Little Kei",
+    "Noehoerowa",
+    "Kei Kecil Island"
    ],
    "rank": 7
   },
@@ -32481,7 +32551,9 @@
     "Lukang Tenggaja",
     "Postillon Islands",
     "Postiljon Eilanden",
-    "Postillion Islands"
+    "Postillion Islands",
+    "Liukang Archipelago",
+    "Kepulouan Liukang Tenggaja"
    ],
    "rank": 7
   },
@@ -33563,7 +33635,9 @@
     "Cattahunk",
     "Sanford Island",
     "Sandford Island",
-    "Catehank Island"
+    "Catehank Island",
+    "Cuddahunka Island",
+    "Poocutohhunkunnoh"
    ],
    "rank": 7
   },
@@ -34482,7 +34556,9 @@
     "Kichigai",
     "Kitsubai",
     "Ka-pòa Island",
-    "Ka-puà Island"
+    "Ka-puà Island",
+    "Kiat-pòa Island",
+    "Kiat-puè Island"
    ],
    "rank": 7
   },
@@ -35031,7 +35107,10 @@
     "Managassa",
     "Maniagawa",
     "Battleship",
-    "Maniagassa"
+    "Maniagassa",
+    "Manjagassa",
+    "Maniagaha-To",
+    "Gunkan Island"
    ],
    "rank": 7
   },
@@ -35198,7 +35277,9 @@
     "Mazular",
     "Morsala",
     "Mansalar",
-    "Mansillar"
+    "Mansillar",
+    "Pulau Musala",
+    "Musala Island"
    ],
    "rank": 7
   },
@@ -35315,7 +35396,9 @@
     "Barung Island",
     "Noesa Baroeng",
     "Baroeng Island",
-    "Nusabarong Island"
+    "Nusabarong Island",
+    "Pulau Nusa Barung",
+    "Nusa Barung Island"
    ],
    "rank": 7
   },
@@ -35591,7 +35674,8 @@
     "Pulau Krakata",
     "Rakata Eiland",
     "Krakata Island",
-    "Pulau Krakatau"
+    "Pulau Krakatau",
+    "Krakatau Island"
    ],
    "rank": 7
   },
@@ -35979,7 +36063,8 @@
     "South Border Island",
     "South Border Island, New York",
     "South Border Island, East River",
-    "South Brother Island, East River"
+    "South Brother Island, East River",
+    "South Border Island, New York City"
    ],
    "rank": 7
   },
@@ -36466,7 +36551,8 @@
     "Wanji",
     "Wandji",
     "Wantji-wantji",
-    "Pulau Wangiwangi"
+    "Pulau Wangiwangi",
+    "Ile de Wangi-wangi"
    ],
    "rank": 7
   },
@@ -36812,7 +36898,9 @@
     "Paterlogter Islands",
     "Paternestes Archipelago",
     "Bala-Belakang Archipelago",
-    "Klein Paternoster-eilanden"
+    "Klein Paternoster-eilanden",
+    "Little Paternoster Islands",
+    "Kleine Paternoster-eilanden"
    ],
    "rank": 7
   },
@@ -37768,7 +37856,9 @@
     "Gili Jang",
     "Gili Ijang",
     "Gili Ljang",
-    "Gili Aiyang"
+    "Gili Aiyang",
+    "Giliyang Island",
+    "Pulau Gili Iyang"
    ],
    "rank": 7
   },
@@ -38788,7 +38878,10 @@
     "Klein Karimoen",
     "Little Karimon",
     "Karimoen-ketjil",
-    "Little Karimoen"
+    "Little Karimoen",
+    "Karimun Anak Island",
+    "Karimun Kecil Island",
+    "Little Carimon Island"
    ],
    "rank": 7
   },
@@ -39992,7 +40085,8 @@
     "Stermonde",
     "Spermonde islands",
     "Pabbring Archipelago",
-    "Pabbiring Archipelago"
+    "Pabbiring Archipelago",
+    "Sangkarang Archipelago"
    ],
    "rank": 7
   },
@@ -40124,7 +40218,8 @@
     "Pulau Tagulandang",
     "Pulau Tahulandang",
     "Wanua Tagulandang",
-    "Tagulandang Island"
+    "Tagulandang Island",
+    "Tahulandang Island"
    ],
    "rank": 7
   },
@@ -40141,7 +40236,8 @@
     "Tana Djampea",
     "Jampea Island",
     "Tanajampea Island",
-    "Tanahjampea Island"
+    "Tanahjampea Island",
+    "Paulau Tanahdjampea"
    ],
    "rank": 7
   },
@@ -40313,7 +40409,8 @@
     "Pulau Tuangk",
     "Pulau Tuangku",
     "Tuangk Island",
-    "Tuangku Island"
+    "Tuangku Island",
+    "Toeangkoe Island"
    ],
    "rank": 7
   },
@@ -40672,7 +40769,9 @@
     "Iama",
     "Iama Island",
     "Turtle-backed Island",
-    "Yam Island, Queensland"
+    "Yam Island, Queensland",
+    "Iama Island, Queensland",
+    "Iama Island, Queensland, Australia"
    ],
    "rank": 7
   },
@@ -42964,7 +43063,10 @@
     "Harsteen Island",
     "Harstein Island",
     "Harstene Island",
-    "Hartsene Island"
+    "Hartsene Island",
+    "Hartstein Island",
+    "Hartstene Island",
+    "Hartstine Island"
    ],
    "rank": 7
   },
@@ -44550,7 +44652,8 @@
     "Mienhua Yu",
     "Craig Island",
     "Midway Islet",
-    "Mien-hua Hsü"
+    "Mien-hua Hsü",
+    "Kangjiao Islet"
    ],
    "rank": 7
   },
@@ -44739,7 +44842,9 @@
     "Gili Enta",
     "Nusa Mules",
     "Noesa Moeles",
-    "Toren Eiland"
+    "Toren Eiland",
+    "Toren Island",
+    "Moeles of Gelinta"
    ],
    "rank": 7
   },
@@ -45375,7 +45480,10 @@
     "Cheese Island",
     "Pollap Island",
     "Palopel Island",
-    "Polipel Island"
+    "Polipel Island",
+    "Polopel Island",
+    "Polypus Island",
+    "Polaples Island"
    ],
    "rank": 7
   },
@@ -46316,7 +46424,10 @@
     "Tenga Islands",
     "Greater Islands",
     "Kepulauan Tengah",
-    "Paternoster Islands"
+    "Paternoster Islands",
+    "Paternoster-eilanden",
+    "Great Paternoster Islands",
+    "Groote Paternoster Eilanden"
    ],
    "rank": 7
   },
@@ -47213,7 +47324,8 @@
     "Ambolong",
     "Ambolon Island",
     "Ambulon Island",
-    "Ambulong Island"
+    "Ambulong Island",
+    "Ambolong Island"
    ],
    "rank": 7
   },
@@ -52113,7 +52225,10 @@
     "Groot Salemboe",
     "Salembau Besar",
     "Salèmbau-Eiland",
-    "Great Masalembo"
+    "Great Masalembo",
+    "Masalembo Besar",
+    "Masalembu Besar",
+    "Pulau Masalembu"
    ],
    "rank": 7
   },
@@ -52805,7 +52920,8 @@
     "East Nonokon Island",
     "East Nunukan Island",
     "Nunukan Timur Island",
-    "East Noenoekan Island"
+    "East Noenoekan Island",
+    "Oost Noenoekan-eiland"
    ],
    "rank": 7
   },
@@ -55224,7 +55340,8 @@
     "Tatoosh Island, Washington",
     "Opa Jecta",
     "Tatootche",
-    "Chardi Island"
+    "Chardi Island",
+    "Isla de Tutusi"
    ],
    "rank": 7
   },
@@ -55339,7 +55456,8 @@
     "Tioor",
     "Pulau Teor",
     "Teor Island",
-    "Pulau Tioor"
+    "Pulau Tioor",
+    "Tioor Island"
    ],
    "rank": 7
   },
@@ -56623,7 +56741,10 @@
     "Aikne",
     "Aikeni",
     "Aiginii",
-    "Aiqinii"
+    "Aiqinii",
+    "Aiginii-tō",
+    "Aekne Island",
+    "Aekōne Island"
    ],
    "rank": 7
   },
@@ -59228,7 +59349,9 @@
     "Isla San Antonio",
     "Klikaklik Island",
     "Klikaklit Island",
-    "Khlikakhlik Island"
+    "Khlikakhlik Island",
+    "Khlikakhlit Island",
+    "Ostrov Khlikakhlik"
    ],
    "rank": 7
   },
@@ -59574,7 +59697,10 @@
     "Klein Salemboe",
     "Little Solombo",
     "Masalembu Kecil",
-    "Little Masalembo"
+    "Little Masalembo",
+    "Masalembo Kechil",
+    "Masalembo-ketjil",
+    "Petite Ile Selembo"
    ],
    "rank": 7
   },
@@ -60376,7 +60502,10 @@
     "Pomana",
     "West-Doffer",
     "Pamana-Besar",
-    "Pulau Pemana"
+    "Pulau Pemana",
+    "Pemana Island",
+    "Pulau Pemana Besar",
+    "Pemana Besar Island"
    ],
    "rank": 7
   },
@@ -61415,7 +61544,9 @@
     "Taukihepa / Big South Cape",
     "Kanawera",
     "Taukihepa",
-    "Taukihepa Island"
+    "Taukihepa Island",
+    "South Cape Island",
+    "Big South Cape Island"
    ],
    "rank": 7
   },

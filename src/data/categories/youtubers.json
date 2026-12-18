@@ -2,7 +2,7 @@
  "id": "youtubers",
  "prompt": "Name a YouTuber",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "PewDiePie",
@@ -14571,7 +14571,10 @@
     "carykh",
     "cubykh",
     "lazykh",
-    "Abacaba"
+    "Abacaba",
+    "realcarykh",
+    "jacknjellify",
+    "Cary K. Huang"
    ],
    "rank": 7
   },
@@ -15701,7 +15704,10 @@
     "Oddcard",
     "Michæl H",
     "fernozzle",
-    "Kpop Andy"
+    "Kpop Andy",
+    "notverlis",
+    "Fuchsiania",
+    "YOYLE CAKE"
    ],
    "rank": 7
   },
@@ -15887,7 +15893,8 @@
     "OnisionEncore",
     "OnisionSpeaks",
     "OnisionArchive",
-    "Gregory Jackson"
+    "Gregory Jackson",
+    "Gregory Daniel Jackson"
    ],
    "rank": 7
   },
@@ -16205,7 +16212,8 @@
     "Seth Abner",
     "OpTic Scump",
     "Scumperjumper",
-    "The Ginja Ninja"
+    "The Ginja Ninja",
+    "Seth \"Scump\" Abner"
    ],
    "rank": 7
   },
@@ -18123,8 +18131,7 @@
   {
    "name": "Star Wars Theory",
    "aliases": [
-    "Niatoos Dadbeh",
-    "Theory"
+    "Niatoos Dadbeh"
    ],
    "rank": 7
   },
@@ -18384,6 +18391,38 @@
     "Zfg1",
     "ZeldaFreakGlitcha"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Dude Perfect",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rhett & Link",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sidemen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Smosh",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Try Guys",
+   "aliases": [
+    "Guys"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yes Theory",
+   "aliases": [],
    "rank": 7
   }
  ],

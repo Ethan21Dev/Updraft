@@ -44,10 +44,30 @@ const NICHE: Record<string, string[]> = {
   wars: ["Emu War"],
 };
 
+/** A second, fresh set of niche answers (Dec 18) that the lists refused before. */
+const NICHE_2: Record<string, string[]> = {
+  authors: ["Jason Reynolds", "Jeff Kinney"],
+  bands: ["Boygenius"],
+  birds: ["Mockingbird"],
+  books: ["Hatchet", "Percy Jackson"],
+  f1_drivers: ["Nyck de Vries"],
+  instruments: ["Steel drum"],
+  nfl_players: ["CJ Stroud", "Ja'Marr Chase", "Micah Parsons"],
+  nhl_players: ["Cale Makar", "Jason Robertson", "Kirill Kaprizov"],
+  paintings: ["The Great Wave"],
+  rivers: ["Zambezi"],
+  soccer_clubs: ["Chivas"],
+  sports: ["Spikeball"],
+  superheroes: ["Static Shock", "Red Hood"],
+  volcanoes: ["Yellowstone"],
+  wrestlers: ["Seth Rollins"],
+  youtubers: ["Sidemen", "Dude Perfect"],
+};
+
 describe('niche answers count', () => {
-  for (const [id, guesses] of Object.entries(NICHE)) {
+  for (const [id, guesses] of [...Object.entries(NICHE), ...Object.entries(NICHE_2).map(([k, v]) => [`${k} (2)`, v] as const)]) {
     it(id, () => {
-      const category = files[`../src/data/categories/${id}.json`];
+      const category = files[`../src/data/categories/${id.replace(' (2)', '')}.json`];
       const matcher = AnswerMatcher.forCategory(category);
       const missed = guesses.filter((g) => !matcher.match(g));
       expect(missed).toEqual([]);

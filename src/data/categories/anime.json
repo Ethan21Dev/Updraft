@@ -2,7 +2,7 @@
  "id": "anime",
  "prompt": "Name an anime",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Neon Genesis Evangelion",
@@ -19730,6 +19730,11 @@
    "rank": 7
   },
   {
+   "name": "Window Between Us",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "With You, Our Love Will Make It Through",
    "aliases": [],
    "rank": 7
@@ -22146,6 +22151,11 @@
    "rank": 7
   },
   {
+   "name": "Healin' Good Pretty Cure the Movie: GoGo! Big Transformation! The Town of Dreams",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Higanjima",
    "aliases": [],
    "rank": 7
@@ -23492,11 +23502,6 @@
    "rank": 7
   },
   {
-   "name": "Window Between Us",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Witchy Pretty Cure! The Movie: Wonderous! Cure Mofurun!",
    "aliases": [],
    "rank": 7
@@ -24408,11 +24413,6 @@
    "rank": 7
   },
   {
-   "name": "Healin' Good Pretty Cure the Movie: GoGo! Big Transformation! The Town of Dreams",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Here Is Greenwood",
    "aliases": [
     "Koko wa Greenwood"
@@ -24836,6 +24836,11 @@
     "Mama Poyo",
     "Mama wa Poyopoyo Saurus ga Osuki"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Mane Mane Nichi Nichi",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -27541,11 +27546,6 @@
   },
   {
    "name": "Makoto Call!",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Mane Mane Nichi Nichi",
    "aliases": [],
    "rank": 7
   },
@@ -31766,6 +31766,11 @@
    "rank": 7
   },
   {
+   "name": "Saint Seiya: Rerise of Poseidon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Saiyuki Gaiden",
    "aliases": [
     "Saiyuuki Gaiden"
@@ -32945,6 +32950,62 @@
    "rank": 7
   },
   {
+   "name": "...But, I'm Your Teacher",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "100 Ghost Stories That Will Lead to My Own Death",
+   "aliases": [
+    "100 Ghost Stories That Will Lead to My Death"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "12 Beast",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "1518!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "3 Seconds Later, He Turned Into a Beast",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "33-sai Dokushin Onna Kishi Taichō",
+   "aliases": [
+    "33-sai Dokushin Onna Kishi Taichou"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "750 Rider",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "87 Clockers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Certain Scientific Railgun: Astral Buddy",
+   "aliases": [
+    "Astral Buddy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "A Side Character's Love Story",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "A Strange and Mystifying Story",
    "aliases": [],
    "rank": 7
@@ -32955,7 +33016,29 @@
    "rank": 7
   },
   {
+   "name": "A-Do",
+   "aliases": [
+    "Adou"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "A-bout!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "A.D. Police: Dead End City",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "AWOL",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Adabana",
    "aliases": [],
    "rank": 7
   },
@@ -32970,6 +33053,18 @@
    "rank": 7
   },
   {
+   "name": "Ageku no Hate no Kanon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aikatsu Stars! ~Progress of the Stars~",
+   "aliases": [
+    "Aikatsu Stars! Hoshiboshi no Progress"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Aikatsu! The Movie",
    "aliases": [
     "Aikatsu! Movie",
@@ -32978,7 +33073,46 @@
    "rank": 7
   },
   {
+   "name": "Akagari: The Red Rat in Hollywood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Akai Pegasus",
+   "aliases": [
+    "Red Pegasus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Akari",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Akatsuki-iro no Senpuku Majo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Akiba's Trip: The Animation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ako and Bambi",
+   "aliases": [
+    "Ako to Banbi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Akogare",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alcohol, Shirt and Kiss",
    "aliases": [],
    "rank": 7
   },
@@ -32988,8 +33122,32 @@
    "rank": 7
   },
   {
+   "name": "Alice, All the Way to Outer Space",
+   "aliases": [
+    "Alice, Doko Made mo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "All Eyes on Nekoyashiki-kun! Notice Me, Not My Characters",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Alley of First Love",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alpi the Soul Sender",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Amachin wa Jishou Osu",
+   "aliases": [
+    "Amachin wa Jishou"
+   ],
    "rank": 7
   },
   {
@@ -32998,7 +33156,32 @@
    "rank": 7
   },
   {
+   "name": "Ambassador Atom",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Amnesia Labyrinth",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Amon Saga",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Amuri in Star Ocean",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "An Older Guy's VR First Love",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anata to Scandal",
    "aliases": [],
    "rank": 7
   },
@@ -33013,13 +33196,104 @@
    "rank": 7
   },
   {
+   "name": "Ani ni Aisaresugite Komattemasu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Animal Academy: Hakobune Hakusho",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anime Ganbare Goemon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anime Shūkan DX! Mi-Pha-Pu",
+   "aliases": [
+    "Anime Shuukan DX! Mi-Pha-Pu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ano Ko ni 1000%",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anpanman: Baikinman and Lulun in the Picture Book",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anpanman: Chapon's Hero!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aoi-chan Panic!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ape Escape",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Apocrypha Getter Robot Dash",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Apothecarius Argentum",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Apprentice Nail Artist in a Foreign Land",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Aquatic Language",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Araiguma Calcal-dan",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Arei no Kagami",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arigatō",
+   "aliases": [
+    "Arigatou"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Armored Trooper VOTOMS: Pailsen Files",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Artist Acro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aru Kararu no Isan",
+   "aliases": [
+    "Al Caral no Isan"
+   ],
    "rank": 7
   },
   {
@@ -33030,8 +33304,37 @@
    "rank": 7
   },
   {
+   "name": "Ashi-Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ashitaba-san Chi no Muko Kurashi",
+   "aliases": [
+    "Ashitaba-san Chi no Mukogurashi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Assassin's Creed: Blade of Shao Jun",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Assorted Entanglements",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Asterisk",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "At 25:00, in Akasaka",
+   "aliases": [
+    "25-ji, Akasaka de"
+   ],
    "rank": 7
   },
   {
@@ -33041,6 +33344,31 @@
   },
   {
    "name": "Awaken Forest",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ayaka Is in Love with Hiroko!",
+   "aliases": [
+    "Ayaka-chan wa Hiroko-senpai o Otoshitai",
+    "Ayaka-chan wa Hiroko-senpai wo Otoshitai",
+    "Ayaka-chan wa Hiroko-senpai ni Koishiteru",
+    "Ayaka Is in Love X Love X Love with Hiroko"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ayame-kun no Nonbiri Nikushoku Nisshi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Azfareo no Sobayōnin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Babel II: Beyond Infinity",
    "aliases": [],
    "rank": 7
   },
@@ -33060,7 +33388,47 @@
    "rank": 7
   },
   {
+   "name": "Bakemonogatari",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Baki Hanma vs. Kengan Ashura",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Balance Policy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bar Lemon Heart",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Barefoot Waltz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Basilisk: The Kōga Ninja Scrolls",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Battleground Workers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Beauty Is the Beast",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Beauty and the Beast Girl",
    "aliases": [],
    "rank": 7
   },
@@ -33070,7 +33438,31 @@
    "rank": 7
   },
   {
+   "name": "Begin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Benkei in New York",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Berserk Golden Age Arc I: The Egg of the King",
+   "aliases": [
+    "The Egg of the King"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Berserk Golden Age Arc II: The Battle for Doldrey",
+   "aliases": [
+    "The Battle for Doldrey"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Berserk Golden Age Arc III: Descent",
    "aliases": [],
    "rank": 7
   },
@@ -33089,7 +33481,32 @@
    "rank": 7
   },
   {
+   "name": "BeyWarriors: Cyborg",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Black Blizzard",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Black Channel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Black Joke",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Black Rose Alice",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Black Tiger",
    "aliases": [],
    "rank": 7
   },
@@ -33104,9 +33521,33 @@
    "rank": 7
   },
   {
+   "name": "Blue Archive: The Grand Adventure of the Game Development Department",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bogle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Bokkō",
    "aliases": [
     "Bokkou"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Boku Dake ga Shitterundaze",
+   "aliases": [
+    "Boku Dake ga Shitteirundaze"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bokura wa Mahō Shōnen",
+   "aliases": [
+    "Bokura wa Mahou Shounen"
    ],
    "rank": 7
   },
@@ -33117,6 +33558,11 @@
   },
   {
    "name": "Bondage Mansion",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bone Collection",
    "aliases": [],
    "rank": 7
   },
@@ -33136,6 +33582,16 @@
    "rank": 7
   },
   {
+   "name": "Boys Gilding the Lily Shall Die!?",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Brave Command Dagwon: The Boy with Crystal Eyes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Brilliant Blue",
    "aliases": [],
    "rank": 7
@@ -33146,7 +33602,24 @@
    "rank": 7
   },
   {
+   "name": "Busou Shinki",
+   "aliases": [
+    "Busō Shinki"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Buyuden",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "California Story",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Can I Take Your Photo?",
    "aliases": [],
    "rank": 7
   },
@@ -33166,10 +33639,49 @@
    "rank": 7
   },
   {
+   "name": "Captain Tsubasa J",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Carol: A Day in a Girl's Life",
    "aliases": [
     "Carol"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Caste Heaven",
+   "aliases": [
+    "Heaven of School Caste"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Catch These Hands!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Catenaccio",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chaser Game",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cheat Slayer",
+   "aliases": [
+    "Isekai Tenseisha Goroshi -Cheat Slayer-"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chibi Godzilla Raids Again",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -33186,8 +33698,20 @@
    "rank": 7
   },
   {
+   "name": "Chikuwa Senki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Chikyu Misaki",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chingō Muchabei",
+   "aliases": [
+    "Chingou Muchabee"
+   ],
    "rank": 7
   },
   {
@@ -33196,7 +33720,44 @@
    "rank": 7
   },
   {
+   "name": "Chocolate Vampire",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Choriki Robo Galatt",
+   "aliases": [
+    "Galatt",
+    "Change Robo Galatt",
+    "Super Robot Galatt",
+    "Chouriki Robo Galatt"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Chotto Edo Made",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chō yo Hana yo",
+   "aliases": [
+    "Chou yo Hana yo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cigarette Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cinema Complex!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cipher",
    "aliases": [],
    "rank": 7
   },
@@ -33221,6 +33782,11 @@
    "rank": 7
   },
   {
+   "name": "Cosmetic Playlover",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Cosmic Fantasy",
    "aliases": [
     "Cosmic Fantasy Stories"
@@ -33228,7 +33794,17 @@
    "rank": 7
   },
   {
+   "name": "Crazy Food Truck",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Crescent Moon in the Warring States",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crest of the Stars",
    "aliases": [],
    "rank": 7
   },
@@ -33242,6 +33818,14 @@
   {
    "name": "Cross Manage",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crossdressing Pandemic",
+   "aliases": [
+    "Josō Pandemic",
+    "Josou Pandemic"
+   ],
    "rank": 7
   },
   {
@@ -33265,7 +33849,42 @@
    "rank": 7
   },
   {
+   "name": "D.Diver",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "DRCL midnight children",
+   "aliases": [
+    "#DRCL midnight children"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "DT Eightron",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dai-13 Hokenshitsu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Damedol and the Only Fan in the World",
+   "aliases": [
+    "Damedol to Sekai ni Hitori dake no Fan",
+    "Damedoru to Sekai ni Hitori Dake no Fan"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Damens Walker",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Danza",
    "aliases": [],
    "rank": 7
   },
@@ -33276,6 +33895,18 @@
   },
   {
    "name": "Dark Shell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Deep-Sea Aquarium Magmell",
+   "aliases": [
+    "Magmell Shinkai Suizokukan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Deko Boko Friends",
    "aliases": [],
    "rank": 7
   },
@@ -33295,6 +33926,13 @@
    "rank": 7
   },
   {
+   "name": "Demon Fighter Kocho",
+   "aliases": [
+    "Yakusai Kochō"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Demon Love Spell",
    "aliases": [],
    "rank": 7
@@ -33305,7 +33943,22 @@
    "rank": 7
   },
   {
+   "name": "Demon and Song",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Demon from Afar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Densetsu no Head Shō",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Densetsu no Stafy",
    "aliases": [],
    "rank": 7
   },
@@ -33316,6 +33969,11 @@
   },
   {
    "name": "Destro 246",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Destroy All Humans. They Can't Be Regenerated.",
    "aliases": [],
    "rank": 7
   },
@@ -33335,6 +33993,28 @@
    "rank": 7
   },
   {
+   "name": "Diamond Daydreams",
+   "aliases": [
+    "Kita e ~Diamond Dust Drops~"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dick Fight Island",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dies Irae",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Digimon Crest Azul",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Digital Devil Story: Megami Tensei",
    "aliases": [
     "Megami Tensei"
@@ -33343,6 +34023,23 @@
   },
   {
    "name": "Digital Juice",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dimension High School",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dining Bar Akira",
+   "aliases": [
+    "Kuimonodokoro Akira"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dinosaur Biyori",
    "aliases": [],
    "rank": 7
   },
@@ -33362,6 +34059,45 @@
    "rank": 7
   },
   {
+   "name": "Disu × Komi",
+   "aliases": [
+    "Disu x Komi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dogtato",
+   "aliases": [
+    "Dogtato-kun"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dokudami Tenement",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dolis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Doll-Kara",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Don't Stop My Beautification",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Doors of Chaos",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Dororonpa!",
    "aliases": [],
    "rank": 7
@@ -33372,7 +34108,54 @@
    "rank": 7
   },
   {
+   "name": "Dr. Thrill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Draft King",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dragon Century",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Dragon Eye",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dragon Fist",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dry Heat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Duel Masters Rev.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dungeon Friends Forever",
+   "aliases": [
+    "Dungeon no Osananajimi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dye Blue, Even If You Die.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eensy Weensy Monster",
    "aliases": [],
    "rank": 7
   },
@@ -33382,7 +34165,36 @@
    "rank": 7
   },
   {
+   "name": "Ehrgeiz",
+   "aliases": [
+    "Next Senki Ehrgeiz"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Eiji",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eisei Otome no Tatakai-kata",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Electric Hands",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Elf Princess Rane",
+   "aliases": [
+    "Fairy Princess Ren"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Elf-sensei no Toilet wa Doko desu ka?",
    "aliases": [],
    "rank": 7
   },
@@ -33404,7 +34216,32 @@
    "rank": 7
   },
   {
+   "name": "Even Though We're Adults",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Everyday Host",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eye of the Dog, Jyuzo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "FLCL Progressive",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "FLCL season 1",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Failed Princesses",
    "aliases": [],
    "rank": 7
   },
@@ -33432,12 +34269,22 @@
    "rank": 7
   },
   {
+   "name": "Fate/type Redline",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Faust",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Fencer of Minerva",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fenrir",
    "aliases": [],
    "rank": 7
   },
@@ -33457,6 +34304,11 @@
    "rank": 7
   },
   {
+   "name": "Flower and the Beast",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Flower of the Deep Sleep",
    "aliases": [],
    "rank": 7
@@ -33467,7 +34319,46 @@
    "rank": 7
   },
   {
+   "name": "From Kobe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fuichin Zàijiàn!",
+   "aliases": [
+    "Fuichin Tsaichen!"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Funny Pets",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Furare Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Furo Girl!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Futagashira",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Futaribeya: A Room for Two",
+   "aliases": [
+    "Futaribeya"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Future Kid Takara",
    "aliases": [],
    "rank": 7
   },
@@ -33484,12 +34375,55 @@
    "rank": 7
   },
   {
+   "name": "Gaki Rock",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gakuen Polizi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gal Gohan",
+   "aliases": [
+    "Gyaru Gohan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gal x Gal Yuri",
+   "aliases": [
+    "#Gal x Gal Yuri",
+    "Gal to Gal no Yuri",
+    "#Gal to Gal no Yuri",
+    "Gyaru to Gyaru no Yuri",
+    "#Gyaru to Gyaru no Yuri"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gal-sen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Galactic Patrol Lensman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Gamerz Heaven",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Ganbare!! Tabuchi-kun!!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ganglion",
    "aliases": [],
    "rank": 7
   },
@@ -33506,12 +34440,80 @@
    "rank": 7
   },
   {
+   "name": "Gekiko Kamen",
+   "aliases": [
+    "Gekikou Kamen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Generation Witch",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Genie Family 2020",
+   "aliases": [
+    "Hakushon Daimaō 2020"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Genji Monogatari",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Genocider Mode",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gensomaden Saiyuki",
+   "aliases": [
+    "Gensoumaden Saiyuuki"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ghost Fixers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ghost Reaper Girl",
+   "aliases": [
+    "Ghost Girl"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gifted",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gigant Big-Shot Tsukasa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Gimmick!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gin no Spoon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gin'iro no Olynssis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ginga Densetsu Akame",
    "aliases": [],
    "rank": 7
   },
@@ -33531,12 +34533,52 @@
    "rank": 7
   },
   {
+   "name": "Girls Band Cry: The Movie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Girls und Panzer das Finale: Part 1",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Girls und Panzer das Finale: Part 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Girls und Panzer das Finale: Part 3",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Girls und Panzer das Finale: Part 4",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Glass Maiden",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Go to Go",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Godzilland",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gokudō Parasites",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Golden Cain",
    "aliases": [],
    "rank": 7
   },
@@ -33556,6 +34598,11 @@
    "rank": 7
   },
   {
+   "name": "Gou-dere Sora Nagihara",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Gozen 3-ji no Muhōchitai",
    "aliases": [
     "Gozen 3-ji no Muhouchitai"
@@ -33563,7 +34610,32 @@
    "rank": 7
   },
   {
+   "name": "Gravuretry",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Grrl Power",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guardian of Darkness",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guilty",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guilty Circle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guilty Gear Strive: Dual Rulers",
    "aliases": [],
    "rank": 7
   },
@@ -33573,7 +34645,22 @@
    "rank": 7
   },
   {
+   "name": "Gunjō",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Guyver: Out of Control",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guyver: The Bioboosted Armor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gyōten Ningen Batseelor",
    "aliases": [],
    "rank": 7
   },
@@ -33583,7 +34670,22 @@
    "rank": 7
   },
   {
+   "name": "Hakubo no Chronicle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hana to Oku-tan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Hana to Ryū",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hanamote Katare",
    "aliases": [],
    "rank": 7
   },
@@ -33593,7 +34695,17 @@
    "rank": 7
   },
   {
+   "name": "Hanoka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Hanshin: Half-God",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Happiness Recommended",
    "aliases": [],
    "rank": 7
   },
@@ -33613,13 +34725,52 @@
    "rank": 7
   },
   {
+   "name": "He's My Only Vampire",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Heaven's Lost Property Final – The Movie: Eternally My Master",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Heaven's Will",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hei no Naka no Biyōshitsu",
+   "aliases": [
+    "Hei no Naka no Biyoushitsu"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Heibon Punch",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hello, Melancholic!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hen na Chishiki ni Kuwashii Kanojo Takayukashiki Sōko-san",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Henjō: Hen na Joshikōsei Amaguri Senko",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Henshū Ō",
+   "aliases": [
+    "Henshuu Ou"
+   ],
    "rank": 7
   },
   {
@@ -33635,12 +34786,52 @@
    "rank": 7
   },
   {
+   "name": "Hi no Matoi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "High School Exorcist Akane!",
+   "aliases": [
+    "Joshikōsei Joreishi Akane!",
+    "Joshikousei Joreishi Akane!"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "High School Mystery: Gakuen Nanafushigi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hiiragi-sama wa Jibun o Sagashiteiru",
+   "aliases": [
+    "Hiiragi-sama wa Jibun wo Sagashiteiru"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hikaru in the Light!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Hikawa Maru Monogatari",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Himawari: Kenichi Legend",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Himeanole",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Himitsu no Recipe",
    "aliases": [],
    "rank": 7
   },
@@ -33662,7 +34853,51 @@
    "rank": 7
   },
   {
+   "name": "Hoankan Evans no Uso",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hokuto no Ken: Ichigo Aji",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hokuō Futari-gurashi",
+   "aliases": [
+    "Hokuou Futarigurashi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hold Your Hand",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Holiday Love",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hololive: Let's Head Out!",
+   "aliases": [
+    "Odekake Hololive"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Holy Corpse Rising",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Holy Knight",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hoshi no Ko Poron",
    "aliases": [],
    "rank": 7
   },
@@ -33672,7 +34907,27 @@
    "rank": 7
   },
   {
+   "name": "Hot Limit",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Hot Tails",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "How to Treat a Lady Knight Right",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hulaing Babies",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hulk: The Manga",
    "aliases": [],
    "rank": 7
   },
@@ -33689,6 +34944,18 @@
    "rank": 7
   },
   {
+   "name": "Hyperinflation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hōkago Himitsu Club",
+   "aliases": [
+    "Houkago Himitsu Club"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Hōkago Play",
    "aliases": [
     "Houkago Play"
@@ -33696,7 +34963,42 @@
    "rank": 7
   },
   {
+   "name": "Hōzuki-san Chi no Aneki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Became the Main Role of a BL Drama",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Can't Believe I Slept with You!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Cross-Dressed for the IRL Meetup",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Fell in Love After School",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "I Hate You More than Anyone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Love You, My Teacher",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Married My Female Friend",
    "aliases": [],
    "rank": 7
   },
@@ -33711,12 +35013,67 @@
    "rank": 7
   },
   {
+   "name": "I Tell C",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Wanna Be Your Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Want a Gal Gamer to Praise Me",
+   "aliases": [
+    "Gal Gamer ni Homeraretai",
+    "Gyaru Gamer ni Homeraretai"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "I Want to Be a Wall",
+   "aliases": [
+    "I Want to Be the Wall"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "I'm in Love with the Older Girl Next Door",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "I, Otaku: Struggle in Akihabara",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "IC in a Sunflower",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ichi-F",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ichigo Aika",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Idol Dreams",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Idolatry",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "If It's You, I Might Try Falling in Love",
    "aliases": [],
    "rank": 7
   },
@@ -33731,7 +35088,32 @@
    "rank": 7
   },
   {
+   "name": "Ii Yu da ne!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Il gatto sul G",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "In the Heavenly Prison, the Devil Enchants Me",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "In the Name of the Mermaid Princess",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Inazuma Eleven GO: Galaxy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Inma no Ranbu",
    "aliases": [],
    "rank": 7
   },
@@ -33745,6 +35127,11 @@
    "aliases": [
     "Otoriyose Ōji Iida Yoshimi"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Into the Deepest, Most Unknowable Dungeon",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -33767,12 +35154,37 @@
    "rank": 7
   },
   {
+   "name": "Is Love the Answer?",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Isekai Sniper wa Onna Senshi no Mofumofu Pet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Ishii Hisaichi's CNN",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Issho ni Kurashite Ii desu ka?",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "It Takes More Than a Pretty Face to Fall in Love",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Itoshi no Irene",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jagan wa Gachirin ni Tobu",
    "aliases": [],
    "rank": 7
   },
@@ -33822,6 +35234,11 @@
    "rank": 7
   },
   {
+   "name": "Josou o Yamerarenaku Naru Otokonoko no Hanashi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Judas",
    "aliases": [],
    "rank": 7
@@ -33832,12 +35249,36 @@
    "rank": 7
   },
   {
+   "name": "Jumbo Max",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Junk Force",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Jōkyō Seikatsuroku Ichijō",
+   "aliases": [
+    "Joukyou Seikatsuroku Ichijou"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Kabu no Isaki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kacchū no Senshi Gamu",
+   "aliases": [
+    "Kacchuu no Senshi Gamu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kaettekita High School! Kimengumi",
    "aliases": [],
    "rank": 7
   },
@@ -33852,6 +35293,36 @@
    "rank": 7
   },
   {
+   "name": "Kai-hen Wizards",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kaine",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kaiu Shirai x Posuka Demizu: Beyond The Promised Neverland",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kakafukaka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kakugo wa Ii ka Soko no Joshi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kamen Rider Black",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Kami Voice",
    "aliases": [],
    "rank": 7
@@ -33862,12 +35333,31 @@
    "rank": 7
   },
   {
+   "name": "Kanagawa Elves",
+   "aliases": [
+    "Kanagawa ni Sunderu Elf",
+    "#Kanagawa ni Sunderu Elf",
+    "#Kanagawa ni Sunderu Elves"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kanakana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Kappa no Kaikata",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Kasumi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kazan",
    "aliases": [],
    "rank": 7
   },
@@ -33897,8 +35387,45 @@
    "rank": 7
   },
   {
+   "name": "Key Person of Interest Detective",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kick & Slide",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Killer Killer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Kimagure Robot",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kimi ga Kemono ni Naru Mae ni",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kimi no Koe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kine-san no Hitori de Cinema",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "King Arthur: Prince on White Horse",
+   "aliases": [
+    "Moero Arthur Hakuba no Ōji"
+   ],
    "rank": 7
   },
   {
@@ -33917,12 +35444,72 @@
    "rank": 7
   },
   {
+   "name": "Kiteretsu Daihyakka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Knights of Ramune",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Koala's Diary",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Koharu and Minato: Happy Life with My Girlfriend",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Koi wa Ina Mono Myōna Mono",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Koibumi to 13-sai no Actress",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Koisuru One Piece",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kojirase Hyakki Dominor",
+   "aliases": [
+    "Kojirase Hyakki Domainā"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Komatta Jii-san",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kongōji-san wa Mendōkusai",
+   "aliases": [
+    "Kongōji-san ha Mendōkusai",
+    "Kongouji-san wa Mendoukusai"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kono Koi wa Tsumi nano ka!?",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Konya Sukiyaki da yo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Konzukushi",
    "aliases": [],
    "rank": 7
   },
@@ -33937,6 +35524,26 @@
    "rank": 7
   },
   {
+   "name": "Kurokami Captured",
+   "aliases": [
+    "Kurokami no Captured"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kurumizawa's Folly",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kyō no Yuiko-san",
+   "aliases": [
+    "Kyou no Yuiko-san",
+    "Today's Yuiko-san"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Kōgyō Aika Volley Boys",
    "aliases": [
     "Kougyou Aika Volley Boys"
@@ -33944,7 +35551,27 @@
    "rank": 7
   },
   {
+   "name": "Kōtetsu no Hanappashira",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kū Neru Futari Sumu Futari",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "La La La",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "La Satanica",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ladies on Top",
    "aliases": [],
    "rank": 7
   },
@@ -33959,8 +35586,26 @@
    "rank": 7
   },
   {
+   "name": "Ladyspo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Lagoon Engine Einsatz",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Land",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Learning with Manga! Fate/Grand Order",
+   "aliases": [
+    "Manga de Wakaru! Fate/Grand Order",
+    "More Learning with Manga! Fate/Grand Order"
+   ],
    "rank": 7
   },
   {
@@ -33969,7 +35614,59 @@
    "rank": 7
   },
   {
+   "name": "Legend of the Galactic Heroes: Die Neue These",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lemon Angel Project",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Let's Do It Already!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Libidors",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Little Astro Boy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Little Miss P",
+   "aliases": [
+    "Little Miss Period"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lotta Rain",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Love Attack!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Love Live! Sunshine!!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Love in Hell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Love in the Palm of His Hand",
    "aliases": [],
    "rank": 7
   },
@@ -34002,12 +35699,47 @@
    "rank": 7
   },
   {
+   "name": "Macross Delta the Movie: Passionate Walküre",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Macross Frontier: The Wings of Farewell",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Mad",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Madoromi Barmaid",
+   "aliases": [
+    "Sleepy Barmaid"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Maestro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Magic Doctor Rex's Perverted Medical Record",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Magical Girl Dandelion",
+   "aliases": [
+    "Mahō Shōjo Dandelion",
+    "Mahou Shoujo Dandelion"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Magical Marine Pixel Maritan",
    "aliases": [],
    "rank": 7
   },
@@ -34022,7 +35754,32 @@
    "rank": 7
   },
   {
+   "name": "Maiden Blood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maison and the Man-Eating Apartment",
+   "aliases": [
+    "Hitokui Mansion to Oya no Maison",
+    "Hitokui Mansion to Ohya no Maison",
+    "Hitokui Mansion to Ooya no Maison",
+    "Hitokui Mansion to Ouya no Maison"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Majo wa Mangetsu ni Saku",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Majokko Tsukune-chan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Make It an Eternity",
    "aliases": [],
    "rank": 7
   },
@@ -34040,6 +35797,11 @@
    "rank": 7
   },
   {
+   "name": "Manga Lover",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Maniac Road",
    "aliases": [],
    "rank": 7
@@ -34051,6 +35813,18 @@
   },
   {
    "name": "Marginal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Marine Corps Yumi",
+   "aliases": [
+    "Marinko Yumi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Marry Grave",
    "aliases": [],
    "rank": 7
   },
@@ -34075,10 +35849,30 @@
    "rank": 7
   },
   {
+   "name": "Memoirs of Amorous Gentlemen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Menacing Dog's",
    "aliases": [
     "Kyōhaku Dog's"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Mentsuyu Hitori Meshi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Meshi Tero-kei Gradol wa Gaman Dekinai!?",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Meshimase Rōdosu Senki: Sorette Oishii no?",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -34087,7 +35881,38 @@
    "rank": 7
   },
   {
+   "name": "Migratory Birds & Snail",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Miharu no Senjō",
+   "aliases": [
+    "Miharu no Senjou"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mikazuki no Dragon",
+   "aliases": [
+    "Dragon Under The Crescent Moon"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Mill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mimic Royal Princess",
+   "aliases": [
+    "Boy Princess"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Misoshiru de Kanpai!",
    "aliases": [],
    "rank": 7
   },
@@ -34104,6 +35929,18 @@
   {
    "name": "Miyamoto kara Kimi e",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mizu Polo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mobgao Reijō",
+   "aliases": [
+    "Mobgao Reijou"
+   ],
    "rank": 7
   },
   {
@@ -34134,6 +35971,16 @@
    "rank": 7
   },
   {
+   "name": "Mobile Suit Gundam: The Last Outpost",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moegaku",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Momo Tama",
    "aliases": [
     "Senki Senki Momotama"
@@ -34158,7 +36005,22 @@
    "rank": 7
   },
   {
+   "name": "Monthly in the Garden with My Landlord",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moon Child",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Mori no Asagao",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Motoyome",
    "aliases": [],
    "rank": 7
   },
@@ -34168,11 +36030,36 @@
    "rank": 7
   },
   {
+   "name": "Mugen Spiral",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Musashi Number 9",
    "aliases": [
     "Musashi #9",
     "9-banme no Musashi"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Mushinuyun",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Muteki no Hito",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "My Cute Cousin Always Gets Her Way",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "My Dear, Curse-Casting Vampiress",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -34189,12 +36076,84 @@
    "rank": 7
   },
   {
+   "name": "My Life Turned Around",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "My Lovesick Life as a '90s Otaku",
+   "aliases": [
+    "Inishie Otaku no Koiwazurai"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "My Oh My, Atami-kun",
+   "aliases": [
+    "Iyahaya, Atami-kun"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "My Oshi Is Now My Boss",
+   "aliases": [
+    "Oshi ga Jōshi ni Narimashite",
+    "Oshi ga Joushi ni Narimashite"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "My-Otome Zwei",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mystery of the Necronomicon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mōsō Telepathy",
+   "aliases": [
+    "Mousou Telepathy",
+    "Delusion Telepathy"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Nagai Yume",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "NakiNagi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nanimo nai Kedo Sora wa Aoi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nar Doma",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Naria Girls",
+   "aliases": [
+    "Mahou Shoujo? Naria Girls"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Natsu no Kumo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Natsunagu!",
    "aliases": [],
    "rank": 7
   },
@@ -34206,7 +36165,22 @@
    "rank": 7
   },
   {
+   "name": "Neo Angelique Abyss",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Neru: Way of the Martial Artist",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Netrun-mon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "NeuN",
    "aliases": [],
    "rank": 7
   },
@@ -34216,12 +36190,47 @@
    "rank": 7
   },
   {
+   "name": "New Lone Wolf and Cub",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nickelodeon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nighthawk, Once Again",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Nijitte Monogatari",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Niko Tama",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nine Peaks",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Nineteen 19",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ningen Karimenchū",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ningyohime no Gomen ne Gohan",
    "aliases": [],
    "rank": 7
   },
@@ -34234,6 +36243,23 @@
   },
   {
    "name": "Ninja Cadets",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "No\\Name",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nobunaga o Koroshita Otoko",
+   "aliases": [
+    "Nobunaga wo Koroshita Otoko"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Noh-men Joshi no Hanako-san",
    "aliases": [],
    "rank": 7
   },
@@ -34255,7 +36281,37 @@
    "rank": 7
   },
   {
+   "name": "Not Lives",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Not Simple",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Now Loading...!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nurse Hitomi's Monster Infirmary",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nyanbo!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "OL Shinkaron",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Obsessive Fangirl Horror",
    "aliases": [],
    "rank": 7
   },
@@ -34270,13 +36326,35 @@
    "rank": 7
   },
   {
+   "name": "Oi! Ryoma",
+   "aliases": [
+    "Oi! Ryouma"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Oira Sukeban",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Okama Report",
+   "aliases": [
+    "Okama Hakusho"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Oku-san",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Omakase! Miracle Cat-dan",
+   "aliases": [
+    "Omakase Mamitasu",
+    "Leave it! To the Miracle Cat Group"
+   ],
    "rank": 7
   },
   {
@@ -34290,7 +36368,22 @@
    "rank": 7
   },
   {
+   "name": "One Room Angel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Oni no Hanayome wa Taberaretai",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Onna Michi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Onna no Ko tte",
    "aliases": [],
    "rank": 7
   },
@@ -34322,8 +36415,25 @@
    "rank": 7
   },
   {
+   "name": "Our Not-So-Lonely Planet Travel Guide",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Outrage Girl Shiomi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Over Rev!",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Oyako Club",
+   "aliases": [
+    "Oyako Kurabu"
+   ],
    "rank": 7
   },
   {
@@ -34350,6 +36460,11 @@
    "rank": 7
   },
   {
+   "name": "Patta Potta Monta",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Pearl Pink",
    "aliases": [
     "Tennen Pearl Pink"
@@ -34357,7 +36472,22 @@
    "rank": 7
   },
   {
+   "name": "Peepo Choo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Peter Pan Syndrome",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Phantom Tales of the Night",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Phobia",
    "aliases": [],
    "rank": 7
   },
@@ -34367,12 +36497,37 @@
    "rank": 7
   },
   {
+   "name": "Pinch to Punch",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pink & Habanero",
+   "aliases": [
+    "Pink to Habanero"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Pink",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Platinumhugen Ordian",
+   "aliases": [
+    "Ginsō Kikō Ordian",
+    "Ginsou Kikou Ordian"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Play Ball",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Playing Death Games to Put Food on the Table",
    "aliases": [],
    "rank": 7
   },
@@ -34383,6 +36538,21 @@
   },
   {
    "name": "Pochi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pocket Monsters Emerald: Challenge! Battle Frontier",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon the Series: The Beginning",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pokémon: Black & White: Adventures in Unova",
    "aliases": [],
    "rank": 7
   },
@@ -34414,12 +36584,50 @@
    "rank": 7
   },
   {
+   "name": "Printernia Nippon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Private Psycho Lesson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Psyche Matashitemo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Psychic Wars",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Psycho-Pass: Inspector Shinya Kogami",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Pukupuku Natural Circular Notice",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rainbows After Storms",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Raul and His Vampire Prince",
+   "aliases": [
+    "Raul to Kyūketsuki",
+    "Raul to Kyuuketsuki"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Re Cervin",
    "aliases": [],
    "rank": 7
   },
@@ -34439,12 +36647,36 @@
    "rank": 7
   },
   {
+   "name": "Redo of Healer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Rei Rei",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Renjoh Desperado",
+   "aliases": [
+    "Renjō Desperado"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Reptilia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Reverse X Rebirth",
+   "aliases": [
+    "Reverse × Rebirth"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Reversible!",
    "aliases": [],
    "rank": 7
   },
@@ -34454,13 +36686,64 @@
    "rank": 7
   },
   {
+   "name": "Ripe for the Picking",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rooming with a Gamer Gal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rosen Garten Saga",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Run Away with Me, Girl",
+   "aliases": [
+    "Kakeochi Girl"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Run on Your New Legs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Rurouni Kenshin: New Kyoto Arc",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Rurouni Kenshin: The Hokkaido Arc",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ryoko",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ryuko",
+   "aliases": [
+    "Ryuuko"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Ryū",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ryū Okuri no Isagi",
+   "aliases": [
+    "Ryuu Okuri no Isagi"
+   ],
    "rank": 7
   },
   {
@@ -34474,12 +36757,59 @@
    "rank": 7
   },
   {
+   "name": "Sachi's Records: Sachi's Book of Revelation",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sailor Victory",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Saint",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Saiyuki Reload Gunlock",
+   "aliases": [
+    "Saiyuuki Reload Gunlock"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Saiyuki Reload: Burial",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sakura Maimai",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Salvation, Swallowed by the Nest",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Samurai Warriors",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sanju Mariko",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Sanzoku Diary",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saotome Senshu, Hitakakusu",
    "aliases": [],
    "rank": 7
   },
@@ -34507,12 +36837,71 @@
    "rank": 7
   },
   {
+   "name": "Scavengers Another Sky",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "School Zone Girls",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Seasoned Connections",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Secret Rites with the Holy Maidens",
+   "aliases": [
+    "The Holy Maiden and the Secret",
+    "Doing Secret Things with the Holy Maidens"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Secret of the Princess",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Seduce Me After the Show",
+   "aliases": [
+    "Show ga Hanetara Aimashou"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Seeing Blue",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Seigi Choujin vs. Ancient Choujin",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Seirō Opera",
+   "aliases": [
+    "Seirou Opera"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Sekai de Ichiban Yasashii Ongaku",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Semai Sekai no Identity",
+   "aliases": [
+    "Identity in the Small World"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sennen Kitsune",
    "aliases": [],
    "rank": 7
   },
@@ -34522,7 +36911,52 @@
    "rank": 7
   },
   {
+   "name": "Sex",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sex Ed 120%",
+   "aliases": [
+    "Seikyōiku 120%"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Shakotan Boogie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shaman King: Marcos",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shaman King: Red Crimson",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shaman King: The Super Star",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shed that Skin, Ryugasaki-san!",
+   "aliases": [
+    "Mukasete! Ryūgasaki-san",
+    "Mukasete! Ryuugasaki-san"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sheeply Horned Witch Romi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sheltering Eaves",
    "aliases": [],
    "rank": 7
   },
@@ -34532,8 +36966,51 @@
    "rank": 7
   },
   {
+   "name": "Shinkurō, Hashiru!",
+   "aliases": [
+    "Shinkurou, Hashiru!"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shinmai Fukei Kiruko-san",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shino & Ren",
+   "aliases": [
+    "Shino to Ren"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Shinobu Kokoro: Hidden Heart",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shinsei Motemote Ōkoku",
+   "aliases": [
+    "The Holy Motemote Kingdom"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shiori Experience",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shiori's Diary",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shiretto Sugee koto Itteru Gal",
+   "aliases": [
+    "Shiretto Sugee koto Itteru Gyaru"
+   ],
    "rank": 7
   },
   {
@@ -34566,7 +37043,91 @@
    "rank": 7
   },
   {
+   "name": "Shūkan Ranobe Anime",
+   "aliases": [
+    "Shuukan Ranobe Anime"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sickness Unto Death",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Six Hearts Princess",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Slime Saint",
+   "aliases": [
+    "Slime Seijo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Slow Motion o Mōichido",
+   "aliases": [
+    "Slow Motion wo Mōichido"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Smoking Gun – Minkan Kasōken Chōsa'in Nagareda Midori",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Snowmelt and Agapanthus",
+   "aliases": [
+    "Yukidoke to Agapanthus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "So You Weren't Into Me?!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sobakasu Pucchi",
+   "aliases": [
+    "Freckle Pucchi"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Son of Godfather",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sono Keisatsukan, Tokidoki Yajū!",
+   "aliases": [
+    "Sono Keisatsukan, Tokidoki Yajuu!"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sono Onna, Jiruba",
+   "aliases": [
+    "Sono Onna, Jitterbug"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sora ga Suki!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sorry for My Familiar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Soul Hunter",
    "aliases": [],
    "rank": 7
   },
@@ -34589,7 +37150,39 @@
    "rank": 7
   },
   {
+   "name": "Spice and Wolf: Merchant Meets the Wise Wolf",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Star Tripper",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stardust Family",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Steal Moon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Straight Title Robot Anime",
+   "aliases": [
+    "Chokkyuu Hyoudai Robot Anime"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Straighten Up! Welcome to Shika High's Competitive Dance Club",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Strange Pictures",
    "aliases": [],
    "rank": 7
   },
@@ -34599,8 +37192,48 @@
    "rank": 7
   },
   {
+   "name": "Strike or Gutter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sugar Dog Life",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Suna no Shiro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Super Jetter",
+   "aliases": [
+    "Mirai Kara Kita Shōnen Super Jetter",
+    "Mirai Kara Kita Shounen Super Jetter"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Super String: Marco Polo's Travel to the Multiverse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Superwomen in Love! Honey Trap and Rapid Rabbit",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Susano Oh",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Suzuki-kun's Mindful Life",
+   "aliases": [
+    "Suzuki-kun no Teineina Seikatsu"
+   ],
    "rank": 7
   },
   {
@@ -34611,7 +37244,51 @@
    "rank": 7
   },
   {
+   "name": "Swallows",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Sword of the Dark Ones",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sylvanian Families the Movie: A Gift from Freya",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Syrup: A Yuri Anthology",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sōkyū Boys",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sūji de Asobo",
+   "aliases": [
+    "Suuji de Asobo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tadano Kōgyō Kōkō no Nichijō",
+   "aliases": [
+    "Tadano Kougyou Koukou no Nichijou"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tadokoro-san",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Taimashin",
    "aliases": [],
    "rank": 7
   },
@@ -34619,6 +37296,19 @@
    "name": "Takanashi-san",
    "aliases": [
     "Mrs. Takanashi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Takara's Treasure",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Takasugi-san's Obento",
+   "aliases": [
+    "Takasugi-san Chi no Obentō",
+    "Takasugi-san Chi no Obentou"
    ],
    "rank": 7
   },
@@ -34635,6 +37325,18 @@
    "rank": 7
   },
   {
+   "name": "Talk Talk Talk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tamagawa, Is That You?",
+   "aliases": [
+    "Tamagawa-san Detemashita?"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Tank Tankuro",
    "aliases": [],
    "rank": 7
@@ -34647,7 +37349,19 @@
    "rank": 7
   },
   {
+   "name": "Tatakae! Osper",
+   "aliases": [
+    "Fight! Osper"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Tatoeba Konna Love Song",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Teach Me, Hokusai!",
    "aliases": [],
    "rank": 7
   },
@@ -34657,12 +37371,35 @@
    "rank": 7
   },
   {
+   "name": "Tekken Comic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Telepathic Wanderers",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Tenchi Muyo! Ryo-Ohki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tenchi in Tokyo",
+   "aliases": [
+    "Shin Tenchi Muyō!",
+    "Shin Tenchi Muyou!"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Tengai Retrogical",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tengu no Daidokoro",
    "aliases": [],
    "rank": 7
   },
@@ -34674,6 +37411,100 @@
   {
    "name": "Tenshi to Akuto!!",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Terpsichora",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Thank You, Isekai!",
+   "aliases": [
+    "Isekai Arigatō",
+    "Isekai Arigatou"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "That's My Atypical Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Apothecary Diaries: The Late Lady's Treasure",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Ayakashi Hunter's Tainted Bride",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Box Man",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Brave-Tuber",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Bride Was a Boy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Cursed Prince's Servant",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Cynical Knight and Gentle Princess",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Dangers in My Heart: The Movie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Decagon House Murders",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Delayed High School Life of a Laborer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Delicious Adventures of Dampier",
+   "aliases": [
+    "Dampier no Oishii Bōken",
+    "Dampier no Oishii Bouken"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Devil's in the Lunch Deals",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Dreamhoppers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Elf Sisters Can't Wait for the Night",
+   "aliases": [
+    "Elf wa Yoru o Omachikane",
+    "Elf wa Yoru wo Omachikane"
+   ],
    "rank": 7
   },
   {
@@ -34689,7 +37520,48 @@
    "rank": 7
   },
   {
+   "name": "The First President of Japan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "The Garden of Sinners: A Study in Murder – Part 1",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Girl I Want Is So Handsome!",
+   "aliases": [
+    "Shiki-senpai Is Too Handsome"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Hitman Stans",
+   "aliases": [
+    "The Hitman's Fav"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The King of Braves GaoGaiGar Final",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The King's Beast",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Legend of Dororo and Hyakkimaru",
+   "aliases": [
+    "Dororo to Hyakkimaru-den"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Legend of Zelda: Twilight Princess",
    "aliases": [],
    "rank": 7
   },
@@ -34709,12 +37581,27 @@
    "rank": 7
   },
   {
+   "name": "The Marshal King",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "The Monkey King",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "The Moon and the Sandals",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Mummy: Dark Stories",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Newbie Princess Doesn't Want a Game Over!",
    "aliases": [],
    "rank": 7
   },
@@ -34740,7 +37627,39 @@
    "rank": 7
   },
   {
+   "name": "The Sword of Shibito",
+   "aliases": [
+    "Shibito no Ken"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Yakuza's Bias",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "The Young Magician",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Therapy Game",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Though You May Burn to Ash",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Three Exorcism Siblings",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tide-Line Blue",
    "aliases": [],
    "rank": 7
   },
@@ -34750,7 +37669,22 @@
    "rank": 7
   },
   {
+   "name": "Tokkō Jimuin Minowa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Tokumei Kakarichō Tadano Hitoshi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tokusatsu Gagaga",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tokyo Alice",
    "aliases": [],
    "rank": 7
   },
@@ -34760,12 +37694,83 @@
    "rank": 7
   },
   {
+   "name": "Tom of T.H.U.M.B.",
+   "aliases": [
+    "001/7 Tom Thumb"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tomoi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Tomorrow's Leaves",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Tonight, I Have a Date with a Serial Killer",
+   "aliases": [
+    "Konya mo Serial Killer to Machiawase"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tora and Mike",
+   "aliases": [
+    "Tora to Mike"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Touge Oni: Primal Gods in Ancient Times",
+   "aliases": [
+    "Tōge Oni",
+    "Touge Oni"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Town Doctor Jumbo!!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Translucent",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "True Love",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tsubaki-chou Lonely Planet",
+   "aliases": [
+    "Tsubaki-chō Lonely Planet"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tsubasa-kun wa Akanuketai no ni",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tsugi wa Ii yo ne, Senpai",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tsuki no Oki ni Mesu Mama",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tsukidate no Satsujin",
    "aliases": [],
    "rank": 7
   },
@@ -34777,6 +37782,21 @@
    "rank": 7
   },
   {
+   "name": "Tsukuroi Tatsu Hito",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tsuma ga Kanpeki sugiru no de, Chotto Midashite Ii desu ka?",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tsuri Chichi Nagisa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Two Flowers for the Dragon",
    "aliases": [],
    "rank": 7
@@ -34785,6 +37805,55 @@
    "name": "Uchuu Eiyuu Monogatari",
    "aliases": [
     "Uchū Eiyū Monogatari"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Uesugi-kun Wants to Quit Being a Girl",
+   "aliases": [
+    "Uesugi-kun wa Onnanoko o Yametai",
+    "Uesugi-kun wa Onnanoko wo Yametai"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ui × Kon",
+   "aliases": [
+    "Ui x Kon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ultimate Teacher",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ultra Heaven",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ultra-Fem Shishihara-kun",
+   "aliases": [
+    "Joshiryoku Takame na Shishihara-kun"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Umayon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Urabaito: Tōbō Kinshi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Uruha no Sekai de Arisugawa",
+   "aliases": [
+    "Arisugawa in the Beautiful World"
    ],
    "rank": 7
   },
@@ -34811,7 +37880,27 @@
    "rank": 7
   },
   {
+   "name": "Utsurun Desu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vampire Cheerleaders",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vampire's Portrait",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Variable Geo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vlad Drăculea",
    "aliases": [],
    "rank": 7
   },
@@ -34821,7 +37910,24 @@
    "rank": 7
   },
   {
+   "name": "Wallaby",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Wanna-Be's",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Warau Michael",
+   "aliases": [
+    "Laughing Michael"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wasted Chef",
    "aliases": [],
    "rank": 7
   },
@@ -34836,12 +37942,77 @@
    "rank": 7
   },
   {
+   "name": "We Started a Threesome!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Welcome to Succubus High!",
+   "aliases": [
+    "Succubus Gakuen no Inutsu!!"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "When We're in Love",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "When a Cat Faces West",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wicked Trapper",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wild Butterfly",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wild Knights Gulkeeva",
+   "aliases": [
+    "Jūsenshi Gulkeeva"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Wild Ones",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Wilderness",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Winners Circle e Yōkoso",
+   "aliases": [
+    "Winner's Circle e Youkoso",
+    "Welcome to the Winners Circle"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Witch Life in a Micro Room",
+   "aliases": [
+    "Rokujō Hitoma no Majo Life",
+    "Rokujou Hitoma no Majo Life"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wolf's Daughter: A Werewolf's Tale",
    "aliases": [],
    "rank": 7
   },
@@ -34870,6 +38041,23 @@
    "rank": 7
   },
   {
+   "name": "Yamaguchi-kun Isn't So Bad",
+   "aliases": [
+    "Yamaguchi-kun wa Warukunai"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yamamoto Zenjirou to Moushimasu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yoake no Ryodan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Yokujō Climax",
    "aliases": [
     "Yokujou Climax"
@@ -34882,7 +38070,52 @@
    "rank": 7
   },
   {
+   "name": "Yoshimune",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "You Got Me, Sempai!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "You're My Cutie!!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Young Miss Holmes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ys",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yuizaki-san wa Nageru!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yukarism",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yuki ni Tsubasa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yume no Kayoiji",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yurayura Q",
    "aliases": [],
    "rank": 7
   },
@@ -34895,7 +38128,25 @@
    "rank": 7
   },
   {
+   "name": "Yōkai Giga",
+   "aliases": [
+    "Youkai Giga",
+    "Supernatural Giga"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yūzora no Cruyffism",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Z-Knights",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Z-Mind",
    "aliases": [],
    "rank": 7
   },
@@ -34907,6 +38158,11 @@
    "rank": 7
   },
   {
+   "name": "Zen-chan Tsū-chan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Zenryaku Milk House",
    "aliases": [
     "Omission Milk House"
@@ -34914,7 +38170,22 @@
    "rank": 7
   },
   {
+   "name": "Zetsubō ni Kiku Kusuri",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zettai Heiwa Daisakusen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Zig Zag",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ōsama-tachi no Viking",
    "aliases": [],
    "rank": 7
   }

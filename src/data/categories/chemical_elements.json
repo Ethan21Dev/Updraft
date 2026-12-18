@@ -1,8 +1,8 @@
 {
  "id": "chemical_elements",
  "prompt": "Name a chemical element",
- "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-12",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Iron",
@@ -386,6 +386,7 @@
    "name": "Silver",
    "aliases": [
     "Ag",
+    "Ag+",
     "E174",
     "47Ag",
     "Argyrum",
@@ -398,8 +399,7 @@
     "Edible silver",
     "Uses of silver",
     "ATC code D08AL30",
-    "Silver metallurgy",
-    "Silver processing"
+    "Silver metallurgy"
    ],
    "rank": 3
   },
@@ -698,6 +698,7 @@
     "Mg",
     "Mg2+",
     "12Mg",
+    "Mg II",
     "Magnium",
     "Element 12",
     "Magnessium",
@@ -708,8 +709,7 @@
     "Uses of magnesium",
     "Magnesium processing",
     "Compounds of magnesium",
-    "Magnesium applications",
-    "Properties of magnesium"
+    "Magnesium applications"
    ],
    "rank": 4
   },
@@ -759,6 +759,7 @@
    "name": "Sodium",
    "aliases": [
     "Na",
+    "Na+",
     "11Na",
     "Sodic",
     "Sodeum",
@@ -771,8 +772,7 @@
     "Element 11",
     "Monosodium",
     "Sodium ion",
-    "Sodium ions",
-    "Tetrasodium"
+    "Sodium ions"
    ],
    "rank": 4
   },
@@ -1142,7 +1142,9 @@
    "name": "Calcium",
    "aliases": [
     "Ca",
+    "Ca++",
     "Ca2+",
+    "Ca+2",
     "20Ca",
     "Calsium",
     "Element 20",
@@ -1153,9 +1155,7 @@
     "Calcium compound",
     "Calcium compounds",
     "Compounds of calcium",
-    "Calcium applications",
-    "Properties of calcium",
-    "Applications of calcium"
+    "Calcium applications"
    ],
    "rank": 5
   },

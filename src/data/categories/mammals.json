@@ -2,7 +2,7 @@
  "id": "mammals",
  "prompt": "Name a mammal",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Dog",
@@ -1484,7 +1484,8 @@
     "Meles meles meles",
     "Social behavior of European badgers",
     "Sexual behavior of European badgers",
-    "Denning behavior of European badgers"
+    "Denning behavior of European badgers",
+    "Badger"
    ],
    "rank": 1
   },
@@ -1881,7 +1882,8 @@
     "Water buffaloes",
     "Chinese buffalo",
     "Bubalus bubalus",
-    "Domestic buffalo"
+    "Domestic buffalo",
+    "Buffalo"
    ],
    "rank": 1
   },
@@ -2411,7 +2413,8 @@
     "forest polecat",
     "Western polecat",
     "Mustela putorius",
-    "European Polecats"
+    "European Polecats",
+    "Polecat"
    ],
    "rank": 1
   },
@@ -2875,7 +2878,8 @@
     "Profelis temmincki",
     "Catopuma temminckii",
     "Temminck's Golden Cat",
-    "Pardofelis temminckii"
+    "Pardofelis temminckii",
+    "Golden cat"
    ],
    "rank": 2
   },
@@ -3766,7 +3770,8 @@
     "Jaal-goat",
     "Capra nubiana",
     "Nubian ibexes",
-    "Capra ibex nubiana"
+    "Capra ibex nubiana",
+    "Ibex"
    ],
    "rank": 2
   },
@@ -3826,7 +3831,8 @@
     "Saiga borealis",
     "Saiga antelopes",
     "Saiga mongolica",
-    "Saiga tatarica tatarica"
+    "Saiga tatarica tatarica",
+    "Antelope"
    ],
    "rank": 2
   },
@@ -3847,7 +3853,8 @@
     "Inia humboldtiana",
     "Pink River Dolphin",
     "Dauphin de l'Amazone",
-    "Orinoco river dolphin"
+    "Orinoco river dolphin",
+    "River dolphin"
    ],
    "rank": 2
   },
@@ -4082,7 +4089,8 @@
     "Grey squirrel",
     "Sciurus carolinensis",
     "Eastern Grey Squirrel",
-    "Eastern gray squirrels"
+    "Eastern gray squirrels",
+    "Gray squirrel"
    ],
    "rank": 2
   },
@@ -5069,7 +5077,8 @@
     "Common naked mole-rat",
     "Heterocephalus phillipsi",
     "Somaliland naked mole-rat",
-    "Longevity of naked mole rats"
+    "Longevity of naked mole rats",
+    "Mole-rat"
    ],
    "rank": 2
   },
@@ -5565,7 +5574,8 @@
     "Marsupial glider",
     "Marsupial gliders",
     "Petaurus breviceps",
-    "Lesser flying phalanger"
+    "Lesser flying phalanger",
+    "Glider"
    ],
    "rank": 2
   },
@@ -6429,7 +6439,8 @@
     "Jharal",
     "Himalayan thar",
     "Himalayan goat",
-    "Hemitragus jemlahicus"
+    "Hemitragus jemlahicus",
+    "Tahr"
    ],
    "rank": 3
   },
@@ -6863,7 +6874,8 @@
     "Mustela martes",
     "European marten",
     "European Pine Martens",
-    "Predatory behavior of European pine martens"
+    "Predatory behavior of European pine martens",
+    "Pine marten"
    ],
    "rank": 3
   },
@@ -7009,7 +7021,8 @@
     "Equus africanus",
     "Nubian wild ass",
     "African wild donkey",
-    "Equus asinus africanus"
+    "Equus asinus africanus",
+    "Wild ass"
    ],
    "rank": 3
   },
@@ -7050,7 +7063,8 @@
    "aliases": [
     "Large Kudu",
     "Tragelaphus strepsiceros",
-    "Tragelaphus strepsiceros strepsiceros"
+    "Tragelaphus strepsiceros strepsiceros",
+    "Kudu"
    ],
    "rank": 3
   },
@@ -7213,7 +7227,8 @@
     "Thompson's gazelle",
     "Thomson's Gazelles",
     "Eudorcas thomsonii",
-    "Social behavior of Thomson's gazelles"
+    "Social behavior of Thomson's gazelles",
+    "Gazelle"
    ],
    "rank": 3
   },
@@ -7688,7 +7703,8 @@
     "Canadian Porcupine",
     "American porcupine",
     "Yellow-haired porcupine",
-    "North American porcupines"
+    "North American porcupines",
+    "Porcupine"
    ],
    "rank": 3
   },
@@ -7887,7 +7903,8 @@
     "Leucopleurus",
     "Leucopleurus acutus",
     "Lagenorhynchus acutus",
-    "Atlantic White-sided Dolphins"
+    "Atlantic White-sided Dolphins",
+    "White-sided dolphin"
    ],
    "rank": 3
   },
@@ -8082,7 +8099,8 @@
     "Forester Kangaroo",
     "Macropus giganteus",
     "Great grey kangaroo",
-    "Eastern Gray Kangaroo"
+    "Eastern Gray Kangaroo",
+    "Grey kangaroo"
    ],
    "rank": 3
   },
@@ -8878,7 +8896,8 @@
    "aliases": [
     "Pteropus medius",
     "Pteropus giganteus",
-    "Greater Indian Fruit Bat"
+    "Greater Indian Fruit Bat",
+    "Flying fox"
    ],
    "rank": 3
   },
@@ -8890,7 +8909,8 @@
     "Cotton Eared Marmoset",
     "White-tufted marmoset",
     "White-tufted-ear marmoset",
-    "Callithrix (Callithrix) jacchus"
+    "Callithrix (Callithrix) jacchus",
+    "Marmoset"
    ],
    "rank": 3
   },
@@ -8910,7 +8930,8 @@
     "Winter White Russian Hamster",
     "Winter White Russian Hamsters",
     "Dwarf Winter White Russian Hamster",
-    "Winter White Russian Dwarf Hamster"
+    "Winter White Russian Dwarf Hamster",
+    "Dwarf hamster"
    ],
    "rank": 3
   },
@@ -9199,7 +9220,8 @@
     "Trichosurus vulpecula",
     "Common brushtail possums",
     "common brush-tailed possum",
-    "Australian brush-tailed possum"
+    "Australian brush-tailed possum",
+    "Possum"
    ],
    "rank": 3
   },
@@ -9289,7 +9311,8 @@
     "Arvicola terrestris",
     "Northern water vole",
     "Eurasian Water Vole",
-    "European Water Voles"
+    "European Water Voles",
+    "Vole"
    ],
    "rank": 3
   },
@@ -9488,7 +9511,8 @@
     "Fairy armadillo",
     "Chlamyphorus truncatus",
     "Lesser fairy armadillo",
-    "Chlamydophorus truncatus"
+    "Chlamydophorus truncatus",
+    "Armadillo"
    ],
    "rank": 3
   },
@@ -9887,14 +9911,16 @@
    "aliases": [
     "Yaminon",
     "Lasiorhinus krefftii",
-    "Queensland hairy-nosed wombat"
+    "Queensland hairy-nosed wombat",
+    "Hairy-nosed wombat"
    ],
    "rank": 4
   },
   {
    "name": "Pantropical spotted dolphin",
    "aliases": [
-    "Stenella attenuata"
+    "Stenella attenuata",
+    "Spotted dolphin"
    ],
    "rank": 4
   },
@@ -9917,7 +9943,8 @@
    "name": "Little brown bat",
    "aliases": [
     "Myotis lucifugus",
-    "Little Brown Myotis"
+    "Little Brown Myotis",
+    "Brown bat"
    ],
    "rank": 4
   },
@@ -9939,7 +9966,8 @@
    "name": "Southern right whale dolphin",
    "aliases": [
     "Lissodelphis peroni",
-    "Lissodelphis peronii"
+    "Lissodelphis peronii",
+    "Whale dolphin"
    ],
    "rank": 4
   },
@@ -10005,7 +10033,8 @@
    "name": "Gee's golden langur",
    "aliases": [
     "Golden Langur",
-    "Trachypithecus geei"
+    "Trachypithecus geei",
+    "Langur"
    ],
    "rank": 4
   },
@@ -10050,7 +10079,8 @@
     "Shekru",
     "Ratufa indica",
     "Malabar Squirrel",
-    "Malabar Giant Squirrel"
+    "Malabar Giant Squirrel",
+    "Giant squirrel"
    ],
    "rank": 4
   },
@@ -10110,7 +10140,8 @@
    "name": "Common pipistrelle",
    "aliases": [
     "Pipistrellus coreensis",
-    "Pipistrellus pipistrellus"
+    "Pipistrellus pipistrellus",
+    "Pipistrelle"
    ],
    "rank": 4
   },
@@ -10130,7 +10161,8 @@
    "aliases": [
     "Macaca leonina",
     "Northern pigtail",
-    "Northern Pigtail Macaque"
+    "Northern Pigtail Macaque",
+    "Pig-tailed macaque"
    ],
    "rank": 4
   },
@@ -10218,7 +10250,8 @@
   {
    "name": "Eurasian water shrew",
    "aliases": [
-    "Neomys fodiens"
+    "Neomys fodiens",
+    "Water shrew"
    ],
    "rank": 4
   },
@@ -10292,7 +10325,8 @@
     "Sumatran Rabbit",
     "Nesolagus netscheri",
     "Sumatra Short-Eared Rabbit",
-    "Sumatran Short-eared Rabbit"
+    "Sumatran Short-eared Rabbit",
+    "Striped rabbit"
    ],
    "rank": 4
   },
@@ -10352,7 +10386,8 @@
     "Gato andino",
     "Leopardus jacobita",
     "Oreailurus jacobita",
-    "Leopardus jacobitus"
+    "Leopardus jacobitus",
+    "Mountain cat"
    ],
    "rank": 4
   },
@@ -10544,7 +10579,8 @@
    "aliases": [
     "Alouatta palliata",
     "Mantled Howler Monkey",
-    "Golden-mantled howling monkey"
+    "Golden-mantled howling monkey",
+    "Howler"
    ],
    "rank": 4
   },
@@ -10733,7 +10769,8 @@
    "aliases": [
     "Noctule bat",
     "Nyctalus noctula",
-    "Common Noctule bat"
+    "Common Noctule bat",
+    "Noctule"
    ],
    "rank": 4
   },
@@ -11795,7 +11832,8 @@
     "Oryzomys coloratus",
     "Oryzomys argentatus",
     "Everglades Rice Rat",
-    "Hesperomys palustris"
+    "Hesperomys palustris",
+    "Rice rat"
    ],
    "rank": 4
   },
@@ -12490,7 +12528,8 @@
    "aliases": [
     "Pedetes cafer",
     "Pedetes caffer",
-    "Pedetes capensis"
+    "Pedetes capensis",
+    "Springhare"
    ],
    "rank": 4
   },
@@ -12529,7 +12568,8 @@
    "name": "Red rock hare",
    "aliases": [
     "Pronolagus",
-    "Red rock hares"
+    "Red rock hares",
+    "Rock hare"
    ],
    "rank": 4
   },
@@ -12661,7 +12701,8 @@
    "aliases": [
     "C. villosus",
     "Large Hairy Armadillo",
-    "Chaetophractus villosus"
+    "Chaetophractus villosus",
+    "Hairy armadillo"
    ],
    "rank": 4
   },
@@ -12884,7 +12925,8 @@
     "Sooty mangabeys",
     "White-crowned mangabey",
     "Cerocebus atys lunulatus",
-    "Cercocebus atys lunulatus"
+    "Cercocebus atys lunulatus",
+    "Mangabey"
    ],
    "rank": 4
   },
@@ -13482,7 +13524,8 @@
     "Rat squirrel",
     "L. aenigmamus",
     "Loatian rock rat",
-    "Laonastes aenigmamus"
+    "Laonastes aenigmamus",
+    "Rock rat"
    ],
    "rank": 4
   },
@@ -13629,7 +13672,8 @@
    "name": "Phayre's leaf monkey",
    "aliases": [
     "Phayre's Langur",
-    "Trachypithecus phayrei"
+    "Trachypithecus phayrei",
+    "Leaf monkey"
    ],
    "rank": 4
   },
@@ -13969,7 +14013,8 @@
    "name": "Musky rat-kangaroo",
    "aliases": [
     "Musk Kangaroos",
-    "Hypsiprymnodon moschatus"
+    "Hypsiprymnodon moschatus",
+    "Rat-kangaroo"
    ],
    "rank": 5
   },
@@ -14004,7 +14049,8 @@
     "Wallabia bicolor",
     "Wallabia bicolour",
     "Macropus ualabatus",
-    "Black-tailed Wallaby"
+    "Black-tailed Wallaby",
+    "Wallaby"
    ],
    "rank": 5
   },
@@ -14036,7 +14082,8 @@
     "Pizzly Bear",
     "Prizzly bear",
     "Pizzly bears",
-    "Grizzly–polar"
+    "Grizzly–polar",
+    "Hybrid"
    ],
    "rank": 5
   },
@@ -14590,7 +14637,8 @@
     "Nomascus leucogenys",
     "Hylobates leucogenys",
     "White cheeked crested gibbon",
-    "Northern white-cheeked gibbons"
+    "Northern white-cheeked gibbons",
+    "White-cheeked gibbon"
    ],
    "rank": 5
   },
@@ -15173,7 +15221,8 @@
    "name": "Golden bandicoot",
    "aliases": [
     "Wan'kurra",
-    "Isoodon auratus"
+    "Isoodon auratus",
+    "Bandicoot"
    ],
    "rank": 5
   },
@@ -15555,7 +15604,8 @@
     "Eulemur collaris",
     "Red-collared Lemur",
     "Eulemur fulvus collaris",
-    "Red-collared Brown Lemur"
+    "Red-collared Brown Lemur",
+    "Brown lemur"
    ],
    "rank": 5
   },
@@ -15570,7 +15620,8 @@
     "Lagostrophus fasciatus",
     "Lagostrophus fasciatus fasciatus",
     "Lagostrophus fasciatus albipilis",
-    "Lagostrophus fasciatus baudinettei"
+    "Lagostrophus fasciatus baudinettei",
+    "Hare-wallaby"
    ],
    "rank": 5
   },
@@ -15745,7 +15796,8 @@
   {
    "name": "Western barred bandicoot",
    "aliases": [
-    "Perameles bougainville"
+    "Perameles bougainville",
+    "Barred bandicoot"
    ],
    "rank": 5
   },
@@ -15918,7 +15970,8 @@
   {
    "name": "Black bearded saki",
    "aliases": [
-    "Chiropotes satanas"
+    "Chiropotes satanas",
+    "Saki"
    ],
    "rank": 5
   },
@@ -15939,7 +15992,8 @@
   {
    "name": "Southern white-breasted hedgehog",
    "aliases": [
-    "Erinaceus concolor"
+    "Erinaceus concolor",
+    "White-breasted hedgehog"
    ],
    "rank": 5
   },
@@ -15966,7 +16020,8 @@
    "name": "Southern brown bandicoot",
    "aliases": [
     "Quenda",
-    "Isoodon obesulus"
+    "Isoodon obesulus",
+    "Brown bandicoot"
    ],
    "rank": 5
   },
@@ -16026,7 +16081,9 @@
   {
    "name": "Common spotted cuscus",
    "aliases": [
-    "Spilocuscus maculatus"
+    "Spilocuscus maculatus",
+    "Cuscus",
+    "Spotted cuscus"
    ],
    "rank": 5
   },
@@ -16163,7 +16220,8 @@
     "Red howler Monkey",
     "Alouatta seniculus",
     "Venezuelan red howler",
-    "Colombian red howler monkey"
+    "Colombian red howler monkey",
+    "Red howler"
    ],
    "rank": 5
   },
@@ -16248,7 +16306,8 @@
   {
    "name": "Asiatic linsang",
    "aliases": [
-    "Prionodon"
+    "Prionodon",
+    "Linsang"
    ],
    "rank": 5
   },
@@ -16467,7 +16526,8 @@
   {
    "name": "European snow vole",
    "aliases": [
-    "Chionomys nivalis"
+    "Chionomys nivalis",
+    "Snow vole"
    ],
    "rank": 5
   },
@@ -16590,7 +16650,8 @@
   {
    "name": "Greater stick-nest rat",
    "aliases": [
-    "Leporillus conditor"
+    "Leporillus conditor",
+    "Stick-nest rat"
    ],
    "rank": 5
   },
@@ -16755,7 +16816,8 @@
   {
    "name": "Harnessed bushbuck",
    "aliases": [
-    "Tragelaphus scriptus"
+    "Tragelaphus scriptus",
+    "Bushbuck"
    ],
    "rank": 5
   },
@@ -16787,7 +16849,8 @@
   {
    "name": "Brazilian three-banded armadillo",
    "aliases": [
-    "Tolypeutes tricinctus"
+    "Tolypeutes tricinctus",
+    "Three-banded armadillo"
    ],
    "rank": 5
   },
@@ -17180,7 +17243,8 @@
   {
    "name": "Giant otter shrew",
    "aliases": [
-    "Potamogale velox"
+    "Potamogale velox",
+    "Otter shrew"
    ],
    "rank": 5
   },
@@ -17223,7 +17287,8 @@
   {
    "name": "Common ringtail possum",
    "aliases": [
-    "Pseudocheirus peregrinus"
+    "Pseudocheirus peregrinus",
+    "Ringtail possum"
    ],
    "rank": 5
   },
@@ -17357,7 +17422,8 @@
   {
    "name": "Northern short-tailed shrew",
    "aliases": [
-    "Blarina brevicauda"
+    "Blarina brevicauda",
+    "Short-tailed shrew"
    ],
    "rank": 5
   },
@@ -17509,7 +17575,8 @@
   {
    "name": "Turkestan red pika",
    "aliases": [
-    "Ochotona rutila"
+    "Ochotona rutila",
+    "Red pika"
    ],
    "rank": 5
   },
@@ -17524,7 +17591,8 @@
   {
    "name": "Cave nectar bat",
    "aliases": [
-    "Eonycteris spelaea"
+    "Eonycteris spelaea",
+    "Nectar bat"
    ],
    "rank": 5
   },
@@ -17833,7 +17901,8 @@
   {
    "name": "Eastern red bat",
    "aliases": [
-    "Lasiurus borealis"
+    "Lasiurus borealis",
+    "Red bat"
    ],
    "rank": 6
   },
@@ -17968,7 +18037,8 @@
   {
    "name": "Lowland streaked tenrec",
    "aliases": [
-    "Hemicentetes semispinosus"
+    "Hemicentetes semispinosus",
+    "Streaked tenrec"
    ],
    "rank": 6
   },
@@ -18225,14 +18295,16 @@
    "name": "Common kusimanse",
    "aliases": [
     "Crossarchus obscurus",
-    "long-nosed kusimanse"
+    "long-nosed kusimanse",
+    "Kusimanse"
    ],
    "rank": 6
   },
   {
    "name": "Red brocket",
    "aliases": [
-    "Mazama americana"
+    "Mazama americana",
+    "Brocket"
    ],
    "rank": 6
   },
@@ -18248,7 +18320,8 @@
   {
    "name": "Lesser grison",
    "aliases": [
-    "Galictis cuja"
+    "Galictis cuja",
+    "Grison"
    ],
    "rank": 6
   },
@@ -18448,7 +18521,8 @@
   {
    "name": "Woodland jumping mouse",
    "aliases": [
-    "Napaeozapus insignis"
+    "Napaeozapus insignis",
+    "Jumping mouse"
    ],
    "rank": 6
   },
@@ -18469,7 +18543,8 @@
   {
    "name": "Seychelles sheath-tailed bat",
    "aliases": [
-    "Coleura seychellensis"
+    "Coleura seychellensis",
+    "Sheath-tailed bat"
    ],
    "rank": 6
   },
@@ -18625,7 +18700,8 @@
    "name": "Northern palm squirrel",
    "aliases": [
     "Funambulus pennantii",
-    "Five-striped palm squirrel"
+    "Five-striped palm squirrel",
+    "Palm squirrel"
    ],
    "rank": 6
   },
@@ -18759,7 +18835,8 @@
    "name": "Mauritian tomb bat",
    "aliases": [
     "Taphozous",
-    "Taphozous mauritianus"
+    "Taphozous mauritianus",
+    "Tomb bat"
    ],
    "rank": 6
   },
@@ -18953,7 +19030,8 @@
   {
    "name": "Humboldt's white-fronted capuchin",
    "aliases": [
-    "Cebus albifrons"
+    "Cebus albifrons",
+    "White-fronted capuchin"
    ],
    "rank": 6
   },
@@ -19042,7 +19120,8 @@
   {
    "name": "Libyan jird",
    "aliases": [
-    "Meriones libycus"
+    "Meriones libycus",
+    "Jird"
    ],
    "rank": 6
   },
@@ -19204,7 +19283,8 @@
    "name": "Rock cavy",
    "aliases": [
     "moco",
-    "Kerodon rupestris"
+    "Kerodon rupestris",
+    "Cavy"
    ],
    "rank": 6
   },
@@ -19376,7 +19456,8 @@
    "name": "Central African oyan",
    "aliases": [
     "African linsang",
-    "Poiana richardsonii"
+    "Poiana richardsonii",
+    "Oyan"
    ],
    "rank": 6
   },
@@ -19501,7 +19582,8 @@
   {
    "name": "Eastern tube-nosed bat",
    "aliases": [
-    "Nyctimene robinsoni"
+    "Nyctimene robinsoni",
+    "Tube-nosed bat"
    ],
    "rank": 6
   },
@@ -19654,7 +19736,8 @@
   {
    "name": "Sharpe's grysbok",
    "aliases": [
-    "Raphicerus sharpei"
+    "Raphicerus sharpei",
+    "Grysbok"
    ],
    "rank": 6
   },
@@ -19910,7 +19993,8 @@
   {
    "name": "Gray four-eyed opossum",
    "aliases": [
-    "Philander opossum"
+    "Philander opossum",
+    "Four-eyed opossum"
    ],
    "rank": 6
   },
@@ -19988,7 +20072,8 @@
   {
    "name": "Neotropical pygmy squirrel",
    "aliases": [
-    "Sciurillus pusillus"
+    "Sciurillus pusillus",
+    "Pygmy squirrel"
    ],
    "rank": 6
   },
@@ -20010,7 +20095,8 @@
   {
    "name": "Mexican long-tongued bat",
    "aliases": [
-    "Choeronycteris mexicana"
+    "Choeronycteris mexicana",
+    "Long-tongued bat"
    ],
    "rank": 6
   },
@@ -20039,7 +20125,8 @@
   {
    "name": "Cape dune mole-rat",
    "aliases": [
-    "Bathyergus suillus"
+    "Bathyergus suillus",
+    "Dune mole-rat"
    ],
    "rank": 6
   },
@@ -20274,7 +20361,8 @@
   {
    "name": "Asiatic long-tailed climbing mouse",
    "aliases": [
-    "Vandeleuria oleracea"
+    "Vandeleuria oleracea",
+    "Climbing mouse"
    ],
    "rank": 6
   },
@@ -20324,7 +20412,8 @@
   {
    "name": "Lesser bandicoot rat",
    "aliases": [
-    "Bandicota bengalensis"
+    "Bandicota bengalensis",
+    "Bandicoot rat"
    ],
    "rank": 6
   },
@@ -20421,7 +20510,8 @@
   {
    "name": "American shrew mole",
    "aliases": [
-    "Neurotrichus gibbsii"
+    "Neurotrichus gibbsii",
+    "Shrew mole"
    ],
    "rank": 6
   },
@@ -20450,7 +20540,8 @@
   {
    "name": "Townsend's big-eared bat",
    "aliases": [
-    "Corynorhinus townsendii"
+    "Corynorhinus townsendii",
+    "Big-eared bat"
    ],
    "rank": 6
   },
@@ -20544,7 +20635,8 @@
     "human",
     "humans",
     "human being",
-    "human beings"
+    "human beings",
+    "Sapiens"
    ],
    "rank": 6
   },
@@ -20652,7 +20744,8 @@
   {
    "name": "African pygmy mouse",
    "aliases": [
-    "Mus minutoides"
+    "Mus minutoides",
+    "Pygmy mouse"
    ],
    "rank": 6
   },
@@ -20838,7 +20931,8 @@
   {
    "name": "Malagasy giant rat",
    "aliases": [
-    "Hypogeomys antimena"
+    "Hypogeomys antimena",
+    "Giant rat"
    ],
    "rank": 6
   },
@@ -20941,7 +21035,8 @@
   {
    "name": "Lusitanian pine vole",
    "aliases": [
-    "Microtus lusitanicus"
+    "Microtus lusitanicus",
+    "Pine vole"
    ],
    "rank": 6
   },
@@ -21124,7 +21219,8 @@
   {
    "name": "Striped grass mouse",
    "aliases": [
-    "Lemniscomys"
+    "Lemniscomys",
+    "Grass mouse"
    ],
    "rank": 6
   },
@@ -21151,7 +21247,8 @@
   {
    "name": "Northern three-toed jerboa",
    "aliases": [
-    "Dipus sagitta"
+    "Dipus sagitta",
+    "Three-toed jerboa"
    ],
    "rank": 6
   },
@@ -21191,7 +21288,8 @@
   {
    "name": "African grass rat",
    "aliases": [
-    "Arvicanthis niloticus"
+    "Arvicanthis niloticus",
+    "Grass rat"
    ],
    "rank": 6
   },
@@ -21258,7 +21356,8 @@
    "name": "Eastern lowland olingo",
    "aliases": [
     "Allen's olingo",
-    "Bassaricyon alleni"
+    "Bassaricyon alleni",
+    "Lowland olingo"
    ],
    "rank": 6
   },
@@ -21415,7 +21514,8 @@
   {
    "name": "Small five-toed jerboa",
    "aliases": [
-    "Allactaga elater"
+    "Allactaga elater",
+    "Five-toed jerboa"
    ],
    "rank": 7
   },
@@ -21524,7 +21624,8 @@
   {
    "name": "Cape grey mongoose",
    "aliases": [
-    "Galerella pulverulenta"
+    "Galerella pulverulenta",
+    "Grey mongoose"
    ],
    "rank": 7
   },
@@ -21586,7 +21687,8 @@
   {
    "name": "Big-eared woolly bat",
    "aliases": [
-    "Chrotopterus auritus"
+    "Chrotopterus auritus",
+    "Woolly bat"
    ],
    "rank": 7
   },
@@ -21781,7 +21883,8 @@
   {
    "name": "Lesser long-nosed bat",
    "aliases": [
-    "Leptonycteris yerbabuenae"
+    "Leptonycteris yerbabuenae",
+    "Long-nosed bat"
    ],
    "rank": 7
   },
@@ -21912,7 +22015,8 @@
   {
    "name": "Robinson's mouse opossum",
    "aliases": [
-    "Marmosa robinsoni"
+    "Marmosa robinsoni",
+    "Mouse opossum"
    ],
    "rank": 7
   },
@@ -21986,7 +22090,8 @@
   {
    "name": "Jamaican fig-eating bat",
    "aliases": [
-    "Ariteus flavescens"
+    "Ariteus flavescens",
+    "Fig-eating bat"
    ],
    "rank": 7
   },
@@ -22243,7 +22348,8 @@
   {
    "name": "Northern common cuscus",
    "aliases": [
-    "Phalanger orientalis"
+    "Phalanger orientalis",
+    "Common cuscus"
    ],
    "rank": 7
   },
@@ -22332,7 +22438,8 @@
   {
    "name": "Leschenault's rousette",
    "aliases": [
-    "Rousettus leschenaultii"
+    "Rousettus leschenaultii",
+    "Rousette"
    ],
    "rank": 7
   },
@@ -22495,7 +22602,8 @@
   {
    "name": "Luzon striped rat",
    "aliases": [
-    "Chrotomys whiteheadi"
+    "Chrotomys whiteheadi",
+    "Striped rat"
    ],
    "rank": 7
   },
@@ -22534,7 +22642,8 @@
    "name": "Madagascar sucker-footed bat",
    "aliases": [
     "Myzopoda aurita",
-    "Old World sucker-footed bat"
+    "Old World sucker-footed bat",
+    "Sucker-footed bat"
    ],
    "rank": 7
   },
@@ -22576,7 +22685,8 @@
    "name": "Greater spot-nosed monkey",
    "aliases": [
     "Cercopithecus nictitans",
-    "Greater spot-nosed guenon"
+    "Greater spot-nosed guenon",
+    "Spot-nosed monkey"
    ],
    "rank": 7
   },
@@ -22708,7 +22818,8 @@
   {
    "name": "Amazon dwarf squirrel",
    "aliases": [
-    "Microsciurus flaviventer"
+    "Microsciurus flaviventer",
+    "Dwarf squirrel"
    ],
    "rank": 7
   },
@@ -22787,7 +22898,8 @@
   {
    "name": "Northern mole vole",
    "aliases": [
-    "Ellobius talpinus"
+    "Ellobius talpinus",
+    "Mole vole"
    ],
    "rank": 7
   },
@@ -22906,7 +23018,8 @@
    "name": "Lesser hedgehog tenrec",
    "aliases": [
     "Echinops telfairi",
-    "Madagascar lesser tenrec"
+    "Madagascar lesser tenrec",
+    "Hedgehog tenrec"
    ],
    "rank": 7
   },
@@ -23299,7 +23412,8 @@
   {
    "name": "Fijian monkey-faced bat",
    "aliases": [
-    "Mirimiri acrodonta"
+    "Mirimiri acrodonta",
+    "Monkey-faced bat"
    ],
    "rank": 7
   },
@@ -23348,7 +23462,8 @@
   {
    "name": "Natal multimammate mouse",
    "aliases": [
-    "Mastomys natalensis"
+    "Mastomys natalensis",
+    "Multimammate mouse"
    ],
    "rank": 7
   },
@@ -23454,7 +23569,8 @@
   {
    "name": "Brants's whistling rat",
    "aliases": [
-    "Parotomys brantsii"
+    "Parotomys brantsii",
+    "Whistling rat"
    ],
    "rank": 7
   },
@@ -23511,14 +23627,16 @@
   {
    "name": "Greater spear-nosed bat",
    "aliases": [
-    "Phyllostomus hastatus"
+    "Phyllostomus hastatus",
+    "Spear-nosed bat"
    ],
    "rank": 7
   },
   {
    "name": "Northern yellow bat",
    "aliases": [
-    "Lasiurus intermedius"
+    "Lasiurus intermedius",
+    "Yellow bat"
    ],
    "rank": 7
   },
@@ -23735,7 +23853,8 @@
   {
    "name": "Southern mountain cavy",
    "aliases": [
-    "Microcavia australis"
+    "Microcavia australis",
+    "Mountain cavy"
    ],
    "rank": 7
   },
@@ -23761,7 +23880,8 @@
   {
    "name": "Himalayan field rat",
    "aliases": [
-    "Rattus nitidus"
+    "Rattus nitidus",
+    "Field rat"
    ],
    "rank": 7
   },
@@ -23860,7 +23980,8 @@
   {
    "name": "Northern Luzon giant cloud rat",
    "aliases": [
-    "Phloeomys pallidus"
+    "Phloeomys pallidus",
+    "Cloud rat"
    ],
    "rank": 7
   },
@@ -24056,7 +24177,8 @@
   {
    "name": "Sumichrast's vesper rat",
    "aliases": [
-    "Nyctomys sumichrasti"
+    "Nyctomys sumichrasti",
+    "Vesper rat"
    ],
    "rank": 7
   },
@@ -24376,7 +24498,8 @@
   {
    "name": "Sri Lankan spotted chevrotain",
    "aliases": [
-    "Moschiola meminna"
+    "Moschiola meminna",
+    "Spotted chevrotain"
    ],
    "rank": 7
   },
@@ -24388,7 +24511,8 @@
   {
    "name": "Northern red-sided opossum",
    "aliases": [
-    "Monodelphis brevicaudata"
+    "Monodelphis brevicaudata",
+    "Red-sided opossum"
    ],
    "rank": 7
   },
@@ -24575,7 +24699,8 @@
   {
    "name": "Common yellow-toothed cavy",
    "aliases": [
-    "Galea musteloides"
+    "Galea musteloides",
+    "Yellow-toothed cavy"
    ],
    "rank": 7
   },
@@ -24966,7 +25091,8 @@
   {
    "name": "Bangs's mountain squirrel",
    "aliases": [
-    "Syntheosciurus brochus"
+    "Syntheosciurus brochus",
+    "Mountain squirrel"
    ],
    "rank": 7
   },
@@ -24999,7 +25125,8 @@
    "name": "Eastern rock sengi",
    "aliases": [
     "Elephantulus myurus",
-    "Eastern rock elephant shrew"
+    "Eastern rock elephant shrew",
+    "Rock sengi"
    ],
    "rank": 7
   },
@@ -25114,7 +25241,8 @@
   {
    "name": "Asiatic striped squirrel",
    "aliases": [
-    "Tamiops"
+    "Tamiops",
+    "Striped squirrel"
    ],
    "rank": 7
   },
@@ -25599,7 +25727,8 @@
   {
    "name": "Five-toed pygmy jerboa",
    "aliases": [
-    "Cardiocranius paradoxus"
+    "Cardiocranius paradoxus",
+    "Pygmy jerboa"
    ],
    "rank": 7
   },
@@ -25789,7 +25918,8 @@
   {
    "name": "Philippine forest rat",
    "aliases": [
-    "Rattus everetti"
+    "Rattus everetti",
+    "Forest rat"
    ],
    "rank": 7
   },
@@ -25859,7 +25989,8 @@
   {
    "name": "Sikkim mountain vole",
    "aliases": [
-    "Neodon sikimensis"
+    "Neodon sikimensis",
+    "Mountain vole"
    ],
    "rank": 7
   },
@@ -25888,7 +26019,8 @@
    "name": "Somalian slender mongoose",
    "aliases": [
     "Galerella ochracea",
-    "Somali slender mongoose"
+    "Somali slender mongoose",
+    "Slender mongoose"
    ],
    "rank": 7
   },
@@ -26001,7 +26133,8 @@
    "name": "Aceramarca gracile opossum",
    "aliases": [
     "Gracilinanus aceramarcae",
-    "Aceramarca gracile mouse opossum"
+    "Aceramarca gracile mouse opossum",
+    "Gracile opossum"
    ],
    "rank": 7
   },
@@ -26015,7 +26148,8 @@
   {
    "name": "African bush squirrel",
    "aliases": [
-    "Paraxerus"
+    "Paraxerus",
+    "Bush squirrel"
    ],
    "rank": 7
   },
@@ -26094,7 +26228,8 @@
   {
    "name": "Asian gray shrew",
    "aliases": [
-    "Crocidura attenuata"
+    "Crocidura attenuata",
+    "Gray shrew"
    ],
    "rank": 7
   },
@@ -26163,7 +26298,8 @@
   {
    "name": "Bornean smooth-tailed treeshrew",
    "aliases": [
-    "Dendrogale melanura"
+    "Dendrogale melanura",
+    "Smooth-tailed treeshrew"
    ],
    "rank": 7
   },
@@ -26208,14 +26344,16 @@
    "name": "Cuban flower bat",
    "aliases": [
     "Phyllonycteris poeyi",
-    "Phyllonycteris (Phyllonycteris) poeyi"
+    "Phyllonycteris (Phyllonycteris) poeyi",
+    "Flower bat"
    ],
    "rank": 7
   },
   {
    "name": "Cuban fruit-eating bat",
    "aliases": [
-    "Brachyphylla nana"
+    "Brachyphylla nana",
+    "Fruit-eating bat"
    ],
    "rank": 7
   },
@@ -26248,7 +26386,8 @@
   {
    "name": "Ferreira's spiny tree-rat",
    "aliases": [
-    "Mesomys hispidus"
+    "Mesomys hispidus",
+    "Tree-rat"
    ],
    "rank": 7
   },
@@ -26270,7 +26409,8 @@
   {
    "name": "Gairdner's shrewmouse",
    "aliases": [
-    "Mus pahari"
+    "Mus pahari",
+    "Shrewmouse"
    ],
    "rank": 7
   },
@@ -26289,7 +26429,8 @@
   {
    "name": "Great-tailed triok",
    "aliases": [
-    "Dactylopsila megalura"
+    "Dactylopsila megalura",
+    "Triok"
    ],
    "rank": 7
   },
@@ -27091,7 +27232,8 @@
   {
    "name": "Chinese pygmy dormouse",
    "aliases": [
-    "Typhlomys cinereus"
+    "Typhlomys cinereus",
+    "Pygmy dormouse"
    ],
    "rank": 7
   },
@@ -27148,7 +27290,8 @@
   {
    "name": "Common blossom bat",
    "aliases": [
-    "Syconycteris australis"
+    "Syconycteris australis",
+    "Blossom bat"
    ],
    "rank": 7
   },
@@ -27210,7 +27353,8 @@
     "dzho",
     "zhom",
     "dzomo",
-    "yakow"
+    "yakow",
+    "yattle"
    ],
    "rank": 7
   },
@@ -27300,14 +27444,16 @@
   {
    "name": "Gaumer's spiny pocket mouse",
    "aliases": [
-    "Heteromys gaumeri"
+    "Heteromys gaumeri",
+    "Pocket mouse"
    ],
    "rank": 7
   },
   {
    "name": "Geoffroy's tailless bat",
    "aliases": [
-    "Anoura geoffroyi"
+    "Anoura geoffroyi",
+    "Tailless bat"
    ],
    "rank": 7
   },
@@ -27343,7 +27489,8 @@
    "aliases": [
     "Marmosops incanus",
     "Grey Slender Mouse Opossum",
-    "gray slender mouse opossum"
+    "gray slender mouse opossum",
+    "Slender opossum"
    ],
    "rank": 7
   },
@@ -27774,7 +27921,8 @@
   {
    "name": "Pencil-tailed tree mouse",
    "aliases": [
-    "Chiropodomys"
+    "Chiropodomys",
+    "Tree mouse"
    ],
    "rank": 7
   },
@@ -27801,7 +27949,8 @@
     "N. superba",
     "Niumbaha superba",
     "Chalinolobus superbus",
-    "Glauconycteris superba"
+    "Glauconycteris superba",
+    "Butterfly bat"
    ],
    "rank": 7
   },
@@ -27838,7 +27987,8 @@
    "name": "Red spiny rat",
    "aliases": [
     "Crunomys surifer",
-    "Indomalayan Maxomys"
+    "Indomalayan Maxomys",
+    "Spiny rat"
    ],
    "rank": 7
   },
@@ -27864,7 +28014,8 @@
   {
    "name": "Roach's mouse-tailed dormouse",
    "aliases": [
-    "Myomimus roachi"
+    "Myomimus roachi",
+    "Mouse-tailed dormouse"
    ],
    "rank": 7
   },
@@ -28494,7 +28645,8 @@
   {
    "name": "Big-eared climbing rat",
    "aliases": [
-    "Ototylomys phyllotis"
+    "Ototylomys phyllotis",
+    "Climbing rat"
    ],
    "rank": 7
   },
@@ -28502,7 +28654,8 @@
    "name": "Black bonneted bat",
    "aliases": [
     "Shaw's mastiff bat",
-    "Eumops auripendulus"
+    "Eumops auripendulus",
+    "Bonneted bat"
    ],
    "rank": 7
   },
@@ -28551,7 +28704,8 @@
   {
    "name": "Blazed Luzon shrew-rat",
    "aliases": [
-    "Chrotomys silaceus"
+    "Chrotomys silaceus",
+    "Shrew-rat"
    ],
    "rank": 7
   },
@@ -28701,7 +28855,8 @@
   {
    "name": "Chestnut sac-winged bat",
    "aliases": [
-    "Cormura brevirostris"
+    "Cormura brevirostris",
+    "Sac-winged bat"
    ],
    "rank": 7
   },
@@ -28795,7 +28950,8 @@
   {
    "name": "Cowan's shrew tenrec",
    "aliases": [
-    "Microgale cowani"
+    "Microgale cowani",
+    "Shrew tenrec"
    ],
    "rank": 7
   },
@@ -28960,7 +29116,8 @@
   {
    "name": "Egyptian slit-faced bat",
    "aliases": [
-    "Nycteris thebaica"
+    "Nycteris thebaica",
+    "Slit-faced bat"
    ],
    "rank": 7
   },
@@ -29295,7 +29452,8 @@
   {
    "name": "Ihering's three-striped opossum",
    "aliases": [
-    "Monodelphis iheringi"
+    "Monodelphis iheringi",
+    "Three-striped opossum"
    ],
    "rank": 7
   },
@@ -29367,7 +29525,8 @@
   {
    "name": "Lesser hairy-winged bat",
    "aliases": [
-    "Harpiocephalus harpia"
+    "Harpiocephalus harpia",
+    "Hairy-winged bat"
    ],
    "rank": 7
   },
@@ -30117,7 +30276,8 @@
   {
    "name": "Rothschild's woolly rat",
    "aliases": [
-    "Mallomys rothschildi"
+    "Mallomys rothschildi",
+    "Woolly rat"
    ],
    "rank": 7
   },
@@ -30139,7 +30299,8 @@
   {
    "name": "Salvin's big-eyed bat",
    "aliases": [
-    "Chiroderma salvini"
+    "Chiroderma salvini",
+    "Big-eyed bat"
    ],
    "rank": 7
   },
@@ -30424,7 +30585,8 @@
   {
    "name": "Sundevall's roundleaf bat",
    "aliases": [
-    "Hipposideros caffer"
+    "Hipposideros caffer",
+    "Roundleaf bat"
    ],
    "rank": 7
   },
@@ -31177,7 +31339,8 @@
   {
    "name": "Chinese mole shrew",
    "aliases": [
-    "Anourosorex squamipes"
+    "Anourosorex squamipes",
+    "Mole shrew"
    ],
    "rank": 7
   },
@@ -31254,7 +31417,8 @@
   {
    "name": "Common punaré",
    "aliases": [
-    "Thrichomys apereoides"
+    "Thrichomys apereoides",
+    "Punaré"
    ],
    "rank": 7
   },
@@ -31414,14 +31578,16 @@
   {
    "name": "Dwarf fat-tailed jerboa",
    "aliases": [
-    "Pygeretmus pumilio"
+    "Pygeretmus pumilio",
+    "Fat-tailed jerboa"
    ],
    "rank": 7
   },
   {
    "name": "East African highland shrew",
    "aliases": [
-    "Crocidura allex"
+    "Crocidura allex",
+    "Highland shrew"
    ],
    "rank": 7
   },
@@ -31475,7 +31641,8 @@
   {
    "name": "Ethiopian striped mouse",
    "aliases": [
-    "Muriculus imberbis"
+    "Muriculus imberbis",
+    "Striped mouse"
    ],
    "rank": 7
   },
@@ -31528,7 +31695,8 @@
    "name": "Fawn-footed mosaic-tailed rat",
    "aliases": [
     "Melomys cervinipes",
-    "Fawn-footed melomys"
+    "Fawn-footed melomys",
+    "Mosaic-tailed rat"
    ],
    "rank": 7
   },
@@ -31542,7 +31710,8 @@
   {
    "name": "Fire-footed rope squirrel",
    "aliases": [
-    "Funisciurus pyrropus"
+    "Funisciurus pyrropus",
+    "Rope squirrel"
    ],
    "rank": 7
   },
@@ -31633,7 +31802,8 @@
   {
    "name": "Gervais's funnel-eared bat",
    "aliases": [
-    "Nyctiellus lepidus"
+    "Nyctiellus lepidus",
+    "Funnel-eared bat"
    ],
    "rank": 7
   },
@@ -31683,7 +31853,8 @@
   {
    "name": "Gould's wattled bat",
    "aliases": [
-    "Chalinolobus gouldii"
+    "Chalinolobus gouldii",
+    "Wattled bat"
    ],
    "rank": 7
   },
@@ -31995,7 +32166,8 @@
   {
    "name": "Kashmir cave bat",
    "aliases": [
-    "Myotis longipes"
+    "Myotis longipes",
+    "Cave bat"
    ],
    "rank": 7
   },
@@ -32147,7 +32319,8 @@
   {
    "name": "Little pied bat",
    "aliases": [
-    "Chalinolobus picatus"
+    "Chalinolobus picatus",
+    "Pied bat"
    ],
    "rank": 7
   },
@@ -32425,7 +32598,8 @@
   {
    "name": "Naked-rumped pouched bat",
    "aliases": [
-    "Saccolaimus saccolaimus"
+    "Saccolaimus saccolaimus",
+    "Pouched bat"
    ],
    "rank": 7
   },
@@ -32928,7 +33102,8 @@
   {
    "name": "Rufous dog-faced bat",
    "aliases": [
-    "Molossops neglectus"
+    "Molossops neglectus",
+    "Dog-faced bat"
    ],
    "rank": 7
   },
@@ -33500,14 +33675,16 @@
   {
    "name": "White-tailed antsangy",
    "aliases": [
-    "Brachytarsomys albicauda"
+    "Brachytarsomys albicauda",
+    "Antsangy"
    ],
    "rank": 7
   },
   {
    "name": "White-tailed olalla rat",
    "aliases": [
-    "Olallamys albicauda"
+    "Olallamys albicauda",
+    "Olalla rat"
    ],
    "rank": 7
   },
@@ -33542,7 +33719,8 @@
   {
    "name": "Woosnam's broad-headed mouse",
    "aliases": [
-    "Zelotomys woosnami"
+    "Zelotomys woosnami",
+    "Broad-headed mouse"
    ],
    "rank": 7
   },
@@ -33563,7 +33741,8 @@
   {
    "name": "Yellow-haired hill rat",
    "aliases": [
-    "Bunomys chrysocomus"
+    "Bunomys chrysocomus",
+    "Hill rat"
    ],
    "rank": 7
   },
@@ -33607,7 +33786,8 @@
     "Olivier's shrew",
     "Mann's musk shrew",
     "Crocidura olivieri",
-    "Euchareena's musk shrew"
+    "Euchareena's musk shrew",
+    "Giant shrew"
    ],
    "rank": 7
   },
@@ -33881,7 +34061,8 @@
   {
    "name": "Black dwarf porcupine",
    "aliases": [
-    "Coendou nycthemera"
+    "Coendou nycthemera",
+    "Dwarf porcupine"
    ],
    "rank": 7
   },
@@ -34328,7 +34509,8 @@
   {
    "name": "Davy's naked-backed bat",
    "aliases": [
-    "Pteronotus davyi"
+    "Pteronotus davyi",
+    "Naked-backed bat"
    ],
    "rank": 7
   },
@@ -34881,7 +35063,8 @@
    "name": "Hodgson's brown-toothed shrew",
    "aliases": [
     "Episoriculus caudatus",
-    "Hodgsons's brown-toothed shrew"
+    "Hodgsons's brown-toothed shrew",
+    "Brown-toothed shrew"
    ],
    "rank": 7
   },
@@ -35087,7 +35270,8 @@
   {
    "name": "Leach's single leaf bat",
    "aliases": [
-    "Monophyllus redmani"
+    "Monophyllus redmani",
+    "Leaf bat"
    ],
    "rank": 7
   },
@@ -35122,7 +35306,8 @@
   {
    "name": "Lesser hamster-rat",
    "aliases": [
-    "Beamys hindei"
+    "Beamys hindei",
+    "Hamster-rat"
    ],
    "rank": 7
   },
@@ -35214,7 +35399,8 @@
   {
    "name": "Little yellow-shouldered bat",
    "aliases": [
-    "Sturnira lilium"
+    "Sturnira lilium",
+    "Yellow-shouldered bat"
    ],
    "rank": 7
   },
@@ -35233,7 +35419,8 @@
   {
    "name": "Long-tailed mountain rat",
    "aliases": [
-    "Niviventer rapit"
+    "Niviventer rapit",
+    "Mountain rat"
    ],
    "rank": 7
   },
@@ -35280,7 +35467,8 @@
    "aliases": [
     "Luzon batomys",
     "Batomys granti",
-    "Luzon Hairy-tailed Rat"
+    "Luzon Hairy-tailed Rat",
+    "Hairy-tailed rat"
    ],
    "rank": 7
   },
@@ -35472,7 +35660,9 @@
     "Miacini",
     "Cynoidei",
     "Eucreodi",
-    "Miacinae"
+    "Miacinae",
+    "Miacoidae",
+    "Miiacidae"
    ],
    "rank": 7
   },
@@ -35862,7 +36052,8 @@
    "name": "Panay cloudrunner",
    "aliases": [
     "Crateromys heaneyi",
-    "Panay bushy-tailed cloud rat"
+    "Panay bushy-tailed cloud rat",
+    "Cloudrunner"
    ],
    "rank": 7
   },
@@ -35882,7 +36073,8 @@
   {
    "name": "Parnell's mustached bat",
    "aliases": [
-    "Pteronotus parnellii"
+    "Pteronotus parnellii",
+    "Mustached bat"
    ],
    "rank": 7
   },
@@ -35923,7 +36115,8 @@
    "name": "Peters's disk-winged bat",
    "aliases": [
     "Thyroptera discifera",
-    "Peter's disk-winged bat"
+    "Peter's disk-winged bat",
+    "Disk-winged bat"
    ],
    "rank": 7
   },
@@ -36342,7 +36535,8 @@
   {
    "name": "South African pouched mouse",
    "aliases": [
-    "Saccostomus campestris"
+    "Saccostomus campestris",
+    "Pouched mouse"
    ],
    "rank": 7
   },
@@ -36363,7 +36557,8 @@
   {
    "name": "Southern African vlei rat",
    "aliases": [
-    "Otomys irroratus"
+    "Otomys irroratus",
+    "Vlei rat"
    ],
    "rank": 7
   },
@@ -36598,7 +36793,8 @@
   {
    "name": "Tomes's sword-nosed bat",
    "aliases": [
-    "Lonchorhina aurita"
+    "Lonchorhina aurita",
+    "Sword-nosed bat"
    ],
    "rank": 7
   },
@@ -36811,7 +37007,8 @@
   {
    "name": "White-throated round-eared bat",
    "aliases": [
-    "Lophostoma silvicolum"
+    "Lophostoma silvicolum",
+    "Round-eared bat"
    ],
    "rank": 7
   },
@@ -37318,7 +37515,8 @@
   {
    "name": "Buffy broad-nosed bat",
    "aliases": [
-    "Platyrrhinus infuscus"
+    "Platyrrhinus infuscus",
+    "Broad-nosed bat"
    ],
    "rank": 7
   },
@@ -37627,7 +37825,8 @@
   {
    "name": "Darwin's leaf-eared mouse",
    "aliases": [
-    "Phyllotis darwini"
+    "Phyllotis darwini",
+    "Leaf-eared mouse"
    ],
    "rank": 7
   },
@@ -37707,14 +37906,16 @@
   {
    "name": "Eastern forest bat",
    "aliases": [
-    "Vespadelus pumilus"
+    "Vespadelus pumilus",
+    "Forest bat"
    ],
    "rank": 7
   },
   {
    "name": "Eastern small-footed myotis",
    "aliases": [
-    "Myotis leibii"
+    "Myotis leibii",
+    "Small-footed myotis"
    ],
    "rank": 7
   },
@@ -38006,7 +38207,8 @@
   {
    "name": "Gregarious short-tailed rat",
    "aliases": [
-    "Brachyuromys ramirohitra"
+    "Brachyuromys ramirohitra",
+    "Short-tailed rat"
    ],
    "rank": 7
   },
@@ -38510,7 +38712,8 @@
   {
    "name": "Long-nosed hocicudo",
    "aliases": [
-    "Oxymycterus nasutus"
+    "Oxymycterus nasutus",
+    "Hocicudo"
    ],
    "rank": 7
   },
@@ -38569,7 +38772,8 @@
   {
    "name": "Lowland long-nosed squirrel",
    "aliases": [
-    "Hyosciurus ileile"
+    "Hyosciurus ileile",
+    "Long-nosed squirrel"
    ],
    "rank": 7
   },
@@ -38775,7 +38979,8 @@
   {
    "name": "Mongolian silver vole",
    "aliases": [
-    "Alticola semicanus"
+    "Alticola semicanus",
+    "Silver vole"
    ],
    "rank": 7
   },
@@ -39114,7 +39319,8 @@
   {
    "name": "Painted big-eared mouse",
    "aliases": [
-    "Auliscomys pictus"
+    "Auliscomys pictus",
+    "Big-eared mouse"
    ],
    "rank": 7
   },
@@ -39233,7 +39439,8 @@
    "name": "Peters's trumpet-eared bat",
    "aliases": [
     "Phoniscus jagorii",
-    "Peter's Trumpet-eared Bat"
+    "Peter's Trumpet-eared Bat",
+    "Trumpet-eared bat"
    ],
    "rank": 7
   },
@@ -39785,7 +39992,8 @@
   {
    "name": "Striped hairy-nosed bat",
    "aliases": [
-    "Mimon crenulatum"
+    "Mimon crenulatum",
+    "Hairy-nosed bat"
    ],
    "rank": 7
   },
@@ -40306,7 +40514,8 @@
   {
    "name": "Alston's brown mouse",
    "aliases": [
-    "Scotinomys teguina"
+    "Scotinomys teguina",
+    "Brown mouse"
    ],
    "rank": 7
   },
@@ -40320,14 +40529,16 @@
   {
    "name": "Altiplano chinchilla mouse",
    "aliases": [
-    "Chinchillula sahamae"
+    "Chinchillula sahamae",
+    "Chinchilla mouse"
    ],
    "rank": 7
   },
   {
    "name": "Amazonian marsh rat",
    "aliases": [
-    "Holochilus sciureus"
+    "Holochilus sciureus",
+    "Marsh rat"
    ],
    "rank": 7
   },
@@ -40379,7 +40590,8 @@
   {
    "name": "Angolan hairy bat",
    "aliases": [
-    "Cistugo seabrae"
+    "Cistugo seabrae",
+    "Hairy bat"
    ],
    "rank": 7
   },
@@ -40774,7 +40986,8 @@
    "name": "Bronze sprite",
    "aliases": [
     "Arielulus circumdatus",
-    "Black-gilded pipistrelle"
+    "Black-gilded pipistrelle",
+    "Sprite"
    ],
    "rank": 7
   },
@@ -41043,7 +41256,8 @@
   {
    "name": "Common thick-thumbed bat",
    "aliases": [
-    "Glischropus tylopus"
+    "Glischropus tylopus",
+    "Thick-thumbed bat"
    ],
    "rank": 7
   },
@@ -41293,7 +41507,8 @@
   {
    "name": "Elegant margareta rat",
    "aliases": [
-    "Margaretamys elegans"
+    "Margaretamys elegans",
+    "Margareta rat"
    ],
    "rank": 7
   },
@@ -41455,7 +41670,8 @@
   {
    "name": "Fox's shaggy rat",
    "aliases": [
-    "Dasymys foxi"
+    "Dasymys foxi",
+    "Shaggy rat"
    ],
    "rank": 7
   },
@@ -42036,7 +42252,8 @@
   {
    "name": "Lesser dog-like bat",
    "aliases": [
-    "Peropteryx macrotis"
+    "Peropteryx macrotis",
+    "Dog-like bat"
    ],
    "rank": 7
   },
@@ -42155,14 +42372,16 @@
   {
    "name": "Long-tailed armored tree-rat",
    "aliases": [
-    "Makalata macrura"
+    "Makalata macrura",
+    "Armored tree-rat"
    ],
    "rank": 7
   },
   {
    "name": "Long-tailed mountain shrew",
    "aliases": [
-    "Episoriculus macrurus"
+    "Episoriculus macrurus",
+    "Mountain shrew"
    ],
    "rank": 7
   },
@@ -42644,7 +42863,8 @@
   {
    "name": "Olive montane mouse",
    "aliases": [
-    "Aepeomys lugens"
+    "Aepeomys lugens",
+    "Montane mouse"
    ],
    "rank": 7
   },
@@ -42974,7 +43194,8 @@
   {
    "name": "Roberts's flat-headed bat",
    "aliases": [
-    "Sauromys petrophilus"
+    "Sauromys petrophilus",
+    "Flat-headed bat"
    ],
    "rank": 7
   },
@@ -43017,7 +43238,8 @@
   {
    "name": "Rusty-bellied brush-furred rat",
    "aliases": [
-    "Lophuromys sikapusi"
+    "Lophuromys sikapusi",
+    "Brush-furred rat"
    ],
    "rank": 7
   },
@@ -43152,7 +43374,9 @@
   },
   {
    "name": "Sicista concolor",
-   "aliases": [],
+   "aliases": [
+    "Concolor"
+   ],
    "rank": 7
   },
   {
@@ -43397,7 +43621,8 @@
   {
    "name": "Sulawesi tiny shrew",
    "aliases": [
-    "Crocidura levicula"
+    "Crocidura levicula",
+    "Tiny shrew"
    ],
    "rank": 7
   },
@@ -43466,7 +43691,8 @@
   {
    "name": "Tanala tufted-tailed rat",
    "aliases": [
-    "Eliurus tanala"
+    "Eliurus tanala",
+    "Tufted-tailed rat"
    ],
    "rank": 7
   },
@@ -44172,7 +44398,8 @@
   {
    "name": "Bougainville naked-tailed rat",
    "aliases": [
-    "Solomys salebrosus"
+    "Solomys salebrosus",
+    "Naked-tailed rat"
    ],
    "rank": 7
   },
@@ -44391,7 +44618,8 @@
   {
    "name": "Common rufous-nosed rat",
    "aliases": [
-    "Oenomys hypoxanthus"
+    "Oenomys hypoxanthus",
+    "Rufous-nosed rat"
    ],
    "rank": 7
   },
@@ -44489,7 +44717,8 @@
   {
    "name": "Dark-winged lesser house bat",
    "aliases": [
-    "Scotoecus hirundo"
+    "Scotoecus hirundo",
+    "House bat"
    ],
    "rank": 7
   },
@@ -44653,7 +44882,8 @@
   {
    "name": "Eisentraut's mouse shrew",
    "aliases": [
-    "Myosorex eisentrauti"
+    "Myosorex eisentrauti",
+    "Mouse shrew"
    ],
    "rank": 7
   },
@@ -44720,7 +44950,8 @@
   {
    "name": "Ethiopian narrow-headed rat",
    "aliases": [
-    "Stenocephalemys albocaudata"
+    "Stenocephalemys albocaudata",
+    "Narrow-headed rat"
    ],
    "rank": 7
   },
@@ -44932,7 +45163,8 @@
   {
    "name": "Greater large-headed shrew",
    "aliases": [
-    "Paracrocidura maxima"
+    "Paracrocidura maxima",
+    "Large-headed shrew"
    ],
    "rank": 7
   },
@@ -45023,7 +45255,8 @@
   {
    "name": "Hairy-tailed bolo mouse",
    "aliases": [
-    "Necromys lasiurus"
+    "Necromys lasiurus",
+    "Bolo mouse"
    ],
    "rank": 7
   },
@@ -45072,7 +45305,8 @@
   {
    "name": "Hispaniolan edible rat",
    "aliases": [
-    "Brotomys voratus"
+    "Brotomys voratus",
+    "Edible rat"
    ],
    "rank": 7
   },
@@ -45353,7 +45587,8 @@
   {
    "name": "Large false serotine",
    "aliases": [
-    "Hesperoptenus tomesi"
+    "Hesperoptenus tomesi",
+    "False serotine"
    ],
    "rank": 7
   },
@@ -45981,7 +46216,8 @@
   {
    "name": "Northern Palawan tree squirrel",
    "aliases": [
-    "Sundasciurus juvencus"
+    "Sundasciurus juvencus",
+    "Tree squirrel"
    ],
    "rank": 7
   },
@@ -46011,7 +46247,8 @@
   {
    "name": "Northern rock mouse",
    "aliases": [
-    "Peromyscus nasutus"
+    "Peromyscus nasutus",
+    "Rock mouse"
    ],
    "rank": 7
   },
@@ -46481,7 +46718,8 @@
   {
    "name": "Robbins's tateril",
    "aliases": [
-    "Taterillus arenarius"
+    "Taterillus arenarius",
+    "Tateril"
    ],
    "rank": 7
   },
@@ -46777,7 +47015,8 @@
   {
    "name": "Southern little yellow-eared bat",
    "aliases": [
-    "Vampyressa pusilla"
+    "Vampyressa pusilla",
+    "Yellow-eared bat"
    ],
    "rank": 7
   },
@@ -47706,7 +47945,8 @@
   {
    "name": "Butiaba naked-tailed shrew",
    "aliases": [
-    "Crocidura littoralis"
+    "Crocidura littoralis",
+    "Naked-tailed shrew"
    ],
    "rank": 7
   },
@@ -47773,7 +48013,8 @@
   {
    "name": "Central Mexican broad-clawed shrew",
    "aliases": [
-    "Cryptotis alticola"
+    "Cryptotis alticola",
+    "Broad-clawed shrew"
    ],
    "rank": 7
   },
@@ -48109,14 +48350,16 @@
   {
    "name": "Eastern chestnut mouse",
    "aliases": [
-    "Pseudomys gracilicaudatus"
+    "Pseudomys gracilicaudatus",
+    "Chestnut mouse"
    ],
    "rank": 7
   },
   {
    "name": "Eastern small-toothed rat",
    "aliases": [
-    "Macruromys major"
+    "Macruromys major",
+    "Small-toothed rat"
    ],
    "rank": 7
   },
@@ -48358,7 +48601,8 @@
   {
    "name": "Goldman's water mouse",
    "aliases": [
-    "Rheomys raptor"
+    "Rheomys raptor",
+    "Water mouse"
    ],
    "rank": 7
   },
@@ -48706,7 +48950,8 @@
   {
    "name": "Isarog striped shrew-rat",
    "aliases": [
-    "Chrotomys gonzalesi"
+    "Chrotomys gonzalesi",
+    "Striped shrew-rat"
    ],
    "rank": 7
   },
@@ -49595,7 +49840,8 @@
   {
    "name": "Olrog's chaco mouse",
    "aliases": [
-    "Andalgalomys olrogi"
+    "Andalgalomys olrogi",
+    "Chaco mouse"
    ],
    "rank": 7
   },
@@ -50935,7 +51181,8 @@
   {
    "name": "Brazilian arboreal mouse",
    "aliases": [
-    "Rhagomys rufescens"
+    "Rhagomys rufescens",
+    "Arboreal mouse"
    ],
    "rank": 7
   },
@@ -51170,7 +51417,8 @@
   {
    "name": "Delectable soft-furred mouse",
    "aliases": [
-    "Praomys delectorum"
+    "Praomys delectorum",
+    "Soft-furred mouse"
    ],
    "rank": 7
   },
@@ -52996,7 +53244,8 @@
   {
    "name": "Western pebble-mound mouse",
    "aliases": [
-    "Pseudomys chapmani"
+    "Pseudomys chapmani",
+    "Pebble-mound mouse"
    ],
    "rank": 7
   },
@@ -53038,7 +53287,8 @@
   {
    "name": "Yellow isthmus rat",
    "aliases": [
-    "Isthmomys flavidus"
+    "Isthmomys flavidus",
+    "Isthmus rat"
    ],
    "rank": 7
   },
@@ -53261,7 +53511,8 @@
   {
    "name": "Blunt-toothed giant hutia",
    "aliases": [
-    "Amblyrhiza inundata"
+    "Amblyrhiza inundata",
+    "Giant hutia"
    ],
    "rank": 7
   },
@@ -53541,7 +53792,8 @@
   {
    "name": "Eastern false pipistrelle",
    "aliases": [
-    "Falsistrellus tasmaniensis"
+    "Falsistrellus tasmaniensis",
+    "False pipistrelle"
    ],
    "rank": 7
   },
@@ -54853,7 +55105,8 @@
   {
    "name": "Vanzolini's bald-faced saki",
    "aliases": [
-    "Pithecia vanzolinii"
+    "Pithecia vanzolinii",
+    "Bald-faced saki"
    ],
    "rank": 7
   },
@@ -54900,7 +55153,8 @@
    "aliases": [
     "H. abbotti",
     "Hylobates abbotti",
-    "Abbot's Gray Gibbon"
+    "Abbot's Gray Gibbon",
+    "Grey gibbon"
    ],
    "rank": 7
   },
@@ -56719,7 +56973,8 @@
   {
    "name": "Arroyo of Paradise brucie",
    "aliases": [
-    "Brucepattersonius paradisus"
+    "Brucepattersonius paradisus",
+    "Brucie"
    ],
    "rank": 7
   },
@@ -57264,7 +57519,8 @@
   {
    "name": "Lesser short-tailed gerbil",
    "aliases": [
-    "Dipodillus simoni"
+    "Dipodillus simoni",
+    "Short-tailed gerbil"
    ],
    "rank": 7
   },
@@ -58038,7 +58294,10 @@
     "Fur-farm fox",
     "Vulpes fulvus",
     "Vulpes vulpes fulva",
-    "American silver fox"
+    "American silver fox",
+    "Vulpes vulpes fulvus",
+    "East American red fox",
+    "North American red fox"
    ],
    "rank": 7
   },

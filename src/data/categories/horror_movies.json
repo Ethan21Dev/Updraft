@@ -2,7 +2,7 @@
  "id": "horror_movies",
  "prompt": "Name a horror movie",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "The Shining",
@@ -14264,9 +14264,7 @@
   },
   {
    "name": "Jack-O",
-   "aliases": [
-    "Jack-O Lantern"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -16738,6 +16736,11 @@
    "rank": 7
   },
   {
+   "name": "V/H/S/99",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "V/H/S/Beyond",
    "aliases": [],
    "rank": 7
@@ -18786,9 +18789,7 @@
   },
   {
    "name": "The Long Night",
-   "aliases": [
-    "The Coven"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -19133,11 +19134,6 @@
   },
   {
    "name": "Under the Bed",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "V/H/S/99",
    "aliases": [],
    "rank": 7
   },
@@ -23041,6 +23037,11 @@
    "rank": 7
   },
   {
+   "name": "Garden of Love",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Garden of the Dead",
    "aliases": [],
    "rank": 7
@@ -26187,6 +26188,11 @@
    "rank": 7
   },
   {
+   "name": "Cocaine Shark",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Come Back to Me",
    "aliases": [],
    "rank": 7
@@ -26902,11 +26908,6 @@
   },
   {
    "name": "Gamebox 1.0",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Garden of Love",
    "aliases": [],
    "rank": 7
   },
@@ -30003,7 +30004,165 @@
    "rank": 7
   },
   {
+   "name": "12 'O' Clock",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "14 Vileyrey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "39: A Film by Carroll McKane",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "3rd Night",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Resentful Woman",
+   "aliases": [
+    "Resentful Woman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "A Room to Die For",
+   "aliases": [
+    "Room To Die For"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "A Savannah Haunting",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Self-Induced Hallucination",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Wicked Ghost II: The Fear",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A Wounded Fawn",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "AMFAD All My Friends Are Dead",
+   "aliases": [
+    "AMFAD",
+    "#AMFAD",
+    "#AMFAD All My Friends Are Dead"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aaaah",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aagaah: The Warning",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aake",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aakhir Kaun Thi Woh?",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aakramana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aayiram Jenmangal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Abraham's Boys",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Abruptio",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aghathiyaa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alena",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alien Invasion Arizona",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "All Light Will End",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "All You Need Is Blood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alleluia! The Devil's Carnival",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Altered Minds",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Altered Perceptions",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alterscape",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Amavas Ki Raat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "American Dollhouse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "American Refugee",
    "aliases": [],
    "rank": 7
   },
@@ -30018,7 +30177,321 @@
    "rank": 7
   },
   {
+   "name": "An Eye for an Eye",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "An Taibhse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ang Pamana: The Inheritance",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Animosity",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Antidote",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Anveshana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aparichithan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aquanoids",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Araamagu Dhonkamana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arachnicide",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Army of the Dead",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Artifacts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "As Night Falls",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Assault of Darkness",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aswang",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Athey Kangal",
+   "aliases": [
+    "Adhey Kangal"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Atomic Brain Invasion",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Attack of the Killer Hog",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Automatons",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ax 'Em",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Babangluksa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bad Candy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bakchha",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Banal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Basement",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Batshorik",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Batsu Game 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Beast No More",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Behind the Wall",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bell Witch: The Movie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Beyond the Woods",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bhanupriya Bhooter Hotel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bhootpori",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "BiXian Panic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Big Daddy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Binge & Purge",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bite Me!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Black Magic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Black Magic Woman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Black Mountain Side",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Black Sheeps",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Black Water Vampire",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blackwood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blood Honey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blood Legacy",
+   "aliases": [
+    "Legacy of Blood"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Blood Orgy of the Leather Girls",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blood Orgy of the She-Devils",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blood Punch",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blood Ranch",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blood Ties",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blood and Donuts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blood for Irina",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blood of Ghastly Horror",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bloodsucking Cinema",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bloodthirsty",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bloody Doll",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Boogeyman Pop",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bou Buttu Bhuta",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Brain of Blood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Broken Springs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bryan Loves You",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Buffet Infinity",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bunshinsaba 3",
    "aliases": [],
    "rank": 7
   },
@@ -30028,7 +30501,708 @@
    "rank": 7
   },
   {
+   "name": "Call Girl of Cthulhu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cam2Cam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Camp Blood: The Musical",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Canceled",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Candy Land",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cannibal Mukbang",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Capulina contra las momias",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Carnage for Christmas",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Carnies",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Case of the Full Moon Murders",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Central Park",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chainsaw Scumfuck",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chehra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chemistry",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chloe, Love Is Calling You",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chompa Toung",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chop",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Christmas at the Kringles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chō Akunin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cinderella's Curse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Classroom 6",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Claustrophobia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Closed Doors Village",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Closet Space",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Coffin Baby",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cold Light of Day",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Colonel Panics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Come Out and Play",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Come Play with Me",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Condemned",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Continuance",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Convergence",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cope",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cornered!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Corporate Retreat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Corpse Party Book of Shadows",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crazy as Hell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Criminal Audition",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Criminally Insane 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Croaked: Frog Monster from Hell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cross Bearer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cruise Into Terror",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Crush",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Curse of Simba",
+   "aliases": [
+    "Curse of the Voodoo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Curse of the Cannibal Confederates",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Curse of the Stone Hand",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Curse of the Witching Tree",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Curse of the Zodiac",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cycle Psycho",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cyclops",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "D.C. Sniper",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Daddy's Little Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dagim",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Damned by Dawn",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dante's Hell Animated",
+   "aliases": [
+    "Dante's Inferno Animated"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Danur: The Last Chapter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dark August",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dark Feed",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dark Fields",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dark Nature",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dark Universe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Darken",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Darkness Rising",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Darling 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Days of Darkness",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dead Air",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dead Kansas",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dead Moon Rising",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dead On: The Life and Cinema of George A. Romero",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dead Roses",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dead Souls",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dead Wood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Deadly Love",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Deadly Revisions",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dear Dead Delilah",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Death Dive",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Death Do Us Part",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Death Is Here 3",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Death Is a Number",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Death Walks",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Death by Dialogue",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Death of Evil",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Death of a Vlogger",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Decapoda Shock",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Demented Death Farm Massacre",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Demon of Paradise",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Demonic Beauty",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Detour",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Devil May Call",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Devil Returns",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Devil in My Ride",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Devil's Highway",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Devil's Night: Dawn of the Nain Rouge",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Devil's Partner",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Devilwood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dhauvath",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dhonkamana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Diary of a Cannibal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dig",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dig Two Graves",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Do Not Disturb",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Doctor Death: Seeker of Souls",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Doctor Dracula",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Don't Go in the Woods",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Don't Leave Home",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Don't Let the Devil In",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Don't Open the Door!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dr. Chopper",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dr. Terror's Gallery of Horrors",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dreamland",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Drifter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dweller",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "E Re'ah Fahu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Easter Bunny, Kill! Kill!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Edges of Darkness",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Edhathuru",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eel Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Effects",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "El Buen Pedro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Elfie Hopkins",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Encounter with the Unknown",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "English Padam",
+   "aliases": [
+    "Aangila Padam"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Escape from Hell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Espectro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eternity",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Evangeline",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eveless",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Evil Ambitions",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Evil Cat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Evil Come, Evil Go",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Evil Dead Trap 3: Broken Love Killer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Evil Streets",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Evil Things",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Evil Town",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Evil Weed",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Evils of the Night",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Excess Flesh",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Exit Humanity",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eynaa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "F",
    "aliases": [],
    "rank": 7
   },
@@ -30038,7 +31212,612 @@
    "rank": 7
   },
   {
+   "name": "Family Demons",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fangoria Blood Drive",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fathis Handhuvaru",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fathis Handhuvaruge Feshun 3D",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fear Below",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fever Night aka Band of Satanic Outsiders",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Final Draft",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Firegate",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flower's Curse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flowing",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fog Warning",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "For Sale by Owner",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Forest of the Damned 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Forest of the Dead",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Forever",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Forgiveness",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Found Footage 3D",
+   "aliases": [
+    "Found Footage"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Four Boxes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Freaks Part II",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Frozen Kiss",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fury of the Demon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gakkō no Kaidan 4",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gallery of Fear",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Game of Death",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Get Out Alive",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ghabadkund",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ghastly",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ghost Stories of Wanderer at Honjo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ghost of Saga Mansion",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ghost-Cat Wall of Hatred",
+   "aliases": [
+    "The Ghost-Cat Cursed Wall"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ghost-Cat of Arima Palace",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ghosts Don't Exist",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ginihila",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Godmonster of Indian Flats",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Good Will Evil",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Grafted",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Grave Robbers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Grave Tales",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Grindstone Road",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guni-Guni",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gunin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Guns of El Chupacabra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "H Project",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hallowarrior",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Halloweenight",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Handhu Keytha",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Harbinger",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hatred",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Haunted Lighthouse",
+   "aliases": [
+    "R.L. Stine's Haunted Lighthouse 4-D"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Haunted Rooh",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Haunting Love",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Haunts",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hazmat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Head Cases: Serial Killers in the Delaware Valley",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hell Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hell Has No Boundary",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hell Hunters",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hell's Half Acre",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hellbilly 58",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hellbreeder",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hellfire",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hellgate",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Her Summer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hive",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hobbs End",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hollows Grove",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Home Sick",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hood of the Living Dead",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Horror High",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Horror House on Highway 5",
+   "aliases": [
+    "Horror House on Highway Five"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hotal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hotel Infierno",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "House by the Lake",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "House of Bodies",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "House of Shadows",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "House of the Damned",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "House on the Hill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hukuru Vileyrey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hunting for Shadows",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hysterical Psycho",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Am a Ghost",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Am the Ripper",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Can See You",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Dismember Mama",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Live Here Now",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Pass for Human",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I Survived a Zombie Holocaust",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "I'll Bury You Tomorrow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ice Queen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ice from the Sun",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Igor and the Lunatics",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "In the Fire",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "InAlienable",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Inn of the Damned",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Inner Demons",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Insaan Bana Shaitan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Invitation to Hell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Isle of Doom",
+   "aliases": [
+    "The Island of Doom"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Isolate",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ithaqua",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jacaranda Joe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jack O'Lantern",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jacob's Hammer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jaws in Japan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jelangkung",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jennifer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jersey Odysseys: Legend of the Blue Hole",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jessicka Rabid",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jinn 3",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jinni",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jithan 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Judas Ghost",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Juego de niños",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Julia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jupia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kadaicha",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kakak",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kankal",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Karem the Possession",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Karma",
    "aliases": [],
    "rank": 7
   },
@@ -30048,7 +31827,445 @@
    "rank": 7
   },
   {
+   "name": "Keo Pneik Somnob Jet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Khalaas",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Khatra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Khooni Bistar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Khooni Darinda",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Khooni Shikanja",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kijsada Paradise",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Kill Devil",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Killer Motel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Killer Pickton",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Killing Car",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Killing Ground",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Killing Spree",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kinavalli",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Klokker i måneskinn",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kokkuri-san: Gekijoban",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Krasue Valentine",
+   "aliases": [
+    "Ghost of Valentine"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kryptic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kuhveriakee Kaakuhey?",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kulimlim",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kuntilanak 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kuntilanak 3",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kutob",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kyrsyä – Tuftland",
+   "aliases": [
+    "Tuftland"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kyuketsu Onsen e Yokoso",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "L'Autre",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "L'ang Khum Proloeng",
+   "aliases": [
+    "La'eng Kum Prolung"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "La endemoniada",
+   "aliases": [
+    "Endemoniada"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lake Eerie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lake Michigan Monster",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Last Rites of the Dead",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Last Straw",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Late Night Double Feature",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lead Me Astray",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Legend of the Hillbilly Butcher",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Let the Wrong One In",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Let's Be Evil",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lingering",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Linnaisten vihreä kamari",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lisa",
+   "aliases": [
+    "Liza"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Little Bites",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Live Animals",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Livestock",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Living Among Us",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lock Up Your Daughters",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "London Voodoo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lonely Island",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lonely Joe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Loopy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lord of Tears",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lost Harmony",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lovely, Dark, and Deep",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lucky Bastard",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "M.O.M. Mothers of Monsters",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Machine Head",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Macumba Love",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mag-ingat Ka Sa... Kulam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Malicious",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Manasariyathe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mang Kepweng Returns",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mantra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Margaux",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maria Leonora Teresa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mark of the Damned",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Marma",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Marshmallow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Massage Parlor Murders!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Massagist",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Matriarch",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Medea",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Meera Jaakirathai",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mendhamuge Evaguthu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mercilessly Betrayed",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "MexZombies",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mi Hiyy Keekkuraanee?",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mid-July Days",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Midnight Hair",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Midnight Microblog",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Midnight Train",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mike & Fred vs The Dead",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mil Mascaras vs. the Aztec Mummy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Missionary",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moksha",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moloch",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mona: Jinn-2",
+   "aliases": [
+    "Mona",
+    "Jinn 2"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Monsters Crash the Pajama Party",
    "aliases": [],
    "rank": 7
   },
@@ -30058,12 +32275,678 @@
    "rank": 7
   },
   {
+   "name": "Moonnamathoral",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mountaintop Motel Massacre",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Muckman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mudborn",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Munger Road",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Murdaa Ghar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Murder 101",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "MurderDrome",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mustang Sally",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mutilation Mile",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "My Ambition",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mysterious Island 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Naan Aval Adhu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nagai Go no Kowai Zone 2: Senki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nagai Go no Kowai Zone: Kaiki",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nagesh Thiraiyarangam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nailbiter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Naked Evil",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Necropolis, They Will Be Ashes But Still Will Feel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Neelambari",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nenjam Marappathillai",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "New Life",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nieng Arp",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Night Comes Too Soon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Night Creature",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Night Fright",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Night Owl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Night Patrol",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Night People",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Night Screams",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Night of Fear",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Night of the Cobra Woman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Night of the Tommyknockers",
+   "aliases": [
+    "Tommyknockers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Night's End",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nightlight",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nightmare Man",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nikos the Impaler",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nite Tales: The Movie",
+   "aliases": [
+    "Nite Tales"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nocturna: Granddaughter of Dracula",
+   "aliases": [
+    "Nocturna"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nu-Meri: Book of the New Spawn",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nurse Sherri",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Occult",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "October Moon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Offerings",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Old 37",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Om Shanthi Om",
+   "aliases": [
+    "Om Shanti Om"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Online Murder",
+   "aliases": [
+    "Ghatle Online"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Orr Eravuu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Outback Revenge",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Overhill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Paavathin Sambalam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pagalil Pournami",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Party Line",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Patayin Mo Sa Sindak Si Barbara",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Patayin sa Sindak si Barbara",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Patient X",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pechi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pengantin Iblis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Perkins' 14",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pillai Nila",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pisaasu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Plastic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pod",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Point of Terror",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Police Complaint",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pop Punk Zombies",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pop Skull",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Porn of the Dead",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Possessed II",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pridyider",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Private Number",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pro Wrestlers vs Zombies",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Queen of Bones",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rajathi Rojakili",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Raktharakshassu 3D",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ravager",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Raw Force",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Red Billabong",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Red Blooded American Girl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Red Kingdom Rising",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Red Letter Day",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Red Rose",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Red Velvet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Remodelled Beauty",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Resonnances",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Restless Waters, Shivering Lights",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Resureksyon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Resurrecting: The Street Walker",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Retribution",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Reyvumun",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ricky 6",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rise of the Zombie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rites of Passage",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rites of Spring",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Roadside",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Robert Reborn",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rock Springs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rocktober Blood",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rosario",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Round the Decay",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sabdham",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sadik 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Saint Martyrs of the Damned",
+   "aliases": [
+    "Saints-Martyrs-des-Damnés"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sakthi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sandhuravirey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sandhuravirey 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Santa Claws",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sar Kati Laash",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Satan Hates You",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Satan War",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Satan's Mistress",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sathura Adi 3500",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sator",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Savageland",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Save Yourself",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Scary Stories: Dark Web",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Scream Park",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Screamplay",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Screams of a Winter Night",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sea of Dust",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sebastina: The Curse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Secret Well",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Segunda Mano",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Selfie from Hell",
+   "aliases": [
+    "Selfie man"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sella Turcica",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Septic Man",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Serial Killing 4 Dummys",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shadow of the Hawk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shake, Rattle and Roll 12",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shakespeare's Shitstorm",
+   "aliases": [
+    "#ShakespearesShitstorm"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "She Came from the Woods",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "She Who Must Burn",
    "aliases": [],
    "rank": 7
   },
@@ -30078,7 +32961,47 @@
    "rank": 7
   },
   {
+   "name": "Shob Bhooturey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shook",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shraap 3D",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sick Boy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sick: Survive the Night",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Side Sho",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Silent Bloodnight",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Silent Night, Bloody Night 2: Revival",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Simangna Mwktang",
    "aliases": [],
    "rank": 7
   },
@@ -30088,7 +33011,27 @@
    "rank": 7
   },
   {
+   "name": "Skeletons in the Closet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Skull Heads",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Skullduggery",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Slapface",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Slash/Back",
    "aliases": [],
    "rank": 7
   },
@@ -30103,7 +33046,37 @@
    "rank": 7
   },
   {
+   "name": "Sledgehammer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sleepless Beauty",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "So Cold the River",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "So Sad About Gloria",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "So Vam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Socket",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Soldiers of the Damned",
    "aliases": [],
    "rank": 7
   },
@@ -30114,6 +33087,16 @@
   },
   {
    "name": "Son of Darkness: To Die For II",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Soulmate",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Special Silencers",
    "aliases": [],
    "rank": 7
   },
@@ -30148,12 +33131,311 @@
    "rank": 7
   },
   {
+   "name": "State of Emergency",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Staunton Hill",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Stiletto",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sting of Death",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stormhouse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stranded",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Strange Factories",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Strangers Within",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Streets of Death",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Stuff Stephanie in the Incinerator",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Subject Two",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sugar Mill",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sukob",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Summer Camp Nightmare",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Superhost",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Survivors",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Swarm of the Snakehead",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sweatshop",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "T2",
+   "aliases": [
+    "Tenement 2"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tahkhana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tainted",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tales from Beyond",
+   "aliases": [
+    "Adam West's Tales From Beyond"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tales from the Dead",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tales of the Supernatural",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tank 432",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Texas Night Train",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Amazing Adventures of the Living Corpse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Antique Shop",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Apartment",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Backlot Murders",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Banquet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Beast of Borneo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Birthday",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Black Spider",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Black Waters of Echo's Pond",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Blackout Experiments",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Boogeyman: The Origin of the Myth",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Booth",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Bride and the Beast",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Brides of Blood Island",
+   "aliases": [
+    "Brides of Blood"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Buddhist Spell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Bunker Game",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Catcher",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Chinese Ghostbuster",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Chrysalis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Corpse Grinders",
+   "aliases": [
+    "The Flesh Grinders",
+    "Night of the Howling Beast"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "The Corridor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Coven",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Cremators",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Crypt",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Curse of the Doll People",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Curse of the Wraydons",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Dead One",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Demon's Rook",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Demons of Ludlow",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Devil Within",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Devil's Doorway",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Devil's Machine",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Dreaming",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Drownsman",
    "aliases": [],
    "rank": 7
   },
@@ -30168,10 +33450,20 @@
    "rank": 7
   },
   {
+   "name": "The Final Exit",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "The Frankenstein Syndrome",
    "aliases": [
     "The Prometheus Project"
    ],
+   "rank": 7
+  },
+  {
+   "name": "The Gardener",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -30180,7 +33472,17 @@
    "rank": 7
   },
   {
+   "name": "The Ghosts of Hanley House",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "The Golden Mistress",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Good Neighbor",
    "aliases": [],
    "rank": 7
   },
@@ -30200,7 +33502,27 @@
    "rank": 7
   },
   {
+   "name": "The Hand of Night",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Hanover House",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Haunted Cinema",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "The Haunting of Hell House",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Haunting of Seacliff Inn",
    "aliases": [],
    "rank": 7
   },
@@ -30210,12 +33532,64 @@
    "rank": 7
   },
   {
+   "name": "The Hole, 309 Days to the Bloodiest Tragedy",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The House on Pine Street",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Houses October Built 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Id",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Invoking",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Jar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "The Killing Kind",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "The Ladies of the House",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Legend of Robert the Doll",
+   "aliases": [
+    "The Revenge of Robert the Doll"
+   ],
+   "rank": 7
+  },
+  {
    "name": "The Levenger Tapes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Linda James Case",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Long Island Serial Killer",
    "aliases": [],
    "rank": 7
   },
@@ -30235,12 +33609,77 @@
    "rank": 7
   },
   {
+   "name": "The Mooring",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Mortuary Assistant",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Mother-in-Law",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Mummy and the Curse of the Jackals",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Mysterious Doctor",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Night Brings Charlie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Night God Screamed",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Pact",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Pale Door",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "The Perfect Burger",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "The Phantom Speaks",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "The Phobic",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Profane Exhibit",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Puritans",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Rambler",
    "aliases": [],
    "rank": 7
   },
@@ -30251,6 +33690,11 @@
   },
   {
    "name": "The Red Sense",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Redemption of Sin",
    "aliases": [],
    "rank": 7
   },
@@ -30270,7 +33714,22 @@
    "rank": 7
   },
   {
+   "name": "The Rendlesham UFO Incident",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "The Return of Count Yorga",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Returning",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Reverend",
    "aliases": [],
    "rank": 7
   },
@@ -30283,6 +33742,26 @@
   },
   {
    "name": "The Satan Killer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Savage Bees",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Scarehouse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Seamstress",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Severed Sun",
    "aliases": [],
    "rank": 7
   },
@@ -30307,7 +33786,17 @@
    "rank": 7
   },
   {
+   "name": "The Sleeping Woman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "The Snake King's Grandchild",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Sound",
    "aliases": [],
    "rank": 7
   },
@@ -30318,6 +33807,16 @@
   },
   {
    "name": "The Summer of Massacre",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Supernatural Events on Campus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Telling",
    "aliases": [],
    "rank": 7
   },
@@ -30337,12 +33836,47 @@
    "rank": 7
   },
   {
+   "name": "The Toll",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "The Understudy: Graveyard Shift II",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "The Unfolding",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Unkindness of Ravens",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Victim",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Vineyard",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "The Vulture's Eye",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Wacky World of Dr. Morgus",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Wasting",
    "aliases": [],
    "rank": 7
   },
@@ -30357,7 +33891,32 @@
    "rank": 7
   },
   {
+   "name": "The Whirlpool",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "The Witness",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Wolf Will Tear Your Immaculate Hands",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Womb",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Zombie Farm",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Zombinator",
    "aliases": [],
    "rank": 7
   },
@@ -30372,7 +33931,300 @@
    "rank": 7
   },
   {
+   "name": "Till Death Do Us Part",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tin Can",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tin Can Man",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tokyo Species",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Too Scared to Scream",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Torture Chamber",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Touch",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tragic Theater",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Traumatika",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Trilogy of Terror",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Trip with the Teacher",
+   "aliases": [
+    "Deadly Field Trip",
+    "Kiss the Teacher... Goodbye"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tumbok",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Udhabaani",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Umbrage",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Una comedia macabra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Unakkenna Venum Sollu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Under Your Feet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Undocumented",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Unearth",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Unhallowed Ground",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Unholy Night",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Unlisted Owner",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Urban Decay",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Urchin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vampire Assassin",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vampire Blvd.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vampire Hookers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Veendum Lisa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vicious Fun",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Video Demons Do Psychotown",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Video Violence",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vikaljarek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Villa Estrella",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Villa Horror",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vina: Sebelum 7 Hari",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vindication",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Violent Midnight",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Visible Secret 2",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Voodoo Heartbeat",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "WNUF Halloween Special",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "WTF!",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Warlock Moon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Werewolf Game",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Werewolves of the Third Reich",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Werewolves on Wheels",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "What Waits Below",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Where the Devil Roams",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Whiskey Mountain",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Whistle and I'll Come to You",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "White House",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "White Lady",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "White Raven",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "White Settlers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Witchcraft XIV: Angel of Death",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Witchcraft XVI: Hollywood Coven",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Without Name",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Wizard's Curse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wolf Devil Woman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wrath of the Gods",
    "aliases": [],
    "rank": 7
   },
@@ -30382,7 +34234,67 @@
    "rank": 7
   },
   {
+   "name": "Wyrmwood: Apocalypse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yakshagaanam",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Yellow Fangs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yotsuya Kaidan",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yōjasō no Maō",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Z",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zakhmi Rooh",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zalzalaa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zalzalaa En'buri Aun",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zombie",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zombie Chronicles",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zombie Planet",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zombiez",
    "aliases": [],
    "rank": 7
   }

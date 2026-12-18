@@ -2,7 +2,7 @@
  "id": "sports",
  "prompt": "Name a sport",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Chess",
@@ -3170,7 +3170,9 @@
   },
   {
    "name": "Roundnet",
-   "aliases": [],
+   "aliases": [
+    "Spikeball"
+   ],
    "rank": 4
   },
   {
@@ -6206,7 +6208,8 @@
     "400 metre",
     "400 meters",
     "400-metre run",
-    "400 metres run"
+    "400 metres run",
+    "400-meter dash"
    ],
    "rank": 7
   },
@@ -6362,7 +6365,8 @@
     "5000 metre",
     "5000 meters",
     "5000-meter run",
-    "5000-metre run"
+    "5000-metre run",
+    "5000 metres run"
    ],
    "rank": 7
   },
@@ -6614,7 +6618,8 @@
     "3000 metre",
     "3000 meters",
     "3000-meter run",
-    "3000-metre run"
+    "3000-metre run",
+    "3000 metres run"
    ],
    "rank": 7
   },
@@ -8305,7 +8310,10 @@
     "Balkline 12.2",
     "Balkline 13.2",
     "Balkline 14.1",
-    "Balkline 14.2"
+    "Balkline 14.2",
+    "Balkline 18.1",
+    "Balkline 18.2",
+    "Balkline 28.2"
    ],
    "rank": 7
   },

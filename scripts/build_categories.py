@@ -27,6 +27,7 @@ from __future__ import annotations
 import bisect
 import difflib
 import hashlib
+import http.client
 import json
 import os
 import re
@@ -59,7 +60,7 @@ BAND_SHARES = (0.06, 0.09, 0.12, 0.15, 0.18, 0.20, 0.20)
 
 MAX_ALIASES = 15
 # The deep tail keeps fewer, to keep each category's file small.
-TAIL_ALIASES = 6
+TAIL_ALIASES = 9
 
 
 @dataclass
@@ -142,6 +143,9 @@ class CategorySpec:
     deep_min_links: int = 2
     deep_pool: int = 0
     deep_include: str | None = None
+    # Pages added to the deep tail by title, for items Wikidata files oddly
+    # (a driver with no Formula 1 link, a YouTube channel rather than a person).
+    deep_titles: list[str] = field(default_factory=list)
 
 
 # Big, long-running shows that "Name a TV show" adds by hand.
@@ -828,53 +832,57 @@ US_STATE_NAMES = [
 DEEP: dict[str, dict] = {
     # Prompts built from Wikipedia lists
     "tv_stars": dict(deep_where="VALUES ?job { wd:Q10798782 wd:Q947873 } ?item wdt:P106 ?job .", deep_min_links=10, deep_pool=9000),
-    "bands": dict(deep_where="VALUES ?c { wd:Q215380 wd:Q5741069 wd:Q641066 wd:Q216337 } ?item wdt:P31 ?c .", deep_min_links=3, deep_pool=10000),
-    "nba_players": dict(deep_where="?item wdt:P106 wd:Q3665646 ; wdt:P54 ?team . ?team wdt:P118 wd:Q155223 .", deep_pool=6000),
-    "tv_shows": dict(deep_where="VALUES ?c { wd:Q5398426 wd:Q15416 wd:Q1259759 wd:Q526877 } ?item wdt:P31 ?c .", deep_min_links=4, deep_pool=10000),
+    "bands": dict(deep_where="VALUES ?c { wd:Q215380 wd:Q5741069 wd:Q641066 wd:Q216337 wd:Q215048 } ?item wdt:P31 ?c .", deep_min_links=3, deep_pool=13000),
+    "nba_players": dict(deep_where="?item wdt:P106 wd:Q3665646 ; wdt:P54 ?team . ?team wdt:P118 wd:Q155223 .", deep_pool=7000),
+    "tv_shows": dict(deep_where="VALUES ?c { wd:Q5398426 wd:Q15416 wd:Q1259759 wd:Q526877 } ?item wdt:P31 ?c .", deep_min_links=3, deep_pool=13000),
     "world_cities": dict(
         deep_where="VALUES ?c { wd:Q515 wd:Q1549591 wd:Q5119 wd:Q3957 wd:Q200250 wd:Q1637706 } ?item wdt:P31 ?c . MINUS { ?item wdt:P17 wd:Q30 }",
         deep_min_links=8, deep_pool=10000),
     "dog_breeds": dict(deep_where="?item wdt:P31 wd:Q39367 .", deep_min_links=1, deep_pool=2000),
-    "movies_1990s": dict(deep_where=_decade(1990), deep_min_links=4, deep_pool=8000),
-    "video_games": dict(deep_where="?item wdt:P31 wd:Q7889 .", deep_min_links=6, deep_pool=10000),
-    "singers": dict(deep_where="VALUES ?job { wd:Q177220 wd:Q488205 } ?item wdt:P106 ?job .", deep_min_links=8, deep_pool=10000),
+    # Small films that share a title with a famous one from another decade.
+    "movies_1990s": dict(deep_where=_decade(1990), deep_min_links=3, deep_pool=11000, skip_titles=["Frozen"]),
+    "video_games": dict(deep_where="?item wdt:P31 wd:Q7889 .", deep_min_links=5, deep_pool=13000),
+    "singers": dict(deep_where="VALUES ?job { wd:Q177220 wd:Q488205 } ?item wdt:P106 ?job .", deep_min_links=8, deep_pool=13000),
     "dinosaurs": dict(deep_where="?item wdt:P171+ wd:Q430 ; wdt:P105 wd:Q34740 .", deep_pool=6000,
                       # Birds are dinosaurs too, but not what the prompt means.
                       deep_include=r"^(?!.*\b(birds?|avian|avialan)\b).*(dinosaur|reptile|theropod|sauropod|ornithopod|ceratops)"),
     "scientists": dict(
         deep_where="VALUES ?job { wd:Q901 wd:Q169470 wd:Q593644 wd:Q864503 wd:Q170790 wd:Q11063 wd:Q520549 wd:Q2374149 "
                    "wd:Q350979 wd:Q82594 } ?item wdt:P106 ?job .",
-        deep_min_links=8, deep_pool=10000),
+        deep_min_links=8, deep_pool=12000),
     # Prompts built from Wikidata
-    "nfl_players": dict(deep_pool=8000),
-    "mlb_players": dict(deep_pool=8000),
+    # Pro Football Reference has every NFL player, even rookies with no team on Wikidata.
+    "nfl_players": dict(deep_where="?item wdt:P3561 ?pfr .", deep_pool=11000),
+    "mlb_players": dict(deep_pool=11000),
     # Newer players often have no league of their own, only their teams'.
-    "nhl_players": dict(deep_where="?item wdt:P106 wd:Q11774891 ; wdt:P54 ?team . ?team wdt:P118 wd:Q1215892 .", deep_pool=7000),
+    "nhl_players": dict(deep_where="?item wdt:P3522 ?nhl .", deep_pool=10000),
     "soccer_players": dict(deep_min_links=20, deep_pool=10000),
-    "tennis_players": dict(deep_min_links=3, deep_pool=6000),
-    "boxers": dict(deep_min_links=3, deep_pool=6000),
-    "wrestlers": dict(deep_pool=6000),
-    "f1_drivers": dict(deep_min_links=1, deep_pool=3000),
+    "tennis_players": dict(deep_min_links=3, deep_pool=8000),
+    "boxers": dict(deep_min_links=3, deep_pool=8000),
+    # Cagematch lists nearly every wrestler; Wikidata misfiles some jobs.
+    "wrestlers": dict(deep_where="{ ?item wdt:P106 wd:Q13474373 } UNION { ?item wdt:P2728 ?cm . ?item wdt:P31 wd:Q5 }", deep_pool=8000),
+    "f1_drivers": dict(deep_min_links=1, deep_pool=3000, deep_titles=["Nyck de Vries"]),
     "sports": dict(deep_where="VALUES ?c { wd:Q349 wd:Q31629 wd:Q2312410 wd:Q43767805 wd:Q216048 } ?item wdt:P31 ?c .",
                    deep_min_links=1, deep_pool=4000),
     "soccer_clubs": dict(
         deep_where="{ VALUES ?c { wd:Q476028 wd:Q103229495 } ?item wdt:P31 ?c } UNION { ?item wdt:P31 wd:Q847017 ; wdt:P641 wd:Q2736 }",
         deep_min_links=4, deep_pool=9000),
-    "rappers": dict(deep_pool=8000),
+    "rappers": dict(deep_pool=10000),
     # Every tail item already has comedian as a job; many are described only as actors.
-    "comedians": dict(deep_pool=7000, deep_include=""),
-    "movie_stars": dict(deep_where="?item wdt:P106 wd:Q33999 .", deep_min_links=20, deep_pool=9000),
-    "film_directors": dict(deep_min_links=5, deep_pool=8000),
-    "youtubers": dict(deep_min_links=1, deep_pool=4000),
-    "songs": dict(deep_min_links=3, deep_pool=10000),
-    "albums": dict(deep_min_links=3, deep_pool=8000),
-    "movies_1980s": dict(deep_where=_decade(1980), deep_min_links=4, deep_pool=8000),
-    "movies_2000s": dict(deep_where=_decade(2000), deep_min_links=4, deep_pool=8000),
-    "movies_2010s": dict(deep_where=_decade(2010), deep_min_links=4, deep_pool=8000),
-    "animated_movies": dict(deep_pool=6000),
-    "horror_movies": dict(deep_pool=6000),
+    "comedians": dict(deep_pool=9000, deep_include=""),
+    "movie_stars": dict(deep_where="?item wdt:P106 wd:Q33999 .", deep_min_links=20, deep_pool=12000),
+    "film_directors": dict(deep_min_links=5, deep_pool=10000),
+    "youtubers": dict(deep_min_links=1, deep_pool=4000,
+                      deep_titles=["Dude Perfect", "Sidemen", "Smosh", "Rhett & Link", "Yes Theory", "Try Guys", "Unus Annus"]),
+    "songs": dict(deep_min_links=3, deep_pool=14000),
+    "albums": dict(deep_min_links=3, deep_pool=11000),
+    "movies_1980s": dict(deep_where=_decade(1980), deep_min_links=3, deep_pool=11000),
+    "movies_2000s": dict(deep_where=_decade(2000), deep_min_links=3, deep_pool=11000),
+    "movies_2010s": dict(deep_where=_decade(2010), deep_min_links=3, deep_pool=11000),
+    "animated_movies": dict(deep_pool=8000),
+    "horror_movies": dict(deep_pool=8000),
     "anime": dict(deep_where="VALUES ?c { wd:Q63952888 wd:Q1107 wd:Q21198342 wd:Q20650540 wd:Q220898 wd:Q113687694 } ?item wdt:P31 ?c .",
-                  deep_pool=6000),
+                  deep_pool=8000),
     "cartoons": dict(deep_where="VALUES ?c { wd:Q117467246 wd:Q581714 } ?item wdt:P31 ?c .", deep_pool=6000),
     # Heroes, and members of a superhero team (Wikidata files many heroes, like
     # Squirrel Girl, only as comics characters, alongside the villains).
@@ -893,10 +901,13 @@ DEEP: dict[str, dict] = {
         deep_min_links=1, deep_pool=3000),
     "board_games": dict(deep_where="VALUES ?c { wd:Q131436 wd:Q3244175 wd:Q1150710 } ?item wdt:P31 ?c .", deep_min_links=1, deep_pool=4000,
                         deep_include=r"^(?!.*(role-playing|video game|card game|collectible))"),
-    "authors": dict(deep_min_links=6, deep_pool=10000),
+    # Children's and YA writers are often filed only as writers.
+    "authors": dict(deep_where="VALUES ?job { wd:Q6625963 wd:Q49757 wd:Q214917 wd:Q4853732 wd:Q18844224 } ?item wdt:P106 ?job .",
+                    deep_min_links=6, deep_pool=10000, deep_titles=["Jeff Kinney", "Jason Reynolds", "Dav Pilkey", "Rick Riordan"]),
     "painters": dict(deep_min_links=5, deep_pool=8000),
-    "books": dict(deep_where="VALUES ?c { wd:Q7725634 wd:Q8261 wd:Q571 } ?item wdt:P31 ?c .", deep_min_links=3, deep_pool=8000),
-    "paintings": dict(deep_min_links=2, deep_pool=5000),
+    "books": dict(deep_where="VALUES ?c { wd:Q7725634 wd:Q8261 wd:Q571 } ?item wdt:P31 ?c .", deep_min_links=3, deep_pool=11000, deep_titles=["Hatchet (novel)"],
+                  skip_titles=["Minecraft"]),
+    "paintings": dict(deep_min_links=2, deep_pool=5000, deep_titles=["The Great Wave off Kanagawa", "Fine Wind, Clear Morning"]),
     "gods": dict(deep_min_links=2, deep_pool=6000),
     "wars": dict(deep_min_links=1, deep_pool=4000),
     "instruments": dict(deep_min_links=2, deep_pool=4000),
@@ -904,13 +915,15 @@ DEEP: dict[str, dict] = {
     "birds": dict(deep_min_links=6, deep_pool=8000),
     "mammals": dict(deep_min_links=6, deep_pool=8000),
     "horse_breeds": dict(deep_min_links=1, deep_pool=2000),
-    "rivers": dict(deep_where="VALUES ?c { wd:Q4022 wd:Q47521 } ?item wdt:P31 ?c .", deep_min_links=5, deep_pool=9000),
-    "mountains": dict(deep_min_links=4, deep_pool=9000),
+    # Wikidata files some big rivers (the Zambezi) as a "main stem" or border river.
+    "rivers": dict(deep_where="VALUES ?c { wd:Q4022 wd:Q47521 wd:Q573344 wd:Q4366834 wd:Q108822533 wd:Q3073652 wd:Q16465938 "
+                              "wd:Q12099220 wd:Q1074069 } ?item wdt:P31 ?c .", deep_min_links=5, deep_pool=10000),
+    "mountains": dict(deep_min_links=4, deep_pool=10000),
     "islands": dict(deep_where="VALUES ?c { wd:Q23442 wd:Q112099 wd:Q33837 wd:Q1402592 } ?item wdt:P31 ?c .",
                     deep_min_links=4, deep_pool=9000),
     "volcanoes": dict(deep_min_links=1, deep_pool=4000),
     # Small towns named after a state ("Oregon, Ohio") would let a state pass as a city.
-    "us_cities": dict(deep_min_links=2, deep_pool=9000, skip_titles=US_STATE_NAMES),
+    "us_cities": dict(deep_min_links=2, deep_pool=11000, skip_titles=US_STATE_NAMES),
     "cheeses": dict(deep_min_links=1, deep_pool=3000),
     "restaurant_chains": dict(
         deep_where="{ VALUES ?c { wd:Q18509232 wd:Q18534542 wd:Q18654742 wd:Q76212517 } ?item wdt:P31 ?c } "
@@ -1023,7 +1036,8 @@ def sparql(query: str, retries: int = 8) -> list[dict]:
             with urllib.request.urlopen(req, timeout=90) as resp:
                 # Wikidata labels can hold raw control characters.
                 rows = json.loads(resp.read().decode("utf-8"), strict=False)["results"]["bindings"]
-        except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.IncompleteRead, ValueError) as exc:
+            # ValueError: a reply cut off mid-JSON.
             print(f"    Wikidata busy ({exc}); retrying", file=sys.stderr)
             time.sleep(10 * (attempt + 1))
             continue
@@ -1083,20 +1097,40 @@ def wikidata_places(min_population: int, famous_links: int) -> list[str]:
 WD_ALIASES: dict[str, list[str]] = {}
 
 
+def split_values(where: str) -> list[str]:
+    """A pattern that opens with "VALUES ?x { a b c }", as one pattern per value."""
+    m = re.match(r"\s*VALUES (\?\w+) \{([^}]*)\}(.*)$", where, re.S)
+    values = m.group(2).split() if m else []
+    if len(values) < 2:
+        return [where]
+    return [f"VALUES {m.group(1)} {{ {v} }}{m.group(3)}" for v in values]
+
+
 def wikidata_items(spec: CategorySpec) -> list[dict]:
     """Candidate pages for a Wikidata-backed category, most sitelinks first,
     with Wikidata's English description standing in for the short description."""
-    rows = sparql(
-        "SELECT DISTINCT ?item ?art ?links WHERE { "
-        f"{spec.wd_where} ?item wikibase:sitelinks ?links . FILTER(?links >= {spec.wd_min_links}) "
-        "?art schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . "
-        f"}} ORDER BY DESC(?links) LIMIT {spec.wd_pool}"
-    )
-    items: dict[str, tuple[str, int]] = {}
+    def top(where: str) -> str:
+        return (
+            "SELECT DISTINCT ?item ?art ?links WHERE { "
+            f"{where} ?item wikibase:sitelinks ?links . FILTER(?links >= {spec.wd_min_links}) "
+            "?art schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . "
+            f"}} ORDER BY DESC(?links) LIMIT {spec.wd_pool}"
+        )
+
+    whole = top(spec.wd_where)
+    parts = split_values(spec.wd_where)
+    if len(parts) == 1 or _cache_get(_cache_path("sparql", whole)) is not None:
+        rows = sparql(whole)
+    else:
+        # One query per class or job: a big VALUES list can time out as a whole.
+        rows = [b for part in parts for b in sparql(top(part))]
+    found: dict[str, tuple[str, int]] = {}
     for b in rows:
         qid = b["item"]["value"].rsplit("/", 1)[1]
         title = urllib.parse.unquote(b["art"]["value"].rsplit("/wiki/", 1)[1]).replace("_", " ")
-        items.setdefault(qid, (title, int(b["links"]["value"])))
+        found.setdefault(qid, (title, int(b["links"]["value"])))
+    best = sorted(found.items(), key=lambda kv: -kv[1][1])[: spec.wd_pool]
+    items = dict(best)
     info: dict[str, tuple[str, list[str]]] = {}
     qids = sorted(items)
     for i in range(0, len(qids), 200):
@@ -1556,6 +1590,66 @@ def to_category_json(spec: CategorySpec, rows: list[Row], tail: list[Row] | None
     }
 
 
+# Short names players type that neither Wikipedia nor Wikidata lists, by prompt
+# and answer name. Each is added only when no answer already has it.
+MORE_ALIASES: dict[str, dict[str, list[str]]] = {
+    "sports": {"Roundnet": ["Spikeball"]},
+    "instruments": {"Steelpan": ["Steel drum", "Steel drums", "Steel pan"]},
+    "superheroes": {"Static": ["Static Shock"], "Jason Todd": ["Red Hood"], "Dick Grayson": ["Nightwing"],
+                    "Kamala Khan": ["Ms Marvel"], "Miles Morales": ["Spider-Man Miles"]},
+    "volcanoes": {"Yellowstone Caldera": ["Yellowstone", "Yellowstone supervolcano"]},
+    "soccer_clubs": {"C.D. Guadalajara": ["Chivas", "Chivas Guadalajara"], "Club América": ["America"]},
+    "paintings": {"The Great Wave off Kanagawa": ["The Great Wave", "Great Wave"]},
+    "youtubers": {"Sidemen": ["The Sidemen"]},
+    "books": {"The Lightning Thief": ["Percy Jackson"]},
+}
+
+# Prompts where the last word of a name is a fair answer on its own: a player
+# who types "Mockingbird" means the best-known one, the Northern mockingbird.
+HEAD_NOUNS = {"birds", "mammals"}
+HEAD_SKIP = {"bird", "birds", "common", "mammal", "species", "family"}
+LATIN_END = re.compile(r"(us|is|um|ae|ii|i|a|ensis)$")
+
+
+def add_more_aliases(category: str, data: dict) -> None:
+    """Hand aliases from MORE_ALIASES, then head nouns (HEAD_NOUNS), each only
+    when no answer already has that name: never a second meaning."""
+    answers = data["answers"]
+    taken = {key(n) for a in answers for n in [a["name"], *a["aliases"]]}
+    for a in answers:
+        for alias in MORE_ALIASES.get(category, {}).get(a["name"], []):
+            if key(alias) not in taken:
+                a["aliases"].append(alias)
+                taken.add(key(alias))
+    if category not in HEAD_NOUNS:
+        return
+    # A head shared by two or more names is a group word ("warbler"), not a
+    # species' own epithet ("acutidens").
+    shared: dict[str, int] = {}
+    for a in answers:
+        words = a["name"].split()
+        for n in (1, 2):
+            if len(words) > n:
+                k = key(" ".join(words[-n:]))
+                shared[k] = shared.get(k, 0) + 1
+    # Best known first: the main list is sorted by rank, the tail comes after.
+    for a in answers:
+        words = a["name"].split()
+        # Skip scientific names ("Homo erectus" is no "Erectus").
+        if len(words) == 2 and LATIN_END.search(words[1]) and words[1].islower():
+            continue
+        for n in (1, 2):
+            # A two-word head starts with a describing word ("Blue heron"), not
+            # the end of a place ("Zealand parrot").
+            if len(words) <= n or (n == 2 and not words[-2][:1].islower()):
+                continue
+            head = " ".join(words[-n:])
+            k = key(head)
+            if len(k) >= 4 and k not in taken and k not in HEAD_SKIP and shared[k] >= 2:
+                a["aliases"].append(head[0].upper() + head[1:])
+                taken.add(k)
+
+
 def deep_tail(spec: CategorySpec, core: list[Row]) -> list[Row]:
     """Niche answers past the ranked list, most sitelinks first (see `deep_pool`).
 
@@ -1574,10 +1668,12 @@ def deep_tail(spec: CategorySpec, core: list[Row]) -> list[Row]:
     )
     core_titles = {r.title for r in core}
     pages = [p for p in wikidata_items(sub) if p["title"] not in core_titles and fits(p, sub)]
+    seen = core_titles | {p["title"] for p in pages}
+    pages += [p for p in candidates_from_titles(spec.deep_titles) if p["title"] not in seen]
     taken = {key(r.name) for r in core} | {key(a) for r in core for a in r.aliases}
     rows = [
         r
-        for r in make_rows([(p["title"], float(SITELINKS.get(p["title"], 0))) for p in pages], spec.deep_pool,
+        for r in make_rows([(p["title"], float(SITELINKS.get(p["title"], 0))) for p in pages], spec.deep_pool + len(spec.deep_titles),
                            spec.comma_name, spec.alias_drop)
         if key(r.name) not in taken and r.name not in spec.skip_titles
     ]
@@ -1609,7 +1705,8 @@ def deep_tail(spec: CategorySpec, core: list[Row]) -> list[Row]:
         used = taken | tail_names | set(count)
         for r in rows:
             s = surname(r.name)
-            if s and holders[key(s)] == 1 and key(s) not in used:
+            # A hand-added group or channel ("Dude Perfect") has no surname.
+            if s and holders[key(s)] == 1 and key(s) not in used and r.title not in spec.deep_titles:
                 r.aliases.append(s)
     return rows
 
@@ -1666,6 +1763,7 @@ def build(spec: CategorySpec) -> tuple[dict, list[dict]]:
     if tail:
         print(f"[{spec.id}] deep tail: {len(tail)} more answers")
     data = to_category_json(spec, rows, tail)
+    add_more_aliases(spec.id, data)
     if len(data["answers"]) < spec.min_answers:
         raise RuntimeError(f"only {len(data['answers'])} answers (need {spec.min_answers})")
     rejected = [{"title": p["title"], "desc": shortdesc(p)} for p in pages if p["title"] not in seen and not fits(p, spec)]

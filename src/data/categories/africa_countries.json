@@ -1,8 +1,8 @@
 {
  "id": "africa_countries",
  "prompt": "Name a country in Africa",
- "source": "English Wikipedia lists, page views (last 60 days) and language counts",
- "built": "2026-12-11",
+ "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Egypt",
@@ -84,7 +84,7 @@
     "Eithopia",
     "Ethiopioa",
     "Ethiopean",
-    "AEthiopia"
+    "Abissinia"
    ],
    "rank": 2
   },
@@ -121,11 +121,11 @@
     "Congo-K",
     "Congo DR",
     "RD Congo",
+    "D.r.congo",
     "Big Congo",
     "DRC Congo",
     "Congo DRC",
-    "East Congo",
-    "Congo-Zaire"
+    "East Congo"
    ],
    "rank": 2
   },

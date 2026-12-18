@@ -2,7 +2,7 @@
  "id": "birds",
  "prompt": "Name a bird",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Common ostrich",
@@ -52,7 +52,8 @@
     "Passer domesticus",
     "Fringilla domestica",
     "Indian House Sparrow",
-    "Passer domesticus biblicus"
+    "Passer domesticus biblicus",
+    "Sparrow"
    ],
    "rank": 1
   },
@@ -120,7 +121,8 @@
     "Accipiter gentilis arrigonii",
     "Accipiter gentilis buteoides",
     "Accipiter gentilis fujiyamae",
-    "Accipiter gentilis schvedowi"
+    "Accipiter gentilis schvedowi",
+    "Goshawk"
    ],
    "rank": 1
   },
@@ -288,7 +290,8 @@
     "Common buzzards",
     "Eurasian Buzzard",
     "Buteo buteo buteo",
-    "Buteo (buteo) japonicus"
+    "Buteo (buteo) japonicus",
+    "Buzzard"
    ],
    "rank": 1
   },
@@ -391,7 +394,8 @@
     "Stone falcon",
     "Accipiter nisus",
     "European sparrowhawk",
-    "Northern sparrowhawk"
+    "Northern sparrowhawk",
+    "Sparrowhawk"
    ],
    "rank": 1
   },
@@ -668,7 +672,8 @@
     "Collie birds",
     "Curley birds",
     "Corley birds",
-    "Turdus merula"
+    "Turdus merula",
+    "Blackbird"
    ],
    "rank": 1
   },
@@ -1420,7 +1425,8 @@
     "Old World Kestrel",
     "Lesser Cape Verde kestrel",
     "Greater Cape Verde kestrel",
-    "Falco tinnunculus interstictus"
+    "Falco tinnunculus interstictus",
+    "Kestrel"
    ],
    "rank": 1
   },
@@ -1611,7 +1617,8 @@
     "Bubulcus ibis ibis",
     "Western cattle egrets",
     "Seychelles cattle egret",
-    "Bubulcus ibis seychellarum"
+    "Bubulcus ibis seychellarum",
+    "Egret"
    ],
    "rank": 1
   },
@@ -1941,7 +1948,8 @@
     "Picoides major",
     "Dryobates major",
     "Dendrocopos major",
-    "Greater Spotted Woodpecker"
+    "Greater Spotted Woodpecker",
+    "Spotted woodpecker"
    ],
    "rank": 1
   },
@@ -2163,14 +2171,16 @@
     "Rosy Pelican",
     "White-backed Pelican",
     "Pelecanus onocrotalus",
-    "Eastern white pelican"
+    "Eastern white pelican",
+    "White pelican"
    ],
    "rank": 2
   },
   {
    "name": "Garden warbler",
    "aliases": [
-    "Sylvia borin"
+    "Sylvia borin",
+    "Warbler"
    ],
    "rank": 2
   },
@@ -2228,7 +2238,8 @@
     "Psittacula krameri krameri",
     "African Ringnecked Parakeet",
     "Psittacula krameri borealis",
-    "Indian rose-ringed parakeet"
+    "Indian rose-ringed parakeet",
+    "Parakeet"
    ],
    "rank": 2
   },
@@ -2240,7 +2251,8 @@
     "Hermit Ibis",
     "Waldrapp Ibis",
     "Geronticus eremita",
-    "Northern bald ibises"
+    "Northern bald ibises",
+    "Bald ibis"
    ],
    "rank": 2
   },
@@ -2274,7 +2286,8 @@
     "Koloa mapu",
     "Dafila acuta",
     "Northern pintails",
-    "Anas acuta modesta"
+    "Anas acuta modesta",
+    "Pintail"
    ],
    "rank": 2
   },
@@ -2299,7 +2312,8 @@
     "Chelidon urbica",
     "Delichon urbicum",
     "Common House-Martin",
-    "Northern House Martin"
+    "Northern House Martin",
+    "House martin"
    ],
    "rank": 2
   },
@@ -2482,7 +2496,8 @@
     "Corvus cornix",
     "Iraq pied crow",
     "Scremerston Crow",
-    "Mesopotamian crow"
+    "Mesopotamian crow",
+    "Crow"
    ],
    "rank": 2
   },
@@ -2868,7 +2883,8 @@
     "Pied flycatcher",
     "Ficedula hypoleuca",
     "Iberian Pied Flycatcher",
-    "Eurasian Pied Flycatcher"
+    "Eurasian Pied Flycatcher",
+    "Flycatcher"
    ],
    "rank": 2
   },
@@ -2911,7 +2927,8 @@
     "The King of the Gulls",
     "Great Blackbacked Gulls",
     "Greater Black-backed Gull",
-    "Greater Black-backed Gulls"
+    "Greater Black-backed Gulls",
+    "Black-backed gull"
    ],
    "rank": 2
   },
@@ -2944,7 +2961,8 @@
     "Common guillemot",
     "Common Guillemots",
     "Common Guillemot 2",
-    "Charadriformes Uria Aalge"
+    "Charadriformes Uria Aalge",
+    "Murre"
    ],
    "rank": 2
   },
@@ -3025,7 +3043,8 @@
     "Indian blue roller",
     "Corvus benghalensis",
     "Southern blue roller",
-    "Coracias benghalensis"
+    "Coracias benghalensis",
+    "Roller"
    ],
    "rank": 2
   },
@@ -3053,7 +3072,8 @@
    "aliases": [
     "Blue guacamay",
     "Hyacinthine Macaw",
-    "Anodorhynchus hyacinthinus"
+    "Anodorhynchus hyacinthinus",
+    "Macaw"
    ],
    "rank": 2
   },
@@ -3097,7 +3117,8 @@
    "name": "Greater scaup",
    "aliases": [
     "Scaup duck",
-    "Aythya marila"
+    "Aythya marila",
+    "Scaup"
    ],
    "rank": 2
   },
@@ -3297,7 +3318,8 @@
     "Turkish Dove",
     "Eurasian dove",
     "Indian Ring Dove",
-    "Streptopelia decaocto"
+    "Streptopelia decaocto",
+    "Collared dove"
    ],
    "rank": 2
   },
@@ -3632,7 +3654,8 @@
     "Pharomacrus mocinno",
     "Magnificent Quetzal",
     "Resplendant quetzal",
-    "Pharomachrus mocinno"
+    "Pharomachrus mocinno",
+    "Quetzal"
    ],
    "rank": 2
   },
@@ -3681,7 +3704,8 @@
     "Tetrao mutus",
     "Lagopus mutus",
     "Snow chickens",
-    "Svalbard Ptarmigan"
+    "Svalbard Ptarmigan",
+    "Ptarmigan"
    ],
    "rank": 2
   },
@@ -3729,7 +3753,8 @@
     "Caccabis kakelik",
     "Chakor partridge",
     "chukor partridge",
-    "National Bird of Pakistan"
+    "National Bird of Pakistan",
+    "Partridge"
    ],
    "rank": 2
   },
@@ -3766,7 +3791,8 @@
     "Cardinalis virginianus",
     "Richmondena cardinalis",
     "Yellow northern cardinal",
-    "Cardinalis cardinalis cardinalis"
+    "Cardinalis cardinalis cardinalis",
+    "Cardinal"
    ],
    "rank": 2
   },
@@ -4028,7 +4054,8 @@
     "Cushat",
     "Cushie-doo",
     "Columba palumbus",
-    "European wood pigeon"
+    "European wood pigeon",
+    "Wood pigeon"
    ],
    "rank": 2
   },
@@ -4110,7 +4137,8 @@
    "name": "Great reed warbler",
    "aliases": [
     "Acrocephalus turdoïdes",
-    "Acrocephalus arundinaceus"
+    "Acrocephalus arundinaceus",
+    "Reed warbler"
    ],
    "rank": 2
   },
@@ -4155,7 +4183,8 @@
    "aliases": [
     "African Stork",
     "Anastomus lamelligerus",
-    "African Openbill Stork"
+    "African Openbill Stork",
+    "Openbill"
    ],
    "rank": 2
   },
@@ -4229,7 +4258,8 @@
     "Canadian heron",
     "Great blue herons",
     "Wurdemann's heron",
-    "Canadian blue heron"
+    "Canadian blue heron",
+    "Blue heron"
    ],
    "rank": 2
   },
@@ -4400,7 +4430,8 @@
    "aliases": [
     "Manx shearwaters",
     "Puffinus puffinus",
-    "Procellaria puffinus"
+    "Procellaria puffinus",
+    "Shearwater"
    ],
    "rank": 2
   },
@@ -4615,7 +4646,8 @@
   {
    "name": "Northern mockingbird",
    "aliases": [
-    "Mimus polyglottos"
+    "Mimus polyglottos",
+    "Mockingbird"
    ],
    "rank": 2
   },
@@ -4709,7 +4741,8 @@
    "aliases": [
     "Turtur communis",
     "Streptopelia turtur",
-    "Eurasian Turtle Dove"
+    "Eurasian Turtle Dove",
+    "Turtle dove"
    ],
    "rank": 2
   },
@@ -4954,7 +4987,8 @@
     "Banksian Black Cockatoo",
     "Red-tailed black cockatoos",
     "Forest Red-tailed Black Cockatoo",
-    "Southeastern Red-tailed Black Cockatoo"
+    "Southeastern Red-tailed Black Cockatoo",
+    "Black cockatoo"
    ],
    "rank": 3
   },
@@ -5349,7 +5383,8 @@
     "Northern flickers",
     "Red-shafted flicker",
     "Yellow-shafted flicker",
-    "Colaptes auratus cafer"
+    "Colaptes auratus cafer",
+    "Flicker"
    ],
    "rank": 3
   },
@@ -5366,7 +5401,8 @@
     "Rodriguez Solitaire",
     "Pezophaps solitaris",
     "Rodrigues Solitaires",
-    "Pezophaps solitarius"
+    "Pezophaps solitarius",
+    "Solitaire"
    ],
    "rank": 3
   },
@@ -5482,7 +5518,8 @@
     "Eastern honey buzzard",
     "Asiatic honey buzzard",
     "Oriental honey buzzard",
-    "Oirental Honey buzzard"
+    "Oirental Honey buzzard",
+    "Honey buzzard"
    ],
    "rank": 3
   },
@@ -5957,7 +5994,8 @@
     "Ryukyu Serpent Eagle",
     "Spilornis natunensis",
     "Mentawai Serpent Eagle",
-    "Simeulie Serpent Eagle"
+    "Simeulie Serpent Eagle",
+    "Serpent eagle"
    ],
    "rank": 3
   },
@@ -6195,7 +6233,8 @@
    "aliases": [
     "Anas obscura",
     "Anas rubripes",
-    "American black ducks"
+    "American black ducks",
+    "Black duck"
    ],
    "rank": 3
   },
@@ -6236,7 +6275,8 @@
     "Puerto Rican Parrot",
     "Culebra Island Parrot",
     "Amazona vittata vittata",
-    "Culebra Puerto Rican Parrot"
+    "Culebra Puerto Rican Parrot",
+    "Amazon"
    ],
    "rank": 3
   },
@@ -6609,7 +6649,8 @@
     "Gracula religiosa",
     "Enggano hill myna",
     "Gracula enganensis",
-    "Enggano Hill Mynah"
+    "Enggano Hill Mynah",
+    "Hill myna"
    ],
    "rank": 3
   },
@@ -6829,7 +6870,8 @@
     "Athene brama",
     "Carine brama",
     "Athene brahma",
-    "Noctua indica"
+    "Noctua indica",
+    "Owlet"
    ],
    "rank": 3
   },
@@ -6990,7 +7032,8 @@
    "aliases": [
     "Short-toed eagle",
     "Culebrera europea",
-    "Circaetus gallicus"
+    "Circaetus gallicus",
+    "Snake eagle"
    ],
    "rank": 3
   },
@@ -7140,7 +7183,8 @@
    "name": "Pine grosbeak",
    "aliases": [
     "Pinicola",
-    "Pinicola enucleator"
+    "Pinicola enucleator",
+    "Grosbeak"
    ],
    "rank": 3
   },
@@ -7203,7 +7247,8 @@
     "African sea eagle",
     "Haliaeetus vocifer",
     "African fish eagles",
-    "Icthyophaga vocifer"
+    "Icthyophaga vocifer",
+    "Fish eagle"
    ],
    "rank": 3
   },
@@ -7355,7 +7400,8 @@
    "aliases": [
     "Balearica pavonina",
     "Balearica pavonina pavonina",
-    "West African Black Crowned Crane"
+    "West African Black Crowned Crane",
+    "Crowned crane"
    ],
    "rank": 3
   },
@@ -7863,7 +7909,8 @@
     "Red Munia",
     "Strawberry finch",
     "Estrilda amandava",
-    "Amandava amandava"
+    "Amandava amandava",
+    "Avadavat"
    ],
    "rank": 3
   },
@@ -8425,7 +8472,8 @@
     "Ceyx tridactylus",
     "Three-toed kingfisher",
     "Black-backed Kingfisher",
-    "Oriental Dwarf-kingfisher"
+    "Oriental Dwarf-kingfisher",
+    "Dwarf kingfisher"
    ],
    "rank": 4
   },
@@ -8974,7 +9022,8 @@
    "aliases": [
     "Island Canary",
     "Serinus canaria",
-    "Serinus canarius"
+    "Serinus canarius",
+    "Canary"
    ],
    "rank": 4
   },
@@ -9024,7 +9073,8 @@
     "Galeoscoptes carolinensis",
     "Slate-colored mockingbird",
     "Dumetella carolinensis bermudianus",
-    "Dumetella carolinensis carolinensis"
+    "Dumetella carolinensis carolinensis",
+    "Catbird"
    ],
    "rank": 4
   },
@@ -9034,7 +9084,8 @@
     "Baldpate",
     "Anas americana",
     "American Widgeon",
-    "Mareca americana"
+    "Mareca americana",
+    "Wigeon"
    ],
    "rank": 4
   },
@@ -9370,7 +9421,8 @@
     "Black bushchat",
     "Saxicola caprata",
     "Saxicola capratus",
-    "Saxicola aethiops"
+    "Saxicola aethiops",
+    "Bush chat"
    ],
    "rank": 4
   },
@@ -9497,7 +9549,8 @@
    "aliases": [
     "Savanna vulture",
     "Savannah vulture",
-    "Cathartes burrovianus"
+    "Cathartes burrovianus",
+    "Yellow-headed vulture"
    ],
    "rank": 4
   },
@@ -9605,7 +9658,8 @@
     "Manorana",
     "Gracula melanocephala",
     "Manorina melanocephala",
-    "Manorina (Myzantha) melanocephala"
+    "Manorina (Myzantha) melanocephala",
+    "Miner"
    ],
    "rank": 4
   },
@@ -9951,7 +10005,8 @@
     "Indian grey francolin",
     "Ortygornis ponticeriana",
     "Ortygornis pondicerianus",
-    "Francolinus pondicerianus"
+    "Francolinus pondicerianus",
+    "Francolin"
    ],
    "rank": 4
   },
@@ -9997,7 +10052,8 @@
     "Alectura lathami",
     "Catheturus lathami",
     "Tallegallus lathami",
-    "Australian Brush-turkeys"
+    "Australian Brush-turkeys",
+    "Brushturkey"
    ],
    "rank": 4
   },
@@ -10316,7 +10372,8 @@
     "Goldenbacked Woodpecker",
     "Black-rumped Flameblack",
     "Dinopium benghalense psarodes",
-    "Lesser Golden-backed Woodpecker"
+    "Lesser Golden-backed Woodpecker",
+    "Flameback"
    ],
    "rank": 4
   },
@@ -10642,7 +10699,8 @@
     "Taiwan Magpie",
     "Formosan Magpie",
     "Urocissa caerulea",
-    "Formosan blue magpie"
+    "Formosan blue magpie",
+    "Blue magpie"
    ],
    "rank": 4
   },
@@ -10809,7 +10867,8 @@
    "aliases": [
     "Anthracoceros convexus",
     "Southern pied hornbill",
-    "Anthracoceros albirostris"
+    "Anthracoceros albirostris",
+    "Pied hornbill"
    ],
    "rank": 4
   },
@@ -11474,7 +11533,8 @@
     "Common grackles",
     "Bronzed grackle",
     "Quiscalus quiscula",
-    "Quiscalus quiscula versicolor"
+    "Quiscalus quiscula versicolor",
+    "Grackle"
    ],
    "rank": 4
   },
@@ -11558,7 +11618,8 @@
     "Sylvia curruca minula",
     "Sylvia althaea althaea",
     "Sylvia curruca althaea",
-    "Margelanic Whitethroat"
+    "Margelanic Whitethroat",
+    "Whitethroat"
    ],
    "rank": 4
   },
@@ -12015,7 +12076,8 @@
     "American Nighthawk",
     "Howell's Nighthawk",
     "Chapman's Nighthawk",
-    "Sennett's Nighthawk"
+    "Sennett's Nighthawk",
+    "Nighthawk"
    ],
    "rank": 4
   },
@@ -12045,7 +12107,8 @@
     "Crimson-breasted barbet",
     "Psilopogon haemacephala",
     "Xantholaema haemacephala",
-    "Psilopogon haemacephalus"
+    "Psilopogon haemacephalus",
+    "Barbet"
    ],
    "rank": 4
   },
@@ -12312,7 +12375,8 @@
     "Houbaropsis",
     "Bengal bustard",
     "Eupodotis bengalensis",
-    "Houbaropsis bengalensis"
+    "Houbaropsis bengalensis",
+    "Florican"
    ],
    "rank": 5
   },
@@ -12324,7 +12388,8 @@
     "Bare-headed rockfowl",
     "White-necked Picathartes",
     "Picathartes gymnocephalus",
-    "Yellow-headed Picathartes"
+    "Yellow-headed Picathartes",
+    "Rockfowl"
    ],
    "rank": 5
   },
@@ -12533,7 +12598,8 @@
    "name": "Rufous treepie",
    "aliases": [
     "Indian Treepie",
-    "Dendrocitta vagabunda"
+    "Dendrocitta vagabunda",
+    "Treepie"
    ],
    "rank": 5
   },
@@ -13236,7 +13302,8 @@
     "Tockus birostris",
     "Ocyceros birostris",
     "Indian Gray Hornbill",
-    "Common Grey Hornbill"
+    "Common Grey Hornbill",
+    "Grey hornbill"
    ],
    "rank": 5
   },
@@ -13436,7 +13503,8 @@
     "Aerodramus fuciphagus",
     "Brownrumped Swiftlets",
     "Aerodramus inexpectatus",
-    "Andaman grey-rumped swiftlet"
+    "Andaman grey-rumped swiftlet",
+    "Swiftlet"
    ],
    "rank": 5
   },
@@ -14061,7 +14129,8 @@
    "aliases": [
     "Cuculus varius",
     "Brainfever Bird",
-    "Hierococcyx varius"
+    "Hierococcyx varius",
+    "Hawk-cuckoo"
    ],
    "rank": 5
   },
@@ -14201,7 +14270,8 @@
   {
    "name": "Southern yellow-billed hornbill",
    "aliases": [
-    "Tockus leucomelas"
+    "Tockus leucomelas",
+    "Yellow-billed hornbill"
    ],
    "rank": 5
   },
@@ -14365,14 +14435,16 @@
   {
    "name": "Indian silverbill",
    "aliases": [
-    "Euodice malabarica"
+    "Euodice malabarica",
+    "Silverbill"
    ],
    "rank": 5
   },
   {
    "name": "Northern saw-whet owl",
    "aliases": [
-    "Aegolius acadicus"
+    "Aegolius acadicus",
+    "Saw-whet owl"
    ],
    "rank": 5
   },
@@ -14435,7 +14507,8 @@
    "name": "Bornean crested fireback",
    "aliases": [
     "Lophura ignita",
-    "Crested Fireback"
+    "Crested Fireback",
+    "Fireback"
    ],
    "rank": 5
   },
@@ -14454,7 +14527,8 @@
   {
    "name": "Collared pratincole",
    "aliases": [
-    "Glareola pratincola"
+    "Glareola pratincola",
+    "Pratincole"
    ],
    "rank": 5
   },
@@ -14492,7 +14566,8 @@
    "name": "Brown noddy",
    "aliases": [
     "common noddy",
-    "Anous stolidus"
+    "Anous stolidus",
+    "Noddy"
    ],
    "rank": 5
   },
@@ -14658,7 +14733,8 @@
   {
    "name": "Alagoas curassow",
    "aliases": [
-    "Mitu mitu"
+    "Mitu mitu",
+    "Curassow"
    ],
    "rank": 5
   },
@@ -14771,7 +14847,8 @@
   {
    "name": "Cream-coloured courser",
    "aliases": [
-    "Cursorius cursor"
+    "Cursorius cursor",
+    "Courser"
    ],
    "rank": 5
   },
@@ -14799,7 +14876,8 @@
    "name": "Common greenshank",
    "aliases": [
     "Tringa nebularia",
-    "Tringa (Glottis) nebularia"
+    "Tringa (Glottis) nebularia",
+    "Greenshank"
    ],
    "rank": 5
   },
@@ -14827,7 +14905,8 @@
   {
    "name": "Oriental dollarbird",
    "aliases": [
-    "Eurystomus orientalis"
+    "Eurystomus orientalis",
+    "Dollarbird"
    ],
    "rank": 5
   },
@@ -15028,7 +15107,8 @@
   {
    "name": "Jungle babbler",
    "aliases": [
-    "Argya striata"
+    "Argya striata",
+    "Babbler"
    ],
    "rank": 5
   },
@@ -15221,7 +15301,8 @@
   {
    "name": "Asian barred owlet",
    "aliases": [
-    "Glaucidium cuculoides"
+    "Glaucidium cuculoides",
+    "Barred owlet"
    ],
    "rank": 5
   },
@@ -15336,7 +15417,8 @@
   {
    "name": "Jungle bush quail",
    "aliases": [
-    "Perdicula asiatica"
+    "Perdicula asiatica",
+    "Bush quail"
    ],
    "rank": 5
   },
@@ -15395,7 +15477,8 @@
   {
    "name": "Grey-winged trumpeter",
    "aliases": [
-    "Psophia crepitans"
+    "Psophia crepitans",
+    "Trumpeter"
    ],
    "rank": 5
   },
@@ -15456,7 +15539,8 @@
    "name": "Grey-cowled wood rail",
    "aliases": [
     "Aramides cajaneus",
-    "Grey-necked Wood Rail"
+    "Grey-necked Wood Rail",
+    "Wood rail"
    ],
    "rank": 5
   },
@@ -15604,7 +15688,8 @@
   {
    "name": "Red-cheeked cordon-bleu",
    "aliases": [
-    "Uraeginthus bengalus"
+    "Uraeginthus bengalus",
+    "Cordon-bleu"
    ],
    "rank": 5
   },
@@ -15972,7 +16057,8 @@
    "aliases": [
     "Asian emerald dove",
     "Chalcophaps indica",
-    "Grey-capped Emerald Dove"
+    "Grey-capped Emerald Dove",
+    "Emerald dove"
    ],
    "rank": 6
   },
@@ -15980,7 +16066,8 @@
    "name": "Long-tailed widowbird",
    "aliases": [
     "Kaffir finch",
-    "Euplectes progne"
+    "Euplectes progne",
+    "Widowbird"
    ],
    "rank": 6
   },
@@ -16842,7 +16929,8 @@
   {
    "name": "Greater hoopoe-lark",
    "aliases": [
-    "Alaemon alaudipes"
+    "Alaemon alaudipes",
+    "Hoopoe-lark"
    ],
    "rank": 6
   },
@@ -16874,7 +16962,8 @@
   {
    "name": "Elegant crested tinamou",
    "aliases": [
-    "Eudromia elegans"
+    "Eudromia elegans",
+    "Crested tinamou"
    ],
    "rank": 6
   },
@@ -16923,7 +17012,8 @@
   {
    "name": "Green-rumped parrotlet",
    "aliases": [
-    "Forpus passerinus"
+    "Forpus passerinus",
+    "Parrotlet"
    ],
    "rank": 6
   },
@@ -17101,7 +17191,8 @@
   {
    "name": "African grass owl",
    "aliases": [
-    "Tyto capensis"
+    "Tyto capensis",
+    "Grass owl"
    ],
    "rank": 6
   },
@@ -17239,14 +17330,16 @@
   {
    "name": "African harrier-hawk",
    "aliases": [
-    "Polyboroides typus"
+    "Polyboroides typus",
+    "Harrier-hawk"
    ],
    "rank": 6
   },
   {
    "name": "Sudan golden sparrow",
    "aliases": [
-    "Passer luteus"
+    "Passer luteus",
+    "Golden sparrow"
    ],
    "rank": 6
   },
@@ -17383,7 +17476,8 @@
   {
    "name": "Rufescent tiger heron",
    "aliases": [
-    "Tigrisoma lineatum"
+    "Tigrisoma lineatum",
+    "Tiger heron"
    ],
    "rank": 6
   },
@@ -17937,7 +18031,8 @@
    "aliases": [
     "Needle-tailed Swift",
     "Hirundapus caudacutus",
-    "White-throated spinetailed swift"
+    "White-throated spinetailed swift",
+    "Needletail"
    ],
    "rank": 6
   },
@@ -18153,7 +18248,8 @@
   {
    "name": "Horned guan",
    "aliases": [
-    "Oreophasis derbianus"
+    "Oreophasis derbianus",
+    "Guan"
    ],
    "rank": 6
   },
@@ -18298,14 +18394,16 @@
   {
    "name": "European serin",
    "aliases": [
-    "Serinus serinus"
+    "Serinus serinus",
+    "Serin"
    ],
    "rank": 6
   },
   {
    "name": "Indochinese green magpie",
    "aliases": [
-    "Cissa hypoleuca"
+    "Cissa hypoleuca",
+    "Green magpie"
    ],
    "rank": 6
   },
@@ -18412,7 +18510,8 @@
   {
    "name": "Siberian rubythroat",
    "aliases": [
-    "Calliope calliope"
+    "Calliope calliope",
+    "Rubythroat"
    ],
    "rank": 6
   },
@@ -18859,7 +18958,8 @@
   {
    "name": "White-fronted falconet",
    "aliases": [
-    "Microhierax latifrons"
+    "Microhierax latifrons",
+    "Falconet"
    ],
    "rank": 6
   },
@@ -18938,7 +19038,8 @@
   {
    "name": "Broad-billed prion",
    "aliases": [
-    "Pachyptila vittata"
+    "Pachyptila vittata",
+    "Prion"
    ],
    "rank": 6
   },
@@ -19071,7 +19172,8 @@
   {
    "name": "Dark chanting goshawk",
    "aliases": [
-    "Melierax metabates"
+    "Melierax metabates",
+    "Chanting goshawk"
    ],
    "rank": 6
   },
@@ -19130,7 +19232,8 @@
   {
    "name": "Masked finfoot",
    "aliases": [
-    "Heliopais personatus"
+    "Heliopais personatus",
+    "Finfoot"
    ],
    "rank": 6
   },
@@ -19166,7 +19269,8 @@
   {
    "name": "White-browed tit-warbler",
    "aliases": [
-    "Leptopoecile sophiae"
+    "Leptopoecile sophiae",
+    "Tit-warbler"
    ],
    "rank": 6
   },
@@ -19222,7 +19326,8 @@
   {
    "name": "Brown boobook",
    "aliases": [
-    "Ninox scutulata"
+    "Ninox scutulata",
+    "Boobook"
    ],
    "rank": 6
   },
@@ -19237,7 +19342,8 @@
   {
    "name": "Southern black korhaan",
    "aliases": [
-    "Afrotis afra"
+    "Afrotis afra",
+    "Black korhaan"
    ],
    "rank": 6
   },
@@ -19338,7 +19444,8 @@
   {
    "name": "Common ground dove",
    "aliases": [
-    "Columbina passerina"
+    "Columbina passerina",
+    "Ground dove"
    ],
    "rank": 6
   },
@@ -19359,7 +19466,8 @@
   {
    "name": "Australian masked owl",
    "aliases": [
-    "Tyto novaehollandiae"
+    "Tyto novaehollandiae",
+    "Masked owl"
    ],
    "rank": 6
   },
@@ -19523,7 +19631,8 @@
   {
    "name": "Western rock nuthatch",
    "aliases": [
-    "Sitta neumayer"
+    "Sitta neumayer",
+    "Rock nuthatch"
    ],
    "rank": 7
   },
@@ -19553,7 +19662,8 @@
   {
    "name": "Brown wood owl",
    "aliases": [
-    "Strix leptogrammica"
+    "Strix leptogrammica",
+    "Wood owl"
    ],
    "rank": 7
   },
@@ -20115,7 +20225,8 @@
   {
    "name": "African olive pigeon",
    "aliases": [
-    "Columba arquatrix"
+    "Columba arquatrix",
+    "Olive pigeon"
    ],
    "rank": 7
   },
@@ -20303,7 +20414,8 @@
    "name": "Grey go-away-bird",
    "aliases": [
     "Crinifer concolor",
-    "Corythaixoides concolor"
+    "Corythaixoides concolor",
+    "Go-away-bird"
    ],
    "rank": 7
   },
@@ -20404,14 +20516,16 @@
   {
    "name": "Eastern olivaceous warbler",
    "aliases": [
-    "Iduna pallida"
+    "Iduna pallida",
+    "Olivaceous warbler"
    ],
    "rank": 7
   },
   {
    "name": "Australian king parrot",
    "aliases": [
-    "Alisterus scapularis"
+    "Alisterus scapularis",
+    "King parrot"
    ],
    "rank": 7
   },
@@ -20808,7 +20922,8 @@
   {
    "name": "Northern carmine bee-eater",
    "aliases": [
-    "Merops nubicus"
+    "Merops nubicus",
+    "Carmine bee-eater"
    ],
    "rank": 7
   },
@@ -21552,7 +21667,8 @@
   {
    "name": "Luzon bleeding-heart",
    "aliases": [
-    "Gallicolumba luzonica"
+    "Gallicolumba luzonica",
+    "Bleeding-heart"
    ],
    "rank": 7
   },
@@ -21981,7 +22097,8 @@
   {
    "name": "Painted berrypecker",
    "aliases": [
-    "Paramythiidae"
+    "Paramythiidae",
+    "Berrypecker"
    ],
    "rank": 7
   },
@@ -22003,7 +22120,8 @@
    "name": "Double-eyed fig parrot",
    "aliases": [
     "Opopsitta diophthalma",
-    "Cyclopsitta diophthalma"
+    "Cyclopsitta diophthalma",
+    "Fig parrot"
    ],
    "rank": 7
   },
@@ -22158,7 +22276,8 @@
   {
    "name": "Brush bronzewing",
    "aliases": [
-    "Phaps elegans"
+    "Phaps elegans",
+    "Bronzewing"
    ],
    "rank": 7
   },
@@ -22173,7 +22292,8 @@
    "name": "Black sicklebill",
    "aliases": [
     "Epimachus fastosus",
-    "Epimachus fastuosus"
+    "Epimachus fastuosus",
+    "Sicklebill"
    ],
    "rank": 7
   },
@@ -22287,7 +22407,8 @@
    "name": "Wandering tattler",
    "aliases": [
     "Tringa incana",
-    "Tringa (Heteroscelus) incana"
+    "Tringa (Heteroscelus) incana",
+    "Tattler"
    ],
    "rank": 7
   },
@@ -22381,7 +22502,9 @@
   {
    "name": "Southern red bishop",
    "aliases": [
-    "Euplectes orix"
+    "Euplectes orix",
+    "Bishop",
+    "Red bishop"
    ],
    "rank": 7
   },
@@ -22405,7 +22528,8 @@
   {
    "name": "Barred cuckoo-dove",
    "aliases": [
-    "Macropygia unchall"
+    "Macropygia unchall",
+    "Cuckoo-dove"
    ],
    "rank": 7
   },
@@ -22463,7 +22587,8 @@
   {
    "name": "Pin-tailed whydah",
    "aliases": [
-    "Vidua macroura"
+    "Vidua macroura",
+    "Whydah"
    ],
    "rank": 7
   },
@@ -22498,7 +22623,8 @@
   {
    "name": "Water thick-knee",
    "aliases": [
-    "Burhinus vermiculatus"
+    "Burhinus vermiculatus",
+    "Thick-knee"
    ],
    "rank": 7
   },
@@ -22844,7 +22970,8 @@
   {
    "name": "Black-fronted piping guan",
    "aliases": [
-    "Pipile jacutinga"
+    "Pipile jacutinga",
+    "Piping guan"
    ],
    "rank": 7
   },
@@ -22991,7 +23118,8 @@
    "name": "Greater yellownape",
    "aliases": [
     "Picus flavinucha",
-    "Greater Yellownape Woodpecker"
+    "Greater Yellownape Woodpecker",
+    "Yellownape"
    ],
    "rank": 7
   },
@@ -23281,7 +23409,8 @@
     "Picoides canicapillus",
     "Grey-capped Woodpecker",
     "Yungipicus canicapillus",
-    "Dendrocopos canicapillus"
+    "Dendrocopos canicapillus",
+    "Pygmy woodpecker"
    ],
    "rank": 7
   },
@@ -23311,7 +23440,8 @@
   {
    "name": "Northern red-billed hornbill",
    "aliases": [
-    "Tockus erythrorhynchus"
+    "Tockus erythrorhynchus",
+    "Red-billed hornbill"
    ],
    "rank": 7
   },
@@ -23361,7 +23491,8 @@
   {
    "name": "Siberian blue robin",
    "aliases": [
-    "Larvivora cyane"
+    "Larvivora cyane",
+    "Blue robin"
    ],
    "rank": 7
   },
@@ -23428,7 +23559,8 @@
   {
    "name": "Asian palm swift",
    "aliases": [
-    "Cypsiurus balasiensis"
+    "Cypsiurus balasiensis",
+    "Palm swift"
    ],
    "rank": 7
   },
@@ -23599,7 +23731,8 @@
   {
    "name": "Northern grey-headed sparrow",
    "aliases": [
-    "Passer griseus"
+    "Passer griseus",
+    "Grey-headed sparrow"
    ],
    "rank": 7
   },
@@ -23769,7 +23902,8 @@
    "name": "African cuckoo-hawk",
    "aliases": [
     "African baza",
-    "Aviceda cuculoides"
+    "Aviceda cuculoides",
+    "Cuckoo-hawk"
    ],
    "rank": 7
   },
@@ -23807,7 +23941,8 @@
   {
    "name": "Asian glossy starling",
    "aliases": [
-    "Aplonis panayensis"
+    "Aplonis panayensis",
+    "Glossy starling"
    ],
    "rank": 7
   },
@@ -24088,7 +24223,8 @@
    "name": "Magnificent riflebird",
    "aliases": [
     "Ptiloris magnificus",
-    "Ptiloris (Craspedophora) magnificus"
+    "Ptiloris (Craspedophora) magnificus",
+    "Riflebird"
    ],
    "rank": 7
   },
@@ -24262,7 +24398,8 @@
     "Tickell's hornbill",
     "Anorrhinus tickelli",
     "Ptilolaemus tickelli",
-    "Austen's Brwon Hornbill"
+    "Austen's Brwon Hornbill",
+    "Brown hornbill"
    ],
    "rank": 7
   },
@@ -24389,7 +24526,8 @@
   {
    "name": "Asian rosy finch",
    "aliases": [
-    "Leucosticte arctoa"
+    "Leucosticte arctoa",
+    "Rosy finch"
    ],
    "rank": 7
   },
@@ -24624,7 +24762,8 @@
   {
    "name": "Emerald-spotted wood dove",
    "aliases": [
-    "Turtur chalcospilos"
+    "Turtur chalcospilos",
+    "Wood dove"
    ],
    "rank": 7
   },
@@ -25086,7 +25225,8 @@
   {
    "name": "Southern masked weaver",
    "aliases": [
-    "Ploceus velatus"
+    "Ploceus velatus",
+    "Masked weaver"
    ],
    "rank": 7
   },
@@ -25197,7 +25337,8 @@
    "aliases": [
     "Crested argus",
     "Rheinardia ocellata",
-    "Rheinartia ocellata"
+    "Rheinartia ocellata",
+    "Argus"
    ],
    "rank": 7
   },
@@ -25325,7 +25466,8 @@
   {
    "name": "African pygmy kingfisher",
    "aliases": [
-    "Ispidina picta"
+    "Ispidina picta",
+    "Pygmy kingfisher"
    ],
    "rank": 7
   },
@@ -25382,7 +25524,8 @@
   {
    "name": "Ashy-crowned sparrow-lark",
    "aliases": [
-    "Eremopterix griseus"
+    "Eremopterix griseus",
+    "Sparrow-lark"
    ],
    "rank": 7
   },
@@ -25636,7 +25779,8 @@
   {
    "name": "Chestnut-breasted mannikin",
    "aliases": [
-    "Lonchura castaneothorax"
+    "Lonchura castaneothorax",
+    "Mannikin"
    ],
    "rank": 7
   },
@@ -25933,7 +26077,8 @@
    "name": "Green-backed twinspot",
    "aliases": [
     "Green Twinspot",
-    "Mandingoa nitidula"
+    "Mandingoa nitidula",
+    "Twinspot"
    ],
    "rank": 7
   },
@@ -25974,7 +26119,8 @@
   {
    "name": "Horsfield's bush lark",
    "aliases": [
-    "Mirafra javanica"
+    "Mirafra javanica",
+    "Bush lark"
    ],
    "rank": 7
   },
@@ -26009,7 +26155,8 @@
   {
    "name": "Japanese bush warbler",
    "aliases": [
-    "Horornis diphone"
+    "Horornis diphone",
+    "Bush warbler"
    ],
    "rank": 7
   },
@@ -26538,7 +26685,8 @@
   {
    "name": "Striated grassbird",
    "aliases": [
-    "Megalurus palustris"
+    "Megalurus palustris",
+    "Grassbird"
    ],
    "rank": 7
   },
@@ -27098,7 +27246,8 @@
   {
    "name": "Brown thrasher",
    "aliases": [
-    "Toxostoma rufum"
+    "Toxostoma rufum",
+    "Thrasher"
    ],
    "rank": 7
   },
@@ -27359,7 +27508,8 @@
   {
    "name": "Cuban emerald",
    "aliases": [
-    "Chlorostilbon ricordii"
+    "Chlorostilbon ricordii",
+    "Emerald"
    ],
    "rank": 7
   },
@@ -27614,7 +27764,8 @@
   {
    "name": "Grey-backed fiscal",
    "aliases": [
-    "Lanius excubitoroides"
+    "Lanius excubitoroides",
+    "Fiscal"
    ],
    "rank": 7
   },
@@ -27859,7 +28010,8 @@
     "Lord Howe wood rail",
     "Gallirallus sylvestris",
     "Hypotaenidia sylvestris",
-    "Lord Howe Island woodhen"
+    "Lord Howe Island woodhen",
+    "Woodhen"
    ],
    "rank": 7
   },
@@ -28104,7 +28256,8 @@
    "name": "Northern white-faced owl",
    "aliases": [
     "Ptilopsis leucotis",
-    "African Great-horned Owl"
+    "African Great-horned Owl",
+    "White-faced owl"
    ],
    "rank": 7
   },
@@ -28318,7 +28471,8 @@
   {
    "name": "Purple-throated carib",
    "aliases": [
-    "Eulampis jugularis"
+    "Eulampis jugularis",
+    "Carib"
    ],
    "rank": 7
   },
@@ -28778,7 +28932,8 @@
    "name": "Tickell's blue flycatcher",
    "aliases": [
     "Tickell's niltava",
-    "Cyornis tickelliae"
+    "Cyornis tickelliae",
+    "Blue flycatcher"
    ],
    "rank": 7
   },
@@ -28928,7 +29083,8 @@
   {
    "name": "Western plantain-eater",
    "aliases": [
-    "Crinifer piscator"
+    "Crinifer piscator",
+    "Plantain-eater"
    ],
    "rank": 7
   },
@@ -29187,7 +29343,8 @@
    "name": "American black swift",
    "aliases": [
     "Nephocetes niger",
-    "Cypseloides niger"
+    "Cypseloides niger",
+    "Black swift"
    ],
    "rank": 7
   },
@@ -29505,7 +29662,8 @@
   {
    "name": "Black-throated mango",
    "aliases": [
-    "Anthracothorax nigricollis"
+    "Anthracothorax nigricollis",
+    "Mango"
    ],
    "rank": 7
   },
@@ -29689,7 +29847,8 @@
   {
    "name": "Brown creeper",
    "aliases": [
-    "Certhia americana"
+    "Certhia americana",
+    "Creeper"
    ],
    "rank": 7
   },
@@ -29973,7 +30132,8 @@
   {
    "name": "Common black hawk",
    "aliases": [
-    "Buteogallus anthracinus"
+    "Buteogallus anthracinus",
+    "Black hawk"
    ],
    "rank": 7
   },
@@ -29994,7 +30154,8 @@
   {
    "name": "Coral-billed ground cuckoo",
    "aliases": [
-    "Carpococcyx renauldi"
+    "Carpococcyx renauldi",
+    "Ground cuckoo"
    ],
    "rank": 7
   },
@@ -30006,7 +30167,8 @@
     "Certhia australasiana",
     "Phylidonyris pyrrhoptera",
     "Melithreptus melanoleucus",
-    "Phylidonyris pyrrhopterus"
+    "Phylidonyris pyrrhopterus",
+    "Phylidonyris (Phylidonyris) pyrrhopterus"
    ],
    "rank": 7
   },
@@ -30101,14 +30263,16 @@
   {
    "name": "Eastern bronze-naped pigeon",
    "aliases": [
-    "Columba delegorguei"
+    "Columba delegorguei",
+    "Bronze-naped pigeon"
    ],
    "rank": 7
   },
   {
    "name": "Eastern crowned warbler",
    "aliases": [
-    "Phylloscopus coronatus"
+    "Phylloscopus coronatus",
+    "Crowned warbler"
    ],
    "rank": 7
   },
@@ -30122,14 +30286,16 @@
   {
    "name": "Eastern towhee",
    "aliases": [
-    "Rufous-sided Towhee"
+    "Rufous-sided Towhee",
+    "Towhee"
    ],
    "rank": 7
   },
   {
    "name": "Eastern yellow robin",
    "aliases": [
-    "Eopsaltria australis"
+    "Eopsaltria australis",
+    "Yellow robin"
    ],
    "rank": 7
   },
@@ -30143,7 +30309,8 @@
    "aliases": [
     "Large Cactus Finch",
     "Geospiza conirostris",
-    "Geospiza conirostrisytris"
+    "Geospiza conirostrisytris",
+    "Cactus finch"
    ],
    "rank": 7
   },
@@ -30282,7 +30449,8 @@
   {
    "name": "Greater green leafbird",
    "aliases": [
-    "Chloropsis sonnerati"
+    "Chloropsis sonnerati",
+    "Green leafbird"
    ],
    "rank": 7
   },
@@ -30495,7 +30663,8 @@
   {
    "name": "Horsfield's bronze cuckoo",
    "aliases": [
-    "Chalcites basalis"
+    "Chalcites basalis",
+    "Bronze cuckoo"
    ],
    "rank": 7
   },
@@ -30604,7 +30773,8 @@
   {
    "name": "Large ground finch",
    "aliases": [
-    "Geospiza magnirostris"
+    "Geospiza magnirostris",
+    "Ground finch"
    ],
    "rank": 7
   },
@@ -31072,7 +31242,8 @@
   {
    "name": "Peruvian sheartail",
    "aliases": [
-    "Thaumastura cora"
+    "Thaumastura cora",
+    "Sheartail"
    ],
    "rank": 7
   },
@@ -31268,7 +31439,8 @@
   {
    "name": "Red spurfowl",
    "aliases": [
-    "Galloperdix spadicea"
+    "Galloperdix spadicea",
+    "Spurfowl"
    ],
    "rank": 7
   },
@@ -31284,7 +31456,8 @@
   {
    "name": "Red-billed dwarf hornbill",
    "aliases": [
-    "Lophoceros camurus"
+    "Lophoceros camurus",
+    "Dwarf hornbill"
    ],
    "rank": 7
   },
@@ -31370,7 +31543,8 @@
   {
    "name": "Red-tailed comet",
    "aliases": [
-    "Sappho sparganurus"
+    "Sappho sparganurus",
+    "Comet"
    ],
    "rank": 7
   },
@@ -31586,7 +31760,8 @@
   {
    "name": "Southern white-crowned shrike",
    "aliases": [
-    "Eurocephalus anguitimens"
+    "Eurocephalus anguitimens",
+    "White-crowned shrike"
    ],
    "rank": 7
   },
@@ -32260,7 +32435,8 @@
   {
    "name": "Amethyst woodstar",
    "aliases": [
-    "Calliphlox amethystina"
+    "Calliphlox amethystina",
+    "Woodstar"
    ],
    "rank": 7
   },
@@ -32308,14 +32484,16 @@
   {
    "name": "Asian golden weaver",
    "aliases": [
-    "Ploceus hypoxanthus"
+    "Ploceus hypoxanthus",
+    "Golden weaver"
    ],
    "rank": 7
   },
   {
    "name": "Asian red-eyed bulbul",
    "aliases": [
-    "Pycnonotus brunneus"
+    "Pycnonotus brunneus",
+    "Red-eyed bulbul"
    ],
    "rank": 7
   },
@@ -32357,7 +32535,8 @@
   {
    "name": "Australian owlet-nightjar",
    "aliases": [
-    "Aegotheles cristatus"
+    "Aegotheles cristatus",
+    "Owlet-nightjar"
    ],
    "rank": 7
   },
@@ -32423,7 +32602,8 @@
   {
    "name": "Bare-necked fruitcrow",
    "aliases": [
-    "Gymnoderus foetidus"
+    "Gymnoderus foetidus",
+    "Fruitcrow"
    ],
    "rank": 7
   },
@@ -32456,7 +32636,8 @@
   {
    "name": "Beautiful firetail",
    "aliases": [
-    "Stagonopleura bella"
+    "Stagonopleura bella",
+    "Firetail"
    ],
    "rank": 7
   },
@@ -32708,7 +32889,8 @@
   {
    "name": "Blue-fronted lancebill",
    "aliases": [
-    "Doryfera johannae"
+    "Doryfera johannae",
+    "Lancebill"
    ],
    "rank": 7
   },
@@ -32944,7 +33126,8 @@
   {
    "name": "Chestnut-breasted coronet",
    "aliases": [
-    "Boissonneaua matthewsii"
+    "Boissonneaua matthewsii",
+    "Coronet"
    ],
    "rank": 7
   },
@@ -33435,7 +33618,8 @@
   {
    "name": "Golden-tailed sapphire",
    "aliases": [
-    "Chrysuronia oenone"
+    "Chrysuronia oenone",
+    "Sapphire"
    ],
    "rank": 7
   },
@@ -33818,7 +34002,8 @@
   {
    "name": "Lesser striped swallow",
    "aliases": [
-    "Cecropis abyssinica"
+    "Cecropis abyssinica",
+    "Striped swallow"
    ],
    "rank": 7
   },
@@ -34635,7 +34820,8 @@
   {
    "name": "Shining sunbeam",
    "aliases": [
-    "Aglaeactis cupripennis"
+    "Aglaeactis cupripennis",
+    "Sunbeam"
    ],
    "rank": 7
   },
@@ -35184,7 +35370,8 @@
   {
    "name": "Wire-crested thorntail",
    "aliases": [
-    "Discosura popelairii"
+    "Discosura popelairii",
+    "Thorntail"
    ],
    "rank": 7
   },
@@ -35346,7 +35533,8 @@
     "Iduna natalensis",
     "Chloropeta natalensis",
     "Yellow Flycatcher-Warbler",
-    "Dark-capped Yellow Warbler"
+    "Dark-capped Yellow Warbler",
+    "Yellow warbler"
    ],
    "rank": 7
   },
@@ -35824,7 +36012,8 @@
   {
    "name": "Blue-black grassquit",
    "aliases": [
-    "Volatinia jacarina"
+    "Volatinia jacarina",
+    "Grassquit"
    ],
    "rank": 7
   },
@@ -36030,7 +36219,8 @@
    "name": "Buff-throated monal-partridge",
    "aliases": [
     "Buff-throated Partridge",
-    "Tetraophasis szechenyii"
+    "Tetraophasis szechenyii",
+    "Monal-partridge"
    ],
    "rank": 7
   },
@@ -36180,7 +36370,8 @@
    "aliases": [
     "Chatham Parakeet",
     "Cyanoramphus forbesi",
-    "Chatham Islands parakeet"
+    "Chatham Islands parakeet",
+    "Kakariki"
    ],
    "rank": 7
   },
@@ -36689,7 +36880,8 @@
   {
    "name": "Frilled coquette",
    "aliases": [
-    "Lophornis magnificus"
+    "Lophornis magnificus",
+    "Coquette"
    ],
    "rank": 7
   },
@@ -36851,14 +37043,16 @@
   {
    "name": "Greater blue-eared starling",
    "aliases": [
-    "Lamprotornis chalybaeus"
+    "Lamprotornis chalybaeus",
+    "Blue-eared starling"
    ],
    "rank": 7
   },
   {
    "name": "Greater sooty owl",
    "aliases": [
-    "Tyto tenebricosa"
+    "Tyto tenebricosa",
+    "Sooty owl"
    ],
    "rank": 7
   },
@@ -37061,7 +37255,8 @@
   {
    "name": "Hawaii mamo",
    "aliases": [
-    "Drepanis pacifica"
+    "Drepanis pacifica",
+    "Mamo"
    ],
    "rank": 7
   },
@@ -37347,7 +37542,8 @@
   {
    "name": "Lesser shortwing",
    "aliases": [
-    "Brachypteryx leucophris"
+    "Brachypteryx leucophris",
+    "Shortwing"
    ],
    "rank": 7
   },
@@ -37425,7 +37621,8 @@
   {
    "name": "Long-tailed sylph",
    "aliases": [
-    "Aglaiocercus kingii"
+    "Aglaiocercus kingii",
+    "Sylph"
    ],
    "rank": 7
   },
@@ -38193,7 +38390,9 @@
     "Dryobates borealis",
     "Dendrocopos borealis",
     "Leuconotopicus borealis",
-    "Picoides borealis hylonomus"
+    "Picoides borealis hylonomus",
+    "Dendrocopos borealis borealis",
+    "Dendrocopos borealis hylonomus"
    ],
    "rank": 7
   },
@@ -38422,7 +38621,8 @@
   {
    "name": "Scaled fruiteater",
    "aliases": [
-    "Ampelioides tschudii"
+    "Ampelioides tschudii",
+    "Fruiteater"
    ],
    "rank": 7
   },
@@ -38750,7 +38950,8 @@
     "Sulawesi kingfisher",
     "Celebes Dwarf Kingfisher",
     "Celebes Pygmy Kingfisher",
-    "Sulawesi Pygmy Kingfisher"
+    "Sulawesi Pygmy Kingfisher",
+    "Sulawesi Forest Kingfisher"
    ],
    "rank": 7
   },
@@ -39361,7 +39562,8 @@
   {
    "name": "Yellow-crowned gonolek",
    "aliases": [
-    "Laniarius barbarus"
+    "Laniarius barbarus",
+    "Gonolek"
    ],
    "rank": 7
   },
@@ -39376,7 +39578,8 @@
    "name": "Yellow-throated bush sparrow",
    "aliases": [
     "Gymnoris superciliaris",
-    "yellow-throated petronia"
+    "yellow-throated petronia",
+    "Bush sparrow"
    ],
    "rank": 7
   },
@@ -39840,7 +40043,8 @@
   {
    "name": "Black-breasted puffleg",
    "aliases": [
-    "Eriocnemis nigrivestis"
+    "Eriocnemis nigrivestis",
+    "Puffleg"
    ],
    "rank": 7
   },
@@ -39876,7 +40080,8 @@
   {
    "name": "Black-eared fairy",
    "aliases": [
-    "Heliothryx auritus"
+    "Heliothryx auritus",
+    "Fairy"
    ],
    "rank": 7
   },
@@ -40475,7 +40680,8 @@
   {
    "name": "Chilean seaside cinclodes",
    "aliases": [
-    "Cinclodes nigrofumosus"
+    "Cinclodes nigrofumosus",
+    "Seaside cinclodes"
    ],
    "rank": 7
   },
@@ -40795,7 +41001,8 @@
   {
    "name": "Empress brilliant",
    "aliases": [
-    "Heliodoxa imperatrix"
+    "Heliodoxa imperatrix",
+    "Brilliant"
    ],
    "rank": 7
   },
@@ -40986,7 +41193,8 @@
   {
    "name": "Golden bush robin",
    "aliases": [
-    "Tarsiger chrysaeus"
+    "Tarsiger chrysaeus",
+    "Bush robin"
    ],
    "rank": 7
   },
@@ -41007,7 +41215,8 @@
   {
    "name": "Golden-bellied starfrontlet",
    "aliases": [
-    "Coeligena bonapartei"
+    "Coeligena bonapartei",
+    "Starfrontlet"
    ],
    "rank": 7
   },
@@ -41272,7 +41481,8 @@
   {
    "name": "Grey-cheeked nunlet",
    "aliases": [
-    "Nonnula frontalis"
+    "Nonnula frontalis",
+    "Nunlet"
    ],
    "rank": 7
   },
@@ -41358,7 +41568,8 @@
    "name": "Guianan red cotinga",
    "aliases": [
     "Phoenicercus carnifex",
-    "Phoenicircus carnifex"
+    "Phoenicircus carnifex",
+    "Red cotinga"
    ],
    "rank": 7
   },
@@ -41434,7 +41645,8 @@
   {
    "name": "Hooded mountain tanager",
    "aliases": [
-    "Buthraupis montana"
+    "Buthraupis montana",
+    "Mountain tanager"
    ],
    "rank": 7
   },
@@ -41628,7 +41840,8 @@
   {
    "name": "Large woodshrike",
    "aliases": [
-    "Tephrodornis gularis"
+    "Tephrodornis gularis",
+    "Woodshrike"
    ],
    "rank": 7
   },
@@ -41858,7 +42071,8 @@
   {
    "name": "Medium tree finch",
    "aliases": [
-    "Camarhynchus pauper"
+    "Camarhynchus pauper",
+    "Tree finch"
    ],
    "rank": 7
   },
@@ -42172,7 +42386,8 @@
   {
    "name": "Northern waterthrush",
    "aliases": [
-    "Parkesia noveboracensis"
+    "Parkesia noveboracensis",
+    "Waterthrush"
    ],
    "rank": 7
   },
@@ -42714,7 +42929,8 @@
   {
    "name": "Rufous-browed peppershrike",
    "aliases": [
-    "Cyclarhis gujanensis"
+    "Cyclarhis gujanensis",
+    "Peppershrike"
    ],
    "rank": 7
   },
@@ -43511,7 +43727,8 @@
    "name": "Village indigobird",
    "aliases": [
     "Vidua chalybeata",
-    "steelblue widowfinch"
+    "steelblue widowfinch",
+    "Indigobird"
    ],
    "rank": 7
   },
@@ -44216,7 +44433,8 @@
   {
    "name": "Australian golden whistler",
    "aliases": [
-    "Pachycephala pectoralis"
+    "Pachycephala pectoralis",
+    "Whistler"
    ],
    "rank": 7
   },
@@ -44523,7 +44741,8 @@
   {
    "name": "Black-headed berryeater",
    "aliases": [
-    "Carpornis melanocephala"
+    "Carpornis melanocephala",
+    "Berryeater"
    ],
    "rank": 7
   },
@@ -44601,7 +44820,8 @@
   {
    "name": "Black-winged flycatcher-shrike",
    "aliases": [
-    "Hemipus hirundinaceus"
+    "Hemipus hirundinaceus",
+    "Flycatcher-shrike"
    ],
    "rank": 7
   },
@@ -45016,7 +45236,8 @@
   {
    "name": "Capped conebill",
    "aliases": [
-    "Conirostrum albifrons"
+    "Conirostrum albifrons",
+    "Conebill"
    ],
    "rank": 7
   },
@@ -45086,7 +45307,8 @@
    "name": "Chestnut forest rail",
    "aliases": [
     "Rallicula rubra",
-    "New Guinea chestnut rail"
+    "New Guinea chestnut rail",
+    "Forest rail"
    ],
    "rank": 7
   },
@@ -45135,7 +45357,8 @@
   {
    "name": "Chestnut-bellied seed finch",
    "aliases": [
-    "Sporophila angolensis"
+    "Sporophila angolensis",
+    "Seed finch"
    ],
    "rank": 7
   },
@@ -45198,7 +45421,8 @@
    "name": "Chotoy spinetail",
    "aliases": [
     "Schoeniophylax phryganophila",
-    "Schoeniophylax phryganophilus"
+    "Schoeniophylax phryganophilus",
+    "Spinetail"
    ],
    "rank": 7
   },
@@ -45471,7 +45695,8 @@
    "aliases": [
     "Drab chat tyrant",
     "Ochthoeca littoralis",
-    "Ochthornis littoralis"
+    "Ochthornis littoralis",
+    "Water tyrant"
    ],
    "rank": 7
   },
@@ -45536,7 +45761,8 @@
    "name": "Eastern olivaceous flatbill",
    "aliases": [
     "Olivaceous Flatbill",
-    "Rhynchocyclus olivaceus"
+    "Rhynchocyclus olivaceus",
+    "Flatbill"
    ],
    "rank": 7
   },
@@ -46013,7 +46239,8 @@
    "name": "Great lizard cuckoo",
    "aliases": [
     "Coccyzus merlini",
-    "Saurothera merlini"
+    "Saurothera merlini",
+    "Lizard cuckoo"
    ],
    "rank": 7
   },
@@ -46136,7 +46363,8 @@
   {
    "name": "Grey-capped social weaver",
    "aliases": [
-    "Pseudonigrita arnaudi"
+    "Pseudonigrita arnaudi",
+    "Social weaver"
    ],
    "rank": 7
   },
@@ -46308,7 +46536,8 @@
   {
    "name": "Indian scimitar babbler",
    "aliases": [
-    "Pomatorhinus horsfieldii"
+    "Pomatorhinus horsfieldii",
+    "Scimitar babbler"
    ],
    "rank": 7
   },
@@ -46345,7 +46574,8 @@
    "aliases": [
     "Sulawesi water hen",
     "Amaurornis isabellina",
-    "Amaurornis isabellinus"
+    "Amaurornis isabellinus",
+    "Bush-hen"
    ],
    "rank": 7
   },
@@ -46508,7 +46738,8 @@
   {
    "name": "Lemon-bellied flyrobin",
    "aliases": [
-    "Microeca flavigaster"
+    "Microeca flavigaster",
+    "Flyrobin"
    ],
    "rank": 7
   },
@@ -46562,7 +46793,8 @@
   {
    "name": "Little thornbird",
    "aliases": [
-    "Phacellodomus sibilatrix"
+    "Phacellodomus sibilatrix",
+    "Thornbird"
    ],
    "rank": 7
   },
@@ -46657,7 +46889,8 @@
   {
    "name": "Madagascar swamp warbler",
    "aliases": [
-    "Acrocephalus newtoni"
+    "Acrocephalus newtoni",
+    "Swamp warbler"
    ],
    "rank": 7
   },
@@ -47047,7 +47280,10 @@
     "Dinornis firmus",
     "Dinornis gazella",
     "Dinornis gracilis",
-    "Dinornis excelsus"
+    "Dinornis excelsus",
+    "Dinornis hercules",
+    "Palapteryx ingens",
+    "Dinornis giganteus"
    ],
    "rank": 7
   },
@@ -48150,7 +48386,8 @@
   {
    "name": "Shelley's oliveback",
    "aliases": [
-    "Nesocharis shelleyi"
+    "Nesocharis shelleyi",
+    "Oliveback"
    ],
    "rank": 7
   },
@@ -49163,7 +49400,8 @@
   {
    "name": "Yellow-bellied seedeater",
    "aliases": [
-    "Sporophila nigricollis"
+    "Sporophila nigricollis",
+    "Seedeater"
    ],
    "rank": 7
   },
@@ -49403,7 +49641,8 @@
   {
    "name": "Aldabra brush warbler",
    "aliases": [
-    "Nesillas aldabrana"
+    "Nesillas aldabrana",
+    "Brush warbler"
    ],
    "rank": 7
   },
@@ -50395,7 +50634,8 @@
   {
    "name": "Cape long-billed lark",
    "aliases": [
-    "Certhilauda curvirostris"
+    "Certhilauda curvirostris",
+    "Long-billed lark"
    ],
    "rank": 7
   },
@@ -50619,7 +50859,8 @@
   {
    "name": "Cinereous mourner",
    "aliases": [
-    "Laniocera hypopyrra"
+    "Laniocera hypopyrra",
+    "Mourner"
    ],
    "rank": 7
   },
@@ -50790,7 +51031,8 @@
   {
    "name": "Crested ant tanager",
    "aliases": [
-    "Habia cristata"
+    "Habia cristata",
+    "Ant tanager"
    ],
    "rank": 7
   },
@@ -51009,7 +51251,8 @@
   {
    "name": "Ecuadorian piedtail",
    "aliases": [
-    "Phlogophilus hemileucurus"
+    "Phlogophilus hemileucurus",
+    "Piedtail"
    ],
    "rank": 7
   },
@@ -51054,7 +51297,8 @@
   {
    "name": "Eyebrowed wren-babbler",
    "aliases": [
-    "Napothera epilepidota"
+    "Napothera epilepidota",
+    "Wren-babbler"
    ],
    "rank": 7
   },
@@ -51425,7 +51669,8 @@
   {
    "name": "Green shrike-vireo",
    "aliases": [
-    "Vireolanius pulchellus"
+    "Vireolanius pulchellus",
+    "Shrike-vireo"
    ],
    "rank": 7
   },
@@ -51875,7 +52120,8 @@
   {
    "name": "Lemon-chested greenlet",
    "aliases": [
-    "Hylophilus thoracicus"
+    "Hylophilus thoracicus",
+    "Greenlet"
    ],
    "rank": 7
   },
@@ -52685,7 +52931,8 @@
   {
    "name": "Pied shrike-babbler",
    "aliases": [
-    "Pteruthius flaviscapis"
+    "Pteruthius flaviscapis",
+    "Shrike-babbler"
    ],
    "rank": 7
   },
@@ -53858,7 +54105,8 @@
   {
    "name": "Stripe-throated jery",
    "aliases": [
-    "Neomixis striatigula"
+    "Neomixis striatigula",
+    "Jery"
    ],
    "rank": 7
   },
@@ -53944,7 +54192,8 @@
   {
    "name": "Swamp boubou",
    "aliases": [
-    "Laniarius bicolor"
+    "Laniarius bicolor",
+    "Boubou"
    ],
    "rank": 7
   },
@@ -54327,7 +54576,8 @@
   {
    "name": "Western alpine mannikin",
    "aliases": [
-    "Lonchura montana"
+    "Lonchura montana",
+    "Alpine mannikin"
    ],
    "rank": 7
   },
@@ -54707,7 +54957,8 @@
   {
    "name": "Yellow-bellied greenbul",
    "aliases": [
-    "Chlorocichla flaviventris"
+    "Chlorocichla flaviventris",
+    "Greenbul"
    ],
    "rank": 7
   },
@@ -54883,7 +55134,8 @@
   {
    "name": "Amazonian black tyrant",
    "aliases": [
-    "Knipolegus poecilocercus"
+    "Knipolegus poecilocercus",
+    "Black tyrant"
    ],
    "rank": 7
   },
@@ -55704,7 +55956,8 @@
    "name": "Bright-rumped yellow finch",
    "aliases": [
     "Sicalis uropigyalis",
-    "Sicalis uropygialis"
+    "Sicalis uropygialis",
+    "Yellow finch"
    ],
    "rank": 7
   },
@@ -55767,14 +56020,16 @@
   {
    "name": "Brown woodland warbler",
    "aliases": [
-    "Phylloscopus umbrovirens"
+    "Phylloscopus umbrovirens",
+    "Woodland warbler"
    ],
    "rank": 7
   },
   {
    "name": "Brown-and-yellow marshbird",
    "aliases": [
-    "Pseudoleistes virescens"
+    "Pseudoleistes virescens",
+    "Marshbird"
    ],
    "rank": 7
   },
@@ -55788,7 +56043,8 @@
   {
    "name": "Brown-capped tit-spinetail",
    "aliases": [
-    "Leptasthenura fuliginiceps"
+    "Leptasthenura fuliginiceps",
+    "Tit-spinetail"
    ],
    "rank": 7
   },
@@ -56316,7 +56572,8 @@
   {
    "name": "Cryptic antthrush",
    "aliases": [
-    "Chamaeza meruloides"
+    "Chamaeza meruloides",
+    "Antthrush"
    ],
    "rank": 7
   },
@@ -56974,7 +57231,8 @@
   {
    "name": "Greater necklaced laughingthrush",
    "aliases": [
-    "Pterorhinus pectoralis"
+    "Pterorhinus pectoralis",
+    "Necklaced laughingthrush"
    ],
    "rank": 7
   },
@@ -58162,7 +58420,8 @@
   {
    "name": "Northern rough-winged swallow",
    "aliases": [
-    "Stelgidopteryx serripennis"
+    "Stelgidopteryx serripennis",
+    "Rough-winged swallow"
    ],
    "rank": 7
   },
@@ -59472,7 +59731,10 @@
     "Dinornis potens",
     "Dinornis maximus",
     "Dinornis torosus",
-    "Dinornis robustus"
+    "Dinornis robustus",
+    "Dinornis strenuus",
+    "Palapteryx robustus",
+    "Dinornis ingens var robustus"
    ],
    "rank": 7
   },

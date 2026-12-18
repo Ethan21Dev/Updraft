@@ -2,7 +2,7 @@
  "id": "horse_breeds",
  "prompt": "Name a horse breed",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Arabian horse",

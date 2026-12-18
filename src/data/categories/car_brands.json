@@ -2,7 +2,7 @@
  "id": "car_brands",
  "prompt": "Name a car brand",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Tesla, Inc.",
@@ -13746,7 +13746,9 @@
     "Pilot Motors",
     "Pilot Motor Cars",
     "Pilot Motor & Friction Cars",
-    "Pilot Works and Friction Cars"
+    "Pilot Works and Friction Cars",
+    "Pilot Works and Friction Cars, Ltd",
+    "Pilot Works and Friction Cars, Limited"
    ],
    "rank": 7
   },

@@ -2,7 +2,7 @@
  "id": "gods",
  "prompt": "Name a god or goddess",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Zeus",
@@ -18062,7 +18062,8 @@
     "Illapu",
     "Catuilla",
     "Intillapa",
-    "Apu Illapa"
+    "Apu Illapa",
+    "Chuquiylla"
    ],
    "rank": 7
   },
@@ -19347,7 +19348,9 @@
     "Epuloi",
     "Epuroi",
     "Ipuloi",
-    "Ipuroi"
+    "Ipuroi",
+    "Ating-nga",
+    "Sitapa Mapu"
    ],
    "rank": 7
   },
@@ -20097,7 +20100,9 @@
     "Oçanha",
     "Oçanhe",
     "Ossain",
-    "Oçânhim"
+    "Oçânhim",
+    "Ossanha",
+    "Ossaniyn"
    ],
    "rank": 7
   },
@@ -21012,7 +21017,10 @@
     "Poh Nagar",
     "Yan Po Nagar",
     "Po Inu Nagar",
-    "Lady Po Nagar"
+    "Lady Po Nagar",
+    "Yang Po Nagar",
+    "Yang Po Ana Gar",
+    "Yāng-pô inâ Nāga-tāha"
    ],
    "rank": 7
   },
@@ -24635,7 +24643,9 @@
     "home god",
     "ti chu shen",
     "landlord god",
-    "household god"
+    "household god",
+    "god of the home",
+    "god of the house"
    ],
    "rank": 7
   },

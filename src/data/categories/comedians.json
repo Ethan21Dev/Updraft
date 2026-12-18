@@ -2,7 +2,7 @@
  "id": "comedians",
  "prompt": "Name a comedian",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Woody Allen",
@@ -17241,7 +17241,10 @@
     "Sing Lung",
     "Chen Lung",
     "Jacky Chan",
-    "Lung Cheng"
+    "Lung Cheng",
+    "Yuan-Lou Chen",
+    "Kung-Fu Master",
+    "Chen Yuan Lung"
    ],
    "rank": 7
   },
@@ -17575,7 +17578,8 @@
     "James Varney Jr.",
     "Jim Albert Varney",
     "James Albert Varney",
-    "Jim Albert Varney Jr."
+    "Jim Albert Varney Jr.",
+    "James Albert Varney Jr."
    ],
    "rank": 7
   },
@@ -17738,7 +17742,10 @@
     "Daniel C. Jacobs",
     "Danny Jacobs, Jr.",
     "Daniel Jacobs, Jr.",
-    "Danny C. Jacobs, Jr."
+    "Danny C. Jacobs, Jr.",
+    "Danny Charles Jacobs",
+    "Daniel C. Jacobs, Jr.",
+    "Daniel Charles Jacobs"
    ],
    "rank": 7
   },
@@ -17859,6 +17866,15 @@
    "rank": 7
   },
   {
+   "name": "Jim Belushi",
+   "aliases": [
+    "Zee Blues",
+    "James Belushi",
+    "James Adam Belushi"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Verne Troyer",
    "aliases": [
     "Verne Troya",
@@ -17867,6 +17883,9 @@
     "Verne J. Troya",
     "Vernon J. Troya",
     "Verne Jay Troyer",
+    "Vernon J. Troyer",
+    "Vernon Jay Troya",
+    "Vernon Jay Troyer",
     "Troyer"
    ],
    "rank": 7
@@ -17889,15 +17908,6 @@
    "aliases": [
     "Jacques Tatischeff",
     "Tati"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Jim Belushi",
-   "aliases": [
-    "Zee Blues",
-    "James Belushi",
-    "James Adam Belushi"
    ],
    "rank": 7
   },
@@ -17980,6 +17990,8 @@
     "Ronald Ermy",
     "Ronald Ermey",
     "Ronald Lee Ermy",
+    "Ronald Li Ermey",
+    "Ronald Lee Ermey",
     "Ermey"
    ],
    "rank": 7
@@ -17993,6 +18005,9 @@
     "Suzanne Blakeslee",
     "Suzanne Blakesley",
     "Susan Ann Blakeslee",
+    "Susan Ann Blakesley",
+    "Susan Anne Blakeslee",
+    "Susan Anne Blakesley",
     "Blakeslee"
    ],
    "rank": 7
@@ -18090,6 +18105,13 @@
    "rank": 7
   },
   {
+   "name": "Jemaine Clement",
+   "aliases": [
+    "Clement"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Leslie Mann",
    "aliases": [
     "Leslie Jean Mann"
@@ -18119,13 +18141,6 @@
     "Gavin M. McInnes",
     "Gavin Miles McInnes",
     "McInnes"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Jemaine Clement",
-   "aliases": [
-    "Clement"
    ],
    "rank": 7
   },
@@ -18611,7 +18626,9 @@
     "KSIOlajideBT",
     "Olajide Olatunji",
     "Olajide \"JJ\" Olatunji",
-    "Olajide William Olatunji"
+    "Olajide William Olatunji",
+    "Olajide Olayinka Williams Olatunji",
+    "Olajide Olayinka Williams \"JJ\" Olatunji"
    ],
    "rank": 7
   },
@@ -18816,6 +18833,9 @@
     "Grey Deslisle",
     "Glazed Griffin",
     "Erin Grey Griffin",
+    "Gray DeLisle-Griffin",
+    "Grey Delisle Griffin",
+    "Erin Grey Van Oosbree",
     "DeLisle"
    ],
    "rank": 7
@@ -19484,7 +19504,10 @@
     "Geffrey Ferrell",
     "Jeffrey Ferrell",
     "Geffrey L. Blake",
-    "Geoffrey Ferrell"
+    "Geoffrey Ferrell",
+    "Jeffrey L. Blake",
+    "Geoffrey L. Blake",
+    "Geffrey Lewis Blake"
    ],
    "rank": 7
   },
@@ -19782,6 +19805,8 @@
     "Rodger A. Bumpass",
     "Rodger D. Bumpass",
     "Roger Dale Bumpass",
+    "Roger Albert Bumpass",
+    "Rodger Albert Bumpass",
     "Bumpass"
    ],
    "rank": 7
@@ -20477,8 +20502,8 @@
    "name": "Tom Scott",
    "aliases": [
     "TomScottGo",
-    "Mad Cap'n Tom",
-    "MC HyperScott"
+    "MC HyperScott",
+    "Mad Cap'n Tom"
    ],
    "rank": 7
   },
@@ -22057,6 +22082,13 @@
    "rank": 7
   },
   {
+   "name": "Mathew Baynton",
+   "aliases": [
+    "Baynton"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Max Pallenberg",
    "aliases": [
     "Pallenberg"
@@ -22178,6 +22210,14 @@
    "name": "Audrey Wasilewski",
    "aliases": [
     "Wasilewski"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Beetlejuice",
+   "aliases": [
+    "Beet",
+    "Lester Green"
    ],
    "rank": 7
   },
@@ -22313,13 +22353,6 @@
    "rank": 7
   },
   {
-   "name": "Mathew Baynton",
-   "aliases": [
-    "Baynton"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Max Adalbert",
    "aliases": [
     "Adalbert"
@@ -22450,14 +22483,6 @@
    "name": "Ahmed Helmy",
    "aliases": [
     "Helmy"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Beetlejuice",
-   "aliases": [
-    "Beet",
-    "Lester Green"
    ],
    "rank": 7
   },
@@ -23166,6 +23191,13 @@
    "rank": 7
   },
   {
+   "name": "Lisa Arch",
+   "aliases": [
+    "Arch"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Lyes Salem",
    "aliases": [
     "Salem"
@@ -23631,13 +23663,6 @@
    "rank": 7
   },
   {
-   "name": "Lisa Arch",
-   "aliases": [
-    "Arch"
-   ],
-   "rank": 7
-  },
-  {
    "name": "M. S. Narayana",
    "aliases": [
     "Mailavarapu Surya Narayana",
@@ -23954,6 +23979,9 @@
     "George Voorhis, Jr.",
     "George Bates Voorhis",
     "George Voorhees, Jr.",
+    "George Bates Voorhees",
+    "George B. Voorhis, Jr.",
+    "George B. Voorhees, Jr.",
     "Voorhis"
    ],
    "rank": 7
@@ -24206,7 +24234,10 @@
     "Ah Lak",
     "Danny Chan",
     "Nat Cheung",
-    "Lolento Chan"
+    "Lolento Chan",
+    "Baixiang Chen",
+    "Natalise Chan",
+    "Natalis Cheung"
    ],
    "rank": 7
   },
@@ -24392,6 +24423,7 @@
     "Ouizumi You",
     "Yoh Ohizumi",
     "You Ooizumi",
+    "You Ouizumi",
     "Oizumi"
    ],
    "rank": 7
@@ -26286,6 +26318,11 @@
    "rank": 7
   },
   {
+   "name": "Sohail Ahmed",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Song Sae-byeok",
    "aliases": [
     "Sae-byeok"
@@ -26982,7 +27019,7 @@
    "name": "Maged el-Kedwany",
    "aliases": [
     "Maged Elkedwani",
-    "Maged El Kidwani",
+    "Maged El-Kidwani",
     "Maged Nabil Elkedwani",
     "el-Kedwany"
    ],
@@ -27182,7 +27219,9 @@
     "de egusquiza",
     "r. de egusquiza",
     "rogelio egusquiza",
-    "Rogelio de Egusquiza Barrena"
+    "Rogelio de Egusquiza Barrena",
+    "Rogelio de Egusquiza y Barrena",
+    "Rogelio de Egusquiza y Barrera"
    ],
    "rank": 7
   },
@@ -27258,8 +27297,10 @@
    "rank": 7
   },
   {
-   "name": "Sohail Ahmed",
-   "aliases": [],
+   "name": "Siw Anita Andersen",
+   "aliases": [
+    "Andersen"
+   ],
    "rank": 7
   },
   {
@@ -28537,13 +28578,6 @@
    "rank": 7
   },
   {
-   "name": "Siw Anita Andersen",
-   "aliases": [
-    "Andersen"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Stathis Psaltis",
    "aliases": [
     "Psaltis"
@@ -28796,6 +28830,14 @@
    "name": "Aliya Kanani",
    "aliases": [
     "Kanani"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ally Beardsley",
+   "aliases": [
+    "A. G. Beardsley",
+    "Beardsley"
    ],
    "rank": 7
   },
@@ -31096,6 +31138,11 @@
    "rank": 7
   },
   {
+   "name": "Paddy Young",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Park Seong-ho",
    "aliases": [
     "Seong-ho"
@@ -32196,14 +32243,6 @@
    "rank": 7
   },
   {
-   "name": "Ally Beardsley",
-   "aliases": [
-    "A. G. Beardsley",
-    "Beardsley"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Alwyn Uytingco",
    "aliases": [
     "Uytingco"
@@ -32723,6 +32762,11 @@
   },
   {
    "name": "Celeste Yim",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Celya AB",
    "aliases": [],
    "rank": 7
   },
@@ -34626,6 +34670,14 @@
    "rank": 7
   },
   {
+   "name": "Lucy Beaumont",
+   "aliases": [
+    "Lucy Ann Beaumont",
+    "Beaumont"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Luis Antonio Rivera",
    "aliases": [
     "Yoyo Boing"
@@ -35356,11 +35408,6 @@
    "rank": 7
   },
   {
-   "name": "Paddy Young",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Paitoon Pumrat",
    "aliases": [
     "Robert Saikwan",
@@ -35773,6 +35820,13 @@
    "name": "Said Durrah",
    "aliases": [
     "Durrah"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Saidah Belo-Osagie",
+   "aliases": [
+    "Belo-Osagie"
    ],
    "rank": 7
   },
@@ -37486,11 +37540,6 @@
    "rank": 7
   },
   {
-   "name": "Celya AB",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Chaplin Balu",
    "aliases": [
     "Balu"
@@ -38753,6 +38802,11 @@
    "aliases": [
     "Roach"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Hanako Miyagawa",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -40245,14 +40299,6 @@
    "rank": 7
   },
   {
-   "name": "Lucy Beaumont",
-   "aliases": [
-    "Lucy Ann Beaumont",
-    "Beaumont"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Lucía Rodríguez",
    "aliases": [],
    "rank": 7
@@ -40350,6 +40396,7 @@
     "Malvina Littell",
     "Malvina Florence",
     "Mrs. W. J. Florence",
+    "Mrs. William J. Florence",
     "Florence"
    ],
    "rank": 7
@@ -41631,13 +41678,6 @@
   {
    "name": "Sabrina Wu",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Saidah Belo-Osagie",
-   "aliases": [
-    "Belo-Osagie"
-   ],
    "rank": 7
   },
   {

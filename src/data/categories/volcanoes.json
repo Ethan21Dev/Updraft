@@ -2,7 +2,7 @@
  "id": "volcanoes",
  "prompt": "Name a volcano",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Mount Ararat",
@@ -388,7 +388,8 @@
     "Mount yellowstone",
     "Yellowstone Volcano",
     "Yellowstone supervolcano",
-    "Yellowstone magma chamber"
+    "Yellowstone magma chamber",
+    "Yellowstone"
    ],
    "rank": 1
   },
@@ -9613,7 +9614,8 @@
     "Samyang Peak",
     "Wendangoreum",
     "Wondang Peak",
-    "Samyangbong Peak"
+    "Samyangbong Peak",
+    "Wondangbong Peak"
    ],
    "rank": 7
   },

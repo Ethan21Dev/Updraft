@@ -246,6 +246,60 @@ describe('game screens', () => {
     expect(app.querySelector<HTMLElement>('#howto')!.hidden).toBe(false);
   });
 
+  it('keeps "Suggest it" small, with no Send while reports are off', async () => {
+    const app = await boot();
+    await play(app);
+    answer(app, 'Fakeosaurus');
+    vi.advanceTimersByTime(40_000);
+    const open = app.querySelector<HTMLButtonElement>('#report-open')!;
+    expect(open.textContent).toBe("Niche answer didn't count? Suggest it");
+    const panel = app.querySelector<HTMLElement>('#report-panel')!;
+    expect(panel.hidden).toBe(true);
+    open.click();
+    expect(panel.hidden).toBe(false);
+    expect(open.getAttribute('aria-expanded')).toBe('true');
+    expect(text(app, '.report-list')).toContain('Fakeosaurus');
+    expect(text(app, '.report-list')).toContain('Name a dinosaur');
+    expect(app.querySelector('#report-send')).toBeNull();
+    expect(text(app, '#report-panel')).toContain("Sending isn't switched on yet.");
+  });
+
+  it('sends the ticked answers and a typed one once reports are on', async () => {
+    const sendReports = vi.fn(async () => true);
+    vi.doMock('../src/report', async (importOriginal) => ({
+      ...(await importOriginal<typeof import('../src/report')>()),
+      reportsOn: () => true,
+      sendReports,
+    }));
+    try {
+      const app = await boot();
+      await play(app);
+      answer(app, 'Fakeosaurus');
+      answer(app, 'Bigtoothosaurus');
+      vi.advanceTimersByTime(45_000);
+      app.querySelector<HTMLButtonElement>('#report-open')!.click();
+      const send = app.querySelector<HTMLButtonElement>('#report-send')!;
+      expect(send.disabled).toBe(true);
+      const boxes = app.querySelectorAll<HTMLInputElement>('.report-list input');
+      expect(boxes).toHaveLength(2);
+      boxes[1].checked = true;
+      boxes[1].dispatchEvent(new Event('input', { bubbles: true }));
+      expect(send.disabled).toBe(false);
+      const other = app.querySelector<HTMLInputElement>('#report-text')!;
+      other.value = '  Dreadnoughtus ';
+      other.dispatchEvent(new Event('input', { bubbles: true }));
+      send.click();
+      await flush();
+      expect(sendReports).toHaveBeenCalledWith([
+        { prompt: 'Name a dinosaur', answer: 'Bigtoothosaurus' },
+        { prompt: 'Name a dinosaur', answer: 'Dreadnoughtus' },
+      ]);
+      expect(text(app, '#report-panel')).toContain('Thanks!');
+    } finally {
+      vi.doUnmock('../src/report');
+    }
+  });
+
   it('shows typed text as text, never as markup', async () => {
     const app = await boot();
     await play(app);

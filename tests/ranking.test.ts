@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { FEET_PER_RANK, PromptScore, Round, climbForRank } from '../src/ranking';
+import { FEET_PER_RANK, MAX_REFUSED, PromptScore, Round, climbForRank } from '../src/ranking';
 import { dinosaurs } from '../src/data/dinosaurs';
 import type { Category } from '../src/types';
 
@@ -75,6 +75,25 @@ const tiny = (id: string): Category => ({
     { name: 'Middling', aliases: [], rank: 4 },
     { name: 'Obscure', aliases: [], rank: 7 },
   ],
+});
+
+describe('refused answers', () => {
+  it('keeps each refused answer once, tidied, for "Suggest it"', () => {
+    const p = new PromptScore(dinosaurs);
+    p.guess('  Dreadnoughtus  maximus ');
+    p.guess('dreadnoughtus maximus');
+    p.guess('Stegosaurus');
+    p.guess('x'.repeat(81));
+    expect(p.refused).toEqual(['Dreadnoughtus maximus']);
+    for (let i = 0; i < 20; i++) p.guess(`Notasaurus ${i}`);
+    expect(p.refused).toHaveLength(MAX_REFUSED);
+  });
+
+  it('passes them on in the prompt result', () => {
+    const r = new Round([dinosaurs]);
+    r.prompt!.guess('Fakeosaurus');
+    expect(r.skip().refused).toEqual(['Fakeosaurus']);
+  });
 });
 
 describe('Round', () => {

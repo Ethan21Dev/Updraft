@@ -497,3 +497,49 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--gold); outl
 .nowrap { white-space: nowrap; }
 /* Long one-word answers (and anything else typed) wrap instead of pushing the page sideways. */
 .chip, .feedback, .between, .results .best, .results .q, .hint-text { overflow-wrap: anywhere; }
+
+/* "Suggest it": small and quiet at the foot of the end screen. */
+.report { margin-top: -6px; text-align: center; }
+/* The copy note under Share takes no room until it has something to say. */
+.over #copied { min-height: 0; }
+.over #copied:empty { display: none; }
+.report-link {
+  appearance: none;
+  padding: 6px 4px;
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: 0.8rem;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+.report-panel {
+  margin-top: 8px;
+  padding: 12px;
+  border: 3px solid var(--edge-soft);
+  background: var(--panel-2);
+  text-align: left;
+  font-size: 0.9rem;
+}
+.report-panel[hidden] { display: none; }
+.report-title { margin: 0 0 8px; font-family: var(--pixel); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; }
+.report-list { list-style: none; margin: 0 0 10px; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.report-list label { display: flex; align-items: flex-start; gap: 8px; overflow-wrap: anywhere; }
+.report-list input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--edge); flex: none; }
+.report-for { display: block; color: var(--ink-soft); font-size: 0.85em; }
+.report-other { display: flex; flex-direction: column; gap: 4px; color: var(--ink-soft); font-size: 0.85em; }
+.report-other input, .report-panel select {
+  width: 100%;
+  padding: 8px;
+  border: 2px solid var(--edge);
+  border-radius: 0;
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+}
+.report-panel select { margin-top: 6px; }
+.report-send { margin-top: 10px; min-height: 44px; font-size: 0.8rem; }
+.report-note { margin: 8px 0 0; color: var(--ink-soft); font-size: 0.85em; }
+.report-note:empty { display: none; }

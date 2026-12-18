@@ -8,6 +8,7 @@ const res = (rank: number | null, skipped = false): PromptResult => ({
   best: rank === null ? null : { name: 'Secret answer', aliases: [], rank: rank as 1 },
   climb: rank === null ? 0 : rank * 100,
   skipped,
+  refused: [],
 });
 
 describe('shareText', () => {

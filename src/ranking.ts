@@ -10,6 +10,9 @@ export const PROMPTS_PER_ROUND = 7;
 /** Time added for an answer that isn't on the list, and the most a prompt can gain. */
 export const WRONG_BONUS_MS = 5_000;
 export const MAX_BONUS_MS = 10_000;
+/** Refused answers kept per prompt for "Suggest it", and their longest length. */
+export const MAX_REFUSED = 10;
+export const MAX_REFUSED_CHARS = 80;
 
 /** Feet climbed for a prompt whose best answer has this rank (null = none). */
 export function climbForRank(rank: Rank | null): number {
@@ -32,6 +35,8 @@ export class PromptScore {
   private bestAnswer: Answer | null = null;
   private bonusGiven = 0;
   readonly accepted: Answer[] = [];
+  /** What the player typed that didn't count, once each, for "Suggest it". */
+  readonly refused: string[] = [];
 
   constructor(readonly category: Category) {
     this.matcher = AnswerMatcher.forCategory(category);
@@ -41,6 +46,7 @@ export class PromptScore {
     if (!input.trim()) return { kind: 'empty' };
     const m = this.matcher.match(input);
     if (!m) {
+      this.noteRefused(input);
       const bonusMs = Math.min(WRONG_BONUS_MS, MAX_BONUS_MS - this.bonusGiven);
       this.bonusGiven += bonusMs;
       return { kind: 'unknown', input, bonusMs };
@@ -52,6 +58,12 @@ export class PromptScore {
     const newBest = !this.bestAnswer || m.answer.rank > this.bestAnswer.rank;
     if (newBest) this.bestAnswer = m.answer;
     return { kind: 'accepted', answer: m.answer, rank: m.answer.rank, newBest };
+  }
+
+  private noteRefused(input: string): void {
+    const text = input.replace(/\s+/g, ' ').trim();
+    const seen = this.refused.some((r) => r.toLowerCase() === text.toLowerCase());
+    if (text.length <= MAX_REFUSED_CHARS && !seen && this.refused.length < MAX_REFUSED) this.refused.push(text);
   }
 
   get bonusMs(): number {
@@ -84,6 +96,8 @@ export interface PromptResult {
   best: Answer | null;
   climb: number;
   skipped: boolean;
+  /** Answers typed for this prompt that didn't count. */
+  refused: string[];
 }
 
 /** A round: prompts played in order, adding up to a final altitude. */
@@ -158,6 +172,7 @@ export class Round {
       best: skipped ? null : p.best,
       climb: skipped ? 0 : p.climb,
       skipped,
+      refused: [...p.refused],
     };
     this.results.push(result);
     this.index += 1;

@@ -2,7 +2,7 @@
  "id": "soccer_clubs",
  "prompt": "Name a soccer club",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Real Madrid CF",
@@ -2074,7 +2074,8 @@
     "Club Deportivo Tapatio",
     "Chivas del Guadalajara",
     "Las Chivas, Campeonísimo",
-    "Club Atlético guadalajara"
+    "Club Atlético guadalajara",
+    "Chivas"
    ],
    "rank": 2
   },
@@ -21104,7 +21105,8 @@
     "AC Rimini 1912",
     "Rimini FC 1912",
     "Libertas Rimini",
-    "Rimini Football Club"
+    "Rimini Football Club",
+    "Associazione Calcio Rimini 1912"
    ],
    "rank": 7
   },
@@ -21346,7 +21348,10 @@
     "FC Saxan",
     "Saxan FC",
     "Saksan FC",
-    "Saxan Ceadîr-Lunga"
+    "Saxan Ceadîr-Lunga",
+    "FC Saxan Ceadîr-Lunga",
+    "Saxan Ceadîr-Lunga FC",
+    "Football Club Saxan Gagauz Yeril"
    ],
    "rank": 7
   },
@@ -21871,7 +21876,9 @@
     "APOP Kinyras Peyias",
     "APOP Kinyras Pegeias",
     "APOP Kinyras Peyia FC",
-    "APOP Kinyras Pegeia FC"
+    "APOP Kinyras Pegeia FC",
+    "APOP Kinyras Peyias FC",
+    "APOP Kinyras Pegeias FC"
    ],
    "rank": 7
   },
@@ -23247,7 +23254,8 @@
     "ACP 1911",
     "Pavia 1911",
     "ACPavia1911",
-    "Football Club Pavia"
+    "Football Club Pavia",
+    "Associazione Calcio Pavia 1911"
    ],
    "rank": 7
   },
@@ -24283,7 +24291,10 @@
     "Inter Ilfov",
     "CS Inter Ilfov",
     "LPS HD Clinceni",
-    "Academica Clinceni"
+    "Academica Clinceni",
+    "FC Academica Argeș",
+    "Inter Ilfov Clinceni",
+    "Fotbal Club Academica Clinceni"
    ],
    "rank": 7
   },
@@ -24300,7 +24311,8 @@
     "Fylde",
     "The Coasters",
     "Kirkham & Wesham",
-    "Kirkham & Wesham F.C."
+    "Kirkham & Wesham F.C.",
+    "Kirkham & Wesham Football Club"
    ],
    "rank": 7
   },
@@ -24927,7 +24939,8 @@
     "HYUFC",
     "Hayes & Yeading",
     "Hayes & Yeading United",
-    "The SkyEx Community Stadium"
+    "The SkyEx Community Stadium",
+    "Hayes & Yeading United Football Club"
    ],
    "rank": 7
   },
@@ -24958,7 +24971,8 @@
     "York United",
     "Inter Toronto",
     "York United FC",
-    "York9 Football Club"
+    "York9 Football Club",
+    "York United Football Club"
    ],
    "rank": 7
   },
@@ -25202,7 +25216,10 @@
     "LA Blues SC",
     "Los Angeles Blues",
     "Orange County Blues",
-    "LA Blues Soccer Club"
+    "LA Blues Soccer Club",
+    "Los Angeles Blues SC",
+    "Orange County Blues FC",
+    "Orange County Soccer Club"
    ],
    "rank": 7
   },
@@ -26401,7 +26418,10 @@
     "TSW Pegasus",
     "HK Pegasus FC",
     "Sun Pegasus FC",
-    "TSW Pegasus FC"
+    "TSW Pegasus FC",
+    "Hong Kong Pegasus",
+    "HK Pegasus Football Club",
+    "Sun Pegasus Football Club"
    ],
    "rank": 7
   },
@@ -28108,7 +28128,10 @@
     "NBFC",
     "Nuneaton",
     "Nuneaton Town",
-    "Nuneaton Borough"
+    "Nuneaton Borough",
+    "Nuneaton Borough FC",
+    "Nuneaton Town Football Club",
+    "Nuneaton Borough Football Club"
    ],
    "rank": 7
   },
@@ -28702,7 +28725,8 @@
     "Esperia Viareggio",
     "A.S. Viareggio Calcio",
     "F.C. Esperia Viareggio",
-    "Football Club Esperia Viareggio"
+    "Football Club Esperia Viareggio",
+    "Associazione Sportiva Calcio Viareggio"
    ],
    "rank": 7
   },
@@ -29498,7 +29522,8 @@
     "Goyang Zaicro",
     "Ansan Hallelujah FC",
     "Gimpo Hallelujah FC",
-    "Iksan Hallelujah FC"
+    "Iksan Hallelujah FC",
+    "Goyang Zaicro Football Club"
    ],
    "rank": 7
   },
@@ -30016,7 +30041,10 @@
     "Rakvere Virumaa",
     "Virumaa Rakvere",
     "FC Flora Rakvere",
-    "JK Rakvere Virumaa"
+    "JK Rakvere Virumaa",
+    "JK Virumaa Rakvere",
+    "Virumaa JK Rakvere",
+    "FC Flora Rakvere II"
    ],
    "rank": 7
   },
@@ -30544,7 +30572,9 @@
     "Nocerina 1910",
     "AG Nocerina 1910",
     "AG Nocerina 2010",
-    "Unione Sportiva Nocerina"
+    "Unione Sportiva Nocerina",
+    "Associazione Giovanile Nocerina 1910",
+    "Associazione Sportiva Giovanile Nocerina"
    ],
    "rank": 7
   },
@@ -31119,7 +31149,10 @@
     "Farsley",
     "Farsley AFC",
     "Farsley Celtic FC",
-    "Farsley Celtic AFC"
+    "Farsley Celtic AFC",
+    "Farsley Celtic Football Club",
+    "Farsley Association Football Club",
+    "Farsley Celtic Association Football Club"
    ],
    "rank": 7
   },
@@ -32952,7 +32985,8 @@
     "BHM Legion",
     "BHM Legion FC",
     "USL Birmingham",
-    "Birmingham Legion"
+    "Birmingham Legion",
+    "Birmingham Legion Football Club"
    ],
    "rank": 7
   },
@@ -36429,7 +36463,10 @@
     "Inter Primavera",
     "Inter Youth Sector",
     "FC Inter Milan U19",
-    "Internazionale U19"
+    "Internazionale U19",
+    "Inter Elite Academy",
+    "FC Inter Milan Under 19",
+    "Internazionale Under 19"
    ],
    "rank": 7
   },
@@ -39374,7 +39411,6 @@
   {
    "name": "Hallelujah FC",
    "aliases": [
-    "Hallelujah Football Club",
     "Hallelujah Doksuri Football Club"
    ],
    "rank": 7
@@ -43652,7 +43688,9 @@
     "Minerven Bolivar",
     "AC Minerven Bolivar",
     "Minerven Futbol Club",
-    "AC Minerven Bolivar FC"
+    "AC Minerven Bolivar FC",
+    "Asociación Civil Minervén Fútbol Club",
+    "Asociacion Civil Minerven Bolivar Futbol Club"
    ],
    "rank": 7
   },
@@ -47480,7 +47518,8 @@
    "aliases": [
     "HBFC",
     "Harrow",
-    "Harrow Borough"
+    "Harrow Borough",
+    "Harrow Borough Football Club"
    ],
    "rank": 7
   },
@@ -50446,7 +50485,10 @@
     "ACD Asti",
     "Asti Calcio",
     "SD Asti Calcio",
-    "AC Asti Colligiana"
+    "AC Asti Colligiana",
+    "ACD Asti Colligiana",
+    "Associazione Calcio Asti",
+    "Asti Calcio Football Club"
    ],
    "rank": 7
   },
@@ -51490,7 +51532,9 @@
     "Coffee United FC",
     "Kakira Coffee SC",
     "Coffee Kakira F.C",
-    "Coffee Kakira sports club"
+    "Coffee Kakira sports club",
+    "Coffee United Sports Club",
+    "Coffee Kakira football club"
    ],
    "rank": 7
   },
@@ -52779,7 +52823,9 @@
     "Frickley",
     "Frickley Athletic",
     "Frickley Colliery",
-    "Frickley Colliery FC"
+    "Frickley Colliery FC",
+    "Frickley Athletic Football Club",
+    "Frickley Colliery Football Club"
    ],
    "rank": 7
   },
@@ -54911,7 +54957,8 @@
     "Nabi Chit SC",
     "Al Nabi Sheet",
     "Nabi Sheet SC",
-    "Al Nabi Chit SC"
+    "Al Nabi Chit SC",
+    "Shabab Baalbek Sport Club"
    ],
    "rank": 7
   },
@@ -55925,7 +55972,10 @@
     "Walthamstow",
     "Waltham Forest",
     "Leyton Pennant",
-    "Leyton Pennant FC"
+    "Leyton Pennant FC",
+    "Waltham Forest FC",
+    "Walthamstow Pennant",
+    "Walthamstow Pennant FC"
    ],
    "rank": 7
   },
@@ -59315,7 +59365,8 @@
     "Mickleover",
     "Mickleover Sports",
     "Mickleover Sports FC",
-    "Mickleover Football Club"
+    "Mickleover Football Club",
+    "Mickleover Sports Football Club"
    ],
    "rank": 7
   },
@@ -61213,7 +61264,9 @@
     "Warrington",
     "Warrington Town",
     "Stockton Heath Albion",
-    "Stockton Heath Albion FC"
+    "Stockton Heath Albion FC",
+    "Warrington Town Football Club",
+    "Stockton Heath Albion Football Club"
    ],
    "rank": 7
   },

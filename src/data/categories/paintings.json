@@ -2,7 +2,7 @@
  "id": "paintings",
  "prompt": "Name a famous painting",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Mona Lisa",
@@ -24712,6 +24712,18 @@
   {
    "name": "Zadar Polyptych",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fine Wind, Clear Morning",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "The Great Wave off Kanagawa",
+   "aliases": [
+    "The Great Wave"
+   ],
    "rank": 7
   }
  ],

@@ -2,7 +2,7 @@
  "id": "animated_movies",
  "prompt": "Name an animated movie",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "The Lion King",
@@ -12936,6 +12936,11 @@
    "rank": 7
   },
   {
+   "name": "Window Between Us",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "108 Demon Kings",
    "aliases": [
     "108 Rois-Démons"
@@ -13255,11 +13260,6 @@
   },
   {
    "name": "The Tower",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Window Between Us",
    "aliases": [],
    "rank": 7
   },

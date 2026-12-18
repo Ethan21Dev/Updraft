@@ -2,7 +2,7 @@
  "id": "authors",
  "prompt": "Name a famous author",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Franz Kafka",
@@ -22901,9 +22901,276 @@
    "rank": 7
   },
   {
+   "name": "Julianne Moore",
+   "aliases": [
+    "Julie Anne Smith",
+    "Julianne Anne Smith",
+    "Julie Anne Moore Smith"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Stan Lee",
+   "aliases": [
+    "Neel Nats",
+    "S. T. Anley",
+    "Stanley Lieber",
+    "Stanley Martin Lieber"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hannes Alfvén",
+   "aliases": [
+    "Olof Johannesson",
+    "Hannes Olof Gosta Alfvén",
+    "Alfvén"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tove Jansson",
+   "aliases": [
+    "Tove Marika Jansson",
+    "Jansson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jamie Lee Curtis",
+   "aliases": [
+    "Jamie Lee Curtis, Lady Haden-Guest"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Radoje Domanović",
+   "aliases": [
+    "Domanović"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Michael Palin",
+   "aliases": [
+    "Palin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Camille Flammarion",
+   "aliases": [
+    "F. Marion",
+    "Fulgence Marion",
+    "Flammarion"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Philip Reeve",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "René Goscinny",
+   "aliases": [
+    "R. Goscinny",
+    "Goscinny"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Erich von Däniken",
+   "aliases": [
+    "Däniken"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wilhelm Grimm",
+   "aliases": [
+    "Guglielmo Grimm",
+    "Wilhelm Carl Grimm",
+    "Wilhelm Karl Grimm",
+    "Grimm"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chelsea Clinton",
+   "aliases": [
+    "Chelsea Victoria Clinton",
+    "Clinton"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Maurice Druon",
+   "aliases": [
+    "Maurice Samuel Roger Charles Druon",
+    "Druon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Walther Rathenau",
+   "aliases": [
+    "Dr. Walter Rathenau",
+    "Rathenau"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ray Kurzweil",
+   "aliases": [
+    "RK",
+    "restless genius",
+    "Raymond Kurzweil",
+    "Edison's rightful heir",
+    "the ultimate thinking machine",
+    "Kurzweil"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Martin Gardner",
+   "aliases": [
+    "Armand T. Ringer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Peter Christen Asbjørnsen",
+   "aliases": [
+    "Asbjørnsen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cory Doctorow",
+   "aliases": [
+    "craphound"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Elvira Lindo",
+   "aliases": [
+    "Lindo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lyudmila Ulitskaya",
+   "aliases": [
+    "Lyudmila Evgenyevna Ulitskaya",
+    "Ulitskaya"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Maurice Sendak",
+   "aliases": [
+    "Maurice Bernard Sendak",
+    "Sendak"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Olaf Stapledon",
+   "aliases": [
+    "Stapledon",
+    "William Olaf Stapledon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alexander Belyaev",
+   "aliases": [
+    "Alexander Beliaev",
+    "Alexander Belyayev",
+    "Aleksandr Beliajev",
+    "Alexander Romanovich Belyaev",
+    "Belyaev"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cornelia Funke",
+   "aliases": [
+    "Cornelia Maria Funke",
+    "Funke"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Liu Cixin",
+   "aliases": [
+    "Daliu",
+    "Liu Da",
+    "Big Liu",
+    "Cixin Liu",
+    "Cixin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jeff Kinney",
+   "aliases": [
+    "Jeffrey Patrick Kinney"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Begum Rokeya",
+   "aliases": [
+    "R. S. Hossein",
+    "Begama Rokeẏā",
+    "Rokeya Sakhawat Hossain",
+    "Roquia Sakhawat Hussain",
+    "Rokeya"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jeff Foxworthy",
+   "aliases": [
+    "Foxworthy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Andrey Kurkov",
+   "aliases": [
+    "Andrei Kurkov",
+    "Andriy Kurkov",
+    "Andrey Yuryevich Kurkov",
+    "Andriy Yuriyovych Kurkov",
+    "Kurkov"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Arthur Adamov",
    "aliases": [
     "Adamov"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ba Jin",
+   "aliases": [
+    "Pa Kin",
+    "Pa Chin",
+    "Li Feigan",
+    "Li Yaotang"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bernard Werber",
+   "aliases": [
+    "Werber"
    ],
    "rank": 7
   },
@@ -22944,8 +23211,23 @@
    "rank": 7
   },
   {
+   "name": "Otfried Preußler",
+   "aliases": [
+    "Hannes Hauser",
+    "Preußler"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Pedro Antonio de Alarcón",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Treat Williams",
+   "aliases": [
+    "Richard Williams"
+   ],
    "rank": 7
   },
   {
@@ -23027,6 +23309,16 @@
    "rank": 7
   },
   {
+   "name": "Vladimir Obruchev",
+   "aliases": [
+    "V. A. Obruchev",
+    "Vladimir A. Obruchev",
+    "Vladimir Afanasyevich Obruchev",
+    "Obruchev"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Carl Jonas Love Almqvist",
    "aliases": [
     "C. J. L. Almqvist",
@@ -23051,6 +23343,32 @@
    "rank": 7
   },
   {
+   "name": "Ivan Yefremov",
+   "aliases": [
+    "Ivan Antonovich",
+    "Ivan Antonovich Yefremov",
+    "Yefremov"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jayant Narlikar",
+   "aliases": [
+    "Jayant Vishnu Naralikar",
+    "Narlikar"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "John Jacob Astor IV",
+   "aliases": [
+    "John Jacob Astor",
+    "John J. Astor IV",
+    "John Jacob \"Jack\" Astor IV"
+   ],
+   "rank": 7
+  },
+  {
    "name": "José Zorrilla",
    "aliases": [
     "Jose Zorrilla y Moral",
@@ -23061,13 +23379,21 @@
   {
    "name": "Li Yu",
    "aliases": [
+    "Lihong",
     "Liweng",
     "Tiantu",
     "Zhefan",
-    "Lihong",
     "Cengyuan",
-    "Lidaoren"
+    "Lidaoren",
+    "Banmuyuan",
+    "Jianjuzhe",
+    "Jieziyuan"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Michael Bond",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -23079,6 +23405,15 @@
     "Michele Babits",
     "Miĥaelo Babits",
     "Babits"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sergei Lukyanenko",
+   "aliases": [
+    "Sergey Lukyanenko",
+    "Sergei Vasilievich Lukyanenko",
+    "Lukyanenko"
    ],
    "rank": 7
   },
@@ -23124,6 +23459,11 @@
    "aliases": [
     "Gu Ban"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Erlend Loe",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -23180,6 +23520,14 @@
    "rank": 7
   },
   {
+   "name": "Rita Lee",
+   "aliases": [
+    "Rita Lee Jones",
+    "Rita Lee Jones de Carvalho"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Sait Faik Abasıyanık",
    "aliases": [
     "Abasıyanık"
@@ -23194,7 +23542,8 @@
     "Santiago Russinyol",
     "Santiago Rusiñol Prats",
     "Santiago Rusiñol i Prats",
-    "Santiago Rusiñol y Prats"
+    "Santiago Rusiñol y Prats",
+    "Santiago Russinyol i Prats"
    ],
    "rank": 7
   },
@@ -23208,6 +23557,13 @@
    "aliases": [
     "Aleksey Vasilievich Koltsov",
     "Koltsov"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Erich Fried",
+   "aliases": [
+    "Fried"
    ],
    "rank": 7
   },
@@ -23297,6 +23653,13 @@
    "rank": 7
   },
   {
+   "name": "Steven Moffat",
+   "aliases": [
+    "Moffat"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Thomas Harris",
    "aliases": [],
    "rank": 7
@@ -23353,6 +23716,14 @@
    "rank": 7
   },
   {
+   "name": "Arthur Ransome",
+   "aliases": [
+    "Arthur Michell Ransome",
+    "Ransome"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Delmira Agustini",
    "aliases": [
     "Agustini"
@@ -23375,9 +23746,13 @@
    "rank": 7
   },
   {
-   "name": "Erich Fried",
+   "name": "Ernest Thompson Seton",
    "aliases": [
-    "Fried"
+    "E. T. Seton",
+    "Ernest T. Seton",
+    "Ernest Thompson",
+    "Ernest E. Thompson",
+    "Seton"
    ],
    "rank": 7
   },
@@ -23418,6 +23793,13 @@
   {
    "name": "José Hernández",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Katja Riemann",
+   "aliases": [
+    "Riemann"
+   ],
    "rank": 7
   },
   {
@@ -23536,6 +23918,15 @@
    "rank": 7
   },
   {
+   "name": "Arkady Gaidar",
+   "aliases": [
+    "Arkadiĭ Gaĭdar",
+    "Arkady Petrovich Gaidar",
+    "Gaidar"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Bernardo Atxaga",
    "aliases": [
     "Jose Irazu",
@@ -23553,10 +23944,28 @@
    "rank": 7
   },
   {
+   "name": "Countess of Ségur",
+   "aliases": [
+    "Sophie Rostopchine",
+    "Mme la Comtesse de Segur",
+    "Sofiya Feodorovna Rostopchina",
+    "Sophie Rostopchine, Comtesse de Ségur"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Dámaso Alonso",
    "aliases": [
     "Dámaso Alonso y Fernández de las Redondas",
     "Alonso"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eric Carle",
+   "aliases": [
+    "Erik Karl",
+    "Carle"
    ],
    "rank": 7
   },
@@ -23607,7 +24016,8 @@
   {
    "name": "Jorge Manrique",
    "aliases": [
-    "Jorge Manrique de Lara, Señor de Belmontejo"
+    "Jorge Manrique de Lara, Señor de Belmontejo",
+    "Manrique"
    ],
    "rank": 7
   },
@@ -23664,6 +24074,14 @@
     "Mihail Petrovich Arcibashev",
     "Mikhail Petrovich Artsybashev",
     "Artsybashev"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mikhail Prishvin",
+   "aliases": [
+    "Mikhail Mikhailovich Prishvin",
+    "Prishvin"
    ],
    "rank": 7
   },
@@ -23768,6 +24186,13 @@
     "Bion of Phlossa",
     "Bion of Phlossa near Smyrna",
     "Smyrna"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Carl Robert Jakobson",
+   "aliases": [
+    "Jakobson"
    ],
    "rank": 7
   },
@@ -23941,6 +24366,19 @@
    "rank": 7
   },
   {
+   "name": "Katie Couric",
+   "aliases": [
+    "Katy Couric",
+    "Katie A. Couric",
+    "Katie Anne Couric",
+    "Katherine A. Couric",
+    "Katherine Anne Couric",
+    "Katherine Anne \"Katie\" Couric",
+    "Couric"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Kristijonas Donelaitis",
    "aliases": [
     "Donelaitis"
@@ -23955,10 +24393,34 @@
    "rank": 7
   },
   {
+   "name": "Louise Hay",
+   "aliases": [
+    "Lulu",
+    "Louise L. Hay",
+    "Louise Lynn Hay"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Lukas Moodysson",
    "aliases": [
     "Karl Fredrik Lukas Moodysson",
     "Moodysson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Marko Vovchok",
+   "aliases": [
+    "Mariia Markovych",
+    "Mariia Markovich",
+    "Mariia Vilinskaia",
+    "Mariia Lobach-Zhuchenko",
+    "Mariia Oleksandrivna Vilinska",
+    "Mariia Aleksandrovna Markovich",
+    "Mariia Aleksandrovna Vilinskaia",
+    "Mariia Aleksandrovna Lobach-Zhuchenko",
+    "Vovchok"
    ],
    "rank": 7
   },
@@ -24044,6 +24506,15 @@
    "rank": 7
   },
   {
+   "name": "Sudha Murty",
+   "aliases": [
+    "Sudha Murthy",
+    "Sudha Kulkarni Murthy",
+    "Murty"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Volodymyr Vakulenko",
    "aliases": [
     "Volodymyr Volodymyrovych Vakulenko",
@@ -24068,6 +24539,9 @@
     "Panko Rohach",
     "Myrdza-Dzhafar",
     "Khvanko Krymsky",
+    "Khvanko Krymskyi",
+    "Agafangel Krymsky",
+    "Agatangel Krymsky",
     "Krymsky"
    ],
    "rank": 7
@@ -24238,6 +24712,13 @@
    "rank": 7
   },
   {
+   "name": "Joe Abercrombie",
+   "aliases": [
+    "Joseph Edward Abercrombie"
+   ],
+   "rank": 7
+  },
+  {
    "name": "José Emilio Pacheco",
    "aliases": [
     "Pacheco"
@@ -24289,6 +24770,20 @@
     "Lykophron",
     "Lycophron of Chalcis",
     "Lykophron of Chalkis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Maria Gripe",
+   "aliases": [
+    "Gripe"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Marlène Jobert",
+   "aliases": [
+    "Jobert"
    ],
    "rank": 7
   },
@@ -24379,7 +24874,10 @@
     "Ghessner",
     "M. Gesner",
     "D. Geßner",
-    "S. Gessner"
+    "S. Gessner",
+    "Sal. Gessner",
+    "Salomon Gesner",
+    "Soghomon Kesnēr"
    ],
    "rank": 7
   },
@@ -24407,6 +24905,9 @@
     "J. W. A. J. K. W. K. B. O.",
     "Hieronim Franciszek Konarski",
     "Stanisław Konarski herbu Gryf",
+    "Prywatnie rezydujący w Gdańsku",
+    "Stanisław od świętego Wawrzyńca",
+    "Hieronim Franciszek Konarski herbu Gryf",
     "Konarski"
    ],
    "rank": 7
@@ -24784,7 +25285,10 @@
     "Cunzhai",
     "Nanyuan",
     "Ruiguan",
-    "Jianzhai"
+    "Jianzhai",
+    "Biyuzhai",
+    "Lüxiaoge",
+    "Xiaoqixia"
    ],
    "rank": 7
   },
@@ -24800,6 +25304,13 @@
    "aliases": [
     "Yusuf Khass Hajib",
     "Balasaguni"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Zecharia Sitchin",
+   "aliases": [
+    "Sitchin"
    ],
    "rank": 7
   },
@@ -24822,6 +25333,13 @@
   {
    "name": "Amadou Hampâté Bâ",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ann Druyan",
+   "aliases": [
+    "Druyan"
+   ],
    "rank": 7
   },
   {
@@ -24856,6 +25374,13 @@
    "name": "Baba Tahir",
    "aliases": [
     "Baba Taher"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Christian Kracht",
+   "aliases": [
+    "Kracht"
    ],
    "rank": 7
   },
@@ -24990,6 +25515,14 @@
    "rank": 7
   },
   {
+   "name": "Josef Lada",
+   "aliases": [
+    "Lada",
+    "Lada Josef"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Jovan Jovanović Zmaj",
    "aliases": [
     "Zmaj"
@@ -25094,6 +25627,9 @@
     "Mikhail Nuayma",
     "Mikha'il Na'ima",
     "Mikhaïl Nouaymé",
+    "Mikhaïl Nuaymah",
+    "Mīḫāʼīl Nuʻaima",
+    "Mijaʹil Nuʹayma",
     "Naimy"
    ],
    "rank": 7
@@ -25134,6 +25670,14 @@
    "aliases": [
     "Paul-Yves Nizan",
     "Nizan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pavel Bazhov",
+   "aliases": [
+    "Bazhov",
+    "Pavel Petrovich Bazhov"
    ],
    "rank": 7
   },
@@ -25183,6 +25727,13 @@
    "rank": 7
   },
   {
+   "name": "Tadeusz Konwicki",
+   "aliases": [
+    "Konwicki"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Takuboku Ishikawa",
    "aliases": [
     "Hajime Ishikawa"
@@ -25214,6 +25765,14 @@
    "name": "Vincas Kudirka",
    "aliases": [
     "Kudirka"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "William Steig",
+   "aliases": [
+    "Bill Steig",
+    "Steig"
    ],
    "rank": 7
   },
@@ -25306,6 +25865,18 @@
     "Ercilla y suñiga",
     "Alonso de Ercilla y Zúñiga",
     "Ercilla"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Andrei Sinyavsky",
+   "aliases": [
+    "Abram Terc",
+    "Abram Tertz",
+    "Andre Sinyavsky",
+    "Andrei Siniavskii",
+    "Andrei Donatovich Sinyavsky",
+    "Sinyavsky"
    ],
    "rank": 7
   },
@@ -25634,6 +26205,7 @@
     "K. H. Brunner",
     "Keith Woodcott",
     "Trevor Staines",
+    "Henry Crosstrees, Jr.",
     "Brunner"
    ],
    "rank": 7
@@ -25775,6 +26347,13 @@
    "name": "Louis-Sébastien Mercier",
    "aliases": [
     "Mercier"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "M. R. James",
+   "aliases": [
+    "Montague Rhodes James"
    ],
    "rank": 7
   },
@@ -26323,6 +26902,9 @@
     "S.D. Gottesman",
     "C. M. Kornbluth",
     "Cyril Kornbluth",
+    "Kenneth Falconer",
+    "Edward J. Bellin",
+    "Walter C. Davies",
     "Kornbluth"
    ],
    "rank": 7
@@ -26775,6 +27357,13 @@
    "rank": 7
   },
   {
+   "name": "Marlen Haushofer",
+   "aliases": [
+    "Haushofer"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Milena Pavlović-Barili",
    "aliases": [
     "Pavlović-Barili"
@@ -27110,6 +27699,16 @@
    "rank": 7
   },
   {
+   "name": "Alice Oseman",
+   "aliases": [
+    "A. Oseman",
+    "A. M. Oseman",
+    "Alice M. Oseman",
+    "Oseman"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Amir Hamzah",
    "aliases": [
     "Tengku Amir Hamzah",
@@ -27212,6 +27811,9 @@
     "Constantyn Huygens the Elder",
     "Constantijn Huygens the Elder",
     "Constantijn, the elder Huygens",
+    "Constantin Huygens de Zuilichem",
+    "Constantijn Huygens heer van Zuilichen",
+    "Constantijn, heer van Zuilichen Huygens",
     "Huygens"
    ],
    "rank": 7
@@ -27483,6 +28085,13 @@
    "rank": 7
   },
   {
+   "name": "Judith Kerr",
+   "aliases": [
+    "Anna Judith Gertrud Helene Kerr"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Juhan Liiv",
    "aliases": [
     "Liiv"
@@ -27742,10 +28351,22 @@
    "rank": 7
   },
   {
+   "name": "Roger Hargreaves",
+   "aliases": [
+    "Hargreaves"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Roxane Gay",
    "aliases": [
     "Roxanne Gay"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Ruskin Bond",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -27851,6 +28472,15 @@
    "aliases": [
     "Thomas Ridley Sharpe",
     "Sharpe"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tomi Ungerer",
+   "aliases": [
+    "Jean-Thomas Ungerer",
+    "Jean-Thomas \"Tomi\" Ungerer",
+    "Ungerer"
    ],
    "rank": 7
   },
@@ -28156,14 +28786,20 @@
    "aliases": [
     "Conanight",
     "Stuart Fleming",
-    "Damon Francis Knight",
-    "Knight"
+    "Damon Francis Knight"
    ],
    "rank": 7
   },
   {
    "name": "Dan Andersson",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "David Foenkinos",
+   "aliases": [
+    "Foenkinos"
+   ],
    "rank": 7
   },
   {
@@ -28198,6 +28834,14 @@
    "aliases": [
     "Dmitry Lvovich Bykov",
     "Bykov"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dmitry Mamin-Sibiryak",
+   "aliases": [
+    "Dmitry Narkisovich Mamin-Sibiryak",
+    "Mamin-Sibiryak"
    ],
    "rank": 7
   },
@@ -28244,6 +28888,9 @@
     "Elizabeth Siddall",
     "Lizzie Eleanor Siddal",
     "Elizabeth Eleanor Siddal",
+    "Elizabeth Eleanor Rossetti",
+    "Elizabeth Eleanor Rossetti-Siddal",
+    "Elizabeth Eleanor Siddal Rossetti",
     "Siddal"
    ],
    "rank": 7
@@ -28460,6 +29107,15 @@
    "rank": 7
   },
   {
+   "name": "James Herriot",
+   "aliases": [
+    "James Alfred Wight",
+    "James Alfred \"Alf\" Wight",
+    "Herriot"
+   ],
+   "rank": 7
+  },
+  {
    "name": "James Hogg",
    "aliases": [
     "The Ettrick Shepherd",
@@ -28541,6 +29197,13 @@
    "aliases": [
     "Cajetan Tyl",
     "Joseph Kaietan Tyl"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joy Behar",
+   "aliases": [
+    "Behar"
    ],
    "rank": 7
   },
@@ -28704,6 +29367,11 @@
    "aliases": [
     "Blais"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Meir Shalev",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -29196,6 +29864,9 @@
     "Albert Stroud",
     "Gordon Jaulyn",
     "Gordon Javlyn",
+    "Robert Marner",
+    "John A. Sentry",
+    "William Scarff",
     "Budrys"
    ],
    "rank": 7
@@ -29369,6 +30040,14 @@
    "rank": 7
   },
   {
+   "name": "Charles Stross",
+   "aliases": [
+    "Charlie Stross",
+    "Stross"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Chris Abani",
    "aliases": [
     "Christopher Abani",
@@ -29435,6 +30114,9 @@
     "Tucker Coe",
     "Richard Stark",
     "John B. Allan",
+    "Timothy J. Culver",
+    "J. Morgan Cunningham",
+    "Donald Edwin Westlake",
     "Westlake"
    ],
    "rank": 7
@@ -29450,6 +30132,13 @@
    "name": "Eleanor Alice Burford",
    "aliases": [
     "Burford"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Elin Pelin",
+   "aliases": [
+    "Pelin"
    ],
    "rank": 7
   },
@@ -29629,6 +30318,14 @@
    "rank": 7
   },
   {
+   "name": "Howard Pyle",
+   "aliases": [
+    "H. Pyle",
+    "Pyle"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Ian Stewart",
    "aliases": [
     "Ian Nicholas Stewart"
@@ -29761,6 +30458,22 @@
    "rank": 7
   },
   {
+   "name": "John Christopher",
+   "aliases": [
+    "C. S. Youd",
+    "Fantacynic",
+    "Samuel Youd",
+    "Anthony Rye",
+    "Hilary Ford",
+    "Peter Graaf",
+    "William Vine",
+    "Peter Nichols",
+    "William Godfrey",
+    "Christopher"
+   ],
+   "rank": 7
+  },
+  {
    "name": "John Varley",
    "aliases": [
     "John Herbert Varley",
@@ -29879,7 +30592,8 @@
     "John Alvarez",
     "Erik van Lhin",
     "Leonard Knapp",
-    "Philip St. John"
+    "Philip St. John",
+    "Charles Satterfield"
    ],
    "rank": 7
   },
@@ -30128,6 +30842,8 @@
     "Pavel Nikolaevic Filonov",
     "Pavel Nikolaevich Filonov",
     "Pavel Nikolayevich Filonov",
+    "Pavel Nikolaïevitch Filonov",
+    "Pavel Nikolajevitsj Filonov",
     "Filonov"
    ],
    "rank": 7
@@ -30157,6 +30873,14 @@
    "name": "Peter Lamborn Wilson",
    "aliases": [
     "Hakim Bey"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Philip Kerr",
+   "aliases": [
+    "P. B. Kerr",
+    "Philip Ballantyne Kerr"
    ],
    "rank": 7
   },
@@ -30209,6 +30933,13 @@
    "rank": 7
   },
   {
+   "name": "Ransom Riggs",
+   "aliases": [
+    "Riggs"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Raymond E. Feist",
    "aliases": [
     "Feist"
@@ -30248,6 +30979,15 @@
   {
    "name": "Robert Greene",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Robert J. Sawyer",
+   "aliases": [
+    "Robert Sawyer",
+    "Robert James Sawyer",
+    "Sawyer"
+   ],
    "rank": 7
   },
   {
@@ -30458,6 +31198,9 @@
     "Jiangzhai",
     "Guanshengju",
     "Yipiaodaoren",
+    "Shuangjiwaishi",
+    "Chuanshanbingsou",
+    "Chuanshanxiansheng",
     "Fuzhi"
    ],
    "rank": 7
@@ -30655,8 +31398,8 @@
     "Zai Chujo",
     "Zai Gochujo",
     "Mukashi Otoko",
-    "Narihira Ariwara",
     "Ariwara Narihira",
+    "Narihira Ariwara",
     "Narihira"
    ],
    "rank": 7
@@ -30909,7 +31652,15 @@
     "Else von Freytag-Loringhoven",
     "Baroness Elsa von Freytag-Loringhoven",
     "Elsa Baroness von Freytag-Loringhoven",
+    "Baroness Elsa von Freytag-Loringhoaven",
     "Freytag-Loringhoven"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Emma Eckstein",
+   "aliases": [
+    "Eckstein"
    ],
    "rank": 7
   },
@@ -31095,6 +31846,21 @@
    "rank": 7
   },
   {
+   "name": "Gudrun Pausewang",
+   "aliases": [
+    "Gudrun Wilcke",
+    "Pausewang"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gunilla Bergström",
+   "aliases": [
+    "Bergström"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Halid Ziya Uşaklıgil",
    "aliases": [
     "Halit Ziya Uşaklıgil",
@@ -31266,6 +32032,11 @@
    "aliases": [
     "Krantz"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Juli Zeh",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -32251,7 +33022,9 @@
     "Lady Antonia Fraser",
     "Lady Antonia Pakenham",
     "Antonia Margaret Caroline Fraser",
-    "Antonia Margaret Caroline Pakenham"
+    "Antonia Margaret Caroline Pakenham",
+    "Lady Antonia Margaret Caroline Fraser",
+    "Lady Antonia Margaret Caroline Pakenham"
    ],
    "rank": 7
   },
@@ -32435,6 +33208,15 @@
    "rank": 7
   },
   {
+   "name": "Cressida Cowell",
+   "aliases": [
+    "Cressida Hare",
+    "Hon. Cressida Hare",
+    "Cowell"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Darren O'Shaughnessy",
    "aliases": [
     "D. B. Shan",
@@ -32499,8 +33281,8 @@
    "aliases": [
     "Doc Smith",
     "Skylark Smith",
-    "Edward E. Smith",
     "E. E. Doc Smith",
+    "Edward E. Smith",
     "Edward Elmer Smith"
    ],
    "rank": 7
@@ -32532,6 +33314,11 @@
     "ʾĪliyā ʾAbū Māḍī",
     "Madi"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Eric Knight",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -32579,6 +33366,15 @@
    "name": "Gaspara Stampa",
    "aliases": [
     "Stampa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Genrikh Altshuller",
+   "aliases": [
+    "Genrich Altshuller",
+    "Genrikh Saulovich Altshuller",
+    "Altshuller"
    ],
    "rank": 7
   },
@@ -32719,6 +33515,9 @@
     "Bagui laoren",
     "Wong Ting Kin",
     "Tingjian Huang",
+    "Wenjie xiansheng",
+    "hao Shangu Laoren",
+    "Huang T'ing-chien",
     "Tingjian"
    ],
    "rank": 7
@@ -32765,6 +33564,13 @@
    "rank": 7
   },
   {
+   "name": "Ivan Olbracht",
+   "aliases": [
+    "Olbracht"
+   ],
+   "rank": 7
+  },
+  {
    "name": "James Weldon Johnson",
    "aliases": [
     "J. W. Johnson"
@@ -32785,6 +33591,14 @@
     "Jane H. Yolen Stemple",
     "Jane Hyatt Yolen Stemple",
     "Yolen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joel Chandler Harris",
+   "aliases": [
+    "Joel Harris",
+    "J. C. Harris"
    ],
    "rank": 7
   },
@@ -32991,6 +33805,13 @@
    "rank": 7
   },
   {
+   "name": "Louis Sachar",
+   "aliases": [
+    "Sachar"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Maggie Stiefvater",
    "aliases": [
     "Heidi Hummel",
@@ -33030,7 +33851,8 @@
    "name": "Mamoni Raisom Goswami",
    "aliases": [
     "Mamoni Baideo",
-    "Indira Goswami"
+    "Indira Goswami",
+    "Goswami"
    ],
    "rank": 7
   },
@@ -33079,7 +33901,8 @@
     "Marianna Marash",
     "Mariyana Marash",
     "Maryana al-Marrash",
-    "Maryana Marrash al-Halabiyah"
+    "Maryana Marrash al-Halabiyah",
+    "Maryana bint Fathallah bin Nasrallah Marrash"
    ],
    "rank": 7
   },
@@ -33292,6 +34115,15 @@
    "rank": 7
   },
   {
+   "name": "R. J. Palacio",
+   "aliases": [
+    "Raquel Jaramillo",
+    "Raquel Jaramillo Palacio",
+    "Palacio"
+   ],
+   "rank": 7
+  },
+  {
    "name": "R. S. Thomas",
    "aliases": [
     "Ronald Stuart Thomas"
@@ -33493,6 +34325,20 @@
    "rank": 7
   },
   {
+   "name": "Uri Orlev",
+   "aliases": [
+    "Ori Orlev",
+    "Uri Orlovsḳi",
+    "Uri Orlovsky",
+    "Jurek Orłowski",
+    "Yureḳ Orlovsḳi",
+    "Jerzy H Orłowski",
+    "Jerzy Henryk Orłowski",
+    "Orlev"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Utpal Dutt",
    "aliases": [
     "Utpal Dutta"
@@ -33543,6 +34389,14 @@
    "aliases": [
     "Vladimir Alekseyevich Gilyarovsky",
     "Gilyarovsky"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vladimir Odoyevsky",
+   "aliases": [
+    "Vladimir Odoevsky",
+    "Odoyevsky"
    ],
    "rank": 7
   },
@@ -33804,6 +34658,13 @@
     "Climbié",
     "Bernard B. Dadié",
     "Dadié"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bernard Giraudeau",
+   "aliases": [
+    "Giraudeau"
    ],
    "rank": 7
   },
@@ -34140,6 +35001,13 @@
    "rank": 7
   },
   {
+   "name": "Hansa Mehta",
+   "aliases": [
+    "Hansa Jivraj Mehta"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Hedvig Charlotta Nordenflycht",
    "aliases": [
     "Nordenflycht"
@@ -34164,6 +35032,15 @@
    "name": "Hemachandra",
    "aliases": [
     "Acharya Hemachandra Suri"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hendrik Willem van Loon",
+   "aliases": [
+    "Van Loon",
+    "Hendrik Van Loon",
+    "Loon"
    ],
    "rank": 7
   },
@@ -34215,6 +35092,13 @@
    "aliases": [
     "Edward Williams",
     "Morganwg"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Irmgard Keun",
+   "aliases": [
+    "Keun"
    ],
    "rank": 7
   },
@@ -34293,6 +35177,14 @@
     "Baillie Joanna",
     "Joanna Bailley",
     "Baillie"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joanna Chmielewska",
+   "aliases": [
+    "Irena Barbara Kuhn",
+    "Chmielewska"
    ],
    "rank": 7
   },
@@ -34446,6 +35338,13 @@
    "name": "Kostas Karyotakis",
    "aliases": [
     "Karyotakis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kurd Lasswitz",
+   "aliases": [
+    "Lasswitz"
    ],
    "rank": 7
   },
@@ -34872,7 +35771,10 @@
     "Hoogstrat",
     "Hochstraet",
     "Hoogstraten",
-    "Hoogstarten"
+    "Hoogstarten",
+    "Hoogstraaten",
+    "Hoogstraeten",
+    "Hoogestraten"
    ],
    "rank": 7
   },
@@ -35129,6 +36031,14 @@
    "rank": 7
   },
   {
+   "name": "Vitaly Bianki",
+   "aliases": [
+    "Vitaly Valentinovich Bianki",
+    "Bianki"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Víctor Balaguer i Cirera",
    "aliases": [
     "Victor Balaguer",
@@ -35142,8 +36052,7 @@
   {
    "name": "W. W. Jacobs",
    "aliases": [
-    "William Wymark Jacobs",
-    "Jacobs"
+    "William Wymark Jacobs"
    ],
    "rank": 7
   },
@@ -35165,6 +36074,18 @@
    "name": "Werner Bergengruen",
    "aliases": [
     "Bergengruen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wilbert Awdry",
+   "aliases": [
+    "W. Awdry",
+    "W. V. Awdry",
+    "The Rev. W. Awdry",
+    "Wilbert Vere Awdry",
+    "The Reverend Wilbert Vere Awdry OBE",
+    "Awdry"
    ],
    "rank": 7
   },
@@ -35322,6 +36243,9 @@
     "Amin rayhoniy",
     "Ameen Raihani",
     "Amin Reĭkhani",
+    "Amîn ar-Rîḥânî",
+    "Ameen F. Rihani",
+    "Amīn Fāris Rīhānī",
     "Rihani"
    ],
    "rank": 7
@@ -35448,6 +36372,9 @@
     "Von Doian",
     "Al. Vilara",
     "I. G. Ofir",
+    "F. Benjamin",
+    "Alex. Vilara",
+    "B. Fundoianu",
     "Fondane"
    ],
    "rank": 7
@@ -35478,6 +36405,14 @@
    "name": "Bohuslav Balbín",
    "aliases": [
     "Balbín"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Brian Jacques",
+   "aliases": [
+    "James Brian Jacques",
+    "Jacques"
    ],
    "rank": 7
   },
@@ -35521,7 +36456,10 @@
     "Marianela",
     "Gabriel Luna",
     "Carmen y Seguí",
-    "Carmen de Burgos y Segui"
+    "Carmen de Burgos y Segui",
+    "Perico el de los Palotes",
+    "Soraya de Burgos y Seguí",
+    "Paco para de fortuna Murcia"
    ],
    "rank": 7
   },
@@ -35540,7 +36478,8 @@
     "Katarina Gustavsdotter Vasa",
     "Princess Katarina of Sweden",
     "Princess Catherine of Sweden",
-    "Katarina, Countess of East Frisia"
+    "Katarina, Countess of East Frisia",
+    "Catherine, Countess of East Frisia"
    ],
    "rank": 7
   },
@@ -35634,6 +36573,14 @@
    "name": "Delfina Bunge",
    "aliases": [
     "Bunge"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dick King-Smith",
+   "aliases": [
+    "Ronald Gordon King-Smith",
+    "King-Smith"
    ],
    "rank": 7
   },
@@ -35972,7 +36919,8 @@
     "H. H. Jackson",
     "Helen Maria Hunt",
     "Helen Maria Hunt Jackson",
-    "Helen Maria Fiske Jackson"
+    "Helen Maria Fiske Jackson",
+    "Helen Maria Fiske Hunt Jackson"
    ],
    "rank": 7
   },
@@ -36127,7 +37075,8 @@
     "Jane Francesca Elgee",
     "Jane Francesca Agnes Elgee",
     "Jane Francesca Agnes Wilde",
-    "Speranza, John Fanshawe Ellis"
+    "Speranza, John Fanshawe Ellis",
+    "Jane Francesca Agnes, Lady Wilde"
    ],
    "rank": 7
   },
@@ -36142,6 +37091,16 @@
    "name": "Jefimija",
    "aliases": [
     "Jelena Mrnjavčević"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jenna Bush Hager",
+   "aliases": [
+    "Jenna Bush",
+    "Jenna Hager",
+    "Jenna Welch Bush Hager",
+    "Hager"
    ],
    "rank": 7
   },
@@ -36224,6 +37183,18 @@
    "rank": 7
   },
   {
+   "name": "Joseph Delaney",
+   "aliases": [
+    "Joseph Henry Delaney"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joseph Jacobs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "José Craveirinha",
    "aliases": [
     "J.C",
@@ -36298,7 +37269,9 @@
   },
   {
    "name": "Katharine Lee Bates",
-   "aliases": [],
+   "aliases": [
+    "Bates"
+   ],
    "rank": 7
   },
   {
@@ -36485,6 +37458,13 @@
    "rank": 7
   },
   {
+   "name": "Mirjam Pressler",
+   "aliases": [
+    "Pressler"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Musaeus of Athens",
    "aliases": [
     "Musaios",
@@ -36549,6 +37529,7 @@
     "Nicolaus Beets",
     "Nikolaos Beets",
     "Nikolass Beets",
+    "Nikolaus Beets",
     "Beets"
    ],
    "rank": 7
@@ -36672,6 +37653,14 @@
    "rank": 7
   },
   {
+   "name": "Robert Cormier",
+   "aliases": [
+    "Robert Edmund Cormier",
+    "Cormier"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Robert E. Sherwood",
    "aliases": [
     "Robert Emmet Sherwood"
@@ -36731,6 +37720,14 @@
    "rank": 7
   },
   {
+   "name": "Shahrnush Parsipur",
+   "aliases": [
+    "Shahrnoush Parsipour",
+    "Parsipur"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Sheri S. Tepper",
    "aliases": [
     "Sheri Stewart Tepper",
@@ -36771,6 +37768,7 @@
     "Andrey Polyanin",
     "Sofia Yakovlevna Parnok",
     "Sonya Yakovlevna Parnokh",
+    "Sophia Yakovlevna Parnok",
     "Parnok"
    ],
    "rank": 7
@@ -36843,6 +37841,15 @@
    "name": "Tommaso Landolfi",
    "aliases": [
     "Landolfi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tonke Dragt",
+   "aliases": [
+    "Dragt, Tonke",
+    "Antonia Johanna Dragt",
+    "Dragt"
    ],
    "rank": 7
   },
@@ -36932,6 +37939,9 @@
     "Pi Wen",
     "Wen Pi",
     "Hengshan",
+    "Hang Wen",
+    "Ting-yun",
+    "Wen(2) Bi",
     "Zhengming"
    ],
    "rank": 7
@@ -37018,6 +38028,16 @@
     "Alekseĭ Nikolaevich Pleshcheev",
     "Aleksey Nikolayevich Pleshcheyev",
     "Pleshcheyev"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alexander Kazantsev",
+   "aliases": [
+    "Alexandr Kazancev",
+    "Alexander Petrovich Kazantsev",
+    "Alexander Petrovitch Kazantsev",
+    "Kazantsev"
    ],
    "rank": 7
   },
@@ -37280,7 +38300,8 @@
   {
    "name": "Curt Goetz",
    "aliases": [
-    "Goetz, Curt"
+    "Goetz, Curt",
+    "Goetz"
    ],
    "rank": 7
   },
@@ -37339,6 +38360,9 @@
     "Dirk Volkertsz. Coornhert",
     "Dirks Volkertsz Coornhert",
     "Dirck Volckertsz Coornhert",
+    "Dirck Volkertsz Cuerenhert",
+    "Dirks Volkertsz Coornhaert",
+    "Dirks Volkertsz Cuerenhert",
     "Coornhert"
    ],
    "rank": 7
@@ -37359,7 +38383,9 @@
     "Dorothea Friederike Veit",
     "Dorothea Brendel Mendelssohn",
     "Dorothea Mendelssohn Schlegel",
-    "Dorothea Friederike von Schlegel"
+    "Dorothea Friederike von Schlegel",
+    "Dorothea Breindel Mendelssohn Veit",
+    "Dorothea Friederike Brendel Mendelssohn"
    ],
    "rank": 7
   },
@@ -37405,6 +38431,17 @@
    "aliases": [
     "Zbyněk Fišer",
     "Bondy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Elisabetta Dami",
+   "aliases": [
+    "Thea Stilton",
+    "Geronimo Stilton",
+    "Dami, Elisabetta",
+    "Elisabetta Maria Dami",
+    "Dami"
    ],
    "rank": 7
   },
@@ -37505,6 +38542,11 @@
    "rank": 7
   },
   {
+   "name": "Geoff Johns",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "George Woodcock",
    "aliases": [
     "Woodcock"
@@ -37538,6 +38580,15 @@
     "Ghevond Alishan",
     "Ghewond M. Alishan",
     "Alishan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gila Almagor",
+   "aliases": [
+    "Gila Almagor Agmon",
+    "Gila Alexandrowitz",
+    "Almagor"
    ],
    "rank": 7
   },
@@ -37670,6 +38721,13 @@
    "rank": 7
   },
   {
+   "name": "István Fekete",
+   "aliases": [
+    "Fekete"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Ivan Drach",
    "aliases": [
     "Ivan Fedorovych Drach",
@@ -37699,6 +38757,13 @@
    "name": "Jacqueline Woodson",
    "aliases": [
     "Woodson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jacques Bergier",
+   "aliases": [
+    "Bergier"
    ],
    "rank": 7
   },
@@ -37735,6 +38800,14 @@
    "name": "Jan Lechoń",
    "aliases": [
     "Lechoń"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jan Terlouw",
+   "aliases": [
+    "J.C. Terlouw",
+    "Terlouw"
    ],
    "rank": 7
   },
@@ -37958,9 +39031,7 @@
   },
   {
    "name": "Louise Penny",
-   "aliases": [
-    "Penny"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -38189,11 +39260,20 @@
    "rank": 7
   },
   {
+   "name": "Monika Maron",
+   "aliases": [
+    "Monika Eva Maron",
+    "Monika Eva Iglarz",
+    "Maron"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Moritz Gottlieb Saphir",
    "aliases": [
     "Saphier",
-    "Moses Saphir",
     "M. G. Saphir",
+    "Moses Saphir",
     "Moritz Saphir",
     "Witzbold, der Rebeller",
     "Ludlams lapis infernalis",
@@ -38588,14 +39668,6 @@
    "rank": 7
   },
   {
-   "name": "Shahrnush Parsipur",
-   "aliases": [
-    "Shahrnoush Parsipour",
-    "Parsipur"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Shan Sa",
    "aliases": [],
    "rank": 7
@@ -38641,6 +39713,11 @@
   },
   {
    "name": "Sophron",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stefanie Zweig",
    "aliases": [],
    "rank": 7
   },
@@ -38866,6 +39943,13 @@
    "name": "Walter Abish",
    "aliases": [
     "Abish"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Walter Moers",
+   "aliases": [
+    "Moers"
    ],
    "rank": 7
   },
@@ -39205,6 +40289,11 @@
    "rank": 7
   },
   {
+   "name": "Barbro Lindgren",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Barthold Heinrich Brockes",
    "aliases": [
     "Brockes"
@@ -39312,10 +40401,15 @@
    "rank": 7
   },
   {
-   "name": "Clara Reeve",
+   "name": "Christoph Ransmayr",
    "aliases": [
-    "Reeve"
+    "Ransmayr"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Clara Reeve",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -39541,6 +40635,9 @@
     "Baron Corvo",
     "A. Crab Maid",
     "Frank English",
+    "Frederick Austin",
+    "Baron Corvo Rolfe",
+    "Frederick William Rolfe",
     "Rolfe"
    ],
    "rank": 7
@@ -39821,6 +40918,14 @@
    "rank": 7
   },
   {
+   "name": "Joachim Heinrich Campe",
+   "aliases": [
+    "Johann Heinrich Campe",
+    "Campe"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Joel Barlow",
    "aliases": [],
    "rank": 7
@@ -39987,9 +41092,7 @@
   },
   {
    "name": "Kelly Link",
-   "aliases": [
-    "Link"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -40461,6 +41564,14 @@
    "rank": 7
   },
   {
+   "name": "Pınar Selek",
+   "aliases": [
+    "Pinar Selek",
+    "Selek"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Rami Saari",
    "aliases": [
     "Saari"
@@ -40625,7 +41736,10 @@
     "Kottenʹ",
     "Mme Cottin",
     "Sophie Cottin",
-    "Sophie Ristaud"
+    "Sophie Ristaud",
+    "Sophie Risteau",
+    "Marie-Sophie Cottin",
+    "Marie Risteau Cottin"
    ],
    "rank": 7
   },
@@ -40647,6 +41761,14 @@
    "name": "Sumitranandan Pant",
    "aliases": [
     "Pant"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sven Nordqvist",
+   "aliases": [
+    "Sven Otto Rickard Nordqvist",
+    "Nordqvist"
    ],
    "rank": 7
   },
@@ -40682,6 +41804,14 @@
   {
    "name": "Titsian Tabidze",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tom Fletcher",
+   "aliases": [
+    "Thomas Fletcher",
+    "Thomas Michael Fletcher"
+   ],
    "rank": 7
   },
   {
@@ -40758,7 +41888,10 @@
     "Marguerite Chardon",
     "Marguerite Virginie Ancelot",
     "Marguerite Virginie Chardon",
-    "Madame Marguerite Virginie Ancelot"
+    "Madame Marguerite Virginie Ancelot",
+    "Marguerite-Louise-Virginie Ancelot",
+    "Marquerite-Louise-Virginie Chardon",
+    "Marguerite-Louise Virginie Chardon Ancelot"
    ],
    "rank": 7
   },
@@ -40960,6 +42093,15 @@
    "rank": 7
   },
   {
+   "name": "Alastair Reynolds",
+   "aliases": [
+    "voxish",
+    "Al Reynolds",
+    "Alastair Preston Reynolds"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Aleksey Apukhtin",
    "aliases": [
     "Aleksei Nikolaevich Apukhtin",
@@ -41053,6 +42195,13 @@
   {
    "name": "Ann-Marie MacDonald",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anne-Cath. Vestly",
+   "aliases": [
+    "Vestly"
+   ],
    "rank": 7
   },
   {
@@ -41212,6 +42361,14 @@
    "rank": 7
   },
   {
+   "name": "Bernard Clavel",
+   "aliases": [
+    "Bernard Charles Henri Clavel",
+    "Clavel"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Bernardo Dovizi",
    "aliases": [
     "Bibbiena",
@@ -41220,6 +42377,9 @@
     "Cardinal Bernardo Bibbiena",
     "Bernardo Dovizi da Bibbiena",
     "Bernardo, Cardinal Bibbiena",
+    "Bernardo, da Bibbiena Dovizi",
+    "Bernardo, da Bibiena Divitio",
+    "Bernardo, da Bibbiena Divizio",
     "Dovizi"
    ],
    "rank": 7
@@ -41237,6 +42397,18 @@
    "rank": 7
   },
   {
+   "name": "Bob Shaw",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Boris Strugatsky",
+   "aliases": [
+    "Boris Natanovich Strugatsky"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Brian Stableford",
    "aliases": [
     "Brian Michael Stableford",
@@ -41248,6 +42420,16 @@
    "name": "Bruno Jasieński",
    "aliases": [
     "Jasieński"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Carlo Dossi",
+   "aliases": [
+    "Carlo Alberto Pisani Dossi",
+    "Alberto Carlo Felice Pisani Dossi",
+    "Carlo Alberto Felice Pisani Dossi",
+    "Dossi"
    ],
    "rank": 7
   },
@@ -41310,6 +42492,16 @@
    "aliases": [
     "Christina (Ellen) Stead",
     "Stead"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Christopher Smart",
+   "aliases": [
+    "Mary Midnight",
+    "Mrs Mary Midnight",
+    "Ebenezer Pentweazle",
+    "Smart"
    ],
    "rank": 7
   },
@@ -41528,6 +42720,13 @@
    "name": "Edwin Morgan",
    "aliases": [
     "Edwin George Morgan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eiko Kadono",
+   "aliases": [
+    "Kadono"
    ],
    "rank": 7
   },
@@ -41906,7 +43105,8 @@
     "The Vest Poet",
     "Lokakavi Ratna",
     "Nāg, Haladhara",
-    "Lok Kabi Ratna"
+    "Lok Kabi Ratna",
+    "Lok Kavi Ratna"
    ],
    "rank": 7
   },
@@ -42001,6 +43201,13 @@
    "rank": 7
   },
   {
+   "name": "Humayun Ahmed",
+   "aliases": [
+    "Ahmed"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Hushang Ebtehaj",
    "aliases": [
     "H.E. Sayeh",
@@ -42018,7 +43225,17 @@
     "Misu Hŏ",
     "Mog Heo",
     "Mok Huh",
-    "Hwabo Munbu"
+    "Hwabo Munbu",
+    "Munbu Hwabo",
+    "Mi su Hō Mok",
+    "Hwabo cha Munbu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Iakob Gogebashvili",
+   "aliases": [
+    "Gogebashvili"
    ],
    "rank": 7
   },
@@ -42117,6 +43334,16 @@
     "Jean Henriette Magre Dieulafoy",
     "Jeanne Henriette Magre Dieulafoy",
     "Dieulafoy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jane Marcet",
+   "aliases": [
+    "Mrs. Marcet",
+    "Mrs. Jane Marcet",
+    "Jane Haldimand Marcet",
+    "Marcet"
    ],
    "rank": 7
   },
@@ -42243,6 +43470,14 @@
    "name": "Johan Ludvig Heiberg",
    "aliases": [
     "Johann Ludvig Heiberg"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Johanna Sinisalo",
+   "aliases": [
+    "Aila Johanna Sinisalo",
+    "Sinisalo"
    ],
    "rank": 7
   },
@@ -42407,6 +43642,13 @@
    "name": "Katharine Houghton",
    "aliases": [
     "Houghton"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ken MacLeod",
+   "aliases": [
+    "Kenneth Macrae MacLeod"
    ],
    "rank": 7
   },
@@ -42580,6 +43822,15 @@
    "rank": 7
   },
   {
+   "name": "Lev Kassil",
+   "aliases": [
+    "Leo Cassil",
+    "Lev Abramovich Kassil",
+    "Kassil"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Liao Yiwu",
    "aliases": [
     "Yiwu"
@@ -42692,6 +43943,14 @@
    "rank": 7
   },
   {
+   "name": "Maja Lunde",
+   "aliases": [
+    "Maja Helene Lunde",
+    "Lunde"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Malik Muhammad Jayasi",
    "aliases": [
     "Jayasi"
@@ -42707,6 +43966,9 @@
     "Leydi Blessinqton",
     "Marguerite Blessington",
     "Countess of Blessington",
+    "Marguerite [Margaret] Power",
+    "Marguerite [Margaret] Farmer",
+    "Marguerite, Lady Blessington",
     "Blessington"
    ],
    "rank": 7
@@ -42775,6 +44037,11 @@
    "rank": 7
   },
   {
+   "name": "Marissa Meyer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Martin Kukučín",
    "aliases": [
     "Kukučín"
@@ -42790,6 +44057,7 @@
     "Mrs M. E. Barber",
     "Mrs. F. W. Barber",
     "Mary Elizabeth Bowker",
+    "Mary Elizabeth Bowker Barber",
     "Barber"
    ],
    "rank": 7
@@ -42802,7 +44070,10 @@
     "Mrs Robinson",
     "Maria Robinson",
     "Horace Juvenal",
-    "Marie Robinson"
+    "Marie Robinson",
+    "Tabitha Bramble",
+    "Perdita Robinson",
+    "Mistriss Robinson"
    ],
    "rank": 7
   },
@@ -43220,6 +44491,7 @@
     "René Marie",
     "René Tardivaux",
     "René Tardiveau",
+    "René Marie Auguste Tardiveau",
     "Boylesve"
    ],
    "rank": 7
@@ -43245,6 +44517,13 @@
    "aliases": [
     "Richard Dafydd Vivian Llewellyn Lloyd",
     "Llewellyn"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Richard Scarry",
+   "aliases": [
+    "Scarry"
    ],
    "rank": 7
   },
@@ -43438,6 +44717,13 @@
    "rank": 7
   },
   {
+   "name": "Stefan Grabiński",
+   "aliases": [
+    "Grabiński"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Sultan Bahu",
    "aliases": [
     "Sultan Bahoo",
@@ -43620,6 +44906,13 @@
    "rank": 7
   },
   {
+   "name": "Uma Aaltonen",
+   "aliases": [
+    "Aaltonen"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Vince Flynn",
    "aliases": [
     "Vincent Flynn",
@@ -43757,6 +45050,15 @@
    "rank": 7
   },
   {
+   "name": "Yuri Nagibin",
+   "aliases": [
+    "Nagibin",
+    "Yuriy Nagibin",
+    "Yuri Markovich Nagibin"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Zhu Ziqing",
    "aliases": [
     "Qiushi",
@@ -43803,6 +45105,13 @@
    "name": "Adolphe d'Ennery",
    "aliases": [
     "d'Ennery"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Adrian Tchaikovsky",
+   "aliases": [
+    "Adrian Czajkowski"
    ],
    "rank": 7
   },
@@ -43977,6 +45286,13 @@
    "aliases": [
     "Anatoly Borisovich Marienhof",
     "Marienhof"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Andreas Eschbach",
+   "aliases": [
+    "Eschbach"
    ],
    "rank": 7
   },
@@ -44232,8 +45548,7 @@
     "Sue Denim",
     "George Beard",
     "Harold Hutchins",
-    "David Murray \"Dav\" Pilkey Jr.",
-    "Pilkey"
+    "David Murray \"Dav\" Pilkey Jr."
    ],
    "rank": 7
   },
@@ -44336,10 +45651,17 @@
    "rank": 7
   },
   {
+   "name": "Eduard Bass",
+   "aliases": [
+    "Eduard Schmidt",
+    "Bass"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Edward Bond",
    "aliases": [
-    "Thomas Edward Bond",
-    "Bond"
+    "Thomas Edward Bond"
    ],
    "rank": 7
   },
@@ -44449,6 +45771,13 @@
    "rank": 7
   },
   {
+   "name": "François Bordes",
+   "aliases": [
+    "Bordes"
+   ],
+   "rank": 7
+  },
+  {
    "name": "François le Métel de Boisrobert",
    "aliases": [
     "The Abbé Boisrobert",
@@ -44534,6 +45863,13 @@
    "rank": 7
   },
   {
+   "name": "Glen Keane",
+   "aliases": [
+    "Keane"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Gloria Bamiloye",
    "aliases": [
     "Gloria Mike-Bamiloye",
@@ -44587,6 +45923,15 @@
    "rank": 7
   },
   {
+   "name": "Helen Bannerman",
+   "aliases": [
+    "Helen Brodie Cowan Watson",
+    "Helen Brodie Cowan Bannerman",
+    "Bannerman"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Helen DeWitt",
    "aliases": [
     "H. DeWitt",
@@ -44614,7 +45959,8 @@
     "Sojo Henjo",
     "Archbishop Henjo",
     "Munesada Yoshimine",
-    "Yoshimine Munesada"
+    "Yoshimine Munesada",
+    "Yoshimine no Munesada"
    ],
    "rank": 7
   },
@@ -44631,6 +45977,13 @@
    "name": "Henrik Nordbrandt",
    "aliases": [
     "Nordbrandt"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Henry de Vere Stacpoole",
+   "aliases": [
+    "Stacpoole"
    ],
    "rank": 7
   },
@@ -44742,6 +46095,13 @@
    "rank": 7
   },
   {
+   "name": "Jacek Dukaj",
+   "aliases": [
+    "Dukaj"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Jacob Israël de Haan",
    "aliases": [
     "J.I. de Haan",
@@ -44812,6 +46172,13 @@
   {
    "name": "Jean Cau",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jean de Brunhoff",
+   "aliases": [
+    "Brunhoff"
+   ],
    "rank": 7
   },
   {
@@ -45058,13 +46425,21 @@
     "Katherine Linn",
     "Kay Sage Tanguy",
     "Mrs. Yves Tanguy",
-    "Katherina Linn Sage"
+    "Katherina Linn Sage",
+    "Katherine Linn Sage"
    ],
    "rank": 7
   },
   {
    "name": "Kedarnath Singh",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kerstin Gier",
+   "aliases": [
+    "Gier"
+   ],
    "rank": 7
   },
   {
@@ -45220,6 +46595,15 @@
    "rank": 7
   },
   {
+   "name": "Ludwig Bemelmans",
+   "aliases": [
+    "Ludṿig Bemelman",
+    "Ludwigs Bemelmans",
+    "Bemelmans"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Ludwig Christoph Heinrich Hölty",
    "aliases": [
     "Ludwig Heinrich Christoph Hölty",
@@ -45272,7 +46656,9 @@
   },
   {
    "name": "Maarja Kangro",
-   "aliases": [],
+   "aliases": [
+    "Kangro"
+   ],
    "rank": 7
   },
   {
@@ -45364,6 +46750,13 @@
    "rank": 7
   },
   {
+   "name": "Maria Parr",
+   "aliases": [
+    "Parr"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Maria Polydouri",
    "aliases": [
     "Polydouri"
@@ -45405,6 +46798,7 @@
     "Charlotte Ward",
     "Helen Crampton",
     "Marion Gibbons",
+    "Jennie Tremaine",
     "Chesney"
    ],
    "rank": 7
@@ -45480,6 +46874,11 @@
    "rank": 7
   },
   {
+   "name": "Meindert De Jong",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Michael Bishop",
    "aliases": [
     "Philip Lawson",
@@ -45546,6 +46945,13 @@
     "Gen Sammi Yorimasa, 1104-1180",
     "Minamoto no Yorimasa, 1104-1180",
     "Yorimasa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mira Lobe",
+   "aliases": [
+    "Lobe"
    ],
    "rank": 7
   },
@@ -45709,6 +47115,13 @@
    "rank": 7
   },
   {
+   "name": "Patricia Wrightson",
+   "aliases": [
+    "Wrightson"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Paul Arène",
    "aliases": [
     "Paul Auguste Arène",
@@ -45749,6 +47162,14 @@
    "aliases": [
     "Per Axel Ahlmark",
     "Ahlmark"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Per Wahlöö",
+   "aliases": [
+    "Peter Wahloo",
+    "Wahlöö"
    ],
    "rank": 7
   },
@@ -45860,6 +47281,13 @@
    "rank": 7
   },
   {
+   "name": "Randa Abdel-Fattah",
+   "aliases": [
+    "Abdel-Fattah"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Randall Garrett",
    "aliases": [
     "John Gordon",
@@ -45867,7 +47295,10 @@
     "Gerald Vance",
     "Richard Greer",
     "Clyde Mitchell",
-    "Ivar Jorgensen"
+    "Ivar Jorgensen",
+    "Robert Randall",
+    "Alexander Blade",
+    "S. M. Tenneshaw"
    ],
    "rank": 7
   },
@@ -45880,7 +47311,9 @@
   },
   {
    "name": "Reinhold Schneider",
-   "aliases": [],
+   "aliases": [
+    "Schneider"
+   ],
    "rank": 7
   },
   {
@@ -46089,9 +47522,7 @@
   },
   {
    "name": "Shelagh Delaney",
-   "aliases": [
-    "Delaney"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -46193,6 +47624,11 @@
    "rank": 7
   },
   {
+   "name": "Svend Grundtvig",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Svetlana Makarovič",
    "aliases": [
     "Makarovič"
@@ -46223,6 +47659,16 @@
    "name": "Tankred Dorst",
    "aliases": [
     "Dorst"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tanya Malyarchuk",
+   "aliases": [
+    "Tania Maliarchuk",
+    "Tania Malyarchuk",
+    "Tetiana Volodymyrivna Maliarchuk",
+    "Malyarchuk"
    ],
    "rank": 7
   },
@@ -46312,6 +47758,13 @@
     "G. Valbert",
     "Charles Victor Cherbuliez",
     "Cherbuliez"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vigdis Hjorth",
+   "aliases": [
+    "Hjorth"
    ],
    "rank": 7
   },
@@ -46436,6 +47889,13 @@
    "rank": 7
   },
   {
+   "name": "Willy Ley",
+   "aliases": [
+    "Willy Otto Oskar Ley"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Wolfgang Hildesheimer",
    "aliases": [
     "Hildesheimer"
@@ -46553,10 +48013,15 @@
    "rank": 7
   },
   {
-   "name": "Zeruya Shalev",
+   "name": "Zenta Mauriņa",
    "aliases": [
-    "Shalev"
+    "Mauriņa"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Zeruya Shalev",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -46583,6 +48048,13 @@
   {
    "name": "Çiler İlhan",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Éva Janikovszky",
+   "aliases": [
+    "Janikovszky"
+   ],
    "rank": 7
   },
   {
@@ -46751,6 +48223,15 @@
    "rank": 7
   },
   {
+   "name": "Angélica Gorodischer",
+   "aliases": [
+    "Angélica Beatriz Gorodischer",
+    "Angélica Beatriz del Rosario Arcal",
+    "Gorodischer"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Anna Langfus",
    "aliases": [
     "Anna-Regina Szternfinkiel",
@@ -46766,6 +48247,13 @@
    "rank": 7
   },
   {
+   "name": "Anne Helm",
+   "aliases": [
+    "Helm"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Annibale Caro",
    "aliases": [
     "Pasquino",
@@ -46774,6 +48262,8 @@
     "Hannival Carus",
     "Romano Pasquino",
     "Maestro Pasquino",
+    "Agresto da Ficaruolo",
+    "Maestro Pasquino Romano",
     "Caro"
    ],
    "rank": 7
@@ -46921,6 +48411,13 @@
    "rank": 7
   },
   {
+   "name": "Carl Amery",
+   "aliases": [
+    "Amery"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Carl Snoilsky",
    "aliases": [
     "Carl Johan Gustaf Snoilsky",
@@ -47001,9 +48498,22 @@
    "rank": 7
   },
   {
+   "name": "Charlotte Link",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Chenjerai Hove",
    "aliases": [
     "Hove"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chris Claremont",
+   "aliases": [
+    "Christopher S. Claremont",
+    "Claremont"
    ],
    "rank": 7
   },
@@ -47376,6 +48886,7 @@
     "Garsenda of Provence",
     "Garsenda II of Sabran",
     "Garsenda of Forcalquier",
+    "Garsenda Countess of Provence",
     "Forcalquier"
    ],
    "rank": 7
@@ -47392,6 +48903,13 @@
    "name": "Gavino Ledda",
    "aliases": [
     "Ledda"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gayle Forman",
+   "aliases": [
+    "Forman"
    ],
    "rank": 7
   },
@@ -47584,9 +49102,24 @@
    "rank": 7
   },
   {
+   "name": "Herbert W. Franke",
+   "aliases": [
+    "W Franke Herbert",
+    "Franke"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Ibn Abd Rabbih",
    "aliases": [
     "Rabbih"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ida Baccini",
+   "aliases": [
+    "Baccini"
    ],
    "rank": 7
   },
@@ -47619,6 +49152,11 @@
     "Dallas William Mayr",
     "Ketchum"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Jacob Abbott",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -47710,7 +49248,9 @@
     "James Riley",
     "Uncle Sidney",
     "James W. Riley",
-    "James Witcomb Riley"
+    "James Witcomb Riley",
+    "James Withcomb Riley",
+    "Benjamin P. Johnson of Boone"
    ],
    "rank": 7
   },
@@ -47937,6 +49477,13 @@
    "rank": 7
   },
   {
+   "name": "Jutta Bauer",
+   "aliases": [
+    "Bauer"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Jón Kalman Stefánsson",
    "aliases": [
     "Stefánsson"
@@ -48094,7 +49641,8 @@
     "Les Allan Murray",
     "Leslie A. Murray",
     "Leslie Alan Murray",
-    "Leslie Alban Murray"
+    "Leslie Alban Murray",
+    "Leslie Allen Murray"
    ],
    "rank": 7
   },
@@ -48336,6 +49884,14 @@
    "rank": 7
   },
   {
+   "name": "Mauri Kunnas",
+   "aliases": [
+    "Mauri Tapio Kunnas",
+    "Kunnas"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Maurice Rollinat",
    "aliases": [
     "Rollinat"
@@ -48364,6 +49920,13 @@
     "Robert Meredith Reiniger Willson",
     "Robert Reiniger Meredith Willson",
     "Willson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Merethe Lindstrøm",
+   "aliases": [
+    "Lindstrøm"
    ],
    "rank": 7
   },
@@ -48469,15 +50032,22 @@
   {
    "name": "Modest Ilyich Tchaikovsky",
    "aliases": [
-    "Modest Tchaikovsky",
-    "Tchaikovsky"
+    "Modest Tchaikovsky"
    ],
    "rank": 7
   },
   {
    "name": "Morgan Robertson",
    "aliases": [
-    "Morgan Andrew Robertson"
+    "Morgan Andrew Robertson",
+    "Robertson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mridula Garg",
+   "aliases": [
+    "Garg"
    ],
    "rank": 7
   },
@@ -48706,6 +50276,14 @@
    "rank": 7
   },
   {
+   "name": "Pierdomenico Baccalario",
+   "aliases": [
+    "Ulysses Moore",
+    "Baccalario"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Pontus de Tyard",
    "aliases": [
     "Tyard"
@@ -48897,6 +50475,15 @@
    "rank": 7
   },
   {
+   "name": "Sarah Trimmer",
+   "aliases": [
+    "Sarah Kirby",
+    "Sarah Kirby Trimmer",
+    "Trimmer"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Sawako Ariyoshi",
    "aliases": [
     "Ariyoshi"
@@ -48909,7 +50496,8 @@
     "Semyon Gulak-Artemovsky",
     "Semen Stepanovich Hulak-Artemovsky",
     "Semen Stepanovych Hulak-Artemovsky",
-    "Semyon Stepanovych Gulak-Artemovsky"
+    "Semyon Stepanovych Gulak-Artemovsky",
+    "Hulak-Artemovsky"
    ],
    "rank": 7
   },
@@ -48973,6 +50561,9 @@
     "Srpuhi Diwsap",
     "Srpuhi Dussap",
     "Srbukhi Tiusab",
+    "Serpouhi Dussap",
+    "Srbuhi Vahanean",
+    "Srbuhi Vahanian",
     "Dussap"
    ],
    "rank": 7
@@ -49203,6 +50794,16 @@
    "rank": 7
   },
   {
+   "name": "Vera Gedroits",
+   "aliases": [
+    "Vera Giedroyć",
+    "Sergei Gedroits",
+    "Vera Ignatievna Gedroitz",
+    "Gedroits"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Viktor Rozov",
    "aliases": [
     "Viktor Sergeyevich Rozov",
@@ -49215,6 +50816,14 @@
    "aliases": [
     "Vincenzo da Filicaia",
     "Filicaja"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vladimir Dudintsev",
+   "aliases": [
+    "Vladimir Dimitrievich Dudintsev",
+    "Dudintsev"
    ],
    "rank": 7
   },
@@ -49248,6 +50857,9 @@
     "Renjian",
     "Guantang",
     "Zhongque",
+    "Yongtang",
+    "Yongguan",
+    "Wangguozhen",
     "Guowei"
    ],
    "rank": 7
@@ -49280,6 +50892,13 @@
   {
    "name": "William Hill Brown",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "William Joyce",
+   "aliases": [
+    "William Edward Joyce"
+   ],
    "rank": 7
   },
   {
@@ -49457,6 +51076,7 @@
     "Ada Isaacs Menken",
     "Adah Dolores Menken",
     "Ada Bertha Théodore",
+    "Adèle Issacs Menken Barkley",
     "Menken"
    ],
    "rank": 7
@@ -49625,9 +51245,7 @@
   },
   {
    "name": "Alfred Kerr",
-   "aliases": [
-    "Kerr"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -49706,6 +51324,11 @@
     "Andréas Ioannídis Kálvos",
     "Kalvos"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Angie Sage",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -49863,6 +51486,14 @@
    "rank": 7
   },
   {
+   "name": "Arkady Martine",
+   "aliases": [
+    "AnnaLinden Weller",
+    "Martine"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Armand Silvestre",
    "aliases": [
     "Armand Sylvestre",
@@ -50013,6 +51644,17 @@
    "rank": 7
   },
   {
+   "name": "Bill Peet",
+   "aliases": [
+    "Bill Peed",
+    "William Peet",
+    "William Bartlett Peed",
+    "William Bartlett Peet",
+    "Peet"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Biyi Bandele",
    "aliases": [
     "Biyi Bandele-Thomas",
@@ -50098,7 +51740,9 @@
   },
   {
    "name": "Ch'oe Ch'iwŏn",
-   "aliases": [],
+   "aliases": [
+    "Ch'iwŏn"
+   ],
    "rank": 7
   },
   {
@@ -50141,6 +51785,9 @@
     "A. C. Coypel",
     "C.-A. Coypel",
     "Char. Coypel",
+    "Charles Coypel",
+    "Charles Cuypel",
+    "Ch. ant. Coypel",
     "Coypel"
    ],
    "rank": 7
@@ -50269,6 +51916,14 @@
    "rank": 7
   },
   {
+   "name": "David McKee",
+   "aliases": [
+    "Violet Easton",
+    "McKee"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Deborah Harkness",
    "aliases": [
     "Harkness"
@@ -50289,6 +51944,11 @@
    "aliases": [
     "Winslow"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Dougal Dixon",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -50386,6 +52046,13 @@
    "rank": 7
   },
   {
+   "name": "Eno Raud",
+   "aliases": [
+    "Raud"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Eric Van Lustbader",
    "aliases": [
     "Lustbader"
@@ -50477,6 +52144,15 @@
    "rank": 7
   },
   {
+   "name": "Frances Hardinge",
+   "aliases": [
+    "Frances Melanie Hardinge",
+    "Hon. Frances Melanie Hardinge",
+    "Hardinge"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Francine Prose",
    "aliases": [
     "Prose"
@@ -50488,6 +52164,13 @@
    "aliases": [
     "Francisco Manuel de Melo",
     "Mello"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "František Běhounek",
+   "aliases": [
+    "Běhounek"
    ],
    "rank": 7
   },
@@ -50753,7 +52436,9 @@
   },
   {
    "name": "Henri Bernstein",
-   "aliases": [],
+   "aliases": [
+    "Bernstein"
+   ],
    "rank": 7
   },
   {
@@ -50813,6 +52498,8 @@
     "Hester Lynch Thrale",
     "Hester Lynch Salusbury",
     "Hester Lynch Trale Piozzi",
+    "Hester Lynch Thrale Piozzi",
+    "Hester Lynch Salusbury Thrale",
     "Thrale"
    ],
    "rank": 7
@@ -50894,7 +52581,8 @@
   {
    "name": "Isolde Kurz",
    "aliases": [
-    "Maria Clara Isolde Kurz"
+    "Maria Clara Isolde Kurz",
+    "Kurz"
    ],
    "rank": 7
   },
@@ -51067,7 +52755,10 @@
     "Samuel Prior",
     "Thomas Duffle",
     "Robin Goodfellow",
-    "Micah Balwhidder"
+    "Micah Balwhidder",
+    "Author of the Entail",
+    "Author of Ayshire legatees",
+    "Author of Sir Andrew Wylie"
    ],
    "rank": 7
   },
@@ -51359,15 +53050,21 @@
   },
   {
    "name": "Lascelles Abercrombie",
-   "aliases": [
-    "Abercrombie"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
    "name": "Laura Lippman",
    "aliases": [
     "Lippman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Laurie Penny",
+   "aliases": [
+    "PennyRed",
+    "Laura Barnett"
    ],
    "rank": 7
   },
@@ -51396,7 +53093,9 @@
     "Qinnan",
     "Lin Qunyu",
     "Lin Binghui",
-    "Jianzhuoweng"
+    "Jianzhuoweng",
+    "Liuqiaobuliuweng",
+    "Chunjuezhaizhuren"
    ],
    "rank": 7
   },
@@ -51420,8 +53119,7 @@
   {
    "name": "Louis Philippe, comte de Ségur",
    "aliases": [
-    "Louis-Philippe de Ségur",
-    "Ségur"
+    "Louis-Philippe de Ségur"
    ],
    "rank": 7
   },
@@ -51499,6 +53197,21 @@
     "Maria Antonietta Torelli-Viollier",
     "Maria Antonietta Torriani Torelli-Viollier",
     "Torriani"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Maria Graham",
+   "aliases": [
+    "Maria Dundas",
+    "Lady Callcott",
+    "Maria Callcott",
+    "Miss Maria Dundas",
+    "Mrs. Maria Graham",
+    "Lady Maria Callcott",
+    "Maria, Lady Callcott",
+    "Lady Maria Graham Callcott",
+    "Maria Dundas, Lady Collcott Graham"
    ],
    "rank": 7
   },
@@ -51590,7 +53303,10 @@
     "George Evans",
     "David Manning",
     "Peter Morland",
-    "George Challis"
+    "George Challis",
+    "John Frederick",
+    "Frederick Frost",
+    "Frederick Faust"
    ],
    "rank": 7
   },
@@ -51631,6 +53347,14 @@
    "name": "Michael Goldenberg",
    "aliases": [
     "Goldenberg"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Michael Scott",
+   "aliases": [
+    "Anna Dillon",
+    "Michael Peter Scott"
    ],
    "rank": 7
   },
@@ -51737,6 +53461,7 @@
     "Nalan Chengde",
     "Lengga shanren",
     "Yehenalaxingde",
+    "Nalan Hsing-teh",
     "Xingde"
    ],
    "rank": 7
@@ -51772,6 +53497,15 @@
   {
    "name": "Nedîm",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nele Neuhaus",
+   "aliases": [
+    "Cornelia Neuhaus",
+    "Cornelia Löwenberg",
+    "Neuhaus"
+   ],
    "rank": 7
   },
   {
@@ -51831,6 +53565,9 @@
     "Nil Hilievich",
     "Nil Hilyevich",
     "Nil Symonavich Hilevich",
+    "Nil Semionovich Gilevich",
+    "Nil Semyonovich Gilevich",
+    "Nil Simeonovich Gilevich",
     "Hilevich"
    ],
    "rank": 7
@@ -51870,6 +53607,13 @@
    "rank": 7
   },
   {
+   "name": "Odette Joyeux",
+   "aliases": [
+    "Joyeux"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Okot p'Bitek",
    "aliases": [
     "p’Bitek Okot",
@@ -51886,6 +53630,8 @@
     "Argia Sbolenfi",
     "Giovanni Dareni",
     "Petronio Stanga",
+    "Marco Balossardi",
+    "Lorenzo Stecchetti",
     "Guerrini"
    ],
    "rank": 7
@@ -51905,6 +53651,14 @@
    "rank": 7
   },
   {
+   "name": "Ottilia Adelborg",
+   "aliases": [
+    "Eva Ottilia Adelborg",
+    "Adelborg"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Oğuz Atay",
    "aliases": [
     "Atay"
@@ -51916,6 +53670,18 @@
    "aliases": [
     "Saniee, Parinoush",
     "Saniee"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Paschal Grousset",
+   "aliases": [
+    "Andre Laurie",
+    "Leopold Virey",
+    "Tiburce Moray",
+    "Philippe Daryl",
+    "Jean François Paschal Grousset",
+    "Grousset"
    ],
    "rank": 7
   },
@@ -52615,16 +54381,6 @@
    "rank": 7
   },
   {
-   "name": "Vera Gedroits",
-   "aliases": [
-    "Vera Giedroyć",
-    "Sergei Gedroits",
-    "Vera Ignatievna Gedroitz",
-    "Gedroits"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Veronica Gambara",
    "aliases": [
     "Gambara"
@@ -52687,6 +54443,13 @@
    "rank": 7
   },
   {
+   "name": "Wanda Gág",
+   "aliases": [
+    "Wanda Hazel Gag"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Whitley Strieber",
    "aliases": [
     "Strieber"
@@ -52745,6 +54508,9 @@
     "Ihor Semeniuk",
     "Semeniuk Igor",
     "Semeniuk Ihor",
+    "Galan Iaroslav",
+    "Galan Yaroslav",
+    "Halan Iaroslav",
     "Halan"
    ],
    "rank": 7
@@ -52932,8 +54698,7 @@
     "Adela Rogers",
     "Adela St. Johns",
     "Adela Nora Rogers",
-    "Adela Nora Rogers St. Johns",
-    "Johns"
+    "Adela Nora Rogers St. Johns"
    ],
    "rank": 7
   },
@@ -53125,9 +54890,7 @@
   },
   {
    "name": "Alistair MacLeod",
-   "aliases": [
-    "MacLeod"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -53178,6 +54941,13 @@
   {
    "name": "Anandavardhana",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Anastasia Tumanishvili-Tsereteli",
+   "aliases": [
+    "Tumanishvili-Tsereteli"
+   ],
    "rank": 7
   },
   {
@@ -53458,6 +55228,13 @@
    "rank": 7
   },
   {
+   "name": "Bianca Pitzorno",
+   "aliases": [
+    "Pitzorno"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Billy Collins",
    "aliases": [
     "William James Collins"
@@ -53532,6 +55309,13 @@
    "rank": 7
   },
   {
+   "name": "Care Santos",
+   "aliases": [
+    "Santos"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Carl Frode Tiller",
    "aliases": [
     "Tiller"
@@ -53564,6 +55348,19 @@
    "aliases": [
     "Casimiro José Marques de Abreu",
     "Abreu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Catharine Parr Traill",
+   "aliases": [
+    "C. P. T.",
+    "C.Traill",
+    "C.P. Traill",
+    "Catherine Parr Traill",
+    "Catharine Parr Strickland",
+    "Catherine Parr Strickland Traill",
+    "Traill"
    ],
    "rank": 7
   },
@@ -53645,6 +55442,9 @@
     "Charles Dufresni",
     "Charles Dufresny",
     "Du Frény de Rivière",
+    "Charles Rivière Düfreny",
+    "Charles Dufresny Rivière",
+    "Charles Rivière de Fresny",
     "Dufresny"
    ],
    "rank": 7
@@ -53847,6 +55647,11 @@
    "rank": 7
   },
   {
+   "name": "Deborah Ellis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Denis Guedj",
    "aliases": [
     "Guedj"
@@ -53872,6 +55677,13 @@
    "name": "Derek Mahon",
    "aliases": [
     "Mahon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Diana Amft",
+   "aliases": [
+    "Amft"
    ],
    "rank": 7
   },
@@ -53907,6 +55719,15 @@
   {
    "name": "Donald Ogden Stewart",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dorit Rabinyan",
+   "aliases": [
+    "Dorit Rabinian",
+    "Dorit Rivanian",
+    "Rabinyan"
+   ],
    "rank": 7
   },
   {
@@ -53986,6 +55807,13 @@
    "rank": 7
   },
   {
+   "name": "Elek Benedek",
+   "aliases": [
+    "Benedek"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Elena Chizhova",
    "aliases": [
     "Yelena Chizhova",
@@ -54030,6 +55858,14 @@
    "aliases": [
     "Elmer Rafael Diktonius",
     "Diktonius"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Els de Groen",
+   "aliases": [
+    "Elly de Groen-Kouwenhoven",
+    "Groen"
    ],
    "rank": 7
   },
@@ -54146,12 +55982,15 @@
   {
    "name": "Francesco Furini",
    "aliases": [
-    "Furini",
-    "Furino",
     "Farino",
     "Forini",
     "Forino",
-    "P. Furino"
+    "Furini",
+    "Furino",
+    "a. furini",
+    "f. furini",
+    "P. Furino",
+    "F. Furrini"
    ],
    "rank": 7
   },
@@ -54351,9 +56190,23 @@
    "rank": 7
   },
   {
+   "name": "Gerry Conway",
+   "aliases": [
+    "Conway"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Giorgio Faletti",
    "aliases": [
     "Faletti"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Giorgio Scerbanenco",
+   "aliases": [
+    "Scerbanenco"
    ],
    "rank": 7
   },
@@ -54447,6 +56300,22 @@
    "rank": 7
   },
   {
+   "name": "Guus Kuijer",
+   "aliases": [
+    "Kuijer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "H. A. Rey",
+   "aliases": [
+    "Hans Augusto Rey",
+    "Hans August Reyersbach",
+    "Hans Augusto Reyersbach"
+   ],
+   "rank": 7
+  },
+  {
    "name": "H. Beam Piper",
    "aliases": [
     "Horace Beam Piper",
@@ -54464,6 +56333,8 @@
     "Guri, Chaim",
     "Guri, Ḥayim",
     "Guri, Hayyim",
+    "Gwriy, Ḥayiym",
+    "Gorfinkel, Haim",
     "Gouri"
    ],
    "rank": 7
@@ -54844,7 +56715,8 @@
   {
    "name": "James Patrick Kelly",
    "aliases": [
-    "James Kelly"
+    "James Kelly",
+    "Kelly"
    ],
    "rank": 7
   },
@@ -54856,7 +56728,9 @@
     "James Wong",
     "Huang Zhan",
     "Wong Jum Sum",
-    "Huang Zhansen"
+    "Huang Zhansen",
+    "James Wong Jum Sum",
+    "Wong Jum Sum, James"
    ],
    "rank": 7
   },
@@ -54883,6 +56757,8 @@
     "Jane C. Loudon",
     "Miss Jane Webb",
     "Jane Wells Webb",
+    "Jane Webb Loudon",
+    "Jane Wells Webb Loudon",
     "Loudon"
    ],
    "rank": 7
@@ -55149,7 +57025,10 @@
     "John Feilen",
     "Bob Cunningham",
     "Granny Roseboro",
-    "Lee N. Falconer"
+    "Lee N. Falconer",
+    "Matthew G. Grant",
+    "Jean Wright Thorne",
+    "George Zanderbergen"
    ],
    "rank": 7
   },
@@ -55170,6 +57049,13 @@
   {
    "name": "Jørgen-Frantz Jacobsen",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jørn Lier Horst",
+   "aliases": [
+    "Horst"
+   ],
    "rank": 7
   },
   {
@@ -55203,6 +57089,11 @@
     "John Keith Laumer",
     "Laumer"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Ken Jennings",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -55252,6 +57143,9 @@
     "Lady Anne Lindsay",
     "Anne, Lady Barnard",
     "Anne, Lady Lindsay",
+    "Anne Barnard-Lindsay",
+    "Lady Barnard Anne Lindsay",
+    "Lady Anne Lindsay Barnard",
     "Barnard"
    ],
    "rank": 7
@@ -55308,6 +57202,14 @@
    "rank": 7
   },
   {
+   "name": "Leo Lionni",
+   "aliases": [
+    "Leonard Lionni",
+    "Lionni"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Lev Grossman",
    "aliases": [],
    "rank": 7
@@ -55338,6 +57240,13 @@
    "aliases": [
     "Svetlana Geiman",
     "Svetlana Lvovna Geiman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lino Aldani",
+   "aliases": [
+    "Aldani"
    ],
    "rank": 7
   },
@@ -55395,6 +57304,14 @@
    "name": "Lulu Wang",
    "aliases": [
     "Wang"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lygia Bojunga Nunes",
+   "aliases": [
+    "Lygia Bojunga",
+    "Nunes"
    ],
    "rank": 7
   },
@@ -55484,6 +57401,23 @@
    "rank": 7
   },
   {
+   "name": "Margaret Wise Brown",
+   "aliases": [
+    "Timothy Hay",
+    "Margaret Brown",
+    "Golden MacDonald"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Margret Rey",
+   "aliases": [
+    "Margret Elizabeth Rey",
+    "Margret Elisabeth Waldstein Rey"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Maria Isabel Barreno",
    "aliases": [
     "Maria Isabel Barreno de Faria Martins",
@@ -55531,6 +57465,14 @@
    "rank": 7
   },
   {
+   "name": "Marja Kubašec",
+   "aliases": [
+    "Maria Kubasch",
+    "Kubašec"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Martin Esslin",
    "aliases": [
     "Martin Julius Esslin",
@@ -55548,6 +57490,11 @@
    "aliases": [
     "Mary Austin"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Mary Pope Osborne",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -55856,6 +57803,15 @@
    "rank": 7
   },
   {
+   "name": "Oles Berdnyk",
+   "aliases": [
+    "Berdnyk, Oleksandr Pavlovyč",
+    "Oleksandr Pavlovych Berdnyk",
+    "Berdnyk"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Olivia Shakespear",
    "aliases": [
     "Olivia Tucker",
@@ -56106,6 +58062,14 @@
    "rank": 7
   },
   {
+   "name": "Ray Loriga",
+   "aliases": [
+    "Jorge Loriga Torrenova",
+    "Loriga"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Raymond Benson",
    "aliases": [],
    "rank": 7
@@ -56148,7 +58112,9 @@
   },
   {
    "name": "Richard Savage",
-   "aliases": [],
+   "aliases": [
+    "Savage"
+   ],
    "rank": 7
   },
   {
@@ -56500,8 +58466,7 @@
    "aliases": [
     "Thomas Dixon",
     "Thomas F. Dixon Jr.",
-    "Thomas Frederick Dixon",
-    "Dixon"
+    "Thomas Frederick Dixon"
    ],
    "rank": 7
   },
@@ -56563,6 +58528,14 @@
    "rank": 7
   },
   {
+   "name": "Tron Øgrim",
+   "aliases": [
+    "Trond Øgrim",
+    "Øgrim"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Ulf Lundell",
    "aliases": [
     "Lundell"
@@ -56593,6 +58566,13 @@
     "Victor Sawdon Pritchett",
     "Sir Victor Sawdon Pritchett",
     "Pritchett"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Valerio Evangelisti",
+   "aliases": [
+    "Evangelisti"
    ],
    "rank": 7
   },
@@ -56683,7 +58663,8 @@
     "Wen bayin",
     "Wen Shiliu",
     "Wen Tingjun",
-    "Tingyun"
+    "Wen zhujiao",
+    "Wen zhongkui"
    ],
    "rank": 7
   },
@@ -56745,9 +58726,37 @@
    "rank": 7
   },
   {
+   "name": "Wolf Erlbruch",
+   "aliases": [
+    "Erlbruch"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Wolf Haas",
    "aliases": [
     "Haas"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wolfgang Hohlbein",
+   "aliases": [
+    "Hohlbein"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Xia Jia",
+   "aliases": [
+    "Wang Yao"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ye Shengtao",
+   "aliases": [
+    "Shengtao"
    ],
    "rank": 7
   },
@@ -56797,6 +58806,9 @@
     "Yoram Kanyuk",
     "Yôrãm Qanyûq",
     "Ywram Qanywq",
+    "Yoram Ḳaniyuḳ",
+    "Yosef Sherara",
+    "Ywsep Šerarah",
     "Kaniuk"
    ],
    "rank": 7
@@ -56845,6 +58857,14 @@
     "Zishou",
     "Zhang Bowu",
     "Jiuling"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Zoya Voskresenskaya",
+   "aliases": [
+    "Zoya Ivanovna Voskresenskaya",
+    "Voskresenskaya"
    ],
    "rank": 7
   },
@@ -57016,6 +59036,13 @@
    "name": "Albert Salvadó",
    "aliases": [
     "Salvadó"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alberto Vojtěch Frič",
+   "aliases": [
+    "Frič"
    ],
    "rank": 7
   },
@@ -57275,6 +59302,14 @@
    "rank": 7
   },
   {
+   "name": "Anthony Browne",
+   "aliases": [
+    "Anthony Edward Tudor Browne",
+    "Browne"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Antoine Bret",
    "aliases": [
     "Bret"
@@ -57320,6 +59355,14 @@
     "Arkady Mikhaylovich Arkanov",
     "Arkady Mikhaylovich Shteynbok",
     "Arkanov"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Arkady Strugatsky",
+   "aliases": [
+    "Arkadij N. Strugackij",
+    "Arkady Natanovich Strugatsky"
    ],
    "rank": 7
   },
@@ -57461,6 +59504,13 @@
    "rank": 7
   },
   {
+   "name": "Benjamin Rabier",
+   "aliases": [
+    "Rabier"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Bernadette Sanou Dao",
    "aliases": [
     "Mâh Dao",
@@ -57474,6 +59524,17 @@
   {
    "name": "Bernardim Ribeiro",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bertram Freeman-Mitford, 1st Baron Redesdale",
+   "aliases": [
+    "A. B. Mitford",
+    "Lord Redesdale",
+    "Baron Redesdale",
+    "Algernon Freeman-Mitford, 1st Baron Redesdale",
+    "Redesdale"
+   ],
    "rank": 7
   },
   {
@@ -57495,6 +59556,13 @@
    "aliases": [
     "Boris Vladimirovich Zakhoder",
     "Zakhoder"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Brigitte Aubert",
+   "aliases": [
+    "Aubert"
    ],
    "rank": 7
   },
@@ -57552,6 +59620,13 @@
     "Florentina del Mar",
     "Carmen Conde Abellán",
     "María del Carmen Conde y Abellán"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Carmen Lyra",
+   "aliases": [
+    "Lyra"
    ],
    "rank": 7
   },
@@ -57812,6 +59887,14 @@
    "rank": 7
   },
   {
+   "name": "Dennis Wheatley",
+   "aliases": [
+    "Dennis Yates Wheatley",
+    "Dennis Yeats Wheatley"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Derenik Demirchian",
    "aliases": [
     "Derenik Karapeti Demirčjan",
@@ -57881,6 +59964,13 @@
     "Eavan Casey",
     "Eavan Aisling Boland",
     "Boland"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ed Greenwood",
+   "aliases": [
+    "Greenwood"
    ],
    "rank": 7
   },
@@ -58300,10 +60390,13 @@
    "aliases": [
     "Gita Tripathi",
     "Gita Tripathy",
-    "Gita Thapaliya",
     "Geeta Tripathi",
     "Geeta Tripathy",
     "Gita Tripathee",
+    "Gita Thapaliya",
+    "Thapaliya, Gita",
+    "Geeta Thapaliya",
+    "Gita Thapaliya Tripathi",
     "Tripathee"
    ],
    "rank": 7
@@ -58599,6 +60692,7 @@
     "Anna Grigoryevna Mashutina",
     "Hanna Hryhorivna Mashutina",
     "Hanna Hryhorivna Yablonska",
+    "Anna Grigoryevna Yablonskaya",
     "Yablonska"
    ],
    "rank": 7
@@ -58671,6 +60765,13 @@
    "rank": 7
   },
   {
+   "name": "Henri Pourrat",
+   "aliases": [
+    "Pourrat"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Henry Green",
    "aliases": [
     "Henry Yorke",
@@ -58707,6 +60808,9 @@
     "Jérôme Van Alphen",
     "Hiëronymus va Alphen",
     "Hieronimus van Alphen",
+    "Hieronijmus van Alphen",
+    "Mr. Hieronymus van Alphen",
+    "een Vriend van godsdienst en vaderland",
     "Alphen"
    ],
    "rank": 7
@@ -58749,6 +60853,9 @@
     "Husain Waiz Kashifi",
     "Hossein Vaez Kashefi",
     "Ḥusayn Vāʻiẓ Kāshifī",
+    "Kášefí, Husajn Wá'ez",
+    "Hoseyn Wa'ez-e Kashefi",
+    "Maulānā Ḥusayn Vāʻiẓ Kāshifī",
     "Kashifi"
    ],
    "rank": 7
@@ -58823,6 +60930,7 @@
     "Ina Donna Coolbrith",
     "Josephine Donna Smith",
     "Josephine Donna Carsley",
+    "Josephine Donna Smith Carsley “Ina” Coolbrith",
     "Coolbrith"
    ],
    "rank": 7
@@ -58849,6 +60957,14 @@
   {
    "name": "Isaac da Costa",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Isol",
+   "aliases": [
+    "Isol Misenta",
+    "Marisol Misenta"
+   ],
    "rank": 7
   },
   {
@@ -58903,7 +61019,8 @@
    "aliases": [
     "Jacques E. V. Arago",
     "Jaques Etienne Victor Arago",
-    "Jacques-Etienne-Victor Arago"
+    "Jacques-Etienne-Victor Arago",
+    "Arago"
    ],
    "rank": 7
   },
@@ -58954,6 +61071,11 @@
    "aliases": [
     "Stephens"
    ],
+   "rank": 7
+  },
+  {
+   "name": "James White",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -59358,6 +61480,11 @@
    "rank": 7
   },
   {
+   "name": "Karl Bruckner",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Karl Joseph Simrock",
    "aliases": [
     "Karl Simrock",
@@ -59455,6 +61582,13 @@
    "rank": 7
   },
   {
+   "name": "Kitty Crowther",
+   "aliases": [
+    "Crowther"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Knuts Skujenieks",
    "aliases": [
     "Skujenieks"
@@ -59501,6 +61635,13 @@
    "name": "Leda Mileva",
    "aliases": [
     "Mileva"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Leela Majumdar",
+   "aliases": [
+    "Majumdar"
    ],
    "rank": 7
   },
@@ -59626,6 +61767,13 @@
    "rank": 7
   },
   {
+   "name": "Louise Rennison",
+   "aliases": [
+    "Rennison"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Lualhati Bautista",
    "aliases": [
     "Lualhati Torres Bautista",
@@ -59689,6 +61837,9 @@
     "Gama, Luiz, 1830-1882",
     "Luís Gonzaga Pinto da Gama",
     "Luiz Gonzaga Pinto da Gama",
+    "Da Gama, Luiz Gonzaga Pinto, 1830-1882",
+    "Gonzaga Pinto da Gama, Luiz, 1830-1882",
+    "Pinto da Gama, Luiz Gonzaga, 1830-1882",
     "Gama"
    ],
    "rank": 7
@@ -59818,6 +61969,11 @@
    "rank": 7
   },
   {
+   "name": "Marie Lu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Marie-Catherine de Villedieu",
    "aliases": [
     "de Villedieu",
@@ -59847,6 +62003,13 @@
    "aliases": [
     "Marion Jean Woodman",
     "Woodman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mark Kurlansky",
+   "aliases": [
+    "Kurlansky"
    ],
    "rank": 7
   },
@@ -60208,6 +62371,14 @@
    "rank": 7
   },
   {
+   "name": "Ngarmpun Vejjajiva",
+   "aliases": [
+    "Ngamphan Wetchachiwa",
+    "Vejjajiva"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Nicholas Rowe",
    "aliases": [],
    "rank": 7
@@ -60314,6 +62485,11 @@
     "O. E. Rölvaag",
     "Rølvaag"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Ole Lund Kirkegaard",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -60488,6 +62664,16 @@
    "rank": 7
   },
   {
+   "name": "Peter Kolosimo",
+   "aliases": [
+    "Omega Jim",
+    "Peter Colosimo",
+    "Pier Domenico Colosimo",
+    "Kolosimo"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Philip Francis Nowlan",
    "aliases": [
     "Phil Nowlan",
@@ -60500,6 +62686,14 @@
    "name": "Philip the Chancellor",
    "aliases": [
     "Chancellor"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Philippa Pearce",
+   "aliases": [
+    "Ann Philippa Pearce",
+    "Pearce"
    ],
    "rank": 7
   },
@@ -60627,7 +62821,15 @@
   {
    "name": "Renata Adler",
    "aliases": [
-    "Brett Daniels"
+    "Brett Daniels",
+    "Adler"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "René Guillot",
+   "aliases": [
+    "Guillot"
    ],
    "rank": 7
   },
@@ -60657,6 +62859,14 @@
    "name": "Richard Zimler",
    "aliases": [
     "Zimler"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rob Thomas",
+   "aliases": [
+    "Everett Owens",
+    "Robert James Thomas"
    ],
    "rank": 7
   },
@@ -60706,6 +62916,13 @@
    "name": "Rolf Dobelli",
    "aliases": [
     "Dobelli"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Runer Jonsson",
+   "aliases": [
+    "Jonsson"
    ],
    "rank": 7
   },
@@ -60921,6 +63138,13 @@
    "name": "Slavko Janevski",
    "aliases": [
     "Janevski"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sofia Samatar",
+   "aliases": [
+    "Samatar"
    ],
    "rank": 7
   },
@@ -61190,6 +63414,13 @@
    "rank": 7
   },
   {
+   "name": "Ursula Poznanski",
+   "aliases": [
+    "Poznanski"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Uuno Kailas",
    "aliases": [
     "Frans Uuno Salonen",
@@ -61325,15 +63556,18 @@
   },
   {
    "name": "Yi Sang",
-   "aliases": [],
+   "aliases": [
+    "Kim Hae-gyeong",
+    "Kim, Hae-gyŏng"
+   ],
    "rank": 7
   },
   {
    "name": "Yu Qian",
    "aliases": [
+    "Ting?",
     "Sumin",
     "Jiean",
-    "Ting?",
     "Tingyi",
     "Zhongsu",
     "Qian"
@@ -61383,6 +63617,13 @@
    "rank": 7
   },
   {
+   "name": "Åke Edwardson",
+   "aliases": [
+    "Edwardson"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Émile Deschamps",
    "aliases": [],
    "rank": 7
@@ -61427,7 +63668,8 @@
     "George Whitely",
     "Andrew Dunstan",
     "George Whitley",
-    "Bertram Chandler"
+    "Bertram Chandler",
+    "Arthur Bertram Chandler"
    ],
    "rank": 7
   },
@@ -61505,28 +63747,11 @@
    "rank": 7
   },
   {
-   "name": "Aharon Megged",
-   "aliases": [
-    "Aharon Greenberg",
-    "Megged"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Ahmad Donish",
    "aliases": [
     "Ahmad Danesh",
     "Ahmadi Donish",
     "Donish"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ahmad Nadeem Qasmi",
-   "aliases": [
-    "Nadeem",
-    "Ahmad Nadeem Qasimi",
-    "Qasmi"
    ],
    "rank": 7
   },
@@ -61551,14 +63776,6 @@
     "Gio Akhvlediani",
     "Giorgi Akhvlediani",
     "Morchiladze"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Akkitham Achuthan Namboothiri",
-   "aliases": [
-    "Akkitham",
-    "Namboothiri"
    ],
    "rank": 7
   },
@@ -61612,14 +63829,6 @@
    "rank": 7
   },
   {
-   "name": "Alexander Volkov",
-   "aliases": [
-    "Alexander Melentyevich Volkov",
-    "Volkov"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Alexander of Paris",
    "aliases": [
     "Paris"
@@ -61629,14 +63838,6 @@
   {
    "name": "Alexandre O'Neill",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Alexandre-Vincent Pineux Duval",
-   "aliases": [
-    "Alexandre Duval",
-    "Duval"
-   ],
    "rank": 7
   },
   {
@@ -61767,13 +63968,6 @@
    "rank": 7
   },
   {
-   "name": "Anton Ingolič",
-   "aliases": [
-    "Ingolič"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Anton de Kom",
    "aliases": [
     "Adek",
@@ -61813,15 +64007,6 @@
    "rank": 7
   },
   {
-   "name": "Apostolos Doxiadis",
-   "aliases": [
-    "Apostolos Doxiades",
-    "Apostolos K. Doxiades",
-    "Doxiadis"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Arik Brauer",
    "aliases": [
     "Erich Brauer",
@@ -61855,13 +64040,6 @@
    "rank": 7
   },
   {
-   "name": "August Kitzberg",
-   "aliases": [
-    "Kitzberg"
-   ],
-   "rank": 7
-  },
-  {
    "name": "August Sang",
    "aliases": [],
    "rank": 7
@@ -61891,14 +64069,6 @@
   {
    "name": "Baldric of Dol",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Banira Giri",
-   "aliases": [
-    "Vanira Giri",
-    "Giri"
-   ],
    "rank": 7
   },
   {
@@ -61998,15 +64168,6 @@
    "rank": 7
   },
   {
-   "name": "Bruce Geller",
-   "aliases": [
-    "Bruce Israel Geller",
-    "Bruce Bernard Geller",
-    "Geller"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Bryce Courtenay",
    "aliases": [
     "Arthur Bryce Courtenay",
@@ -62101,24 +64262,6 @@
    "rank": 7
   },
   {
-   "name": "Charlotta Frölich",
-   "aliases": [
-    "Frölich"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Charlotte Forten Grimké",
-   "aliases": [
-    "Charlotte Forten",
-    "Charlotte L. Forten",
-    "Charlotte L. Forten Grimke",
-    "Charlotte Louise Bridges Grimké",
-    "Grimké"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Chava Rosenfarb",
    "aliases": [
     "Rosenfarb"
@@ -62146,14 +64289,6 @@
     "Jo Namju",
     "Cho Nam-ju",
     "Nam-joo"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Chris Chibnall",
-   "aliases": [
-    "Christopher Antony Chibnall",
-    "Chibnall"
    ],
    "rank": 7
   },
@@ -62241,14 +64376,9 @@
     "Constance-Marie de Théis",
     "Constance Pipelet de Salm",
     "Princess Constance de Salm",
+    "Constance Marie de Theis Salm-Dyck",
+    "Constance Marie von Salm-Reifferscheid-Dyck",
     "Salm"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Copi",
-   "aliases": [
-    "Raul Damonte Botana"
    ],
    "rank": 7
   },
@@ -62257,13 +64387,6 @@
    "aliases": [
     "Konstantinos Kyriakos",
     "Aristia"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Craig Thomas",
-   "aliases": [
-    "David Craig Owen Thomas"
    ],
    "rank": 7
   },
@@ -62313,14 +64436,6 @@
    "rank": 7
   },
   {
-   "name": "Devorà Ascarelli",
-   "aliases": [
-    "Deborah of Rome",
-    "Ascarelli"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Diana Arbenina",
    "aliases": [
     "Diana Sergeyevna Arbenina",
@@ -62346,13 +64461,6 @@
    "name": "Dido Sotiriou",
    "aliases": [
     "Sotiriou"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Diego Fabbri",
-   "aliases": [
-    "Fabbri"
    ],
    "rank": 7
   },
@@ -62431,16 +64539,6 @@
    "aliases": [
     "Eduard Arkadyevich Asadov",
     "Asadov"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Elchin Afandiyev",
-   "aliases": [
-    "Elchin Efendiyev",
-    "Ėlʹčin Ilʹjas ogly Ėfendiev",
-    "Elchin Ilyas oglu Afandiyev",
-    "Afandiyev"
    ],
    "rank": 7
   },
@@ -62562,13 +64660,6 @@
    "rank": 7
   },
   {
-   "name": "Enzo Siciliano",
-   "aliases": [
-    "Siciliano"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Erik Lindegren",
    "aliases": [
     "Lindegren"
@@ -62614,6 +64705,13 @@
    "rank": 7
   },
   {
+   "name": "Eugen Ruge",
+   "aliases": [
+    "Ruge"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Eugene Field",
    "aliases": [
     "Eugene Field, Sr.",
@@ -62642,15 +64740,6 @@
    "rank": 7
   },
   {
-   "name": "Fateme Ekhtesari",
-   "aliases": [
-    "Fatemeh Ekhtesari",
-    "Fatimah Ikhtisari",
-    "Ekhtesari"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Fernanda Melchor",
    "aliases": [
     "Melchor"
@@ -62671,13 +64760,6 @@
    "name": "Florent Couao-Zotti",
    "aliases": [
     "Couao-Zotti"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Frances Goodrich",
-   "aliases": [
-    "Goodrich"
    ],
    "rank": 7
   },
@@ -62748,14 +64830,6 @@
    "rank": 7
   },
   {
-   "name": "Frederic Raphael",
-   "aliases": [
-    "Frederic Michael Raphael",
-    "Raphael"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Fredrika Runeberg",
    "aliases": [
     "Fredrika Tengström",
@@ -62816,13 +64890,6 @@
    "rank": 7
   },
   {
-   "name": "Gabriela Preissová",
-   "aliases": [
-    "Preissová"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Galsan Tschinag",
    "aliases": [
     "Chinagiin Galsan",
@@ -62834,13 +64901,6 @@
    "name": "Garcia de Resende",
    "aliases": [
     "Resende"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Gelibolulu Mustafa Ali",
-   "aliases": [
-    "Mustafa Ali"
    ],
    "rank": 7
   },
@@ -62860,25 +64920,9 @@
    "rank": 7
   },
   {
-   "name": "George Kelly",
-   "aliases": [
-    "George Edward Kelly"
-   ],
-   "rank": 7
-  },
-  {
    "name": "George Topîrceanu",
    "aliases": [
     "Topîrceanu"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Georges Arnaud",
-   "aliases": [
-    "Henri Girard",
-    "Henri Georges Charles Achille Girard",
-    "Arnaud"
    ],
    "rank": 7
   },
@@ -62935,13 +64979,6 @@
    "rank": 7
   },
   {
-   "name": "Giovanni Mario Crescimbeni",
-   "aliases": [
-    "Crescimbeni"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Giovanni Meli",
    "aliases": [
     "Meli"
@@ -62959,14 +64996,6 @@
    "name": "Graeme Gibson",
    "aliases": [
     "Thomas Graeme Cameron Gibson"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Gregorios Xenopoulos",
-   "aliases": [
-    "Grigorios Xenopoulos",
-    "Xenopoulos"
    ],
    "rank": 7
   },
@@ -63001,14 +65030,6 @@
    "rank": 7
   },
   {
-   "name": "Guðmundur Kamban",
-   "aliases": [
-    "Gudmundur Kamban",
-    "Kamban"
-   ],
-   "rank": 7
-  },
-  {
    "name": "György Petri",
    "aliases": [
     "Petri"
@@ -63019,21 +65040,6 @@
    "name": "Géza Zichy",
    "aliases": [
     "Zichy"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Günther Weisenborn",
-   "aliases": [
-    "Weisenborn"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "H. E. Bates",
-   "aliases": [
-    "Herbert Bates",
-    "Herbert Ernest Bates"
    ],
    "rank": 7
   },
@@ -63064,21 +65070,6 @@
    "rank": 7
   },
   {
-   "name": "Hannah Cowley",
-   "aliases": [
-    "Anna Matilda",
-    "Hanna Cowley"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Hans Christian Branner",
-   "aliases": [
-    "Branner"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Hans Leip",
    "aliases": [
     "Leip"
@@ -63090,15 +65081,6 @@
    "aliases": [
     "Hatef Esfehani",
     "Esfahani"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Hector-Jonathan Crémieux",
-   "aliases": [
-    "Hector Crémieux",
-    "Jonathan-Hector Crémieux",
-    "Crémieux"
    ],
    "rank": 7
   },
@@ -63185,15 +65167,6 @@
    "rank": 7
   },
   {
-   "name": "Heyran Donboli",
-   "aliases": [
-    "Heyran Khanum",
-    "Hayran Dunbuli",
-    "Donboli"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Hienadz Buraukin",
    "aliases": [
     "Buraukin"
@@ -63204,14 +65177,6 @@
    "name": "Hisashi Inoue",
    "aliases": [
     "Inoue Hisashi"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Hissa Hilal",
-   "aliases": [
-    "Hissa Hilal al Malihan al 'Unzi",
-    "Hilal"
    ],
    "rank": 7
   },
@@ -63227,13 +65192,6 @@
    "rank": 7
   },
   {
-   "name": "Howard Lindsay",
-   "aliases": [
-    "Herman Nelke"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Huang Zunxian",
    "aliases": [
     "Gongdu",
@@ -63242,23 +65200,10 @@
     "Donghaigong",
     "Budaiheshang",
     "Donghaihuanggong",
+    "Renjinglu zhuren",
+    "Xiaoranoumengsanren",
+    "Fashishangrenzhaizhu",
     "Zunxian"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Hugh Leonard",
-   "aliases": [
-    "John Keyes Byrne",
-    "John Joseph Byrne"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Hugo Bettauer",
-   "aliases": [
-    "Maximilian Hugo Bettauer",
-    "Bettauer"
    ],
    "rank": 7
   },
@@ -63299,16 +65244,6 @@
    "rank": 7
   },
   {
-   "name": "Ibn Khafaja",
-   "aliases": [
-    "Ibn Khafājah",
-    "ben Jafacha de Alcira",
-    "Abu Ishaq ibn Ibrahim ibn Abu al-Fath",
-    "Khafaja"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Ibrahim al-Yaziji",
    "aliases": [],
    "rank": 7
@@ -63324,20 +65259,6 @@
   {
    "name": "Ila Arab Mehta",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Ilyas Zhansugurov",
-   "aliases": [
-    "Zhansugurov"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Inger Alfvén",
-   "aliases": [
-    "Alfvén"
-   ],
    "rank": 7
   },
   {
@@ -63363,15 +65284,6 @@
    "rank": 7
   },
   {
-   "name": "Ismail Mire",
-   "aliases": [
-    "Ismail Mire Elmi",
-    "Ismaaciil Mire Cilmi",
-    "Mire"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Itzik Manger",
    "aliases": [
     "Itsik Manger",
@@ -63380,15 +65292,9 @@
    "rank": 7
   },
   {
-   "name": "Ivan Ivanji",
-   "aliases": [
-    "Ivanji"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Ivan Krasko",
    "aliases": [
+    "Jan Botto",
     "Janko Cigáň",
     "Bohdana J. Potokinova",
     "Krasko"
@@ -63413,14 +65319,6 @@
     "Jan Dalibor Wagilewicz",
     "Ivan Mykolaiovych Vahylevych",
     "Vahylevych"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ivana Bodrožić",
-   "aliases": [
-    "Ivana Simić Bodrožić",
-    "Bodrožić"
    ],
    "rank": 7
   },
@@ -63493,23 +65391,6 @@
    "rank": 7
   },
   {
-   "name": "James Schuyler",
-   "aliases": [
-    "James Marcus Schuyler",
-    "Schuyler"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Jan Barszczewski",
-   "aliases": [
-    "Jan Barščeŭski",
-    "Jan Barszczeuski",
-    "Barszczewski"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Jan Campert",
    "aliases": [
     "Jan Remco Theodoor Campert"
@@ -63521,13 +65402,6 @@
    "aliases": [
     "J. Cremer",
     "Cremer"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Jan Drda",
-   "aliases": [
-    "Drda"
    ],
    "rank": 7
   },
@@ -63622,8 +65496,7 @@
    "name": "Jean-Louis Curtis",
    "aliases": [
     "Louis Laffitte",
-    "Jean-Louis Laffitte",
-    "Curtis"
+    "Jean-Louis Laffitte"
    ],
    "rank": 7
   },
@@ -63691,13 +65564,6 @@
    "rank": 7
   },
   {
-   "name": "Jerzy Pilch",
-   "aliases": [
-    "Pilch"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Jesper Svenbro",
    "aliases": [
     "Svenbro"
@@ -63760,13 +65626,6 @@
    "rank": 7
   },
   {
-   "name": "Johannes Dantiscus",
-   "aliases": [
-    "Dantiscus"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Johannes Urzidil",
    "aliases": [
     "Urzidil"
@@ -63784,21 +65643,16 @@
   {
    "name": "John Creasey",
    "aliases": [
-    "Kyle Hunt",
     "Abel Mann",
     "Tex Riley",
+    "Kyle Hunt",
     "Brian Hope",
     "Ken Ranger",
     "M.E. Cooke",
+    "Gordon Ashe",
+    "Jeremy York",
+    "Jimmy Wilde",
     "Creasey"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "John Emerson",
-   "aliases": [
-    "Clifton Paden",
-    "Emerson"
    ],
    "rank": 7
   },
@@ -63815,20 +65669,6 @@
    "aliases": [
     "John Dunne",
     "Dunne"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "John Guare",
-   "aliases": [
-    "Guare"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "John Howard Lawson",
-   "aliases": [
-    "Edward Lewis"
    ],
    "rank": 7
   },
@@ -63857,26 +65697,10 @@
    "rank": 7
   },
   {
-   "name": "John Patrick",
-   "aliases": [
-    "Jack Patrick",
-    "John Patrick Goggin",
-    "Patrick"
-   ],
-   "rank": 7
-  },
-  {
    "name": "John Rechy",
    "aliases": [
     "John Francisco Rechy",
     "Rechy"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "John Wilson",
-   "aliases": [
-    "Christopher North"
    ],
    "rank": 7
   },
@@ -63925,25 +65749,9 @@
    "rank": 7
   },
   {
-   "name": "Josep Maria Benet i Jornet",
-   "aliases": [
-    "Josep Maria Benet",
-    "Jornet"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Josep Palau i Fabre",
    "aliases": [
     "Josep Palau"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Josette Abondio",
-   "aliases": [
-    "Josette Desclercs Abondio",
-    "Abondio"
    ],
    "rank": 7
   },
@@ -63996,20 +65804,6 @@
    "rank": 7
   },
   {
-   "name": "Juozas Tumas-Vaižgantas",
-   "aliases": [
-    "Vaižgantas",
-    "Juozas Tumas",
-    "Tumas-Vaižgantas"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Jyotirindranath Tagore",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "János Garay",
    "aliases": [
     "Garay"
@@ -64057,21 +65851,9 @@
    "rank": 7
   },
   {
-   "name": "Kanaka Dasa",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Kansuke Yamamoto",
    "aliases": [
     "Yamamoto Kansuke"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Karel Matěj Čapek-Chod",
-   "aliases": [
-    "Čapek-Chod"
    ],
    "rank": 7
   },
@@ -64149,14 +65931,6 @@
     "Kathryn Elizabeth Doty",
     "Kathryn Elizabeth Hohn",
     "Doty"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Kathy Jetn̄il-Kijiner",
-   "aliases": [
-    "K. Jetñil-Kijiner",
-    "Jetn̄il-Kijiner"
    ],
    "rank": 7
   },
@@ -64261,6 +66035,7 @@
     "Jizhong",
     "Dongtang",
     "Guyuncaotang",
+    "Yuntingshanren",
     "Shangren"
    ],
    "rank": 7
@@ -64284,13 +66059,6 @@
    "name": "Koushun Takami",
    "aliases": [
     "Takami"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Kristof Magnusson",
-   "aliases": [
-    "Magnusson"
    ],
    "rank": 7
   },
@@ -64474,15 +66242,9 @@
     "Baron Berners Gerald Hugh Tyrwhitt-Wilson",
     "Baron Gerald Hugh Tyrwhitt-Wilson Berners",
     "Gerald Hugh Tyrwhitt-Wilson Berners Baron",
+    "Gerald Tyrwhitt-Wilson, 14th Baron Berners",
+    "Gerald Hugh Tyrwhitt-Wilson, Baron Berners",
     "Berners"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Lotten von Kræmer",
-   "aliases": [
-    "Charlotte Louise von Kræmer",
-    "Kræmer"
    ],
    "rank": 7
   },
@@ -64512,24 +66274,8 @@
    "rank": 7
   },
   {
-   "name": "Lucy Hutchinson",
-   "aliases": [
-    "Lucy Apsley",
-    "Lady Lucy Apsley",
-    "Hutchinson"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Luis García Montero",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Lupercio Leonardo de Argensola",
-   "aliases": [
-    "Argensola"
-   ],
    "rank": 7
   },
   {
@@ -64551,10 +66297,10 @@
    "aliases": [
     "Liubov Yanovska",
     "Ljubow Janowska",
-    "Lyubov Olexandrivna Yanovska",
     "Liubov Olexandrivna Yanovska",
-    "Lyubov Oleksandrivna Yanovska",
+    "Lyubov Olexandrivna Yanovska",
     "Liubov Oleksandrivna Yanovska",
+    "Lyubov Oleksandrivna Yanovska",
     "Yanovska"
    ],
    "rank": 7
@@ -64580,7 +66326,10 @@
     "Lanqing",
     "Duntian",
     "Mingyin",
-    "Shengyin"
+    "Shengyin",
+    "Alice Lee",
+    "P. C. Lee",
+    "Lv Bicheng"
    ],
    "rank": 7
   },
@@ -64588,21 +66337,6 @@
    "name": "Maffeo Vegio",
    "aliases": [
     "Vegio"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Magda Donato",
-   "aliases": [
-    "Carmen Eva Nelken Mansberger",
-    "Donato"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Mahdi Amel",
-   "aliases": [
-    "Amel"
    ],
    "rank": 7
   },
@@ -64731,21 +66465,6 @@
    "rank": 7
   },
   {
-   "name": "Marilyn Hacker",
-   "aliases": [
-    "Marylin Hacker",
-    "Hacker"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Marius von Mayenburg",
-   "aliases": [
-    "Mayenburg"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Mark Billingham",
    "aliases": [
     "Mark Philip David Billingham",
@@ -64796,15 +66515,6 @@
    "rank": 7
   },
   {
-   "name": "Mary Ajami",
-   "aliases": [
-    "Mary 'Aji",
-    "Mary Ajamy",
-    "Ajami"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Matilde Asensi",
    "aliases": [
     "Asensi"
@@ -64841,20 +66551,6 @@
     "Violet",
     "Maxx Barry",
     "Testlandia"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Max Färberböck",
-   "aliases": [
-    "Färberböck"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Melchior Lengyel",
-   "aliases": [
-    "Lengyel"
    ],
    "rank": 7
   },
@@ -64978,20 +66674,6 @@
    "rank": 7
   },
   {
-   "name": "Mohan Rakesh",
-   "aliases": [
-    "Rakesh"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Monica Arac de Nyeko",
-   "aliases": [
-    "Nyeko"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Monika Mann",
    "aliases": [],
    "rank": 7
@@ -65043,34 +66725,9 @@
    "rank": 7
   },
   {
-   "name": "Murray Schisgal",
-   "aliases": [
-    "Murray Joseph Schisgal",
-    "Schisgal"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Mykhailo Petrenko",
-   "aliases": [
-    "Mikhail Petrenko",
-    "Mikhail Nikolaevich Petrenko",
-    "Mykhailo Mykolayovych Petrenko",
-    "Petrenko"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Mämmetweli Kemine",
    "aliases": [
     "Kemine"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Mélesville",
-   "aliases": [
-    "Anne-Honoré-Joseph Duveyrier"
    ],
    "rank": 7
   },
@@ -65198,13 +66855,6 @@
    "rank": 7
   },
   {
-   "name": "Norman Krasna",
-   "aliases": [
-    "Krasna"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Novella Matveyeva",
    "aliases": [
     "Novella Nikolayevna Matveyeva",
@@ -65245,6 +66895,7 @@
     "Oleh Kandyba",
     "K. Kostiantyn",
     "M. Zapotochny",
+    "Oleh Oleksandrovych Kandyba",
     "Olzhych"
    ],
    "rank": 7
@@ -65266,13 +66917,6 @@
    "name": "Otokar Fischer",
    "aliases": [
     "Otakar Fischer"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ott Arder",
-   "aliases": [
-    "Arder"
    ],
    "rank": 7
   },
@@ -65305,23 +66949,11 @@
    "rank": 7
   },
   {
-   "name": "Paghtasar Dpir",
-   "aliases": [
-    "Dpir"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Paolo Iashvili",
    "aliases": [
     "Pavle Iashvili",
     "Iashvili"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Parijat",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -65366,13 +66998,6 @@
    "rank": 7
   },
   {
-   "name": "Peter Nansen",
-   "aliases": [
-    "Nansen"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Peter O'Donnell",
    "aliases": [
     "Madeleine Brent",
@@ -65404,13 +67029,6 @@
    "name": "Piero Scaruffi",
    "aliases": [
     "Scaruffi"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Pierre du Ryer",
-   "aliases": [
-    "Ryer"
    ],
    "rank": 7
   },
@@ -65488,15 +67106,6 @@
    "rank": 7
   },
   {
-   "name": "Raja Ali Haji",
-   "aliases": [
-    "Raja Ali Haji ibn Raja Ahmad",
-    "Raja Ali Haji bin Raja Haji Ahmad",
-    "Haji"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Ramprasad Sen",
    "aliases": [],
    "rank": 7
@@ -65554,14 +67163,6 @@
    "rank": 7
   },
   {
-   "name": "René-Charles Guilbert de Pixérécourt",
-   "aliases": [
-    "Guilbert de Pixerecourt",
-    "Pixérécourt"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Richard von Volkmann",
    "aliases": [
     "Richard Leander",
@@ -65605,7 +67206,8 @@
     "Sir Aytoun",
     "Robert Ayton",
     "Sir Robert Ayton",
-    "Sir Robert Aytoun"
+    "Sir Robert Aytoun",
+    "Aytoun"
    ],
    "rank": 7
   },
@@ -65621,9 +67223,9 @@
    "aliases": [
     "Robert Symmes",
     "Edward Howe Duncan",
-    "Robert Edward Symmes",
     "Edward Howard Duncan",
-    "Robert Edward Duncan"
+    "Robert Edward Duncan",
+    "Robert Edward Symmes"
    ],
    "rank": 7
   },
@@ -65659,21 +67261,6 @@
    "name": "Roger Gilbert-Lecomte",
    "aliases": [
     "Gilbert-Lecomte"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Rosa Jamali",
-   "aliases": [
-    "Jamali"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Rosita Sokou",
-   "aliases": [
-    "Rozita Sokou",
-    "Sokou"
    ],
    "rank": 7
   },
@@ -65754,7 +67341,9 @@
   },
   {
    "name": "Sarala Dasa",
-   "aliases": [],
+   "aliases": [
+    "Dasa"
+   ],
    "rank": 7
   },
   {
@@ -65893,20 +67482,6 @@
    "rank": 7
   },
   {
-   "name": "Smbat Shahaziz",
-   "aliases": [
-    "Shahaziz"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Solvej Balle",
-   "aliases": [
-    "Balle"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Sone no Yoshitada",
    "aliases": [
     "Yoshitada"
@@ -65947,14 +67522,6 @@
    "aliases": [
     "Stojan Steve Tesich",
     "Tesich"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Stoyan Mihaylovski",
-   "aliases": [
-    "Stoyan Nikolov Mihaylovski",
-    "Mihaylovski"
    ],
    "rank": 7
   },
@@ -66015,7 +67582,8 @@
    "name": "Suō no Naishi",
    "aliases": [
     "Suou no Naishi",
-    "Taira no Chūshi"
+    "Taira no Chūshi",
+    "Naishi"
    ],
    "rank": 7
   },
@@ -66027,31 +67595,8 @@
    "rank": 7
   },
   {
-   "name": "Talat Basari",
-   "aliases": [
-    "Talat Ataollah Basari",
-    "Basari"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Taleb Amoli",
-   "aliases": [
-    "Muhammad Ibn Abdullah Taleb Amoli",
-    "Amoli"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Tan Twan Eng",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Tarak Mehta",
-   "aliases": [
-    "Tarak Janubhai Mehta"
-   ],
    "rank": 7
   },
   {
@@ -66082,14 +67627,6 @@
    "name": "Teodoro Cottrau",
    "aliases": [
     "Cottrau"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Teresa Wilms Montt",
-   "aliases": [
-    "Thèrése Wilms Montt",
-    "Montt"
    ],
    "rank": 7
   },
@@ -66164,13 +67701,6 @@
    "rank": 7
   },
   {
-   "name": "Uldis Bērziņš",
-   "aliases": [
-    "Bērziņš"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Ursula Krechel",
    "aliases": [
     "Krechel"
@@ -66182,21 +67712,6 @@
    "aliases": [
     "Mattheus Uys Krige",
     "Krige"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Vahan Tekeyan",
-   "aliases": [
-    "Tekeyan, Vahan",
-    "Tekeyan"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Vaidehi",
-   "aliases": [
-    "Janaki Srinivasamurthy"
    ],
    "rank": 7
   },
@@ -66225,6 +67740,8 @@
     "Vasili Vasilevich Kamensky",
     "Vasily Vasilevich Kamensky",
     "Vasili Vasilievich Kamensky",
+    "Vasily Vasilyevich Kamensky",
+    "Vasilij Vasil'evič Kamenskij",
     "Kamensky"
    ],
    "rank": 7
@@ -66234,22 +67751,6 @@
    "aliases": [
     "Vera Louise Caspary",
     "Caspary"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Vera Henriksen",
-   "aliases": [
-    "Vera Roscher Lund",
-    "Vera Margrethe Henriksen",
-    "Henriksen"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Vera Vitali",
-   "aliases": [
-    "Vitali"
    ],
    "rank": 7
   },
@@ -66342,11 +67843,6 @@
    "rank": 7
   },
   {
-   "name": "Willard Robertson",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Willem Arondeus",
    "aliases": [
     "W. Arondeus",
@@ -66412,14 +67908,6 @@
    "rank": 7
   },
   {
-   "name": "Xie Daoyun",
-   "aliases": [
-    "Taoyuan",
-    "Daoyun"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Xu Hui",
    "aliases": [
     "Chui Wai",
@@ -66447,16 +67935,6 @@
    "aliases": [
     "Shengan",
     "Yongxiu"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Yevgeni Grishkovetz",
-   "aliases": [
-    "Evgeni Grishkovetz",
-    "Evgeny Grishkovetz",
-    "Yevgeni Valeryevich Grishkovetz",
-    "Grishkovetz"
    ],
    "rank": 7
   },
@@ -66494,13 +67972,6 @@
    "rank": 7
   },
   {
-   "name": "Zaharije Orfelin",
-   "aliases": [
-    "Orfelin"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Zhao Yi",
    "aliases": [
     "Oubei",
@@ -66518,6 +67989,9 @@
     "Zhishan",
     "zi Xizhe",
     "Zhu Xizhe",
+    "hao Jishan",
+    "Inmei Shuku",
+    "Yunming Zhu",
     "Yunming"
    ],
    "rank": 7
@@ -66547,1514 +68021,8 @@
    "rank": 7
   },
   {
-   "name": "Adolf Glassbrenner",
-   "aliases": [
-    "Glassbrenner"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Albert Verwey",
-   "aliases": [
-    "A. Verwey",
-    "A. Verweij",
-    "Albert Verweij",
-    "Verwey"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Albert Wass",
-   "aliases": [
-    "Count Albert Wass de Szentegyed et Czege",
-    "Wass"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Albertino Mussato",
-   "aliases": [
-    "Mussato"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Alejandro Zambra",
-   "aliases": [
-    "Zambra"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Alicia Dujovne Ortiz",
-   "aliases": [
-    "Ortiz"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Alicia Ostriker",
-   "aliases": [
-    "Alicia Suskin Ostriker",
-    "Ostriker"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Amalarius",
-   "aliases": [
-    "Amalarius of Metz",
-    "Amalarius of Trier"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Amalia von Helvig",
-   "aliases": [
-    "Amalie von Helwig",
-    "Anna Amalia von Helvig",
-    "Anna Amalie von Imhoff Helwig",
-    "Helvig"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Anabel Torres",
-   "aliases": [
-    "Anabel Torres Restrepo",
-    "María Anabel Torres Restrepo"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Anders Olsson",
-   "aliases": [
-    "Olsson"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Andreas Munch",
-   "aliases": [
-    "Munch"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Anni Sinnemäki",
-   "aliases": [
-    "Anni Milja Maaria Sinnemäki",
-    "Sinnemäki"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Antonio Cornazzano",
-   "aliases": [
-    "Cornazzano"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Antonio de Solís y Ribadeneyra",
-   "aliases": [
-    "Antonio Solís",
-    "Antonio de Solís",
-    "Antonio Solis y Rivadeneyra",
-    "Antonio de Solis y Rivadeneyra",
-    "Ribadeneyra"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "António Nobre",
-   "aliases": [
-    "Nobre"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ariano Suassuna",
-   "aliases": [
-    "Ariano Vilar Suassuna",
-    "Suassuna"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Aristotelis Valaoritis",
-   "aliases": [
-    "Aristoteles Valaorites",
-    "Valaoritis"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Arusianus Messius",
-   "aliases": [
-    "Messius"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Aslaug Vaa",
+   "name": "Jason Reynolds",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Augusto dos Anjos",
-   "aliases": [
-    "Augusto dos Anjo",
-    "Augusto de Carvalho Rodrigues dos Anjos",
-    "Anjos"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Bartolomé Hidalgo",
-   "aliases": [
-    "Hidalgo"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Bartolomé de Torres Naharro",
-   "aliases": [
-    "Bartolomé Torres Naharro",
-    "Naharro"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Bartosz Paprocki",
-   "aliases": [
-    "Paprocki"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Berdakh",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Bernard Kangro",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Besim Bokshi",
-   "aliases": [
-    "Bokshi"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Boleslav Jablonský",
-   "aliases": [
-    "Karel Tupý",
-    "Jablonský"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Bonvesin da la Riva",
-   "aliases": [
-    "Riva"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Božena Benešová",
-   "aliases": [
-    "Benešová"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Carlo Fruttero",
-   "aliases": [
-    "Fruttero"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Carlos Franqui",
-   "aliases": [
-    "Franqui"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Chantal Maillard",
-   "aliases": [
-    "Maillard"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Charles Bernstein",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Charles Gavan Duffy",
-   "aliases": [
-    "Black Northern",
-    "C. Gavan Duffy",
-    "Sir Charles Gavan Duffy",
-    "Rt. Hon. Sir Charles Gavan Duffy,",
-    "Cathal Gabhán Ó Dubhthaighhe Black Northern"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Christiana Mariana von Ziegler",
-   "aliases": [
-    "Christiana Mariana Romanus",
-    "Ziegler"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Christopher Logue",
-   "aliases": [
-    "Logue"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Clarissa Allen",
-   "aliases": [
-    "Clarissa Minnie Allen",
-    "Clarissa Minnie Thompson Allen"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Cleidemus",
-   "aliases": [
-    "Clidemus"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Dan Turèll",
-   "aliases": [
-    "Turèll"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Daniel Speer",
-   "aliases": [
-    "Georg Daniel Speer",
-    "Speer"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Dennis Cooper",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Dildar",
-   "aliases": [
-    "Yunis Reuf",
-    "Yûnis Mele Re'ûf"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Eduard Albert",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Edward Stachura",
-   "aliases": [
-    "Stachura"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Elio Lampridio Cerva",
-   "aliases": [
-    "Ilija Crijević",
-    "Elio Lampridio Cervino",
-    "Cerva"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Elisa von der Recke",
-   "aliases": [
-    "Elisabeth von der Recke",
-    "Recke"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Emilio Prados",
-   "aliases": [
-    "Prados"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Enrique Cadícamo",
-   "aliases": [
-    "G. Luzi",
-    "Gino Luzzi",
-    "Yino Luzzi",
-    "Rosendo Luna",
-    "Cadícamo"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ernst Raupach",
-   "aliases": [
-    "Ernst Benjamin Salomo Raupach",
-    "Raupach"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ernst von Wolzogen",
-   "aliases": [
-    "Wolzogen"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Eugenia Rico",
-   "aliases": [
-    "Rico"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Eugène Manuel",
-   "aliases": [
-    "Manuel"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Euricius Cordus",
-   "aliases": [
-    "Cordus"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Eva Strittmatter",
-   "aliases": [
-    "Strittmatter"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ferdinand Avenarius",
-   "aliases": [
-    "Avenarius"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ferenc Faludi",
-   "aliases": [
-    "Faludi"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Francisco González Bocanegra",
-   "aliases": [
-    "bocanegra"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Franz Hohler",
-   "aliases": [
-    "Hohler"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Franzobel",
-   "aliases": [
-    "Stefan Griebl",
-    "Franz Stefan Griebl",
-    "Griebl, Franz Stefan"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "François Ponsard",
-   "aliases": [
-    "Ponsard"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "François-Marie Luzel",
-   "aliases": [
-    "F. M. Luzel",
-    "Barz Treger",
-    "Raoul Luzel",
-    "Gabik Kergoz",
-    "Fanch an Uhel",
-    "Fanch ar Moal",
-    "Luzel"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Friederike Brun",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Friedrich Adler",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Friedrich Christian Delius",
-   "aliases": [
-    "F. C. Delius",
-    "Delius"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Friedrich Wilhelm Weber",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Fujiwara no Sanekata",
-   "aliases": [
-    "Sanekata"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Fun'ya no Asayasu",
-   "aliases": [
-    "Asayasu"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Fun'ya no Yasuhide",
-   "aliases": [
-    "Bunya no Yasuhide",
-    "Yasuhide"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Giovanni Ruffini",
-   "aliases": [
-    "Doctor Antonio, Author of,",
-    "Ruffini"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Grand Corps Malade",
-   "aliases": [
-    "GCM",
-    "Malade"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Gómez Manrique",
-   "aliases": [
-    "Diego Gómez Manrique",
-    "Gomez Manrique y de Castilla"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Halfdan Rasmussen",
-   "aliases": [
-    "Halfdan Wedel Rasmussen",
-    "Rasmussen"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Harald Kidde",
-   "aliases": [
-    "Harald Henrik Sager Kidde",
-    "Kidde"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Heinrich Landesmann",
-   "aliases": [
-    "Hieronymus Lorm",
-    "Hyeronimus Lorm",
-    "Landesmann"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Heinrich Wilhelm von Gerstenberg",
-   "aliases": [
-    "Johann Heinrich von Gerstenberg",
-    "Gerstenberg"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Helmut Heißenbüttel",
-   "aliases": [
-    "Heißenbüttel"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Hemin Mukriyani",
-   "aliases": [
-    "Shaykh al-Islāmī, Sayyid Muḥammad Amīn,",
-    "Mukriyani"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Henrik Visnapuu",
-   "aliases": [
-    "Visnapuu"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Herbert Eulenberg",
-   "aliases": [
-    "Max Herbert Eulenberg",
-    "Eulenberg"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Herman de Coninck",
-   "aliases": [
-    "Herman August Paul de Coninck",
-    "Coninck"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Hermann Burger",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Hermann Kurz",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Hermann Lenz",
-   "aliases": [
-    "Hermann Karl Lenz"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Hristofor Žefarović",
-   "aliases": [
-    "Hristofor Zhefarovich",
-    "Christophor Zepharovich",
-    "Žefarović"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ilmari Kianto",
-   "aliases": [
-    "Antero Avomieli",
-    "Ilmari Iki-Kianto",
-    "Kianto"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ilya Reznik",
-   "aliases": [
-    "Ilya Rahmielevich Reznik",
-    "Ilya Rakhmielevich Reznik",
-    "Reznik"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ion Budai-Deleanu",
-   "aliases": [
-    "Ioan Budai-Deleanu",
-    "Budai-Deleanu"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Irina Odoyevtseva",
-   "aliases": [
-    "Irina Odojevceva",
-    "Irina Vladimirovna Odoyevtseva",
-    "Odoyevtseva"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "J. C. Mardrus",
-   "aliases": [
-    "Jean Charles Mardrus",
-    "Mardrus"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Jan Erik Vold",
-   "aliases": [
-    "Vold"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Jean Regnault de Segrais",
-   "aliases": [
-    "Segrais"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Jerzy Putrament",
-   "aliases": [
-    "Putrament"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Jivani",
-   "aliases": [
-    "Serob Stepani Levonian"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Jochen Klepper",
-   "aliases": [
-    "Klepper"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Johann Heermann",
-   "aliases": [
-    "Heermann"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Johann Uz",
-   "aliases": [
-    "Johann Peter Uz"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "John Denham",
-   "aliases": [
-    "Sir John Denham",
-    "Worthy and learned Gent.,",
-    "Denham"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Juan Larrea",
-   "aliases": [
-    "Juan Larrea Celayeta",
-    "Juan Larrea y Celayeta",
-    "Larrea"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Juan Nicasio Gallego",
-   "aliases": [
-    "Gallego"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Junzaburō Nishiwaki",
-   "aliases": [
-    "Junzaburou Nishiwaki",
-    "Nishiwaki"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ján Botto",
-   "aliases": [
-    "John Botto",
-    "Botto"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "János Vajda",
-   "aliases": [
-    "Vajda"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Jürg Schubiger",
-   "aliases": [
-    "Juerg Schubiger",
-    "Schubiger"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Kamal Nasser",
-   "aliases": [
-    "Kamal Butros Nasser",
-    "Nasser"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Karel Václav Rais",
-   "aliases": [
-    "Prokop Bodlák",
-    "Rais"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Karl August Hermann",
-   "aliases": [
-    "Hermann"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Karl August Nicander",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Karl Egon Ebert",
-   "aliases": [
-    "Ebert"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Karl Friedrich Schimper",
-   "aliases": [
-    "K.F.Schimp.",
-    "Schimper"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Katica Kulavkova",
-   "aliases": [
-    "Kulavkova"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Katrin Ottarsdóttir",
-   "aliases": [
-    "Ottarsdóttir"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Kay Boyle",
-   "aliases": [
-    "Boyle"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Koshikibu no Naishi",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Kristina Carlson",
-   "aliases": [
-    "Carlson"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Lajos Parti Nagy",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Lasgush Poradeci",
-   "aliases": [
-    "Llazar Sotir Gusho",
-    "Poradeci"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Laura Battiferri",
-   "aliases": [
-    "Laura Battiferri Ammanati",
-    "Laura Battiferri Ammannati",
-    "Battiferri"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Laura Beatrice Mancini",
-   "aliases": [
-    "Laura Beatrice Oliva",
-    "Mancini"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Leopold Kompert",
-   "aliases": [
-    "Kompert"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Lin Zhao",
-   "aliases": [
-    "Peng Lingzhao",
-    "Zhao"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Lola Rodríguez de Tió",
-   "aliases": [
-    "Dolores Rodríguez y Ponce de León"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Lucien Fabre",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Ludmilla Elisabeth of Schwarzburg-Rudolstadt",
-   "aliases": [
-    "Schwarzburg-Rudolstadt"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ludwig August Frankl von Hochwart",
-   "aliases": [
-    "Ludwig August Frankl",
-    "Ludwig August von Frankl",
-    "Ludwig August Ritter von Frankl-Hochwart",
-    "Hochwart"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ludwig Gotthard Kosegarten",
-   "aliases": [
-    "Gotthard Ludwig Theobul Kosegarten",
-    "Kosegarten"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Luigi Bartolini",
-   "aliases": [
-    "Bartolini"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ma Rong",
-   "aliases": [
-    "Ma Yung"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Malte Persson",
-   "aliases": [
-    "Persson"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Maria Petrovykh",
-   "aliases": [
-    "Mariia Petrovýkh",
-    "Maria Sergeyevna Petrovykh",
-    "Marija Sergejevna Petrovych",
-    "Petrovykh"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Marie Takvam",
-   "aliases": [
-    "Marie Ragnhild Takvam",
-    "Takvam"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Mariella Mehr",
-   "aliases": [
-    "Mehr"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Martha Grimes",
-   "aliases": [
-    "Grimes"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Matej Bor",
-   "aliases": [
-    "Vladimir Pavšič"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Max Tau",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Meng Jiao",
-   "aliases": [
-    "Dongye",
-    "Meng Shier",
-    "Zhenyao xiansheng",
-    "Jiao"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Michał Czajkowski",
-   "aliases": [
-    "Sadik Pasha",
-    "Sadyk Pasza",
-    "Michał Czaykowski",
-    "Mehmed Sâdık Pasha",
-    "Mehmed Sadyk Effendi",
-    "Czajkowski"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Michiko Ishimure",
-   "aliases": [
-    "Ishimure"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Miftahetdin Akmulla",
-   "aliases": [
-    "Akmulla"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Mikołaj Sęp Szarzyński",
-   "aliases": [
-    "Szarzyński"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Mina Assadi",
-   "aliases": [
-    "Assadi"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Miodrag Kojadinović",
-   "aliases": [
-    "Kojadinović"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Mirko Bogović",
-   "aliases": [
-    "Bogović"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Murathan Mungan",
-   "aliases": [
-    "Mungan"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Nanni Balestrini",
-   "aliases": [
-    "Balestrini"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Nazir Ahmad Dehlvi",
-   "aliases": [
-    "Deputy Nazir Ahmad",
-    "Maulvi Nazir Ahmad Dehlvi",
-    "Dehlvi"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Nick Joaquin",
-   "aliases": [
-    "Quijano de Manila",
-    "Joaquin"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Niels Fredrik Dahl",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Nikolai Dobronravov",
-   "aliases": [
-    "Nikolai Nikolaevich Dobronravov",
-    "Nikolai Nikolayevich Dobronravov",
-    "Dobronravov"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Nils Collett Vogt",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Nissim Ezekiel",
-   "aliases": [
-    "Ezekiel"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Näqi İsänbät",
-   "aliases": [
-    "Isanbet Naki Siraziyevich",
-    "İsänbät"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Osyp Makovei",
-   "aliases": [
-    "Osyp Makovey",
-    "Makovei"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Pak Chiwŏn",
-   "aliases": [
-    "Yŏnam",
-    "Yeonam",
-    "Jiwon Bak",
-    "Yŏnam Pak",
-    "Jiwon Park",
-    "Park Jiwon"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Pere Gimferrer",
-   "aliases": [
-    "Pere Gimferrer i Torrens",
-    "Gimferrer"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Pernette Du Guillet",
-   "aliases": [
-    "Penette du Guillet",
-    "Guillet"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Petro Hulak‑Artemovsky",
-   "aliases": [
-    "Petro Hulak-Artemowski",
-    "Petro Hulak-Artemovskyj"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Piero Chiara",
-   "aliases": [
-    "Chiara"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Pyotr Yakubovich",
-   "aliases": [
-    "Melshin",
-    "L. Melshin",
-    "Peter Yakubovich",
-    "Pyotr Filippovich Yakubovich",
-    "Yakubovich"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Quintus Gargilius Martialis",
-   "aliases": [
-    "Gargilius Martialis"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Rachel Korn",
-   "aliases": [
-    "Rokhl Korn",
-    "Rachela Korn",
-    "Rachel H. Korn",
-    "Rachel Häring Korn",
-    "Korn"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Rainald Goetz",
-   "aliases": [
-    "Rainald Maria Goetz"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Rauni Magga Lukkari",
-   "aliases": [
-    "Lukkari"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Recaizade Mahmud Ekrem",
-   "aliases": [
-    "Recaizade Mahmut Ekrem",
-    "Ekrem"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Renzo Novatore",
-   "aliases": [
-    "Novatore"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "René Schickele",
-   "aliases": [
-    "Schickele"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Richard Le Gallienne",
-   "aliases": [
-    "Richard Thomas Le Gallienne",
-    "Gallienne"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Robert Schneider",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Rosario Ferré",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Rudolf Nilsen",
-   "aliases": [
-    "Rudolf William Nilsen",
-    "Nilsen"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Salvador Elizondo",
-   "aliases": [
-    "Salvador Elizondo Alcalde",
-    "Elizondo"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Sam Savage",
-   "aliases": [
-    "Samuel Phillips Savage"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Satsvarupa dasa Goswami",
-   "aliases": [
-    "Satsvarupa das Goswami"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Sebastian Barry",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Sergei Tretyakov",
-   "aliases": [
-    "Serghey Tretiakov",
-    "Sergei Mikhailovich Tretyakov",
-    "Serguéi Mijáilovich Tretiakov",
-    "Tretyakov"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Sextus Turpilius",
-   "aliases": [
-    "Turpilius"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Shamsur Rahman",
-   "aliases": [
-    "Rahman"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "T. Carmi",
-   "aliases": [
-    "Carmi"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Taras Chubay",
-   "aliases": [
-    "Taras Hryhorovych Chubay",
-    "Chubay"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Terenzio, Count Mamiani della Rovere",
-   "aliases": [
-    "Terenzio Mamiani",
-    "Terenzio Mamiani della Rovere",
-    "Rovere"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Thomas Brasch",
-   "aliases": [
-    "Brasch"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Thomas Lovell Beddoes",
-   "aliases": [
-    "Beddoes"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Tomás Borge",
-   "aliases": [
-    "Thomas Borge",
-    "Tomás Borge Martínez",
-    "Borge"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Toni Cade Bambara",
-   "aliases": [
-    "Toni Cade",
-    "Bambara"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Tryggve Andersen",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Tsegaye Gabre-Medhin",
-   "aliases": [
-    "Gabre-Medhin Tsegaye",
-    "Ṣaggāyĕ Gabra Madẖĕn",
-    "Seggayé Gebre-Medhin",
-    "Gabre-Medhin"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ujaku Akita",
-   "aliases": [
-    "Akita Ujaku",
-    "Tokuzō Akita",
-    "Akita"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Vasily Nemirovich-Danchenko",
-   "aliases": [
-    "Vasily Ivanovich Nemirovich-Danchenko",
-    "Vasiliĭ Ivanovich Nemirovich-Danchenko",
-    "Nemirovich-Danchenko"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Ventura de la Vega",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Vintilă Horia",
-   "aliases": [
-    "Horia"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Violet Nicolson",
-   "aliases": [
-    "Adela Cory",
-    "Laurence Hope",
-    "Adela Cory Nicolson",
-    "Adela Florence Nicolson",
-    "Nicolson"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Vladimir Narbut",
-   "aliases": [
-    "Vladimir Ivanovich Narbut",
-    "Narbut"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Wali Mohammed Wali",
-   "aliases": [
-    "Wāli Ḍakkani",
-    "Wali Deccani",
-    "Vali Gujarati",
-    "Wali Gujarati",
-    "Wali Aurangabadi",
-    "Wali Muhammad Wali",
-    "Wali"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "William Edmondstoune Aytoun",
-   "aliases": [
-    "Layman of the church,"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "William McIlvanney",
-   "aliases": [
-    "William Angus McIlvanney",
-    "McIlvanney"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Xavier Villaurrutia",
-   "aliases": [
-    "Villaurrutia"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Zhang Xianliang",
-   "aliases": [
-    "Xianliang Zhang",
-    "Xianliang"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Zinaida Volkonskaya",
-   "aliases": [
-    "Zinaida Aleksandrovna Volkonskaya",
-    "Zinaida Beloselskaya-Belozerskaya",
-    "Volkonskaya"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Zsófia Balla",
-   "aliases": [
-    "Balla"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Étienne Arago",
-   "aliases": [
-    "Etienne Vincent Arago"
-   ],
    "rank": 7
   }
  ],

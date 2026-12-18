@@ -2,7 +2,7 @@
  "id": "tv_stars",
  "prompt": "Name a TV star",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Zendaya",
@@ -11939,6 +11939,7 @@
     "Jim Eugene Carey",
     "Jim Eugene Carrey",
     "James Eugene Carey",
+    "James Eugene Carrey",
     "Carrey"
    ],
    "rank": 7
@@ -13153,6 +13154,8 @@
     "William Henry Cosby Jr.",
     "William H. Cosby Jr. Ed.D.",
     "William Henry \"Bill\" Cosby",
+    "Dr. William H. Cosby Jr. Ed.D.",
+    "William Henry \"Bill\" Cosby Jr.",
     "Cosby"
    ],
    "rank": 7
@@ -13873,7 +13876,8 @@
     "King of Calypso",
     "Harry Bellanfanti Jr.",
     "Harold George Belafonte",
-    "Harold George Belafonte Jr."
+    "Harold George Belafonte Jr.",
+    "Harold George Bellanfanti Jr."
    ],
    "rank": 7
   },
@@ -14080,6 +14084,7 @@
     "Jim Albert Varney",
     "James Albert Varney",
     "Jim Albert Varney Jr.",
+    "James Albert Varney Jr.",
     "Varney"
    ],
    "rank": 7
@@ -15183,7 +15188,8 @@
     "Mary Thorpe",
     "Mary Wheelock",
     "Mary Del Campo",
-    "Lucile Langhanke"
+    "Lucile Langhanke",
+    "Lucile Vasconcellos Langhanke"
    ],
    "rank": 7
   },
@@ -15253,7 +15259,10 @@
     "Daniel C. Jacobs",
     "Danny Jacobs, Jr.",
     "Daniel Jacobs, Jr.",
-    "Danny C. Jacobs, Jr."
+    "Danny C. Jacobs, Jr.",
+    "Danny Charles Jacobs",
+    "Daniel C. Jacobs, Jr.",
+    "Daniel Charles Jacobs"
    ],
    "rank": 7
   },
@@ -15301,7 +15310,8 @@
     "Gloria Stuart Finch",
     "Gloria Frances Finch",
     "Gloria Frances Stuart",
-    "Gloria Frances Stewart"
+    "Gloria Frances Stewart",
+    "Gloria Stuart Sheekman"
    ],
    "rank": 7
   },
@@ -15891,6 +15901,9 @@
     "Tommy Lister",
     "Thomas Lister",
     "Tiny Lister Jr.",
+    "Thomas Lister Jr.",
+    "Tommy \"Tiny\" Lister",
+    "Thomas \"Tiny\" Lister",
     "Lister"
    ],
    "rank": 7
@@ -16282,6 +16295,9 @@
     "Verne J. Troya",
     "Vernon J. Troya",
     "Verne Jay Troyer",
+    "Vernon J. Troyer",
+    "Vernon Jay Troya",
+    "Vernon Jay Troyer",
     "Troyer"
    ],
    "rank": 7
@@ -16796,6 +16812,8 @@
     "Ronald Ermy",
     "Ronald Ermey",
     "Ronald Lee Ermy",
+    "Ronald Li Ermey",
+    "Ronald Lee Ermey",
     "Ermey"
    ],
    "rank": 7
@@ -16828,6 +16846,9 @@
     "Suzanne Blakeslee",
     "Suzanne Blakesley",
     "Susan Ann Blakesley",
+    "Susan Ann Blakeslee",
+    "Susan Anne Blakeslee",
+    "Susan Anne Blakesley",
     "Blakeslee"
    ],
    "rank": 7
@@ -19693,6 +19714,9 @@
     "Raul R. C. Julia",
     "Raul Julia y Arcelay",
     "Raul Rafael Carlos Julia",
+    "Raul R. C. Julia y Arcelay",
+    "Raul Rafael Julia y Arcelay",
+    "Raul Rafael Carlos Julia y Arcelay",
     "Julia"
    ],
    "rank": 7
@@ -20453,7 +20477,8 @@
     "Robert Knapik",
     "Adam Copeland",
     "Devil Copeland",
-    "Adam Joseph Copeland"
+    "Adam Joseph Copeland",
+    "Adam Robert Copeland"
    ],
    "rank": 7
   },
@@ -21233,6 +21258,9 @@
     "Paul Thompkins",
     "Paul F. Thomkins",
     "Paul F. Thompkins",
+    "Paul Francis Thomkins",
+    "Paul Francis Tompkins",
+    "Paul Francis Thompkins",
     "Tompkins"
    ],
    "rank": 7
@@ -22233,6 +22261,9 @@
     "John R. Kasich Jr.",
     "John Richard Kasich",
     "Rep. John R. Kasich",
+    "Gov. John Kasich Jr.",
+    "Governor John Kasich",
+    "Gov. John R. Kasich Jr.",
     "Kasich"
    ],
    "rank": 7
@@ -24764,6 +24795,9 @@
     "Tagawa Pantaleon",
     "Panteleymon Tagawa",
     "Tagawa Panteleymon",
+    "Pantaleon Tagawa Hiroyuki",
+    "Panteleymon Tagawa Hiroyuki",
+    "Pantereimon Tagawa Hiroyuki",
     "Tagawa"
    ],
    "rank": 7
@@ -24930,6 +24964,9 @@
     "Grey Deslisle",
     "Glazed Griffin",
     "Erin Grey Griffin",
+    "Gray DeLisle-Griffin",
+    "Grey Delisle Griffin",
+    "Erin Grey Van Oosbree",
     "DeLisle"
    ],
    "rank": 7
@@ -27841,7 +27878,9 @@
     "Camilo",
     "González",
     "Juan Camilo",
-    "Juan Gonzalez"
+    "Juan Gonzalez",
+    "Camilo Gonzalez",
+    "Juan Camilo Gonzalez"
    ],
    "rank": 7
   },
@@ -30948,6 +30987,7 @@
     "Barry McKenzie",
     "Bazza McKenzie",
     "Dame Edna Everage",
+    "John Barry Humphries",
     "Humphries"
    ],
    "rank": 7
@@ -31007,7 +31047,8 @@
     "Bree XXX",
     "Bree Olsn",
     "Bree Olsen",
-    "Brea Nubiles"
+    "Brea Nubiles",
+    "Alecia Knight"
    ],
    "rank": 7
   },
@@ -32994,7 +33035,9 @@
     "Kim Jejung",
     "Han Jae-jun",
     "Gim Jae-jung",
-    "Han Jae-joon"
+    "Han Jae-joon",
+    "Kim Jae-jung",
+    "Hero Jaejoong"
    ],
    "rank": 7
   },
@@ -34223,7 +34266,10 @@
     "Geffrey Ferrell",
     "Jeffrey Ferrell",
     "Geffrey L. Blake",
-    "Geoffrey Ferrell"
+    "Geoffrey Ferrell",
+    "Jeffrey L. Blake",
+    "Geoffrey L. Blake",
+    "Geffrey Lewis Blake"
    ],
    "rank": 7
   },
@@ -38347,6 +38393,8 @@
     "Rodger A. Bumpass",
     "Rodger D. Bumpass",
     "Roger Dale Bumpass",
+    "Roger Albert Bumpass",
+    "Rodger Albert Bumpass",
     "Bumpass"
    ],
    "rank": 7
@@ -39526,6 +39574,8 @@
     "Carroll Naish",
     "Carrol J. Naish",
     "J. Carroll Naish",
+    "Joseph Carrol Naish",
+    "Joseph Patrick Carrol Naish",
     "Naish"
    ],
    "rank": 7
@@ -51800,6 +51850,9 @@
     "Go Aseong",
     "Ko Aseong",
     "Koh Asung",
+    "Goh A-sung",
+    "Goh Aseong",
+    "Ko Ah-sung",
     "Ah-sung"
    ],
    "rank": 7
@@ -53614,6 +53667,7 @@
     "Shih Kin",
     "Sheck Kin",
     "Shih Chien",
+    "Shieh Kien",
     "Kien"
    ],
    "rank": 7
@@ -54140,6 +54194,7 @@
     "Alexei Aleksandrovich Chadov",
     "Alexey Aleksandrovich Chadov",
     "Aleksei Aleksandrovich Chadov",
+    "Aleksey Aleksandrovich Chadov",
     "Chadov"
    ],
    "rank": 7
@@ -57894,7 +57949,10 @@
     "Kim McKamy",
     "Kim Patton",
     "Ashley Gere",
-    "Ashlyn Gear"
+    "Ashlyn Gear",
+    "Ashleyn Gere",
+    "Kimberly Patton",
+    "Kimberly Marshall"
    ],
    "rank": 7
   },
@@ -62445,6 +62503,9 @@
     "John Chang",
     "John Keung",
     "John Kiang",
+    "David Chang",
+    "John Chiang",
+    "David Keung",
     "Chiang"
    ],
    "rank": 7
@@ -62926,6 +62987,8 @@
     "Wong Cheng-Li",
     "Hwang Chǒng-ri",
     "Hwang Jeong-ri",
+    "Hwang Jung-lee",
+    "Wong Cheng-Lee",
     "Jang-lee"
    ],
    "rank": 7

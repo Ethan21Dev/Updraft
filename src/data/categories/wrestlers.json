@@ -2,7 +2,7 @@
  "id": "wrestlers",
  "prompt": "Name a pro wrestler",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "John Cena",
@@ -19510,10 +19510,362 @@
    "rank": 7
   },
   {
+   "name": "Donald Trump",
+   "aliases": [
+    "Trump"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mike Tyson",
+   "aliases": [
+    "Tyson",
+    "M. Tyson",
+    "Iron Mike",
+    "Michael Tyson",
+    "Mike G. Tyson",
+    "Iron Mike Tyson",
+    "Malik Abdul Aziz",
+    "Malik Abdul Azeez",
+    "Michael Gerard Tyson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Shaquille O'Neal",
+   "aliases": [
+    "Shaquille Rashaun O’Neal"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cyndi Lauper",
+   "aliases": [
+    "Cynthia Lauper",
+    "Cynthia Ann Stephanie Lauper Thornton",
+    "Lauper"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jay Leno",
+   "aliases": [
+    "Leno"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ted Turner",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rey Mysterio",
+   "aliases": [
+    "Óscar Gutiérrez",
+    "Rey Mysterio Jr"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Drew Carey",
+   "aliases": [
+    "Carey"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Victor McLaglen",
+   "aliases": [
+    "Victor Andrew de Bier Everleigh McLaglen",
+    "McLaglen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tim Wiese",
+   "aliases": [
+    "Wiese"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Seth Rollins",
+   "aliases": [
+    "Tyler Black",
+    "Colby Lopez",
+    "Colby Devil Black",
+    "Colby Daniel Lopez",
+    "Seth Freakin' Rollins",
+    "Colby Lopez Seth Rollins",
+    "Colby \"Seth Rollins\" Lopez",
+    "Rollins"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Linda McMahon",
+   "aliases": [
+    "Linda Marie Edwards",
+    "Linda Marie McMahon",
+    "Linda Marie Edwards-McMahon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Will Sasso",
+   "aliases": [
+    "William Sasso",
+    "Sasso"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Maria Menounos",
+   "aliases": [
+    "Maria Constaninos Menounos",
+    "Menounos"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Susan Saint James",
+   "aliases": [
+    "Susan Jane Miller"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rob Gronkowski",
+   "aliases": [
+    "Gronk",
+    "Robert James Gronkowski",
+    "Gronkowski"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pete Rose",
+   "aliases": [
+    "Charlie Hustle",
+    "Pete Edward Rose",
+    "Peter Edward Rose, Sr.",
+    "Peter Edward \"Pete\" Rose Sr."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Michael Buffer",
+   "aliases": [
+    "Buffer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lilian Garcia",
+   "aliases": [
+    "Lilian Annette Garcia"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tamyra Mensah-Stock",
+   "aliases": [
+    "Tamyra Mensah",
+    "Tamyra Mariama Mensah-Stock",
+    "Mensah-Stock"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vincent J. McMahon",
+   "aliases": [
+    "Vince McMahon Sr."
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bob Uecker",
+   "aliases": [
+    "Robert George Uecker",
+    "Robert George \"Bob\" Uecker",
+    "Uecker"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Renee Paquette",
+   "aliases": [
+    "Renee Young",
+    "Renee Jane Good",
+    "Renee Jane Paquette",
+    "Renee Young Paquette",
+    "Renee Paquette Renee Young",
+    "Paquette"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Charles Rigoulot",
+   "aliases": [
+    "Rigoulot"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Justin Roberts",
+   "aliases": [
+    "Justin Jason Roberts"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mike Vallely",
+   "aliases": [
+    "Mike V",
+    "Vallely"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Snooki",
+   "aliases": [
+    "Nicole Polizzi",
+    "Nicole \"Snooki\" Polizzi",
+    "Nicole Elizabeth LaValle"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wilfried Dietrich",
+   "aliases": [
+    "Dietrich"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Morena",
+   "aliases": [
+    "Cristina Bizu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Amy Weber",
+   "aliases": [
+    "Amy Marie Weber",
+    "Weber"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ed Powers",
+   "aliases": [
+    "Edward Powers"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gene Okerlund",
+   "aliases": [
+    "Eugene Okerlund",
+    "\"Mean\" Gene Okerlund",
+    "Eugene Arthur Okerlund",
+    "Okerlund"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Howard Finkel",
+   "aliases": [
+    "Finkel"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joy Giovanni",
+   "aliases": [
+    "Giovanni"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mike Chioda",
+   "aliases": [
+    "Mike Joseph Chioda",
+    "Michael Joseph Chioda",
+    "Chioda"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jess McMahon",
+   "aliases": [
+    "Roderick McMahon",
+    "Roderick James McMahon",
+    "Roderick James Jess McMahon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nancy Benoit",
+   "aliases": [
+    "Woman",
+    "Nancy Toffoloni",
+    "Nancy Elizabeth Benoit"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tony Chimel",
+   "aliases": [
+    "Anthony Chimel",
+    "Anthony Ralph Chimel",
+    "Chimel"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tony Khan",
+   "aliases": [
+    "Antony Rafiq Khan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cathy Kelley",
+   "aliases": [
+    "Catherine Kelley",
+    "Catherine Anne Kelley",
+    "Kelley"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Jean Debuf",
    "aliases": [
     "Debuf"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Joey Styles",
+   "aliases": [
+    "Joseph Carmine Bonsignore"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Josh Alexander",
+   "aliases": [
+    "Joshua Lemay",
+    "Alexander Josh"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Karen Jarrett",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -19525,8 +19877,23 @@
    "rank": 7
   },
   {
+   "name": "Mike Adamle",
+   "aliases": [
+    "Michael David Adamle",
+    "Adamle"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Samson Burke",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tylene Buck",
+   "aliases": [
+    "Tylene Dawn Buck"
+   ],
    "rank": 7
   },
   {
@@ -19537,9 +19904,45 @@
    "rank": 7
   },
   {
+   "name": "Adam Jones",
+   "aliases": [
+    "Jones",
+    "Pacman Jones"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dixie Carter",
+   "aliases": [
+    "Dixie Carter-Salinas"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Earl Hebner",
+   "aliases": [
+    "Earl William Hebner"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "John Cone",
+   "aliases": [
+    "Cone"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Maxim Saculțan",
    "aliases": [
     "Saculțan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Todd Grisham",
+   "aliases": [
+    "Grisham"
    ],
    "rank": 7
   },
@@ -19567,12 +19970,24 @@
    "rank": 7
   },
   {
+   "name": "Ernie Roth",
+   "aliases": [
+    "Roth"
+   ],
+   "rank": 7
+  },
+  {
    "name": "George Abe",
    "aliases": [
     "Joji Abe",
     "Jouji Abe",
     "Naoya Abe"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Jim Crockett Jr.",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -19613,6 +20028,13 @@
    "rank": 7
   },
   {
+   "name": "Bruce Prichard",
+   "aliases": [
+    "Brother Love"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Chris Dolman",
    "aliases": [
     "Dolman"
@@ -19635,11 +20057,42 @@
    "rank": 7
   },
   {
+   "name": "Gordon Solie",
+   "aliases": [
+    "Gordon T. Solie",
+    "Francis Jonard Labiak",
+    "Jonard Pierre Sjoblom",
+    "Solie"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Ivan Linow",
    "aliases": [
     "Jack Linow",
     "Janis Linaus",
     "Linow"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jaida Parker",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jeremy Borash",
+   "aliases": [
+    "Borash"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jimmy Korderas",
+   "aliases": [
+    "Jim Korderas",
+    "Demetrius Korderas",
+    "Korderas"
    ],
    "rank": 7
   },
@@ -19661,6 +20114,14 @@
    "aliases": [
     "Mariko Umeda",
     "Mariko"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tony Schiavone",
+   "aliases": [
+    "Noah Anthony Schiavone",
+    "Schiavone"
    ],
    "rank": 7
   },
@@ -19712,6 +20173,14 @@
    "name": "Ian Rotten",
    "aliases": [
     "John Benson Williams"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jack Doan",
+   "aliases": [
+    "Jack Daniel Doan",
+    "Doan"
    ],
    "rank": 7
   },
@@ -19783,8 +20252,21 @@
    "rank": 7
   },
   {
+   "name": "Tim White",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Wataru Inoue",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "A. J. Francis",
+   "aliases": [
+    "Top Dolla",
+    "Anthony Joseph Francis"
+   ],
    "rank": 7
   },
   {
@@ -19895,6 +20377,11 @@
    "rank": 7
   },
   {
+   "name": "Jazmyn Nyx",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "John da Silva",
    "aliases": [
     "John Walter da Silva"
@@ -19954,7 +20441,9 @@
     "Janet Romano",
     "Lizzi Borden",
     "Mia Michaels",
-    "Mia Micheals"
+    "Mia Micheals",
+    "Lizzie Borden",
+    "Janet Romano Zicari"
    ],
    "rank": 7
   },
@@ -19998,6 +20487,14 @@
   {
    "name": "Roni Jonah",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ronnie Ortiz-Magro",
+   "aliases": [
+    "Ronnie Magro",
+    "Ortiz-Magro"
+   ],
    "rank": 7
   },
   {
@@ -20047,6 +20544,22 @@
    "rank": 7
   },
   {
+   "name": "Tian Bing",
+   "aliases": [
+    "Bing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tom Hannifan",
+   "aliases": [
+    "Tom Phillips",
+    "Thomas Hannifan",
+    "Hannifan"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Yasushi Tsujimoto",
    "aliases": [
     "\"brother\" YASSHI",
@@ -20090,6 +20603,11 @@
    "rank": 7
   },
   {
+   "name": "Aubrey Edwards",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Audrey Marie",
    "aliases": [
     "Ashley Miller",
@@ -20120,6 +20638,14 @@
    "rank": 7
   },
   {
+   "name": "Carlos Cabrera",
+   "aliases": [
+    "Carlos Rodrigo Cabrera",
+    "Cabrera"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Catherine Power",
    "aliases": [
     "Power"
@@ -20131,6 +20657,13 @@
    "aliases": [
     "Chavela Romero",
     "Isabela Romero Rangel"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Channing \"Stacks\" Lorenzo",
+   "aliases": [
+    "Lorenzo"
    ],
    "rank": 7
   },
@@ -20179,6 +20712,14 @@
   {
    "name": "Darius Martin",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dave Hebner",
+   "aliases": [
+    "David Hebner",
+    "David \"Dave\" Hebner"
+   ],
    "rank": 7
   },
   {
@@ -20271,6 +20812,14 @@
    "rank": 7
   },
   {
+   "name": "Herb Abrams",
+   "aliases": [
+    "Herbert Charles Abrams",
+    "Abrams"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Hercules Cortez",
    "aliases": [
     "Alfonso Carlos Chicharro",
@@ -20293,6 +20842,15 @@
   {
    "name": "Jake Atlas",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jinny",
+   "aliases": [
+    "Jinny Hahn",
+    "Jinny Sandhu",
+    "Jinny Sandhu Hahn"
+   ],
    "rank": 7
   },
   {
@@ -20321,6 +20879,13 @@
    "aliases": [
     "Nellya Baughman",
     "The Barefoot Contessa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Karmen Petrovic",
+   "aliases": [
+    "Petrovic"
    ],
    "rank": 7
   },
@@ -20457,6 +21022,11 @@
    "rank": 7
   },
   {
+   "name": "Maika",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Makoto Saitō",
    "aliases": [],
    "rank": 7
@@ -20476,10 +21046,17 @@
    "rank": 7
   },
   {
+   "name": "Mauro Ranallo",
+   "aliases": [
+    "Mauro Domenico Ranallo",
+    "Ranallo"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Melanie Cruise",
    "aliases": [
-    "Melanie Goranson",
-    "Cruise"
+    "Melanie Goranson"
    ],
    "rank": 7
   },
@@ -20564,12 +21141,22 @@
    "rank": 7
   },
   {
+   "name": "Sadie Gibbs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Sapphire",
    "aliases": [
     "Juanita Wright",
     "Sweet Sapphire",
     "Princess Dark Cloud"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Saya Kamitani",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -20610,6 +21197,15 @@
     "Desiree",
     "Jennifer Kaiser",
     "Jennifer Elaine Kaiser"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Steve Wilkos",
+   "aliases": [
+    "Steven John Wilkos",
+    "Steven John \"Steve\" Wilkos",
+    "Wilkos"
    ],
    "rank": 7
   },
@@ -20689,6 +21285,15 @@
    "aliases": [
     "Amale Dib",
     "Amale Winchester"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Angelina Pivarnick",
+   "aliases": [
+    "Angelina Larangeira",
+    "Angelina Marie Larangeira",
+    "Pivarnick"
    ],
    "rank": 7
   },
@@ -20927,6 +21532,14 @@
    "rank": 7
   },
   {
+   "name": "Eddie Dennis",
+   "aliases": [
+    "Edward Dennis",
+    "Dennis"
+   ],
+   "rank": 7
+  },
+  {
    "name": "El Solar",
    "aliases": [
     "Solar"
@@ -20970,6 +21583,11 @@
    "rank": 7
   },
   {
+   "name": "Gran Guerrero",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Hanan",
    "aliases": [],
    "rank": 7
@@ -20990,6 +21608,13 @@
    "rank": 7
   },
   {
+   "name": "Hisashi Shinma",
+   "aliases": [
+    "Shinma"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Hugo",
    "aliases": [
     "Andore",
@@ -20998,10 +21623,25 @@
    "rank": 7
   },
   {
+   "name": "Ijiri Okada",
+   "aliases": [
+    "Ijily Okada"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Ikuto Hidaka",
    "aliases": [
     "Hidaka Ikuto",
     "Hidaka"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Irma Aguilar",
+   "aliases": [
+    "Irma Eugenia Aguilar Morales",
+    "Aguilar"
    ],
    "rank": 7
   },
@@ -21095,6 +21735,21 @@
   {
    "name": "Joe Stecher",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Joe Tessitore",
+   "aliases": [
+    "Joseph William Tessitore",
+    "Tessitore"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Joey Marella",
+   "aliases": [
+    "Joseph Anthony Marella"
+   ],
    "rank": 7
   },
   {
@@ -21387,9 +22042,7 @@
   },
   {
    "name": "Naoya Nomura",
-   "aliases": [
-    "Nomura"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -21524,6 +22177,14 @@
     "Tom Brandi",
     "Johnny Gunn",
     "Sincere"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sam Muchnick",
+   "aliases": [
+    "Samuel Muchnick",
+    "Muchnick"
    ],
    "rank": 7
   },
@@ -21865,6 +22526,22 @@
    "name": "Ali Yağmur",
    "aliases": [
     "Yağmur"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alicia Atout",
+   "aliases": [
+    "Alicia Claire Atout",
+    "Atout"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alicia Webb",
+   "aliases": [
+    "Alicia Nicole Webb",
+    "Webb"
    ],
    "rank": 7
   },
@@ -22323,15 +23000,20 @@
   },
   {
    "name": "Daniel Gracie",
-   "aliases": [
-    "Gracie"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
    "name": "Danny McShain",
    "aliases": [
     "McShain"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Daphanie LaShaunn",
+   "aliases": [
+    "LaShaunn"
    ],
    "rank": 7
   },
@@ -22381,9 +23063,25 @@
    "rank": 7
   },
   {
+   "name": "Diana Hart",
+   "aliases": [
+    "Diana Joyce Hart",
+    "Diana Joyce Hart-Smith"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Diane Von Hoffman",
    "aliases": [
     "Phyllis Burch"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dick Huffman",
+   "aliases": [
+    "Richard Maxwell Huffman",
+    "Huffman"
    ],
    "rank": 7
   },
@@ -22421,6 +23119,13 @@
    "name": "Dr. Jerry Graham",
    "aliases": [
     "Jerry Martin Graham"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dr. Luther",
+   "aliases": [
+    "Luther"
    ],
    "rank": 7
   },
@@ -22514,6 +23219,11 @@
     "Leon Stop",
     "Cupid"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Galeno del Mal",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -22687,9 +23397,7 @@
   },
   {
    "name": "Hideyoshi Kamitani",
-   "aliases": [
-    "Kamitani"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -23064,6 +23772,13 @@
    "rank": 7
   },
   {
+   "name": "Keanu Carver",
+   "aliases": [
+    "Carver"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Keith Walker",
    "aliases": [],
    "rank": 7
@@ -23251,6 +23966,15 @@
    "rank": 7
   },
   {
+   "name": "Lia Maivia",
+   "aliases": [
+    "Lia Fuataga",
+    "Ofelia Maivia",
+    "Ofelia Fuataga"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Lisa Evers",
    "aliases": [
     "Lisa Sliwa",
@@ -23306,6 +24030,11 @@
    "aliases": [
     "Sakurai"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Maika Ozaki",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -23491,6 +24220,11 @@
    "rank": 7
   },
   {
+   "name": "Miku Aono",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Mimi Hagiwara",
    "aliases": [
     "Hagiwara"
@@ -23547,6 +24281,13 @@
   {
    "name": "Miyawaki",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Miyuki Takase",
+   "aliases": [
+    "Takase"
+   ],
    "rank": 7
   },
   {
@@ -23614,6 +24355,13 @@
    "rank": 7
   },
   {
+   "name": "Nina Samuels",
+   "aliases": [
+    "Samantha Allen"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Nobuhiro Tsurumaki",
    "aliases": [
     "Tsurumaki"
@@ -23640,6 +24388,17 @@
    "aliases": [
     "Honaga Norio",
     "Honaga"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Oliver Humperdink",
+   "aliases": [
+    "John Sutton",
+    "\"Red\" Sutton",
+    "John Jay Sutton",
+    "Sir Oliver Humperdink",
+    "Humperdink"
    ],
    "rank": 7
   },
@@ -23720,6 +24479,15 @@
    "rank": 7
   },
   {
+   "name": "Ranjin Singh",
+   "aliases": [
+    "Dave Kapoor",
+    "David Kapoor",
+    "David \"Dave\" Kapoor"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Red Velvet",
    "aliases": [
     "Velvet"
@@ -23773,6 +24541,15 @@
    "name": "Rising Hayato",
    "aliases": [
     "Hayato"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Robin B. Smith",
+   "aliases": [
+    "Robin Smith",
+    "The Commandant",
+    "Robin Beauclerk Smith"
    ],
    "rank": 7
   },
@@ -23908,6 +24685,13 @@
    "rank": 7
   },
   {
+   "name": "Sean Legacy",
+   "aliases": [
+    "Legacy"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Selina Majors",
    "aliases": [
     "Bambi",
@@ -23958,6 +24742,13 @@
    "name": "Siva Afi",
    "aliases": [
     "Max Taogaga"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sloane Jacobs",
+   "aliases": [
+    "Notorious Mimi"
    ],
    "rank": 7
   },
@@ -24070,6 +24861,11 @@
    "aliases": [
     "Tsukamoto"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Takuya Nomura",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -24314,6 +25110,13 @@
    "rank": 7
   },
   {
+   "name": "Walter Johnson",
+   "aliases": [
+    "Walter Johnson III"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Wayne Munn",
    "aliases": [
     "Munn"
@@ -24485,6 +25288,13 @@
    "name": "Ángel Azteca",
    "aliases": [
     "Juan Manuel Zúñiga"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aaron Rourke",
+   "aliases": [
+    "Rourke"
    ],
    "rank": 7
   },
@@ -25012,6 +25822,14 @@
    "rank": 7
   },
   {
+   "name": "Charly Arnolt",
+   "aliases": [
+    "Charly Jean Arnolt",
+    "Arnolt"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Chie Ozora",
    "aliases": [
     "Ozora"
@@ -25225,8 +26043,7 @@
   {
    "name": "David Crockett",
    "aliases": [
-    "David Finley Crockett",
-    "Crockett"
+    "David Finley Crockett"
    ],
    "rank": 7
   },
@@ -25236,6 +26053,13 @@
     "David Byers",
     "David McCallion",
     "Flex"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "David Sahadi",
+   "aliases": [
+    "Sahadi"
    ],
    "rank": 7
   },
@@ -25290,6 +26114,13 @@
    "rank": 7
   },
   {
+   "name": "Dion Lennox",
+   "aliases": [
+    "Lennox"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Disco Machine",
    "aliases": [
     "Machine"
@@ -25308,6 +26139,14 @@
    "aliases": [
     "William Donald Hultz",
     "Hultz"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Don West",
+   "aliases": [
+    "Donald West",
+    "West"
    ],
    "rank": 7
   },
@@ -25346,6 +26185,14 @@
    "aliases": [
     "Dulce Kanela",
     "Canela"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "E. J. Nduka",
+   "aliases": [
+    "Ezekwesiri Nduka Jr.",
+    "Nduka"
    ],
    "rank": 7
   },
@@ -25457,6 +26304,13 @@
    "aliases": [
     "Devorah Frost",
     "Devorah Simone Frost"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Erich Froelich",
+   "aliases": [
+    "Froelich"
    ],
    "rank": 7
   },
@@ -25621,6 +26475,9 @@
     "Fantasio",
     "Del Rios",
     "Phantasio",
+    "Big Titan",
+    "Spellbinder",
+    "Super Spell",
     "Rios"
    ],
    "rank": 7
@@ -25635,6 +26492,13 @@
   {
    "name": "Heather Owens",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hechicero",
+   "aliases": [
+    "Rey Hechicero"
+   ],
    "rank": 7
   },
   {
@@ -25818,9 +26682,7 @@
   },
   {
    "name": "Jack Veneno",
-   "aliases": [
-    "Veneno"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -25950,6 +26812,13 @@
   {
    "name": "Joji Otani",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Joko Winterscheidt",
+   "aliases": [
+    "Winterscheidt"
+   ],
    "rank": 7
   },
   {
@@ -26099,9 +26968,7 @@
   },
   {
    "name": "Keiko Aono",
-   "aliases": [
-    "Aono"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -26116,6 +26983,13 @@
    "name": "Kengo",
    "aliases": [
     "Kengo Nishioka"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kenny Bolin",
+   "aliases": [
+    "Bolin"
    ],
    "rank": 7
   },
@@ -26173,6 +27047,11 @@
   },
   {
    "name": "Kizuna Tanaka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kohaku",
    "aliases": [],
    "rank": 7
   },
@@ -26249,6 +27128,7 @@
     "Poder Mexica",
     "Poder Boricua",
     "Comandante Pierroth",
+    "Arthur Muñoz Sánchez",
     "Ring"
    ],
    "rank": 7
@@ -26276,6 +27156,11 @@
     "Alacrana Plata #2",
     "Laura Clare James"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Leila Grey",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -26602,9 +27487,7 @@
   },
   {
    "name": "Mike Segura",
-   "aliases": [
-    "Segura"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -26617,8 +27500,7 @@
   {
    "name": "Millie McKenzie",
    "aliases": [
-    "Millie Mai McKenzie",
-    "McKenzie"
+    "Millie Mai McKenzie"
    ],
    "rank": 7
   },
@@ -26771,6 +27653,16 @@
    "name": "Naohiro Hoshikawa",
    "aliases": [
     "Hoshikawa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Natsumi Showzuki",
+   "aliases": [
+    "Natsumi Tokoda",
+    "Natsumi Shōzuki",
+    "Natsumi Sumikawa",
+    "Showzuki"
    ],
    "rank": 7
   },
@@ -27071,6 +27963,14 @@
    "rank": 7
   },
   {
+   "name": "Rick Bassman",
+   "aliases": [
+    "Richard David Bassman",
+    "Bassman"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Rick McGraw",
    "aliases": [
     "Richard McGraw",
@@ -27197,6 +28097,13 @@
    "rank": 7
   },
   {
+   "name": "Rolles Gracie Jr.",
+   "aliases": [
+    "Rolles Gracie"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Ron Hutchison",
    "aliases": [
     "Hutchison"
@@ -27209,6 +28116,11 @@
     "Ronald David Pritchard",
     "Pritchard"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Ruaka",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -27331,8 +28243,7 @@
   {
    "name": "Sha Samuels",
    "aliases": [
-    "Shaaheen Hosseinpour",
-    "Samuels"
+    "Shaaheen Hosseinpour"
    ],
    "rank": 7
   },
@@ -27462,6 +28373,15 @@
   {
    "name": "Skull Reaper A-ji",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sneeze Achiu",
+   "aliases": [
+    "Walter Achiu",
+    "Walter \"Sneeze\" Achiu",
+    "Achiu"
+   ],
    "rank": 7
   },
   {
@@ -27709,6 +28629,11 @@
    "rank": 7
   },
   {
+   "name": "Tinieblas Jr.",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Titus Alexander",
    "aliases": [],
    "rank": 7
@@ -27887,6 +28812,22 @@
    "rank": 7
   },
   {
+   "name": "VertVixen",
+   "aliases": [
+    "Alicia Bellamy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vic Joseph",
+   "aliases": [
+    "Victor Travagliante",
+    "Victor Joseph Travagliante",
+    "Joseph"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Victor Jovica",
    "aliases": [
     "Jovica"
@@ -27898,6 +28839,11 @@
    "aliases": [
     "Yuzuki"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Villano III Jr.",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -27927,6 +28873,14 @@
    "name": "Warhorse",
    "aliases": [
     "Jake Parnell"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wild Boar",
+   "aliases": [
+    "Michael Hitchman",
+    "Boar"
    ],
    "rank": 7
   },
@@ -28064,6 +29018,16 @@
     "Yuusaku Obata",
     "Obata"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Yuu",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yuya Aoki",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -28475,6 +29439,14 @@
    "rank": 7
   },
   {
+   "name": "Billy Sandow",
+   "aliases": [
+    "Wilhelm Baumann",
+    "Sandow"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Billy Silverman",
    "aliases": [
     "Silverman"
@@ -28512,6 +29484,13 @@
    "rank": 7
   },
   {
+   "name": "Bob Caudle",
+   "aliases": [
+    "Caudle"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Bob Kelly",
    "aliases": [
     "Robert Raymond Kelley"
@@ -28525,6 +29504,11 @@
   },
   {
    "name": "Bobby Bass",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bobby Cruise",
    "aliases": [],
    "rank": 7
   },
@@ -28578,6 +29562,13 @@
    "name": "Brian Mailhot",
    "aliases": [
     "Mailhot"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Brinley Reece",
+   "aliases": [
+    "Reece"
    ],
    "rank": 7
   },
@@ -28690,6 +29681,13 @@
    "name": "Carlos Rocha",
    "aliases": [
     "Rocha"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Carsten Schaefer",
+   "aliases": [
+    "Schaefer"
    ],
    "rank": 7
   },
@@ -28823,6 +29821,9 @@
     "El Enterrador",
     "El Internacional",
     "Carlos Colosetti",
+    "El Apolo Argentino",
+    "El Fantasma Blanco",
+    "Profesor Coloso Colosetti",
     "Colosetti"
    ],
    "rank": 7
@@ -28957,6 +29958,28 @@
    "aliases": [
     "Darren Wise",
     "Wyse"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dasher Hatfield",
+   "aliases": [
+    "Hatfield"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dave Prazak",
+   "aliases": [
+    "Prazak"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "David Penzer",
+   "aliases": [
+    "Dave Penzer",
+    "Penzer"
    ],
    "rank": 7
   },
@@ -29407,6 +30430,11 @@
    "rank": 7
   },
   {
+   "name": "Firpo Segura",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Francis Gregory",
    "aliases": [
     "\"Francis St. Clair Gregory\"",
@@ -29521,6 +30549,13 @@
    "name": "Glenn Kulka",
    "aliases": [
     "Kulka"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Goldy Locks",
+   "aliases": [
+    "Locks"
    ],
    "rank": 7
   },
@@ -29833,6 +30868,11 @@
    "rank": 7
   },
   {
+   "name": "Jim Crockett",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Jim White",
    "aliases": [],
    "rank": 7
@@ -30040,6 +31080,14 @@
    "rank": 7
   },
   {
+   "name": "Kai Fujimura",
+   "aliases": [
+    "Kamura Fujimura",
+    "Fujimura"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Kanji",
    "aliases": [],
    "rank": 7
@@ -30171,6 +31219,13 @@
    "rank": 7
   },
   {
+   "name": "Komomo Minami",
+   "aliases": [
+    "Minami Komomo"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Kosuke Sato",
    "aliases": [],
    "rank": 7
@@ -30205,6 +31260,13 @@
    "name": "La Estrella",
    "aliases": [
     "Estrella"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "La Jarochita",
+   "aliases": [
+    "Jarochita"
    ],
    "rank": 7
   },
@@ -30350,6 +31412,20 @@
    "rank": 7
   },
   {
+   "name": "Malik Blade",
+   "aliases": [
+    "Josh Dawkins"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Man Like DeReiss",
+   "aliases": [
+    "DeReiss"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Mario Bokara",
    "aliases": [
     "Bokara"
@@ -30443,6 +31519,11 @@
    "aliases": [
     "Amini"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Michael Oku",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -30795,6 +31876,11 @@
    "rank": 7
   },
   {
+   "name": "Quiet Storm",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Rabia Kayahan",
    "aliases": [
     "Kayahan"
@@ -30888,6 +31974,11 @@
     "Joe Zimbardi",
     "Holliday"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Rick Knox",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -31097,6 +32188,13 @@
    "rank": 7
   },
   {
+   "name": "Sebastian Hackl",
+   "aliases": [
+    "Hackl"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Seichi Ikemoto",
    "aliases": [
     "Ikemoto"
@@ -31231,6 +32329,11 @@
     "King of Iron and Steel",
     "Radwan"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Star Jr.",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -31438,9 +32541,21 @@
    "rank": 7
   },
   {
-   "name": "Terry Gibbs",
+   "name": "Terry Garvin",
    "aliases": [
-    "Gibbs"
+    "Terry Joyal"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Terry Gibbs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tex McKenzie",
+   "aliases": [
+    "Frank McKenzie"
    ],
    "rank": 7
   },
@@ -31648,6 +32763,16 @@
    "rank": 7
   },
   {
+   "name": "Vangelis",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Veneno",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Vent Vert Jack",
    "aliases": [],
    "rank": 7
@@ -31800,6 +32925,13 @@
    "aliases": [
     "Azucena Ángeles Flores",
     "Divine"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ángel Rebelde",
+   "aliases": [
+    "Rebelde"
    ],
    "rank": 7
   },

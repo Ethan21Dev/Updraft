@@ -2,7 +2,7 @@
  "id": "rivers",
  "prompt": "Name a river",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Nile",
@@ -18147,12 +18147,83 @@
    "rank": 7
   },
   {
+   "name": "Zambezi",
+   "aliases": [
+    "Zambezi River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Arno",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kaveri",
+   "aliases": [
+    "Cauvery",
+    "Kaveri River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lech",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Somme",
+   "aliases": [
+    "River Somme"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Cuanza River",
    "aliases": [
     "Cuanza",
     "Coanza River",
     "Quanza River",
     "Kwanza River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Soča",
+   "aliases": [
+    "Isonzo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Mersey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Charente",
+   "aliases": [
+    "Carantonus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ruzizi River",
+   "aliases": [
+    "Ruzizi",
+    "Rusizi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vilaine",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sanaga River",
+   "aliases": [
+    "Sanaga"
    ],
    "rank": 7
   },
@@ -18164,13 +18235,59 @@
    "rank": 7
   },
   {
+   "name": "Psou",
+   "aliases": [
+    "Psou River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aude",
+   "aliases": [
+    "Aude River"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Bouregreg",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Var",
+   "aliases": [
+    "Var River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ter",
+   "aliases": [
+    "El Ter"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Vaga",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Besòs",
+   "aliases": [
+    "riu Besòs"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Muonionjoki",
+   "aliases": [
+    "Muonio älv",
+    "Muoniojoki",
+    "Muonioälven",
+    "Muonio River",
+    "Kätkäsuvanto"
+   ],
    "rank": 7
   },
   {
@@ -18180,6 +18297,13 @@
     "Ghizr River",
     "Ghizer River",
     "Ghizar River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Orb",
+   "aliases": [
+    "Orbis"
    ],
    "rank": 7
   },
@@ -18476,7 +18600,10 @@
     "Kashgar",
     "Kizzil Su",
     "River Kizil",
-    "Kizzil River"
+    "Kizzil River",
+    "River Kizzil",
+    "Kizil Su River",
+    "Kizzil Su River"
    ],
    "rank": 7
   },
@@ -18680,6 +18807,13 @@
    "aliases": [
     "Lzha",
     "Ludza River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nyong River",
+   "aliases": [
+    "Nyong"
    ],
    "rank": 7
   },
@@ -19151,6 +19285,14 @@
    "name": "Bregenzer Ach",
    "aliases": [
     "Bregenzer Ache"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Campo River",
+   "aliases": [
+    "Campo",
+    "Ntem"
    ],
    "rank": 7
   },
@@ -19797,6 +19939,15 @@
    "rank": 7
   },
   {
+   "name": "Lofa River",
+   "aliases": [
+    "Lofa",
+    "Loffa",
+    "Little Cape Mount River"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Lopan",
    "aliases": [
     "Lopan River"
@@ -20162,7 +20313,8 @@
     "Po Chu",
     "Boqu River",
     "Bhote Kosi",
-    "Poiqu River"
+    "Poiqu River",
+    "Matsang Tsangpo"
    ],
    "rank": 7
   },
@@ -21137,6 +21289,11 @@
    "rank": 7
   },
   {
+   "name": "Chondon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Clitunno",
    "aliases": [],
    "rank": 7
@@ -21470,6 +21627,15 @@
    "rank": 7
   },
   {
+   "name": "Kolenté River",
+   "aliases": [
+    "Kolenté",
+    "Great Scarcies",
+    "Great Scarcies River"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Koyva",
    "aliases": [
     "Koyva River"
@@ -21501,6 +21667,15 @@
    "aliases": [
     "Kyröjoki",
     "Kyro älv"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Könkämäeno",
+   "aliases": [
+    "Rádjeeatnu",
+    "Geaggáneatnu",
+    "Könkämäälven"
    ],
    "rank": 7
   },
@@ -21695,6 +21870,13 @@
   {
    "name": "Nièvre",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Noun River",
+   "aliases": [
+    "Noun"
+   ],
    "rank": 7
   },
   {
@@ -21969,7 +22151,8 @@
     "Rio Santa Anna",
     "Rio De Santa Ana",
     "Santa Anna River",
-    "Rio San Bernadino"
+    "Rio San Bernadino",
+    "Rio De Los Temblores"
    ],
    "rank": 7
   },
@@ -22249,6 +22432,11 @@
    "rank": 7
   },
   {
+   "name": "Vidourle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Vorya",
    "aliases": [
     "Vorya River"
@@ -22294,7 +22482,10 @@
     "Tapteal",
     "Yahinse",
     "Eyakemka",
-    "Nocktosh"
+    "Nocktosh",
+    "Skaemena",
+    "Tap-teil",
+    "Yakama River"
    ],
    "rank": 7
   },
@@ -22469,6 +22660,13 @@
    "name": "Barduelva",
    "aliases": [
     "Álddesjohka"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Barima River",
+   "aliases": [
+    "Barima"
    ],
    "rank": 7
   },
@@ -23879,6 +24077,13 @@
    "rank": 7
   },
   {
+   "name": "Amargosa River",
+   "aliases": [
+    "Amargosa"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Amedichi",
    "aliases": [
     "Amedichi River"
@@ -23999,6 +24204,11 @@
    "aliases": [
     "Botan"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Breitach",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -24134,7 +24344,10 @@
     "Falls River",
     "Chutes River",
     "Clarks River",
-    "Towornehiooks"
+    "Towornehiooks",
+    "Kolamkeni Koke",
+    "River of the Falls",
+    "Riviere aux Chutes"
    ],
    "rank": 7
   },
@@ -26380,7 +26593,10 @@
     "Kungess",
     "Künggüs",
     "Chüngges",
-    "Koungous"
+    "Koungous",
+    "Kunges River",
+    "Gongnaisi He",
+    "Kungess River"
    ],
    "rank": 7
   },
@@ -26648,7 +26864,10 @@
     "Mond",
     "Sitakan",
     "Sitakos",
-    "Kara Agaj"
+    "Kara Agaj",
+    "Mund River",
+    "Qara Agach",
+    "Qarah Aqaj"
    ],
    "rank": 7
   },
@@ -26864,6 +27083,11 @@
    "aliases": [
     "Pendé"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Penfeld",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -27760,6 +27984,13 @@
    "name": "Antainambalana River",
    "aliases": [
     "Antainambalana"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Araguari River",
+   "aliases": [
+    "Araguari"
    ],
    "rank": 7
   },
@@ -29182,7 +29413,10 @@
     "Pavion River",
     "Peluse River",
     "Moh-Ha-Na-She",
-    "Pelouse River"
+    "Pelouse River",
+    "Pavilion River",
+    "Drewyers River",
+    "Drouillard River"
    ],
    "rank": 7
   },
@@ -29207,7 +29441,9 @@
     "Paria Creek",
     "Pahrea Creek",
     "Pahrea River",
-    "Pahreah Creek"
+    "Pahreah Creek",
+    "Pahreah River",
+    "Rio Santa Teresa"
    ],
    "rank": 7
   },
@@ -29884,7 +30120,10 @@
     "Tuo Tuo",
     "To-to Ho",
     "Togtogqu",
-    "Tuotuo He"
+    "Tuotuo He",
+    "Tuotuo R.",
+    "Togtog Chu",
+    "Tuo-tuo Ho"
    ],
    "rank": 7
   },
@@ -30822,7 +31061,10 @@
     "Weeott",
     "Wee-yot",
     "Sand Creek",
-    "Wee-Ot-Lolla"
+    "Wee-Ot-Lolla",
+    "Brannan River",
+    "Sout Eel River",
+    "Eastlake Slough"
    ],
    "rank": 7
   },
@@ -31508,6 +31750,13 @@
    "rank": 7
   },
   {
+   "name": "Longa River",
+   "aliases": [
+    "Longa"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Luama River",
    "aliases": [
     "Luama",
@@ -31761,7 +32010,9 @@
     "Ihkowom'iyo'he",
     "Mahtush-ahzhah",
     "Muscleshell River",
-    "Mustleshell River"
+    "Mustleshell River",
+    "Skaapirox Sahaanu",
+    "Cockkleshell River"
    ],
    "rank": 7
   },
@@ -31850,13 +32101,6 @@
   {
    "name": "Nora",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Noun River",
-   "aliases": [
-    "Noun"
-   ],
    "rank": 7
   },
   {
@@ -32922,9 +33166,7 @@
   },
   {
    "name": "Waiau River",
-   "aliases": [
-    "Waiau"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -33552,6 +33794,13 @@
    "rank": 7
   },
   {
+   "name": "Bloodvein River",
+   "aliases": [
+    "Bloodvein"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Bolgenach",
    "aliases": [],
    "rank": 7
@@ -33593,8 +33842,8 @@
    "aliases": [
     "Broad",
     "Line River",
-    "Eswa Huppeday",
     "Eswawpuddenah",
+    "Eswa Huppeday",
     "Eswan Happedaw",
     "Main Broad River"
    ],
@@ -33768,7 +34017,10 @@
     "Chipeway River",
     "Sauteaux River",
     "Chippewau River",
-    "Chippeway River"
+    "Chippeway River",
+    "Riviere Chipaways",
+    "Riviere des Sauteax",
+    "Hahatououadeba Fiume"
    ],
    "rank": 7
   },
@@ -34335,7 +34587,8 @@
     "Ireng",
     "Rio Maú",
     "Maú River",
-    "Rio Ireng"
+    "Rio Ireng",
+    "Rio Irengue"
    ],
    "rank": 7
   },
@@ -34733,7 +34986,8 @@
     "Undir River",
     "Noord-Rivier",
     "Loreniz River",
-    "Lorentz-rivier"
+    "Lorentz-rivier",
+    "Lorentz-of Noord-rivier"
    ],
    "rank": 7
   },
@@ -34742,6 +34996,11 @@
    "aliases": [
     "Los Esclavos"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Loup",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -34907,7 +35166,8 @@
     "Panapay",
     "Rio Medina",
     "Rio Mariano",
-    "Arroyo Medina"
+    "Arroyo Medina",
+    "Rio de Bagres"
    ],
    "rank": 7
   },
@@ -34944,9 +35204,7 @@
   },
   {
    "name": "Mersey River",
-   "aliases": [
-    "Mersey"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -35660,7 +35918,6 @@
   {
    "name": "River Blackwater",
    "aliases": [
-    "Blackwater",
     "River Blackwater, Essex",
     "Gerson Barner"
    ],
@@ -37134,7 +37391,8 @@
     "Yangeba",
     "Natte yaluk",
     "Witchelliba",
-    "Bangyeno Banip"
+    "Bangyeno Banip",
+    "Djub-djub-galg"
    ],
    "rank": 7
   },
@@ -37259,13 +37517,6 @@
   {
    "name": "Bist",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Bloodvein River",
-   "aliases": [
-    "Bloodvein"
-   ],
    "rank": 7
   },
   {
@@ -38878,6 +39129,11 @@
    "rank": 7
   },
   {
+   "name": "Leiblach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Leimbach",
    "aliases": [],
    "rank": 7
@@ -39466,6 +39722,13 @@
    "rank": 7
   },
   {
+   "name": "Nkam River",
+   "aliases": [
+    "Nkam"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Nokianvirta",
    "aliases": [],
    "rank": 7
@@ -40020,9 +40283,7 @@
   },
   {
    "name": "Rouge River",
-   "aliases": [
-    "Rouge"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -40290,7 +40551,8 @@
     "Castle River",
     "Sahtlikwu River",
     "Millakietekwu River",
-    "Sa-milk-a-meigh River"
+    "Sa-milk-a-meigh River",
+    "South Similkameen River"
    ],
    "rank": 7
   },
@@ -40402,15 +40664,18 @@
    "rank": 7
   },
   {
+   "name": "Stilaro",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Stonávka",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Styx River",
-   "aliases": [
-    "Styx"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -40503,7 +40768,9 @@
     "Rouffaer River",
     "Tarikoe Rivier",
     "Rauffaer Rivier",
-    "Rouffaer-rivier"
+    "Rouffaer-rivier",
+    "Willigen-rivier",
+    "Van der Willigen-rivier"
    ],
    "rank": 7
   },
@@ -40852,6 +41119,16 @@
   {
    "name": "Voueize",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wadi Natuf",
+   "aliases": [
+    "Natuf River",
+    "Nahal Natuf",
+    "Natuf stream",
+    "Wadi an-Natuf"
+   ],
    "rank": 7
   },
   {
@@ -42744,7 +43021,10 @@
     "Seconec",
     "Se-co-nee",
     "Guyandot Creek",
-    "Guyandot River"
+    "Guyandot River",
+    "Arbuckles River",
+    "Big Laurel Fork",
+    "Guyandott River"
    ],
    "rank": 7
   },
@@ -43470,6 +43750,11 @@
    "rank": 7
   },
   {
+   "name": "Liane",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Licungo River",
    "aliases": [
     "Licungo"
@@ -44084,7 +44369,10 @@
     "Nachess River",
     "Natches River",
     "Wachess River",
-    "Natchess River"
+    "Natchess River",
+    "Nachchese River",
+    "Nahcheess River",
+    "Nah-cheeze River"
    ],
    "rank": 7
   },
@@ -44252,7 +44540,9 @@
     "N'skwali River",
     "Nasqually River",
     "Nezqually River",
-    "Niskwalli River"
+    "Niskwalli River",
+    "Qualliamish River",
+    "Squalliamish River"
    ],
    "rank": 7
   },
@@ -45516,6 +45806,18 @@
    "rank": 7
   },
   {
+   "name": "Siagne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sienne",
+   "aliases": [
+    "La Sienne"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Singold",
    "aliases": [],
    "rank": 7
@@ -45691,9 +45993,7 @@
   },
   {
    "name": "Sun River",
-   "aliases": [
-    "Medicine River"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -45728,9 +46028,7 @@
   },
   {
    "name": "Sülz",
-   "aliases": [
-    "Sülzbach"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -46715,13 +47013,6 @@
    "rank": 7
   },
   {
-   "name": "Araguari River",
-   "aliases": [
-    "Araguari"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Archer River",
    "aliases": [
     "Archer"
@@ -47430,6 +47721,11 @@
    "rank": 7
   },
   {
+   "name": "Cagne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Caia",
    "aliases": [
     "Caia River"
@@ -47977,7 +48273,10 @@
     "Akdam R.",
     "Akedamuqu",
     "Dangqu R.",
-    "Dam Chu R."
+    "Dam Chu R.",
+    "Akdam River",
+    "Akedamuqu R.",
+    "Dangqu River"
    ],
    "rank": 7
   },
@@ -48502,7 +48801,8 @@
     "Clay Creek",
     "Glaise River",
     "Fourche de Glace",
-    "Grand Road River"
+    "Grand Road River",
+    "Riviere de Grand Ronde"
    ],
    "rank": 7
   },
@@ -49228,7 +49528,10 @@
     "Lake Fork",
     "Rio Reyes",
     "Wilmilche",
-    "Wim-mel-che"
+    "Wim-mel-che",
+    "Rio De Reyes",
+    "Winmiche River",
+    "Wimmilche River"
    ],
    "rank": 7
   },
@@ -49495,6 +49798,13 @@
    "rank": 7
   },
   {
+   "name": "Lay",
+   "aliases": [
+    "Grand Lay"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Lebnitsa",
    "aliases": [],
    "rank": 7
@@ -49709,9 +50019,7 @@
   },
   {
    "name": "Loup River",
-   "aliases": [
-    "Loup"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -50638,9 +50946,7 @@
   },
   {
    "name": "Opavice",
-   "aliases": [
-    "Opawica"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -50655,11 +50961,6 @@
    "aliases": [
     "Oramiriukwa"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Orb",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -51029,7 +51330,8 @@
     "Qatur Chay",
     "Qoţūr Chāy",
     "Qotur River",
-    "Ghatur Chay"
+    "Ghatur Chay",
+    "Ghatur River"
    ],
    "rank": 7
   },
@@ -51077,7 +51379,10 @@
     "Quinalt River",
     "Kwinault River",
     "Queniult River",
-    "Quinaielt river"
+    "Quinaielt river",
+    "Quinaiult River",
+    "Quiniault River",
+    "East Fork Quinault River"
    ],
    "rank": 7
   },
@@ -52260,6 +52565,11 @@
    "rank": 7
   },
   {
+   "name": "Tanos",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Taramakau River",
    "aliases": [
     "Taramakau",
@@ -52672,7 +52982,10 @@
     "Umatilah",
     "Ewmitilly",
     "Youmalolam",
-    "Eu-o-tal-la"
+    "Eu-o-tal-la",
+    "You-matella",
+    "Umatella River",
+    "Umatallow River"
    ],
    "rank": 7
   },
@@ -53039,9 +53352,7 @@
   },
   {
    "name": "Wolf",
-   "aliases": [
-    "Wolfach"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -53156,6 +53467,11 @@
   },
   {
    "name": "Yvel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yères",
    "aliases": [],
    "rank": 7
   },
@@ -53330,6 +53646,14 @@
    "rank": 7
   },
   {
+   "name": "Acadia River",
+   "aliases": [
+    "Acadia",
+    "L'Acadie River"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Acebo",
    "aliases": [
     "Acebo River"
@@ -53358,11 +53682,31 @@
    "rank": 7
   },
   {
+   "name": "Addi Keshofo River",
+   "aliases": [
+    "Addi Keshofo"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Aesepus River",
    "aliases": [
     "Aesepus",
     "Gönen River",
     "Aisepos River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Afon Clywedog",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Afon Prysor",
+   "aliases": [
+    "River Prysor",
+    "Prysor River"
    ],
    "rank": 7
   },
@@ -53447,6 +53791,13 @@
    "rank": 7
   },
   {
+   "name": "Aketi River",
+   "aliases": [
+    "Aketi"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Aknysta",
    "aliases": [
     "Aknysta River"
@@ -53470,8 +53821,8 @@
    "name": "Alamosa River",
    "aliases": [
     "Alamosa",
-    "La Jora Creek",
-    "Alamosa Creek"
+    "Alamosa Creek",
+    "La Jora Creek"
    ],
    "rank": 7
   },
@@ -53498,8 +53849,20 @@
    "rank": 7
   },
   {
+   "name": "Alfbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Aliso",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Allagash River",
+   "aliases": [
+    "Allagash"
+   ],
    "rank": 7
   },
   {
@@ -53568,6 +53931,13 @@
   {
    "name": "Aluona",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Amanogawa",
+   "aliases": [
+    "Amano River"
+   ],
    "rank": 7
   },
   {
@@ -53654,10 +54024,25 @@
    "rank": 7
   },
   {
+   "name": "Angongwi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Aniakchak River",
    "aliases": [
     "Aniakchak"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Anjobony",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ankavanana",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -53681,6 +54066,14 @@
    "name": "Anvik River",
    "aliases": [
     "Anvik"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Aohanga River",
+   "aliases": [
+    "Aohanga",
+    "Owahanga River"
    ],
    "rank": 7
   },
@@ -53749,6 +54142,23 @@
    "rank": 7
   },
   {
+   "name": "Argentina",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arman",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arnoia",
+   "aliases": [
+    "Arnoia River"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Arnst River",
    "aliases": [
     "Arnst",
@@ -53811,6 +54221,13 @@
    "rank": 7
   },
   {
+   "name": "Ashnola River",
+   "aliases": [
+    "Ashnola"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Ashuapmushuan River",
    "aliases": [
     "Ashuapmushuan"
@@ -53863,6 +54280,11 @@
    "rank": 7
   },
   {
+   "name": "Auer Mühlbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Augraben",
    "aliases": [],
    "rank": 7
@@ -53885,6 +54307,14 @@
   {
    "name": "Autenbach",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aux Rochers River",
+   "aliases": [
+    "Aux Rochers",
+    "Rivière aux Rochers"
+   ],
    "rank": 7
   },
   {
@@ -53940,9 +54370,25 @@
    "rank": 7
   },
   {
+   "name": "Azef River",
+   "aliases": [
+    "Azef"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Azuga",
    "aliases": [
     "Azuga River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Baakens River",
+   "aliases": [
+    "Baakens",
+    "Bakensrivier",
+    "Baakensrivier"
    ],
    "rank": 7
   },
@@ -53970,6 +54416,29 @@
    "rank": 7
   },
   {
+   "name": "Balaram River",
+   "aliases": [
+    "Balaram"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Balch Creek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Baliem River",
+   "aliases": [
+    "Baliem",
+    "Vriendschaps River",
+    "Vriendschap-rivier",
+    "Vriendskhaps River",
+    "Vriendschaps-rivier"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Ball Stream",
    "aliases": [],
    "rank": 7
@@ -53979,6 +54448,11 @@
    "aliases": [
     "Balu"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Bamboes Spruit",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -53997,6 +54471,13 @@
    "rank": 7
   },
   {
+   "name": "Bantyiketu River",
+   "aliases": [
+    "Bantyiketu"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Banyuasin River",
    "aliases": [
     "Banyuasin"
@@ -54006,6 +54487,14 @@
   {
    "name": "Bara River",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bararati River",
+   "aliases": [
+    "Bararati",
+    "Rio Bararati"
+   ],
    "rank": 7
   },
   {
@@ -54028,6 +54517,18 @@
    "aliases": [
     "Bartym River"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Barumun River",
+   "aliases": [
+    "Barumun"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Barxas",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -54066,6 +54567,20 @@
    "rank": 7
   },
   {
+   "name": "Beaulieu River",
+   "aliases": [
+    "Beaulieu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Beet River",
+   "aliases": [
+    "Beet"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Beiarelva",
    "aliases": [
     "Beiar River"
@@ -54090,6 +54605,11 @@
     "Beishi",
     "Beishi Xi"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Beli Lom",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -54130,6 +54650,13 @@
    "name": "Bernam River",
    "aliases": [
     "Bernam"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bero River",
+   "aliases": [
+    "Bero"
    ],
    "rank": 7
   },
@@ -54199,6 +54726,13 @@
    "rank": 7
   },
   {
+   "name": "Bilozerka",
+   "aliases": [
+    "Bilozerka River"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Bituva River",
    "aliases": [
     "Bituva",
@@ -54207,9 +54741,13 @@
    "rank": 7
   },
   {
+   "name": "Bjoreio",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Blacks Fork",
    "aliases": [
-    "Black Fork",
     "Blacks Creek",
     "East Fork Blacks Fork"
    ],
@@ -54315,8 +54853,34 @@
    "rank": 7
   },
   {
+   "name": "Bolshaya Pera",
+   "aliases": [
+    "Bolshaya Pyora River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bolshaya Rassokha",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Bolshaya Synya",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bolton River",
+   "aliases": [
+    "Bolton"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bonaparte River",
+   "aliases": [
+    "Bonaparte"
+   ],
    "rank": 7
   },
   {
@@ -54349,6 +54913,13 @@
    "rank": 7
   },
   {
+   "name": "Boopi River",
+   "aliases": [
+    "Boopi"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Borshchahivka",
    "aliases": [
     "Nyvka River"
@@ -54357,6 +54928,11 @@
   },
   {
    "name": "Borstenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bouche du Roy",
    "aliases": [],
    "rank": 7
   },
@@ -54392,6 +54968,11 @@
    "rank": 7
   },
   {
+   "name": "Brague",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Braunau",
    "aliases": [],
    "rank": 7
@@ -54404,6 +54985,13 @@
   {
    "name": "Briese",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bringhi River",
+   "aliases": [
+    "Bringhi"
+   ],
    "rank": 7
   },
   {
@@ -54459,6 +55047,14 @@
    "rank": 7
   },
   {
+   "name": "Buaran River",
+   "aliases": [
+    "Buaran",
+    "Kali Buaran"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Bucaná River",
    "aliases": [
     "Bucaná",
@@ -54472,8 +55068,21 @@
    "rank": 7
   },
   {
+   "name": "Buldyrty",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Bull Run",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Buni River",
+   "aliases": [
+    "Buni",
+    "Cibuni River"
+   ],
    "rank": 7
   },
   {
@@ -54544,7 +55153,10 @@
     "The Pooder",
     "Cache Creek",
     "Poudre River",
-    "Powder Creek"
+    "Powder Creek",
+    "Cochela Padre",
+    "Cache a la Poudre River",
+    "North Fork of the Arkansas"
    ],
    "rank": 7
   },
@@ -54590,6 +55202,13 @@
    "name": "Canje River",
    "aliases": [
     "Canje"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Capim River",
+   "aliases": [
+    "Capim"
    ],
    "rank": 7
   },
@@ -54640,6 +55259,13 @@
    "name": "Cascade River",
    "aliases": [
     "Cascade"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cass River",
+   "aliases": [
+    "Cass"
    ],
    "rank": 7
   },
@@ -54742,6 +55368,18 @@
    "rank": 7
   },
   {
+   "name": "Charky",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chattooga River",
+   "aliases": [
+    "Chattooga"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Chenango River",
    "aliases": [
     "Chenango"
@@ -54826,6 +55464,13 @@
    "rank": 7
   },
   {
+   "name": "Choshi River",
+   "aliases": [
+    "Choshi"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Chvojnica",
    "aliases": [],
    "rank": 7
@@ -54833,6 +55478,18 @@
   {
    "name": "Chwiszczej",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ci Durian",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ci Tanduy",
+   "aliases": [
+    "Tanduy River"
+   ],
    "rank": 7
   },
   {
@@ -54881,6 +55538,14 @@
    "rank": 7
   },
   {
+   "name": "Coaticook River",
+   "aliases": [
+    "Coaticook",
+    "Rivière Coaticook"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Coello River",
    "aliases": [
     "Coello"
@@ -54891,6 +55556,13 @@
    "name": "Coen River",
    "aliases": [
     "Coen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Coldwater River",
+   "aliases": [
+    "Coldwater"
    ],
    "rank": 7
   },
@@ -54974,6 +55646,19 @@
    "rank": 7
   },
   {
+   "name": "Corno",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Corrientes River",
+   "aliases": [
+    "Corrientes",
+    "Río Corrientes"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Cottonwood River",
    "aliases": [
     "Cottonwood"
@@ -54986,6 +55671,23 @@
     "Coulonge",
     "Riviere Coulonge"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Counamama",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Credit River",
+   "aliases": [
+    "Credit"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Crescent Stream",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -55023,8 +55725,23 @@
    "rank": 7
   },
   {
+   "name": "Crowsnest River",
+   "aliases": [
+    "Crowsnest"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Créquoise",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cubatão River",
+   "aliases": [
+    "Cubatão",
+    "Barra Mansa River"
+   ],
    "rank": 7
   },
   {
@@ -55036,6 +55753,13 @@
    "name": "Cudgegong River",
    "aliases": [
     "Cudgegong"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Culiacán River",
+   "aliases": [
+    "Culiacán"
    ],
    "rank": 7
   },
@@ -55077,6 +55801,11 @@
     "Río Patate",
     "Río Cutuchi"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Czarny Dunajec",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -55155,6 +55884,11 @@
    "rank": 7
   },
   {
+   "name": "Deilbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Demini River",
    "aliases": [
     "Demini",
@@ -55184,6 +55918,11 @@
    "rank": 7
   },
   {
+   "name": "Devnya",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Dhahab River",
    "aliases": [
     "Dhahab"
@@ -55201,6 +55940,13 @@
    "name": "Dhepa River",
    "aliases": [
     "Dhepa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Diarizos River",
+   "aliases": [
+    "Diarizos"
    ],
    "rank": 7
   },
@@ -55244,8 +55990,22 @@
    "rank": 7
   },
   {
+   "name": "Dioulol",
+   "aliases": [
+    "Tchangol Balél"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Dittaino",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Djoua River",
+   "aliases": [
+    "Djoua"
+   ],
    "rank": 7
   },
   {
@@ -55297,6 +56057,18 @@
    "rank": 7
   },
   {
+   "name": "Duboka",
+   "aliases": [
+    "Duboka river"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dudhaganga",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Dumbéa River",
    "aliases": [
     "Dumbéa"
@@ -55318,6 +56090,13 @@
   {
    "name": "Durdent",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Duru River",
+   "aliases": [
+    "Duru"
+   ],
    "rank": 7
   },
   {
@@ -55375,12 +56154,24 @@
    "rank": 7
   },
   {
+   "name": "Edisto River",
+   "aliases": [
+    "Edisto"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Efze",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Egau",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ehle",
    "aliases": [],
    "rank": 7
   },
@@ -55596,6 +56387,11 @@
    "rank": 7
   },
   {
+   "name": "Eyach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Fah River",
    "aliases": [
     "Fah"
@@ -55690,6 +56486,11 @@
   },
   {
    "name": "Fischbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fium'Alto",
    "aliases": [],
    "rank": 7
   },
@@ -55793,6 +56594,11 @@
    "rank": 7
   },
   {
+   "name": "Gailbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Galetti River",
    "aliases": [
     "Galetti"
@@ -55850,6 +56656,11 @@
    "rank": 7
   },
   {
+   "name": "Gelpe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Geoagiu",
    "aliases": [
     "Geoagiu River"
@@ -55876,8 +56687,22 @@
    "rank": 7
   },
   {
+   "name": "Gidabo River",
+   "aliases": [
+    "Gidabo"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Gierskoppbach",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gilbert River",
+   "aliases": [
+    "Gilbert"
+   ],
    "rank": 7
   },
   {
@@ -55981,8 +56806,20 @@
    "rank": 7
   },
   {
+   "name": "Graliwdo",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Granitsiotis",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Grass River",
+   "aliases": [
+    "Grass"
+   ],
    "rank": 7
   },
   {
@@ -56112,6 +56949,13 @@
    "rank": 7
   },
   {
+   "name": "Gubbeltåga",
+   "aliases": [
+    "Gubbeltædno"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Gudgenby River",
    "aliases": [
     "Gudgenby"
@@ -56131,6 +56975,13 @@
    "name": "Gundlakamma River",
    "aliases": [
     "Gundlakamma"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Guo River",
+   "aliases": [
+    "Guo"
    ],
    "rank": 7
   },
@@ -56208,6 +57059,13 @@
    "rank": 7
   },
   {
+   "name": "Harmanliyska reka",
+   "aliases": [
+    "Harmanli river"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Harrison River",
    "aliases": [
     "Harrison"
@@ -56222,9 +57080,33 @@
    "rank": 7
   },
   {
+   "name": "Havasu Creek",
+   "aliases": [
+    "Cataract Creek"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Haw River",
+   "aliases": [
+    "Haw",
+    "Hau River",
+    "Saxapahaw"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Hawdon River",
    "aliases": [
     "Hawdon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Heaphy River",
+   "aliases": [
+    "Heaphy",
+    "Whakapoāi"
    ],
    "rank": 7
   },
@@ -56236,6 +57118,13 @@
   {
    "name": "Hellbach",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Helleh River",
+   "aliases": [
+    "Helleh"
+   ],
    "rank": 7
   },
   {
@@ -56254,8 +57143,30 @@
    "rank": 7
   },
   {
+   "name": "Hex River",
+   "aliases": [
+    "Hex"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Hillebach",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hime River",
+   "aliases": [
+    "Hime",
+    "Himekawa River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hiran River",
+   "aliases": [
+    "Hiran"
+   ],
    "rank": 7
   },
   {
@@ -56335,9 +57246,7 @@
   },
   {
    "name": "Horn River",
-   "aliases": [
-    "Horn"
-   ],
+   "aliases": [],
    "rank": 7
   },
   {
@@ -56348,10 +57257,32 @@
    "rank": 7
   },
   {
+   "name": "Hout River",
+   "aliases": [
+    "Hout"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Hoşap River",
    "aliases": [
     "Hoşap",
     "Engil Brook"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Huarmey River",
+   "aliases": [
+    "Huarmey",
+    "Río Huarmey"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hui River",
+   "aliases": [
+    "Hui"
    ],
    "rank": 7
   },
@@ -56385,8 +57316,35 @@
    "rank": 7
   },
   {
+   "name": "Högenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Hörschbach",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Höytiäisenkanava",
+   "aliases": [
+    "Höytiäinen Canal"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Iapó River",
+   "aliases": [
+    "Iapó",
+    "Rio Iapó"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ibenga River",
+   "aliases": [
+    "Ibenga"
+   ],
    "rank": 7
   },
   {
@@ -56412,9 +57370,21 @@
    "rank": 7
   },
   {
+   "name": "Ichera",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Ier",
    "aliases": [
     "Ier River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Igan River",
+   "aliases": [
+    "Igan"
    ],
    "rank": 7
   },
@@ -56424,9 +57394,23 @@
    "rank": 7
   },
   {
+   "name": "Imbaú River",
+   "aliases": [
+    "Imbaú"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Inaouen River",
    "aliases": [
     "Inaouen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Incomappleux River",
+   "aliases": [
+    "Incomappleux"
    ],
    "rank": 7
   },
@@ -56447,8 +57431,37 @@
    "rank": 7
   },
   {
+   "name": "Ira River",
+   "aliases": [
+    "Ira"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Isabela River",
+   "aliases": [
+    "Isabela"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Isole",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Isumi River",
+   "aliases": [
+    "Isumi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Itaueira River",
+   "aliases": [
+    "Itaueira",
+    "Rio Itaueira"
+   ],
    "rank": 7
   },
   {
@@ -56467,8 +57480,23 @@
    "rank": 7
   },
   {
+   "name": "Ixcán River",
+   "aliases": [
+    "Ixcán"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Jach'a Jawira",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jacuípe River",
+   "aliases": [
+    "Jacuípe",
+    "Rio Jacuípe"
+   ],
    "rank": 7
   },
   {
@@ -56480,8 +57508,37 @@
    "rank": 7
   },
   {
+   "name": "Jakotina",
+   "aliases": [
+    "Jakotina river"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jalaur River",
+   "aliases": [
+    "Jalaur"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Jamagne",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jamni River",
+   "aliases": [
+    "Jamni"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jandiatuba River",
+   "aliases": [
+    "Jandiatuba",
+    "Rio Jandiatuba"
+   ],
    "rank": 7
   },
   {
@@ -56505,13 +57562,62 @@
    "rank": 7
   },
   {
+   "name": "Jatikramat River",
+   "aliases": [
+    "Jatikramat",
+    "Kali Jatikramat"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jaú River",
+   "aliases": [
+    "Jaú",
+    "Rio Jaú"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jed River",
+   "aliases": [
+    "Jed"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jelai-Bila River",
+   "aliases": [
+    "Jelai-Bila"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Jerez",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Jesús María River",
+   "aliases": [
+    "Jesús María"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Jezava",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jezerka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jeziorka",
+   "aliases": [
+    "Jeziorna"
+   ],
    "rank": 7
   },
   {
@@ -56547,6 +57653,14 @@
    "rank": 7
   },
   {
+   "name": "Juma River",
+   "aliases": [
+    "Juma",
+    "Jumahe Provincial Natural Reserve"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Kaituma River",
    "aliases": [
     "Kaituma"
@@ -56557,6 +57671,13 @@
    "name": "Kakita River",
    "aliases": [
     "Kakita"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kakwa River",
+   "aliases": [
+    "Kakwa"
    ],
    "rank": 7
   },
@@ -56597,9 +57718,23 @@
    "rank": 7
   },
   {
+   "name": "Kanas River",
+   "aliases": [
+    "Kanas"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Kangsabati River",
    "aliases": [
     "Kangsabati"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kaniga River",
+   "aliases": [
+    "Kaniga"
    ],
    "rank": 7
   },
@@ -56611,8 +57746,32 @@
    "rank": 7
   },
   {
+   "name": "Kara-Balta",
+   "aliases": [
+    "Karabalty",
+    "Kara-Balta River"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Karbach",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kars River",
+   "aliases": [
+    "Kars",
+    "Kars Çayı"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kaso River",
+   "aliases": [
+    "Kaso",
+    "Kaso River, Borneo"
+   ],
    "rank": 7
   },
   {
@@ -56631,9 +57790,24 @@
    "rank": 7
   },
   {
+   "name": "Kawa River",
+   "aliases": [
+    "Kawa"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Kawakawa River",
    "aliases": [
     "Kawakawa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kayava River",
+   "aliases": [
+    "Kayava",
+    "Kayave"
    ],
    "rank": 7
   },
@@ -56645,8 +57819,39 @@
    "rank": 7
   },
   {
+   "name": "Kedayan River",
+   "aliases": [
+    "Kedayan"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Kelbke",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kelchsauer Ache",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kelimyar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kelsall River",
+   "aliases": [
+    "Kelsall"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kennebecasis River",
+   "aliases": [
+    "Kennebecasis"
+   ],
    "rank": 7
   },
   {
@@ -56678,6 +57883,20 @@
    "rank": 7
   },
   {
+   "name": "Khersan River",
+   "aliases": [
+    "Khersan",
+    "Beshar River",
+    "Rūdkhāneh-ye Khersān"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Khorbusuonka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Khulm River",
    "aliases": [
     "Khulm",
@@ -56689,6 +57908,28 @@
    "name": "Khutudabiga",
    "aliases": [
     "Khutudabiga River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kianggeh River",
+   "aliases": [
+    "Kianggeh",
+    "Sungai Kianggeh"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kidane Mihret River",
+   "aliases": [
+    "Kidane Mihret"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kiku River",
+   "aliases": [
+    "Kiku"
    ],
    "rank": 7
   },
@@ -56721,6 +57962,20 @@
    "aliases": [
     "Kitchigama",
     "Rivière Kitchigama"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kitenge River",
+   "aliases": [
+    "Kitenge"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kivalina River",
+   "aliases": [
+    "Kivalina"
    ],
    "rank": 7
   },
@@ -56764,6 +58019,13 @@
    "rank": 7
   },
   {
+   "name": "Kloostri",
+   "aliases": [
+    "Kloostri River"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Klyuchyovka",
    "aliases": [],
    "rank": 7
@@ -56774,6 +58036,13 @@
    "rank": 7
   },
   {
+   "name": "Kon",
+   "aliases": [
+    "Zhaksykon"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Konawaruk River",
    "aliases": [
     "Konawaruk"
@@ -56781,9 +58050,21 @@
    "rank": 7
   },
   {
+   "name": "Korowya",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Kosivska",
    "aliases": [
     "Kosivska River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kouchibouguac River",
+   "aliases": [
+    "Kouchibouguac"
    ],
    "rank": 7
   },
@@ -56821,7 +58102,21 @@
    "rank": 7
   },
   {
+   "name": "Krukut River",
+   "aliases": [
+    "Krukut",
+    "Kroekoet River",
+    "Kali Krukut Satu"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Krumbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Krupský potok",
    "aliases": [],
    "rank": 7
   },
@@ -56855,6 +58150,20 @@
    "rank": 7
   },
   {
+   "name": "Kumozu River",
+   "aliases": [
+    "Kumozu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kuranakh-Yuryakh",
+   "aliases": [
+    "Altan"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Kurumali River",
    "aliases": [
     "Kurumali"
@@ -56865,6 +58174,25 @@
    "name": "Kushiyara River",
    "aliases": [
     "Kushiyara"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kushum",
+   "aliases": [
+    "Koshim"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kuttenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kuyuwini River",
+   "aliases": [
+    "Kuyuwini"
    ],
    "rank": 7
   },
@@ -56921,6 +58249,13 @@
    "rank": 7
   },
   {
+   "name": "La Loche River",
+   "aliases": [
+    "La Loche"
+   ],
+   "rank": 7
+  },
+  {
    "name": "La Miel River",
    "aliases": [
     "La Miel"
@@ -56962,6 +58297,13 @@
    "name": "Lalindu River",
    "aliases": [
     "Lalindu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lamandau River",
+   "aliases": [
+    "Lamandau"
    ],
    "rank": 7
   },
@@ -57018,6 +58360,13 @@
    "rank": 7
   },
   {
+   "name": "Lassio River",
+   "aliases": [
+    "Lassio"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Lautenbach",
    "aliases": [],
    "rank": 7
@@ -57026,6 +58375,13 @@
    "name": "Lawrence River",
    "aliases": [
     "Lawrence"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Le'an River",
+   "aliases": [
+    "Le'an"
    ],
    "rank": 7
   },
@@ -57042,8 +58398,30 @@
    "rank": 7
   },
   {
+   "name": "Leithen Water",
+   "aliases": [
+    "Leithean",
+    "Leitheann"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lekabi River",
+   "aliases": [
+    "Lekabi"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Lempe",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Leque River",
+   "aliases": [
+    "Leque"
+   ],
    "rank": 7
   },
   {
@@ -57146,6 +58524,15 @@
    "rank": 7
   },
   {
+   "name": "Liuxi River",
+   "aliases": [
+    "Liuxi",
+    "Liuxi He",
+    "Liuxihe River"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Livadicë",
    "aliases": [
     "Livadica"
@@ -57156,6 +58543,21 @@
    "name": "Liwagu River",
    "aliases": [
     "Liwagu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Liwu River",
+   "aliases": [
+    "Liwu",
+    "Liwu Xi",
+    "Yayung Paru",
+    "Tkijig River",
+    "Takilis River",
+    "Takkiri River",
+    "Yayung Mntudu",
+    "Takijlik River",
+    "Yayung Takilis"
    ],
    "rank": 7
   },
@@ -57172,6 +58574,17 @@
    "name": "Llancahue River",
    "aliases": [
     "Llancahue"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Llano River",
+   "aliases": [
+    "Llano",
+    "Rio Llano",
+    "Rio de los Janes",
+    "Rio de los Sanas",
+    "Rio de los Chanes"
    ],
    "rank": 7
   },
@@ -57196,6 +58609,11 @@
   },
   {
    "name": "Lohrbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lomena",
    "aliases": [],
    "rank": 7
   },
@@ -57228,6 +58646,11 @@
    "rank": 7
   },
   {
+   "name": "Lopota",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Losse",
    "aliases": [],
    "rank": 7
@@ -57240,6 +58663,20 @@
   {
    "name": "Loyalsock Creek",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lukunga River",
+   "aliases": [
+    "Lukunga"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lukushi River",
+   "aliases": [
+    "Lukushi"
+   ],
    "rank": 7
   },
   {
@@ -57281,9 +58718,24 @@
    "rank": 7
   },
   {
+   "name": "MacDonald River",
+   "aliases": [
+    "MacDonald",
+    "Rivière MacDonald"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Macaco Branco River",
    "aliases": [
     "Macaco Branco"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Macacu River",
+   "aliases": [
+    "Macacu"
    ],
    "rank": 7
   },
@@ -57300,13 +58752,6 @@
    "aliases": [
     "Macaé",
     "Rio Macaé"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Macdonald River",
-   "aliases": [
-    "Macdonald"
    ],
    "rank": 7
   },
@@ -57332,6 +58777,13 @@
    "aliases": [
     "Madiun",
     "Kali Madiun"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Magaguadavic River",
+   "aliases": [
+    "Magaguadavic"
    ],
    "rank": 7
   },
@@ -57397,9 +58849,24 @@
    "rank": 7
   },
   {
+   "name": "Mancos River",
+   "aliases": [
+    "Mancos"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Mandau River",
    "aliases": [
     "Sungai Mandau"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mandiri River",
+   "aliases": [
+    "Mandiri",
+    "Ci Mandiri"
    ],
    "rank": 7
   },
@@ -57425,6 +58892,20 @@
    "rank": 7
   },
   {
+   "name": "Manhuaçu River",
+   "aliases": [
+    "Manhuaçu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Manipur River",
+   "aliases": [
+    "Manipur"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Manoma",
    "aliases": [
     "Manoma River"
@@ -57439,6 +58920,24 @@
    "rank": 7
   },
   {
+   "name": "Manuk River",
+   "aliases": [
+    "Manuk",
+    "Ci Manuk"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mappi River",
+   "aliases": [
+    "Mappi",
+    "Mapi River",
+    "Mapi Rivier",
+    "Mappi-rivier"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Maquoketa River",
    "aliases": [
     "Maquoketa"
@@ -57448,6 +58947,13 @@
   {
    "name": "Mare",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Marisa River",
+   "aliases": [
+    "Marisa"
+   ],
    "rank": 7
   },
   {
@@ -57474,6 +58980,11 @@
    "rank": 7
   },
   {
+   "name": "Mastník",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Matawin River",
    "aliases": [
     "Matawin",
@@ -57482,10 +58993,85 @@
    "rank": 7
   },
   {
+   "name": "Matitanana",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Matla River",
+   "aliases": [
+    "Matla"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Matsiatra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maués Açu River",
+   "aliases": [
+    "Maués Açu",
+    "Rio Maués-Açu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "May Harena",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "May Sho'ate",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mbine River",
+   "aliases": [
+    "Mbine"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Mbwemkuru River",
    "aliases": [
     "Mbwemkuru",
     "Mbwemburu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "McKnight Creek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mdloti River",
+   "aliases": [
+    "Mdloti"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Medicine River",
+   "aliases": [
+    "Medicine"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mej River",
+   "aliases": [
+    "Mej"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Melawi River",
+   "aliases": [
+    "Melawi"
    ],
    "rank": 7
   },
@@ -57511,6 +59097,19 @@
    "rank": 7
   },
   {
+   "name": "Merangin River",
+   "aliases": [
+    "Merangin",
+    "Batang Merangin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Merchimden",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Merri Creek",
    "aliases": [],
    "rank": 7
@@ -57519,6 +59118,13 @@
    "name": "Mertvy Donets",
    "aliases": [
     "Mërtvyy Donets"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mesilinka River",
+   "aliases": [
+    "Mesilinka"
    ],
    "rank": 7
   },
@@ -57535,8 +59141,46 @@
    "rank": 7
   },
   {
+   "name": "Mi River",
+   "aliases": [
+    "Mi",
+    "Mishui"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Michelsbach",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Michigan River",
+   "aliases": [
+    "Michigan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Midori River",
+   "aliases": [
+    "Midori",
+    "Midorikawa River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mimico Creek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mina River",
+   "aliases": [
+    "Mina",
+    "Noel Mina",
+    "Missa River",
+    "Besian River"
+   ],
    "rank": 7
   },
   {
@@ -57550,6 +59194,13 @@
    "name": "Mississagi River",
    "aliases": [
     "Mississagi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mississinewa River",
+   "aliases": [
+    "Mississinewa"
    ],
    "rank": 7
   },
@@ -57576,6 +59227,14 @@
    "rank": 7
   },
   {
+   "name": "Moe River",
+   "aliases": [
+    "Moe",
+    "Rivière Moe"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Mohican River",
    "aliases": [
     "Mohican",
@@ -57583,7 +59242,9 @@
     "Margrets Creek",
     "Mohiccan Creek",
     "Mohiccon Creek",
-    "Mohickan Creek"
+    "Mohickan Creek",
+    "Mohiccan John Creek",
+    "Mohickin Johns River"
    ],
    "rank": 7
   },
@@ -57591,6 +59252,13 @@
    "name": "Mongarlowe River",
    "aliases": [
     "Mongarlowe"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Monobe River",
+   "aliases": [
+    "Monobe"
    ],
    "rank": 7
   },
@@ -57605,6 +59273,13 @@
    "name": "Montreal River",
    "aliases": [
     "Montreal"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Moruka River",
+   "aliases": [
+    "Moruka"
    ],
    "rank": 7
   },
@@ -57641,10 +59316,23 @@
    "rank": 7
   },
   {
+   "name": "Mucajaí River",
+   "aliases": [
+    "Mucajaí",
+    "Rio Mucajaí"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Mucheke River",
    "aliases": [
     "Mucheke"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Muglbach",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -57668,6 +59356,20 @@
    "name": "Mulchatna River",
    "aliases": [
     "Mulchatna"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mulchén River",
+   "aliases": [
+    "Mulchén"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mulgrave River",
+   "aliases": [
+    "Mulgrave"
    ],
    "rank": 7
   },
@@ -57703,6 +59405,20 @@
    "name": "Muskwa River",
    "aliases": [
     "Muskwa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Muyovozi River",
+   "aliases": [
+    "Muyovozi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mvoti River",
+   "aliases": [
+    "Mvoti"
    ],
    "rank": 7
   },
@@ -57744,6 +59460,13 @@
    "rank": 7
   },
   {
+   "name": "Nahualate River",
+   "aliases": [
+    "Nahualate"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Nakina River",
    "aliases": [
     "Nakina"
@@ -57776,6 +59499,13 @@
    "rank": 7
   },
   {
+   "name": "Nashua River",
+   "aliases": [
+    "Nashua"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Nashwaak River",
    "aliases": [
     "Nashwaak"
@@ -57786,6 +59516,13 @@
    "name": "Nasva",
    "aliases": [
     "Nasva River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Natzschung",
+   "aliases": [
+    "Načetínský potok"
    ],
    "rank": 7
   },
@@ -57810,6 +59547,27 @@
    "rank": 7
   },
   {
+   "name": "Navasota River",
+   "aliases": [
+    "Navasota"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ndjim River",
+   "aliases": [
+    "Ndjim"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ndurumu River",
+   "aliases": [
+    "Ndurumu"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Neerdar",
    "aliases": [],
    "rank": 7
@@ -57818,6 +59576,22 @@
    "name": "Negri River",
    "aliases": [
     "Negri"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nemiscau River",
+   "aliases": [
+    "Nemiscau",
+    "Rivière Nemiscau"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nemor River",
+   "aliases": [
+    "Nemor",
+    "Nemor He"
    ],
    "rank": 7
   },
@@ -57848,6 +59622,13 @@
    "name": "Ngezi River",
    "aliases": [
     "Ngezi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ngolo River",
+   "aliases": [
+    "Ngolo"
    ],
    "rank": 7
   },
@@ -57908,6 +59689,13 @@
    "rank": 7
   },
   {
+   "name": "Nke River",
+   "aliases": [
+    "Nke"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Nkusi River",
    "aliases": [
     "Nkusi"
@@ -57923,9 +59711,24 @@
    "rank": 7
   },
   {
+   "name": "Nogawa River",
+   "aliases": [
+    "Nogawa"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Nogoa River",
    "aliases": [
     "Nogoa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Noire River",
+   "aliases": [
+    "Noire",
+    "Rivière Noire"
    ],
    "rank": 7
   },
@@ -57973,6 +59776,13 @@
    "rank": 7
   },
   {
+   "name": "North Fork Koyukuk River",
+   "aliases": [
+    "North Fork Koyukuk"
+   ],
+   "rank": 7
+  },
+  {
    "name": "North Para River",
    "aliases": [
     "North Para"
@@ -57988,8 +59798,38 @@
    "rank": 7
   },
   {
+   "name": "North Thompson River",
+   "aliases": [
+    "North Thompson"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Norðurá",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nupe River",
+   "aliases": [
+    "Nupe",
+    "Río Nupe"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nyabugogo River",
+   "aliases": [
+    "Nyabugogo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nyamjang Chu",
+   "aliases": [
+    "Nyabxang Qu",
+    "Nyashang Chu"
+   ],
    "rank": 7
   },
   {
@@ -58022,9 +59862,30 @@
    "rank": 7
   },
   {
+   "name": "Obitsu River",
+   "aliases": [
+    "Obitsu"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Ocklawaha River",
    "aliases": [
     "Ocklawaha"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Offoue River",
+   "aliases": [
+    "Offoue"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ohinemuri River",
+   "aliases": [
+    "Ohinemuri"
    ],
    "rank": 7
   },
@@ -58041,6 +59902,13 @@
    "rank": 7
   },
   {
+   "name": "Okuku River",
+   "aliases": [
+    "Okuku"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Okulinka",
    "aliases": [
     "Okulanka"
@@ -58053,10 +59921,22 @@
    "rank": 7
   },
   {
+   "name": "Old Brahmaputra River",
+   "aliases": [
+    "Old Brahmaputra"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Olentangy River",
    "aliases": [
     "Olentangy"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Oleška",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -58084,6 +59964,14 @@
    "rank": 7
   },
   {
+   "name": "Ongarue River",
+   "aliases": [
+    "Ongarue",
+    "Ōngaaruhe River"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Onibe",
    "aliases": [],
    "rank": 7
@@ -58096,7 +59984,10 @@
     "Estanole River",
     "Ustanali River",
     "Oustanale River",
-    "Oustanalee River"
+    "Oustanalee River",
+    "Oostenauleh River",
+    "Oostinawley River",
+    "Oostennallah River"
    ],
    "rank": 7
   },
@@ -58108,6 +59999,13 @@
    "rank": 7
   },
   {
+   "name": "Orashi River",
+   "aliases": [
+    "Orashi"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Orekhovka",
    "aliases": [
     "Orekhovka River"
@@ -58115,7 +60013,26 @@
    "rank": 7
   },
   {
+   "name": "Orisa River",
+   "aliases": [
+    "Orisa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Oromocto River",
+   "aliases": [
+    "Oromocto"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Osterbek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ostrach",
    "aliases": [],
    "rank": 7
   },
@@ -58133,6 +60050,13 @@
    "name": "Ozyornaya",
    "aliases": [
     "Ozërnaya"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Paguyaman River",
+   "aliases": [
+    "Paguyaman"
    ],
    "rank": 7
   },
@@ -58166,6 +60090,13 @@
    "rank": 7
   },
   {
+   "name": "Pambar River",
+   "aliases": [
+    "Pambar"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Pance River",
    "aliases": [
     "Pance"
@@ -58182,6 +60113,13 @@
   {
    "name": "Parok",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pasayten River",
+   "aliases": [
+    "Pasayten"
+   ],
    "rank": 7
   },
   {
@@ -58214,6 +60152,14 @@
   {
    "name": "Pemboy",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pentecôte River",
+   "aliases": [
+    "Pentecôte",
+    "Rivière Pentecôte"
+   ],
    "rank": 7
   },
   {
@@ -58299,6 +60245,11 @@
    "rank": 7
   },
   {
+   "name": "Pilyuda",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Pine Creek",
    "aliases": [],
    "rank": 7
@@ -58317,10 +60268,20 @@
    "rank": 7
   },
   {
+   "name": "Plava Voda",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Plesná",
    "aliases": [
     "Fleißenbach"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Pljačkovac",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -58354,6 +60315,11 @@
    "rank": 7
   },
   {
+   "name": "Porijõgi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Porongos River",
    "aliases": [
     "Porongos"
@@ -58379,6 +60345,13 @@
    "aliases": [
     "Poso",
     "Kuala Puna"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Preedi",
+   "aliases": [
+    "Preedi River"
    ],
    "rank": 7
   },
@@ -58443,6 +60416,11 @@
    "rank": 7
   },
   {
+   "name": "Pukshenga",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Pusta",
    "aliases": [
     "Pusta River"
@@ -58486,6 +60464,13 @@
    "rank": 7
   },
   {
+   "name": "Qañawimayu",
+   "aliases": [
+    "Río Santo Tomás"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Qinnguata Kuussua",
    "aliases": [],
    "rank": 7
@@ -58525,13 +60510,39 @@
    "rank": 7
   },
   {
+   "name": "Rae River",
+   "aliases": [
+    "Rae"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Raimangal River",
+   "aliases": [
+    "Raimangal"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Rak",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rakovnický potok",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Ralja",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ram River",
+   "aliases": [
+    "Ram"
+   ],
    "rank": 7
   },
   {
@@ -58555,12 +60566,60 @@
    "rank": 7
   },
   {
+   "name": "Rangpo River",
+   "aliases": [
+    "Rangpo",
+    "Rangpo Chu",
+    "Rangpo Chhu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rao River",
+   "aliases": [
+    "Rao"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rawas River",
+   "aliases": [
+    "Rawas",
+    "Air Rawas"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Reichenbach",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Reiherbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Renaico River",
+   "aliases": [
+    "Renaico"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Renun River",
+   "aliases": [
+    "Renun"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Retizhe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rezovski Creek",
    "aliases": [],
    "rank": 7
   },
@@ -58572,6 +60631,18 @@
   {
    "name": "Ribeira do Paul",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ribnik",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rio Verde Grande",
+   "aliases": [
+    "Verde Grande River"
+   ],
    "rank": 7
   },
   {
@@ -58594,6 +60665,28 @@
    "rank": 7
   },
   {
+   "name": "River Balder",
+   "aliases": [
+    "Balder"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Banwy",
+   "aliases": [
+    "Banwy",
+    "Afon Banwy"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Barle",
+   "aliases": [
+    "Barle"
+   ],
+   "rank": 7
+  },
+  {
    "name": "River Blythe",
    "aliases": [
     "Blythe"
@@ -58609,6 +60702,20 @@
    "rank": 7
   },
   {
+   "name": "River Caldew",
+   "aliases": [
+    "Caldew"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Chelmer",
+   "aliases": [
+    "Chelmer"
+   ],
+   "rank": 7
+  },
+  {
    "name": "River Coln",
    "aliases": [
     "Coln"
@@ -58616,9 +60723,38 @@
    "rank": 7
   },
   {
+   "name": "River Crane",
+   "aliases": [
+    "Crane",
+    "River Crane, London"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Cree",
+   "aliases": [
+    "Abhainnn na Crìche"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Cynon",
+   "aliases": [
+    "Cynon"
+   ],
+   "rank": 7
+  },
+  {
    "name": "River Dearne",
    "aliases": [
     "Dearne"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Dour",
+   "aliases": [
+    "Dour"
    ],
    "rank": 7
   },
@@ -58631,9 +60767,31 @@
    "rank": 7
   },
   {
+   "name": "River Dulnain",
+   "aliases": [
+    "Dulnain",
+    "River Dulnan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Ellen",
+   "aliases": [
+    "Ellen"
+   ],
+   "rank": 7
+  },
+  {
    "name": "River Ericht",
    "aliases": [
     "Ericht"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Ferta",
+   "aliases": [
+    "Ferta"
    ],
    "rank": 7
   },
@@ -58645,6 +60803,13 @@
    "rank": 7
   },
   {
+   "name": "River Glyme",
+   "aliases": [
+    "Glyme"
+   ],
+   "rank": 7
+  },
+  {
    "name": "River Gwash",
    "aliases": [
     "Gwash"
@@ -58652,9 +60817,38 @@
    "rank": 7
   },
   {
+   "name": "River Hayle",
+   "aliases": [
+    "Hayle"
+   ],
+   "rank": 7
+  },
+  {
    "name": "River Irk",
    "aliases": [
     "Irk"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Lethe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "River Llynfi",
+   "aliases": [
+    "Llynfi",
+    "Afon Llynfi",
+    "Llynfi River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Lochy",
+   "aliases": [
+    "Lochy",
+    "Abhainn Lòchaidh"
    ],
    "rank": 7
   },
@@ -58688,9 +60882,67 @@
    "rank": 7
   },
   {
+   "name": "River Oykel",
+   "aliases": [
+    "Oykel",
+    "Oiceal",
+    "River Oykell",
+    "Abhainn Oiceil"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Quoich",
+   "aliases": [
+    "Quoich",
+    "Quoich Water"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Roch",
+   "aliases": [
+    "Roch"
+   ],
+   "rank": 7
+  },
+  {
    "name": "River Rothay",
    "aliases": [
     "Rothay"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Rwizi",
+   "aliases": [
+    "Rwizi",
+    "Ruizi",
+    "Rwizi river"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Sark",
+   "aliases": [
+    "Sark"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Sgitheach",
+   "aliases": [
+    "Sgitheach",
+    "River Skiach",
+    "River Skiack",
+    "Abhainn Sgitheach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Skirfare",
+   "aliases": [
+    "Skirfare"
    ],
    "rank": 7
   },
@@ -58702,6 +60954,20 @@
    "rank": 7
   },
   {
+   "name": "River Sow",
+   "aliases": [
+    "Sow"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Stort",
+   "aliases": [
+    "Stort"
+   ],
+   "rank": 7
+  },
+  {
    "name": "River Thurne",
    "aliases": [
     "Thurne"
@@ -58709,9 +60975,24 @@
    "rank": 7
   },
   {
+   "name": "River Trenche",
+   "aliases": [
+    "Trenche",
+    "Rivière Trenche"
+   ],
+   "rank": 7
+  },
+  {
    "name": "River Ver",
    "aliases": [
     "Ver"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Wantsum",
+   "aliases": [
+    "Wantsum"
    ],
    "rank": 7
   },
@@ -58735,7 +61016,17 @@
    "rank": 7
   },
   {
+   "name": "Rivière aux Saumons",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Rivière des Hurons",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rivière du Loup",
    "aliases": [],
    "rank": 7
   },
@@ -58769,6 +61060,15 @@
    "rank": 7
   },
   {
+   "name": "Roggan River",
+   "aliases": [
+    "Roggan",
+    "Bishop Roggan",
+    "Rivière Roggan"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Rohrach",
    "aliases": [],
    "rank": 7
@@ -58784,6 +61084,11 @@
     "Rossona",
     "Rossoni"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Rotach",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -58835,8 +61140,29 @@
    "rank": 7
   },
   {
+   "name": "Rupununi River",
+   "aliases": [
+    "Rupununi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Russell River",
+   "aliases": [
+    "Russell"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Río Grande de Zacapa",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Río Naranjo",
+   "aliases": [
+    "Naranjo River"
+   ],
    "rank": 7
   },
   {
@@ -58892,7 +61218,7 @@
    "name": "Sainte-Anne River",
    "aliases": [
     "Sainte-Anne",
-    "Rivière Sainte-Anne"
+    "rivière Sainte-Anne"
    ],
    "rank": 7
   },
@@ -58906,6 +61232,13 @@
   {
    "name": "Sajna",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sakanila River",
+   "aliases": [
+    "Sakanila"
+   ],
    "rank": 7
   },
   {
@@ -58951,6 +61284,13 @@
    "rank": 7
   },
   {
+   "name": "Salmo River",
+   "aliases": [
+    "Salmo"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Salzböde",
    "aliases": [],
    "rank": 7
@@ -58958,6 +61298,13 @@
   {
    "name": "Salze",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sambas River",
+   "aliases": [
+    "Sambas"
+   ],
    "rank": 7
   },
   {
@@ -59012,6 +61359,27 @@
    "rank": 7
   },
   {
+   "name": "Sandrananta River",
+   "aliases": [
+    "Sandrananta"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sankh River",
+   "aliases": [
+    "Sankh"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Santa Fe River",
+   "aliases": [
+    "Santa Fe"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Santa Maria River",
    "aliases": [
     "Santa Maria",
@@ -59027,7 +61395,10 @@
     "Rio Santa Rosa",
     "Rio Santa Ines",
     "Purisima River",
-    "Rio De Calaguasa"
+    "Rio De Calaguasa",
+    "La Purisima River",
+    "Rio de Santa Rosa",
+    "Rio de Santa Ynes"
    ],
    "rank": 7
   },
@@ -59035,6 +61406,13 @@
    "name": "Sanya River",
    "aliases": [
     "Sanya"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sapucaí River",
+   "aliases": [
+    "Sapucaí"
    ],
    "rank": 7
   },
@@ -59051,9 +61429,23 @@
    "rank": 7
   },
   {
+   "name": "Sauce Chico River",
+   "aliases": [
+    "Sauce Chico"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Saugeen River",
    "aliases": [
     "Saugeen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Savage River",
+   "aliases": [
+    "Savage"
    ],
    "rank": 7
   },
@@ -59090,6 +61482,13 @@
   {
    "name": "Schiltach",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schinoasa River",
+   "aliases": [
+    "Schinoasa"
+   ],
    "rank": 7
   },
   {
@@ -59157,6 +61556,14 @@
    "rank": 7
   },
   {
+   "name": "Seetha River",
+   "aliases": [
+    "Seetha",
+    "Sitha"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Seiçal River",
    "aliases": [
     "Seiçal"
@@ -59171,6 +61578,14 @@
    "rank": 7
   },
   {
+   "name": "Seki River",
+   "aliases": [
+    "Seki",
+    "Sekikawa River"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Selbbach",
    "aliases": [],
    "rank": 7
@@ -59178,6 +61593,13 @@
   {
    "name": "Selemnos",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Selja",
+   "aliases": [
+    "Selja River"
+   ],
    "rank": 7
   },
   {
@@ -59253,10 +61675,24 @@
    "rank": 7
   },
   {
+   "name": "Shingashi River",
+   "aliases": [
+    "Shingashi",
+    "Shinkashi River"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Shirakawa River",
    "aliases": [
-    "Shirakawa"
+    "Shirakawa",
+    "Shira River"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Shohimardonsoy",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -59325,9 +61761,23 @@
    "rank": 7
   },
   {
+   "name": "Sipapo River",
+   "aliases": [
+    "Sipapo"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Siparuni River",
    "aliases": [
     "Siparuni"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sirhowy River",
+   "aliases": [
+    "Sirhowy"
    ],
    "rank": 7
   },
@@ -59340,6 +61790,13 @@
    "name": "Skrwa Prawa",
    "aliases": [
     "Skrwa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Skwentna River",
+   "aliases": [
+    "Skwentna"
    ],
    "rank": 7
   },
@@ -59360,6 +61817,13 @@
   {
    "name": "Soestbach",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sokuluk",
+   "aliases": [
+    "Sokuluk River"
+   ],
    "rank": 7
   },
   {
@@ -59412,6 +61876,14 @@
    "aliases": [
     "Sorocaba",
     "Rio Sorocaba"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Soto La Marina River",
+   "aliases": [
+    "Soto La Marina",
+    "Río Soto La Marina"
    ],
    "rank": 7
   },
@@ -59483,7 +61955,9 @@
     "Stilaguamish River",
     "Stillaquamish River",
     "Stalukahamish River",
-    "Steilaguamish River"
+    "Steilaguamish River",
+    "Sto-luck-wampsh River",
+    "Stoh-luk-whahmpsh River"
    ],
    "rank": 7
   },
@@ -59540,6 +62014,19 @@
    "rank": 7
   },
   {
+   "name": "Sunter River",
+   "aliases": [
+    "Sunter",
+    "Kali Sunter"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Surna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Surutú River",
    "aliases": [
     "Surutú"
@@ -59584,6 +62071,13 @@
    "rank": 7
   },
   {
+   "name": "Swartkops River",
+   "aliases": [
+    "Swartkops"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Swist",
    "aliases": [
     "Swistbach"
@@ -59620,10 +62114,38 @@
    "rank": 7
   },
   {
+   "name": "Słudwia",
+   "aliases": [
+    "Słudwia River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tabalong River",
+   "aliases": [
+    "Tabalong"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tahakopa River",
+   "aliases": [
+    "Tahakopa"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Tahuamanu River",
    "aliases": [
     "Tahuamanu",
     "Río Tahuamanu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Takatsu River",
+   "aliases": [
+    "Takatsu"
    ],
    "rank": 7
   },
@@ -59635,12 +62157,24 @@
    "rank": 7
   },
   {
+   "name": "Tamborasi River",
+   "aliases": [
+    "Tamborasi"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Tancheon",
    "aliases": [],
    "rank": 7
   },
   {
    "name": "Tanger",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tanjaro",
    "aliases": [],
    "rank": 7
   },
@@ -59659,8 +62193,47 @@
    "rank": 7
   },
   {
+   "name": "Taraíra River",
+   "aliases": [
+    "Taraíra",
+    "Traíra River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tarra River",
+   "aliases": [
+    "Tarra"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tarvagatai River",
+   "aliases": [
+    "Tarvagatai",
+    "Tarvagatayn Gol"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Taskan",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tatsuta River",
+   "aliases": [
+    "Tatsuta",
+    "Tatsuta Gawa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tecolutla River",
+   "aliases": [
+    "Tecolutla",
+    "Río Tecolutla"
+   ],
    "rank": 7
   },
   {
@@ -59686,6 +62259,13 @@
    "rank": 7
   },
   {
+   "name": "Telen River",
+   "aliases": [
+    "Telen"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Tembeling River",
    "aliases": [
     "Tembeling"
@@ -59707,6 +62287,13 @@
   {
    "name": "Tenna",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Terekhol River",
+   "aliases": [
+    "Terekhol"
+   ],
    "rank": 7
   },
   {
@@ -59744,6 +62331,13 @@
    "rank": 7
   },
   {
+   "name": "Thuli Bheri River",
+   "aliases": [
+    "Thuli Bheri"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Tikych",
    "aliases": [],
    "rank": 7
@@ -59757,6 +62351,20 @@
    "rank": 7
   },
   {
+   "name": "Tinau",
+   "aliases": [
+    "Tinau River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tirur River",
+   "aliases": [
+    "Tirur"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Tittabawassee River",
    "aliases": [
     "Tittabawassee"
@@ -59764,7 +62372,26 @@
    "rank": 7
   },
   {
+   "name": "Toms River",
+   "aliases": [
+    "Toms"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tonalá River",
+   "aliases": [
+    "Tonalá"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Topčiderka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Trettach",
    "aliases": [],
    "rank": 7
   },
@@ -59776,7 +62403,17 @@
    "rank": 7
   },
   {
+   "name": "Trkmanka",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Trnava",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Trnovac",
    "aliases": [],
    "rank": 7
   },
@@ -59798,10 +62435,22 @@
    "rank": 7
   },
   {
+   "name": "Trà Khúc River",
+   "aliases": [
+    "Trà Khúc"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Três Forquilhas River",
    "aliases": [
     "Três Forquilhas"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Tsaratsar",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -59819,6 +62468,11 @@
    "rank": 7
   },
   {
+   "name": "Tujunga Wash",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Tukituki River",
    "aliases": [
     "Tukituki"
@@ -59833,9 +62487,29 @@
    "rank": 7
   },
   {
+   "name": "Tully River",
+   "aliases": [
+    "Tully"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tundik",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Turgeon River",
    "aliases": [
     "Turgeon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Turiaçu River",
+   "aliases": [
+    "Turiaçu",
+    "Rio Turiaçu"
    ],
    "rank": 7
   },
@@ -59855,9 +62529,35 @@
    "rank": 7
   },
   {
+   "name": "Tuxpan River",
+   "aliases": [
+    "Tuxpan"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Tysmenytsia",
    "aliases": [
     "Tysmenytsya"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tywa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Távora River",
+   "aliases": [
+    "Távora"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tüp",
+   "aliases": [
+    "Tyup River"
    ],
    "rank": 7
   },
@@ -59906,6 +62606,11 @@
    "rank": 7
   },
   {
+   "name": "Ulakhan-Kyuegyulyur",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Ulvich",
    "aliases": [],
    "rank": 7
@@ -59913,6 +62618,13 @@
   {
    "name": "Umpfer",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Unalakleet River",
+   "aliases": [
+    "Unalakleet"
+   ],
    "rank": 7
   },
   {
@@ -59930,8 +62642,31 @@
    "rank": 7
   },
   {
+   "name": "Uppala River",
+   "aliases": [
+    "Uppala"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Urqu Jawira",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Urr Water",
+   "aliases": [
+    "Uisge Oire",
+    "Abhainn Oire"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Urucuia River",
+   "aliases": [
+    "Urucuia",
+    "Rio Urucuia"
+   ],
    "rank": 7
   },
   {
@@ -60007,6 +62742,13 @@
    "rank": 7
   },
   {
+   "name": "Vamanapuram River",
+   "aliases": [
+    "Vamanapuram"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Varbitsa",
    "aliases": [],
    "rank": 7
@@ -60017,9 +62759,52 @@
    "rank": 7
   },
   {
+   "name": "Vasai Creek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Vaser",
    "aliases": [
     "Vaser River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vaza-Barris River",
+   "aliases": [
+    "Vaza-Barris",
+    "Rio Vasa Barris"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vedder River",
+   "aliases": [
+    "Vedder",
+    "Chilliwack River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vergara River",
+   "aliases": [
+    "Vergara"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vermilion River",
+   "aliases": [
+    "Vermilion"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vermillon River",
+   "aliases": [
+    "Vermillon",
+    "Rivière Vermillon"
    ],
    "rank": 7
   },
@@ -60061,6 +62846,31 @@
    "rank": 7
   },
   {
+   "name": "Vrljika",
+   "aliases": [
+    "Vrlika",
+    "Vrljika River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wadi Radd",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wadi Watir",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wadi al-Malik",
+   "aliases": [
+    "Wadi al-Melik"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Wagensteigbach",
    "aliases": [],
    "rank": 7
@@ -60068,6 +62878,13 @@
   {
    "name": "Wahnbach",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Waiho River",
+   "aliases": [
+    "Waiho"
+   ],
    "rank": 7
   },
   {
@@ -60082,6 +62899,13 @@
    "name": "Waipara River",
    "aliases": [
     "Waipara"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Waipu River",
+   "aliases": [
+    "Waipu"
    ],
    "rank": 7
   },
@@ -60112,8 +62936,22 @@
    "rank": 7
   },
   {
+   "name": "Walnut River",
+   "aliases": [
+    "Walnut"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Wandse",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wanquan River",
+   "aliases": [
+    "Wanquan"
+   ],
    "rank": 7
   },
   {
@@ -60139,6 +62977,15 @@
    "aliases": [
     "Waswanipi",
     "Rivière Waswanipi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Water of Ken",
+   "aliases": [
+    "Uisge Chàin",
+    "Uisge Chein",
+    "Polvaddoch Burn"
    ],
    "rank": 7
   },
@@ -60239,11 +63086,38 @@
    "rank": 7
   },
   {
+   "name": "Whataroa River",
+   "aliases": [
+    "Whataroa",
+    "Wataroa River"
+   ],
+   "rank": 7
+  },
+  {
    "name": "White Salmon River",
    "aliases": [
     "White Salmon",
     "Nikepun",
     "Canoe Creek"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Whitemouth River",
+   "aliases": [
+    "Whitemouth"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Whitemud Creek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Whiteshell River",
+   "aliases": [
+    "Whiteshell"
    ],
    "rank": 7
   },
@@ -60260,6 +63134,13 @@
   {
    "name": "Wienbeck",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wilberforce River",
+   "aliases": [
+    "Wilberforce"
+   ],
    "rank": 7
   },
   {
@@ -60282,6 +63163,14 @@
   {
    "name": "Wilde Rodach",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wilkin River",
+   "aliases": [
+    "Wilkin",
+    "Ōtānenui"
+   ],
    "rank": 7
   },
   {
@@ -60325,10 +63214,23 @@
    "rank": 7
   },
   {
+   "name": "Wątok",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Xapuri River",
    "aliases": [
     "Xapuri",
     "Rio Xapuri"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Xiaoqing River",
+   "aliases": [
+    "Xiaoqing",
+    "Xiaoqing He"
    ],
    "rank": 7
   },
@@ -60341,9 +63243,41 @@
    "rank": 7
   },
   {
+   "name": "Yadenitsa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yapola River",
+   "aliases": [
+    "Yapola"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Yass River",
    "aliases": [
     "Yass"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yasuní River",
+   "aliases": [
+    "Yasuní",
+    "Río Yasuní"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yavero River",
+   "aliases": [
+    "Yavero",
+    "Río Yavero",
+    "Río Mapacho",
+    "Mapacho River",
+    "Río Paucartambo",
+    "Paucartambo River"
    ],
    "rank": 7
   },
@@ -60376,6 +63310,13 @@
    "rank": 7
   },
   {
+   "name": "Ylig River",
+   "aliases": [
+    "Ylig"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Yron",
    "aliases": [
     "Ruisseau l'Yron"
@@ -60390,12 +63331,41 @@
    "rank": 7
   },
   {
+   "name": "Yura River",
+   "aliases": [
+    "Yura"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yuruarí River",
+   "aliases": [
+    "Yuruarí",
+    "Río Yuruarí"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Zaber",
    "aliases": [],
    "rank": 7
   },
   {
+   "name": "Zadié River",
+   "aliases": [
+    "Zadié",
+    "Djadié",
+    "Zadia River"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Zadrna",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zagożdżonka",
    "aliases": [],
    "rank": 7
   },
@@ -60408,6 +63378,39 @@
    "name": "Zangmar River",
    "aliases": [
     "Zangmar"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Zdobnice",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zelina",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zharly",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zhygulyanka",
+   "aliases": [
+    "Darahabuž",
+    "Žyhulanka",
+    "Dorogobuzh",
+    "Darahabuzh",
+    "Žyhulianka"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Zhymyky",
+   "aliases": [
+    "Zhimyky"
    ],
    "rank": 7
   },
@@ -60453,11 +63456,30 @@
    "rank": 7
   },
   {
+   "name": "Čudnić",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ōpārara River",
+   "aliases": [
+    "Ōpārara"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Ōpāwaho / Heathcote River",
    "aliases": [
     "Ōpāwaho / Heathcote",
     "Heathcote River",
     "Heathcote River / Ōpāwaho"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ōrere River",
+   "aliases": [
+    "Ōrere"
    ],
    "rank": 7
   },
@@ -60473,6 +63495,2643 @@
    "aliases": [
     "Șușița River"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Aa of Weerijs",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Abhar River",
+   "aliases": [
+    "Abhar",
+    "Abhar Rūd",
+    "Rūdkhāneh-ye Abhar"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Abucea",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aguasabon River",
+   "aliases": [
+    "Aguasabon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ahler Bruchgraben",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ahlersbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ahne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aist",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alsea River",
+   "aliases": [
+    "Alsea"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Alte Emscher",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Alte Schwentine",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Altefeld",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Amiskwi River",
+   "aliases": [
+    "Amiskwi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Andelsbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Andersons Creek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Andreafsky River",
+   "aliases": [
+    "Andreafsky"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ankerbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Annenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arapey Chico River",
+   "aliases": [
+    "Arapey Chico"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Armanda River",
+   "aliases": [
+    "Armanda"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Armuthsbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Arpe",
+   "aliases": [
+    "Brachter Bach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Arroyo Chapicuy Grande",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Aschbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Asinaro",
+   "aliases": [
+    "Assinarus"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Auma",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bazhang River",
+   "aliases": [
+    "Bazhang",
+    "Bazhang Xi"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Beibuschbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Beigang River",
+   "aliases": [
+    "Beigang"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Berner Au",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bessenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bian River",
+   "aliases": [
+    "Bian",
+    "Wai Bian",
+    "Bien River",
+    "Bian-rivier",
+    "Mbian River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bibers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bieberbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Big Badja River",
+   "aliases": [
+    "Big Badja"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Birch Creek",
+   "aliases": [
+    "Ikhèenjik River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Birkigsbach",
+   "aliases": [
+    "Näßlichbach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Birrie River",
+   "aliases": [
+    "Birrie"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bizzenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Black Fork",
+   "aliases": [
+    "Black Fork Cheat River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Blackwater River",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blankenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Blinde Rot",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bluff River",
+   "aliases": [
+    "Bluff"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bombala River",
+   "aliases": [
+    "Bombala"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bonang River",
+   "aliases": [
+    "Bonang"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bonasila River",
+   "aliases": [
+    "Bonasila"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Borlasbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bos",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bottwar",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Boulder River",
+   "aliases": [
+    "Boulder"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bowen River",
+   "aliases": [
+    "Bowen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bowman River",
+   "aliases": [
+    "Bowman"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bramau",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bramschebach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bredbo River",
+   "aliases": [
+    "Bredbo"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Breitenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Bresenitz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Brombach",
+   "aliases": [
+    "Brambach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Bühler",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Calcurrupe River",
+   "aliases": [
+    "Calcurrupe"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Campbells River",
+   "aliases": [
+    "Campbells"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cance",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chaise",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chamangá River",
+   "aliases": [
+    "Chamangá",
+    "Arroyo de Chamangá"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Charley River",
+   "aliases": [
+    "Charley"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chehalis River",
+   "aliases": [
+    "Chehalis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chepinska reka",
+   "aliases": [
+    "Chepinska river"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chichester River",
+   "aliases": [
+    "Chichester"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chilikadrotna River",
+   "aliases": [
+    "Chilikadrotna"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chillisquaque Creek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Chutine River",
+   "aliases": [
+    "Chutine"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Coldstream River",
+   "aliases": [
+    "Coldstream"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Coleen River",
+   "aliases": [
+    "Coleen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Coliban River",
+   "aliases": [
+    "Coliban"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Comoro River",
+   "aliases": [
+    "Comoro"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Coongan River",
+   "aliases": [
+    "Coongan"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cooplacurripa River",
+   "aliases": [
+    "Cooplacurripa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Corang River",
+   "aliases": [
+    "Corang"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Cordeaux River",
+   "aliases": [
+    "Cordeaux"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Coscile",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Couze",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cowan Creek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cree River",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cul de Sac River",
+   "aliases": [
+    "Cul de Sac"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Darmühlenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dauphin River",
+   "aliases": [
+    "Dauphin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dearborn River",
+   "aliases": [
+    "Dearborn"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dee River",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Deep Creek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Delatite River",
+   "aliases": [
+    "Delatite"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Derenbach",
+   "aliases": [
+    "Dehren-Bach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dichbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dischmabach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Do Hezar River",
+   "aliases": [
+    "Do Hezar"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dobrach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dorfen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dornmühlenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dosewallips River",
+   "aliases": [
+    "Dosewallips",
+    "Dosewalips River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dranse d'Abondance",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dreierwalder Aa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Drusel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Dry River",
+   "aliases": [
+    "Dry"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Dunham River",
+   "aliases": [
+    "Dunham"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Düpenau",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Düsedieksbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Edelbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ehlbeck",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eichelbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eickumer Mühlenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eidselva",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eine",
+   "aliases": [
+    "Eine river"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Eistringhauser Bach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ellerbrockgraben",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Elte",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Elvire River",
+   "aliases": [
+    "Elvire"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Engstlige",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Entella",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Espe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ette",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Exter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Eyb",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fallbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Feldkahl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fintau",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flambeau River",
+   "aliases": [
+    "Flambeau"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Flehbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Flörsbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Fontas River",
+   "aliases": [
+    "Fontas"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Fording River",
+   "aliases": [
+    "Fording"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Füllbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gaißa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Galena River",
+   "aliases": [
+    "Galena"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gansbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gataga River",
+   "aliases": [
+    "Gataga"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gaulbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Geißler",
+   "aliases": [
+    "Geißlers-Bach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Genkel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gewinghauser Bach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gießgraben",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gillbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gimmlitz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ginsbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Girnitz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Glattbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Glimke",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gollach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gose Elbe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Grennelbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gronau",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Große Lößnitz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Großer Dieckfluss",
+   "aliases": [
+    "Großer Dieckriver"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Großer Landgraben",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gründleinsbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gull River",
+   "aliases": [
+    "Gull"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Gundbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Gurghiu",
+   "aliases": [
+    "Gurghiu River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Göttchesbach",
+   "aliases": [
+    "Götgesbach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Haferbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Haller",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Harkenbäk",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Harlebach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hartbach",
+   "aliases": [
+    "Reichersberger Bach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hasel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Haselbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hasselbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Heesbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Heidenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Heilsbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hellgraben",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hensbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Heubach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hitziger Lochgraben",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hodzana River",
+   "aliases": [
+    "Hodzana"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hohlenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Holtebach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Holzape",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hombach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Horloff",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Horn",
+   "aliases": [
+    "Hornbach",
+    "River Horn/Hornbach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hunnselva",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Hwang River",
+   "aliases": [
+    "Hwang"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Hürbe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ihle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ihne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ilgenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Infulene River",
+   "aliases": [
+    "Infulene"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Isis River",
+   "aliases": [
+    "Isis"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jajrud",
+   "aliases": [
+    "Jajrud River",
+    "Jajrood River",
+    "Rūdkhāneh-ye Jājrūd"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jamieson River",
+   "aliases": [
+    "Jamieson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jauer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kachess River",
+   "aliases": [
+    "Kachess",
+    "Mineral Creek",
+    "Ka-ches River",
+    "Karizeez River",
+    "Katchass River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kalle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kaltenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kantishna River",
+   "aliases": [
+    "Kantishna"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Karlinbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Katzbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Katzenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kertelbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kikafu River",
+   "aliases": [
+    "Kikafu"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Killbuck Creek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kiso Three Rivers",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kleebach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kleine Ammer",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kleine Enz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kleine Henne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kleine Kahl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kleine Pyra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kleine Örtze",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kleiner Koserbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Klosterbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Knockster Tief",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kohlbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Kokosing River",
+   "aliases": [
+    "Kokosing"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Koserbach",
+   "aliases": [
+    "Koser"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kowmung River",
+   "aliases": [
+    "Kowmung"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Krebsbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Krippenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Krummes Wasser",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Krähenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Köllerbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Königsseer Ache",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lac qui Parle River",
+   "aliases": [
+    "Lac qui Parle"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Laisbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lansdowne River",
+   "aliases": [
+    "Lansdowne"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lato",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Latrop",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Laufach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Laxbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lein",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Leiße",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lemp",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Levensau",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lierbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Linnenbeeke",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Linnepe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lippinghauser Bach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lištica",
+   "aliases": [
+    "Brina",
+    "Lištica River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ljanselva",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lockyer Creek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lone",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Loopebach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lopau",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lossa",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lottbek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lucie River",
+   "aliases": [
+    "Lucie"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lyre River",
+   "aliases": [
+    "Lyre",
+    "River Lyre",
+    "Rio de Cuesta"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Lörmecke",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Lüder",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mahoning River",
+   "aliases": [
+    "Mahoning"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mahood River",
+   "aliases": [
+    "Mahood"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Malefinkbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Manitou River",
+   "aliases": [
+    "Manitou"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Marpe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Maryland River",
+   "aliases": [
+    "Maryland"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Medebach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mehde-Aue",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Meiße",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Melbbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Metter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Michelbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Michipicoten River",
+   "aliases": [
+    "Michipicoten"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Modenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Moon River",
+   "aliases": [
+    "Moon"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mora Dhansiri River",
+   "aliases": [
+    "Mora Dhansiri"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Morice River",
+   "aliases": [
+    "Morice"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Motschenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Murach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Murbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Murtle River",
+   "aliases": [
+    "Murtle"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mutzbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mußbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Mühlenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Naas River",
+   "aliases": [
+    "Naas"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nahlin River",
+   "aliases": [
+    "Nahlin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Namenlose",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Narran River",
+   "aliases": [
+    "Narran"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nattai River",
+   "aliases": [
+    "Nattai"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nausta",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Neffelbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nehalem River",
+   "aliases": [
+    "Nehalem"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nervia",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Neuwiesenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nicholson River",
+   "aliases": [
+    "Nicholson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nicolum River",
+   "aliases": [
+    "Nicolum"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nicomekl River",
+   "aliases": [
+    "Nicomekl"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nohain",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Nooksack River",
+   "aliases": [
+    "Nooksack",
+    "Nooksak River",
+    "Nooksahk River",
+    "Nootsack River",
+    "Nooksachk River",
+    "Nooksacht River",
+    "Nootsachk River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nordbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "North Santiam River",
+   "aliases": [
+    "North Santiam"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nowendoc River",
+   "aliases": [
+    "Nowendoc"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Nymboida River",
+   "aliases": [
+    "Nymboida"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Oban River",
+   "aliases": [
+    "Oban"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Obed River",
+   "aliases": [
+    "Obed"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Oberbek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Obernau",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Oese",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ogoki River",
+   "aliases": [
+    "Ogoki"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ohebach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ohlenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ohra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Olinda Creek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Olmes",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Opawica River",
+   "aliases": [
+    "Rivière Opawica"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Orpe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Orroral River",
+   "aliases": [
+    "Orroral"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Orvanne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ostbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ostenau",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ottersbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ozanne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pages River",
+   "aliases": [
+    "Pages"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pantanoso Creek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Peene Becque",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pfitscher Bach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Pompton River",
+   "aliases": [
+    "Pompton"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Powell River",
+   "aliases": [
+    "Powell"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Pran Buri River",
+   "aliases": [
+    "Pran Buri",
+    "Mae Nam Pran Buri"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Premich",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Prim",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Radegast",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ragöse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rankbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ransbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ravine du Sud",
+   "aliases": [
+    "Ravine River",
+    "La Ravine du Sud",
+    "Ravine du Sud River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Red Mulde",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Redwillow River",
+   "aliases": [
+    "Redwillow"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Reiherstieg",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rein da Tuma",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rengse",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Repe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ribeira da Garça",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ridnauner Bach",
+   "aliases": [
+    "Mareiter Bach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rinderbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "River Gilpin",
+   "aliases": [
+    "Gilpin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "River Rouge",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "River Yarrow",
+   "aliases": [
+    "Yarrow"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rivière du Nord",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Robson River",
+   "aliases": [
+    "Robson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rodenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rodenbek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rodil",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rohrbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rotes Wasser",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rotla",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rumbach",
+   "aliases": [
+    "Ruhm Bach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Rządza",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Râul Negru",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Rötelbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sagittario",
+   "aliases": [
+    "Sagittario River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Salwey",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Salz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Salzwedeler Dumme",
+   "aliases": [
+    "Dumme",
+    "Salzwedel Dumme"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sardab River",
+   "aliases": [
+    "Sardab"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Satkula",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sauerbornsbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Scherzach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schierenbeke",
+   "aliases": [
+    "Schierenbeeke"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Schlaube",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schlenze",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schlingenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schmiech",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schorte",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schwartau",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schwarzenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schweina",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schwelme",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Schwippe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Scott River",
+   "aliases": [
+    "Scott"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Seebach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Seebek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sehma",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Seidewitz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Seltenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sengbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sennebach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sessera",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Shaw River",
+   "aliases": [
+    "Shaw"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Siede",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sikanni Chief River",
+   "aliases": [
+    "Sikanni Chief"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Simpson River",
+   "aliases": [
+    "Simpson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sims",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sindelbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sittenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sol Duc River",
+   "aliases": [
+    "Sol Duc",
+    "Sohduck River",
+    "Solduck River",
+    "Soleduc River",
+    "Soleauck River",
+    "Soleduck River",
+    "Sole-ee-tuck River"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Solz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sommerkahl",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sonoita Creek",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sophienfließ",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sorge",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "South Fork Flathead River",
+   "aliases": [
+    "South Fork Flathead"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Speltach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Starzel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stege and Waidbach",
+   "aliases": [
+    "Waidbach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Steinagger",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Steinebach",
+   "aliases": [
+    "Steinau-Bach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Straßbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Strona di Mosso",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Strona di Postua",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Styx",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Stöbber",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Sulzbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Susan River",
+   "aliases": [
+    "Susan",
+    "Susan River, Queensland",
+    "Susan River, Queensland, Australia"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Sédelle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Süderelbe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tartagine",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Teinach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Theel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Thyra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Tiffin River",
+   "aliases": [
+    "Tiffin"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Toconce River",
+   "aliases": [
+    "Toconce"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Uhlenbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Untere Steinach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Urselbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Verdura",
+   "aliases": [
+    "Sosio"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Veybach",
+   "aliases": [
+    "Feybach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Vissel",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vlattener Bach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Vorbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Waldangelbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wanne",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Warren River",
+   "aliases": [
+    "Warren"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Watter",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wehebach",
+   "aliases": [
+    "Weh-Bach"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Weiße Laber",
+   "aliases": [
+    "Weiße Laaber"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Welplagebach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Weltersbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Welzbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wenkbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Werbe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Werschbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Westaue",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Westbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Whakapapa River",
+   "aliases": [
+    "Whakapapa"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Wickerbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wiebach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wiera",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Willicher Fleuth",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wisenta",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Woblitz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wohra",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wolfach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wolfsteiner Ohe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wollbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wołosaty",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wublitz",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Wustrower Dumme",
+   "aliases": [
+    "Wustrow Dumme"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yangjaecheon",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Yarrowitch River",
+   "aliases": [
+    "Yarrowitch"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yea River",
+   "aliases": [
+    "Yea"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Yeso River",
+   "aliases": [
+    "Yeso"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Zentbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ziethe",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zillierbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zimmerbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zipfelbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zipser Mühlbach",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Zwester Ohm",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Złota",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Ängesån",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Öse",
+   "aliases": [],
    "rank": 7
   }
  ],

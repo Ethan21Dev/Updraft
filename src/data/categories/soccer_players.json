@@ -2,7 +2,7 @@
  "id": "soccer_players",
  "prompt": "Name a soccer player",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "Neymar",
@@ -35432,6 +35432,7 @@
     "Abdul Fatawu Issahak",
     "Abdul Fataw Issahaku",
     "Issahaku Abdul Fataw",
+    "Abdul Fatawu Issahaku",
     "Fatawu"
    ],
    "rank": 7
@@ -67285,6 +67286,7 @@
     "Mykyta Rukavytsya",
     "Nikita Vadimovich Rukavitsa",
     "Mykyta Vadymovych Rukavytsia",
+    "Mykyta Vadymovych Rukavytsya",
     "Rukavytsya"
    ],
    "rank": 7

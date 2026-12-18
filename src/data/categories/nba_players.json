@@ -2,7 +2,7 @@
  "id": "nba_players",
  "prompt": "Name an NBA player",
  "source": "English Wikipedia lists, page views (last 60 days) and language counts; Wikidata for the deep tail",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "answers": [
   {
    "name": "LeBron James",
@@ -270,15 +270,6 @@
    "rank": 1
   },
   {
-   "name": "James Harden",
-   "aliases": [
-    "@jharden13",
-    "Harden, James",
-    "Harden"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Nikola Jokić",
    "aliases": [
     "Joker",
@@ -291,6 +282,15 @@
     "To nije moj Božić",
     "It's not my Christmas",
     "Jokić"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "James Harden",
+   "aliases": [
+    "@jharden13",
+    "Harden, James",
+    "Harden"
    ],
    "rank": 1
   },
@@ -418,18 +418,6 @@
    "rank": 1
   },
   {
-   "name": "Yao Ming",
-   "aliases": [
-    "Yow Ming",
-    "Yoa ming",
-    "Yao Meng",
-    "Colin Pine",
-    "Yao Zhiyuan",
-    "Ming"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Damian Lillard",
    "aliases": [
     "Dame",
@@ -445,6 +433,18 @@
     "Lillard, Damian",
     "Different On Levels the Lord Allowed",
     "Lillard"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Yao Ming",
+   "aliases": [
+    "Yow Ming",
+    "Yoa ming",
+    "Yao Meng",
+    "Colin Pine",
+    "Yao Zhiyuan",
+    "Ming"
    ],
    "rank": 1
   },
@@ -519,17 +519,6 @@
    "rank": 1
   },
   {
-   "name": "Karl Malone",
-   "aliases": [
-    "Carl Malone",
-    "Malone, Karl",
-    "Mailman Malone",
-    "Karl Anthony Malone",
-    "Karl \"the Mailman\" Malone"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Tim Duncan",
    "aliases": [
     "Timmy D",
@@ -541,6 +530,17 @@
     "Tim Theodore Duncan",
     "Timothy Theodore Duncan",
     "Duncan"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Karl Malone",
+   "aliases": [
+    "Carl Malone",
+    "Malone, Karl",
+    "Mailman Malone",
+    "Karl Anthony Malone",
+    "Karl \"the Mailman\" Malone"
    ],
    "rank": 1
   },
@@ -630,6 +630,15 @@
    "rank": 1
   },
   {
+   "name": "Jaylen Brown",
+   "aliases": [
+    "Jalen Brown",
+    "Jaylin Brown",
+    "Brown, Jaylen"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Dirk Nowitzki",
    "aliases": [
     "Dirk",
@@ -647,15 +656,6 @@
     "Dirk Nowitzski",
     "Helga Bredenbröcker",
     "Dirk Werner Nowitzki"
-   ],
-   "rank": 1
-  },
-  {
-   "name": "Jaylen Brown",
-   "aliases": [
-    "Jalen Brown",
-    "Jaylin Brown",
-    "Brown, Jaylen"
    ],
    "rank": 1
   },
@@ -754,6 +754,18 @@
    "rank": 1
   },
   {
+   "name": "Derrick Rose",
+   "aliases": [
+    "DRose",
+    "Derek Rose",
+    "Derrek Rose",
+    "Rose, Derrick",
+    "Derrick Martell Rose",
+    "The Windy City Assassin"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Peja Stojaković",
    "aliases": [
     "Predrag Kinis",
@@ -780,18 +792,6 @@
     "Lin, Jeremy",
     "Jeremie Lin",
     "Jeremy Shu-How Lin"
-   ],
-   "rank": 1
-  },
-  {
-   "name": "Derrick Rose",
-   "aliases": [
-    "DRose",
-    "Derek Rose",
-    "Derrek Rose",
-    "Rose, Derrick",
-    "Derrick Martell Rose",
-    "The Windy City Assassin"
    ],
    "rank": 1
   },
@@ -898,20 +898,6 @@
    "rank": 1
   },
   {
-   "name": "Julius Erving",
-   "aliases": [
-    "Dr j",
-    "Dr Jay",
-    "Julius Irving",
-    "Erving, Julius",
-    "Julius W. Erving",
-    "Julius Winfield Erving",
-    "Julius Winfield Erving II",
-    "Erving"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Amar'e Stoudemire",
    "aliases": [
     "Amar'e",
@@ -923,6 +909,20 @@
     "Amare Carsares Stoudemire",
     "Amar'e Carsares Jehoshaphat Stoudemire",
     "Stoudemire"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Julius Erving",
+   "aliases": [
+    "Dr j",
+    "Dr Jay",
+    "Julius Irving",
+    "Erving, Julius",
+    "Julius W. Erving",
+    "Julius Winfield Erving",
+    "Julius Winfield Erving II",
+    "Erving"
    ],
    "rank": 1
   },
@@ -1150,20 +1150,20 @@
    "rank": 1
   },
   {
+   "name": "Dražen Petrović",
+   "aliases": [
+    "Drazen Petrovich",
+    "Petrović"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Paul Pierce",
    "aliases": [
     "Paul Peirce",
     "Pierce, Paul",
     "Paul Anthony Pierce",
     "Pierce"
-   ],
-   "rank": 1
-  },
-  {
-   "name": "Dražen Petrović",
-   "aliases": [
-    "Drazen Petrovich",
-    "Petrović"
    ],
    "rank": 1
   },
@@ -1534,6 +1534,14 @@
    "rank": 1
   },
   {
+   "name": "Brook Lopez",
+   "aliases": [
+    "Brooke Lopez",
+    "Lopez, Brook"
+   ],
+   "rank": 1
+  },
+  {
    "name": "Manu Ginóbili",
    "aliases": [
     "Ginobli",
@@ -1544,14 +1552,6 @@
     "Emanuel David Ginobili",
     "Emanuel David Ginóbili Maccari",
     "Ginóbili"
-   ],
-   "rank": 1
-  },
-  {
-   "name": "Brook Lopez",
-   "aliases": [
-    "Brooke Lopez",
-    "Lopez, Brook"
    ],
    "rank": 1
   },
@@ -1619,6 +1619,15 @@
    "aliases": [
     "Hill, Grant",
     "Hill"
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Rick Fox",
+   "aliases": [
+    "Fox, Rick",
+    "Ulrich Alexander Fox",
+    "Ulrich Alexander \"Rick\" Fox"
    ],
    "rank": 1
   },
@@ -1698,15 +1707,6 @@
    "rank": 1
   },
   {
-   "name": "Rick Fox",
-   "aliases": [
-    "Fox, Rick",
-    "Ulrich Alexander Fox",
-    "Ulrich Alexander \"Rick\" Fox"
-   ],
-   "rank": 1
-  },
-  {
    "name": "Deni Avdija",
    "aliases": [
     "Avdija"
@@ -1723,8 +1723,7 @@
   {
    "name": "Ron Harper",
    "aliases": [
-    "Harper, Ron",
-    "Harper"
+    "Harper, Ron"
    ],
    "rank": 1
   },
@@ -2413,14 +2412,6 @@
    "rank": 2
   },
   {
-   "name": "Tobias Harris",
-   "aliases": [
-    "Harris, Tobias",
-    "Harris"
-   ],
-   "rank": 2
-  },
-  {
    "name": "Josh Hart",
    "aliases": [
     "Josh Heart",
@@ -2437,6 +2428,14 @@
     "Elhadji Fall",
     "Elhadji Tacko Fall",
     "Fall"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tobias Harris",
+   "aliases": [
+    "Harris, Tobias",
+    "Harris"
    ],
    "rank": 2
   },
@@ -2529,19 +2528,19 @@
    "rank": 2
   },
   {
-   "name": "J. R. Smith",
-   "aliases": [
-    "Earl Smith III",
-    "Earl \"J. R.\" Smith"
-   ],
-   "rank": 2
-  },
-  {
    "name": "Dillon Brooks",
    "aliases": [
     "Dylan Brooks",
     "Dilon Brooks",
     "Brooks, Dillon"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "J. R. Smith",
+   "aliases": [
+    "Earl Smith III",
+    "Earl \"J. R.\" Smith"
    ],
    "rank": 2
   },
@@ -2818,6 +2817,16 @@
    "rank": 2
   },
   {
+   "name": "Brian Scalabrine",
+   "aliases": [
+    "Scallenge",
+    "Scalabrine",
+    "White Mamba",
+    "Scalabrine, Brian"
+   ],
+   "rank": 2
+  },
+  {
    "name": "CJ McCollum",
    "aliases": [
     "CJ McCallum",
@@ -2826,16 +2835,6 @@
     "C.J. McCollumn",
     "Pull Up with CJ McCollum",
     "McCollum"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Brian Scalabrine",
-   "aliases": [
-    "Scallenge",
-    "Scalabrine",
-    "White Mamba",
-    "Scalabrine, Brian"
    ],
    "rank": 2
   },
@@ -2990,6 +2989,17 @@
    "rank": 2
   },
   {
+   "name": "Jonathan Kuminga",
+   "aliases": [
+    "Kuminga",
+    "Jon Kuminga",
+    "John Kuminga",
+    "Jonathan Cuminga",
+    "Kuminga, Jonathan"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Luol Deng",
    "aliases": [
     "Luol",
@@ -2999,17 +3009,6 @@
     "Lull Deng",
     "Deng, Luol",
     "Deng"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Jonathan Kuminga",
-   "aliases": [
-    "Kuminga",
-    "Jon Kuminga",
-    "John Kuminga",
-    "Jonathan Cuminga",
-    "Kuminga, Jonathan"
    ],
    "rank": 2
   },
@@ -3026,16 +3025,6 @@
    "rank": 2
   },
   {
-   "name": "Jerami Grant",
-   "aliases": [
-    "Jerami",
-    "Jeremi Grant",
-    "Jeramy Grant",
-    "Jeramie Grant"
-   ],
-   "rank": 2
-  },
-  {
    "name": "Zach Edey",
    "aliases": [
     "Zach Edy",
@@ -3045,6 +3034,16 @@
     "Zach Eady",
     "Edey, Zach",
     "Edey"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Jerami Grant",
+   "aliases": [
+    "Jerami",
+    "Jeremi Grant",
+    "Jeramy Grant",
+    "Jeramie Grant"
    ],
    "rank": 2
   },
@@ -3103,19 +3102,19 @@
    "rank": 2
   },
   {
+   "name": "Dejounte Murray",
+   "aliases": [
+    "Dejounte",
+    "Murray, Dejounte"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Kenyon Martin",
    "aliases": [
     "Martin, Kenyon",
     "Kenyon Lee Martin",
     "Martin"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Dejounte Murray",
-   "aliases": [
-    "Dejounte",
-    "Murray, Dejounte"
    ],
    "rank": 2
   },
@@ -3146,6 +3145,17 @@
    "aliases": [
     "Dumars, Joe",
     "Dumars"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Bill Laimbeer",
+   "aliases": [
+    "Laimbeer",
+    "Bill Lambeer",
+    "Bill Lamebeer",
+    "Laimbeer, Bill",
+    "William J. Laimbeer Jr."
    ],
    "rank": 2
   },
@@ -3316,6 +3326,17 @@
    "rank": 2
   },
   {
+   "name": "Zaccharie Risacher",
+   "aliases": [
+    "Zaccharie",
+    "Zachary Risacher",
+    "Zacharie Risacher",
+    "Risacher, Zaccharie",
+    "Risacher"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Brent Barry",
    "aliases": [
     "Brent Berry",
@@ -3329,31 +3350,9 @@
     "Sharif Abdul Rahim",
     "Shareef Abdul-Rahim",
     "Abdur-Rahim, Shareef",
+    "Julius Shareef Abdur-Rahim",
     "Curse of Shareef Abdur-Rahim",
     "Abdur-Rahim"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Zaccharie Risacher",
-   "aliases": [
-    "Zaccharie",
-    "Zachary Risacher",
-    "Zacharie Risacher",
-    "Risacher, Zaccharie",
-    "Risacher"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Spud Webb",
-   "aliases": [
-    "Spud Web",
-    "Webb, Spud",
-    "Anthony Spud Webb",
-    "Anthony Jerome Webb",
-    "Anthony Jerome \"Spud\" Webb",
-    "Webb"
    ],
    "rank": 2
   },
@@ -3370,10 +3369,31 @@
    "rank": 2
   },
   {
+   "name": "Spud Webb",
+   "aliases": [
+    "Spud Web",
+    "Webb, Spud",
+    "Anthony Spud Webb",
+    "Anthony Jerome Webb",
+    "Anthony Jerome \"Spud\" Webb",
+    "Webb"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Evan Turner",
    "aliases": [
     "Turner, Evan",
     "Evan Marcel Turner"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Walker Kessler",
+   "aliases": [
+    "Walker Kesler",
+    "Kessler, Walker",
+    "Kessler"
    ],
    "rank": 2
   },
@@ -3386,15 +3406,6 @@
     "Eaton, Mark",
     "Mark E. Eaton",
     "Eaton"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Walker Kessler",
-   "aliases": [
-    "Walker Kesler",
-    "Kessler, Walker",
-    "Kessler"
    ],
    "rank": 2
   },
@@ -3441,16 +3452,6 @@
    "aliases": [
     "Udoka, Ime",
     "Udoka"
-   ],
-   "rank": 2
-  },
-  {
-   "name": "Bill Laimbeer",
-   "aliases": [
-    "Laimbeer",
-    "Bill Lambeer",
-    "Bill Lamebeer",
-    "Laimbeer, Bill"
    ],
    "rank": 2
   },
@@ -3586,6 +3587,14 @@
    "rank": 2
   },
   {
+   "name": "Donte DiVincenzo",
+   "aliases": [
+    "Dante DiVincenzo",
+    "DiVincenzo"
+   ],
+   "rank": 2
+  },
+  {
    "name": "Sasha Vujačić",
    "aliases": [
     "Saša Vujačič",
@@ -3596,10 +3605,10 @@
    "rank": 2
   },
   {
-   "name": "Donte DiVincenzo",
+   "name": "Jared McCain",
    "aliases": [
-    "Dante DiVincenzo",
-    "DiVincenzo"
+    "Jared Dane McCain",
+    "McCain"
    ],
    "rank": 2
   },
@@ -3715,19 +3724,19 @@
    "rank": 2
   },
   {
-   "name": "Dennis Johnson",
-   "aliases": [
-    "Johnson, Dennis"
-   ],
-   "rank": 2
-  },
-  {
    "name": "Brandon Clarke",
    "aliases": [
     "Branden Clarke",
     "Brandin Clarke",
     "Clarke, Brandon",
     "Clarke"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dennis Johnson",
+   "aliases": [
+    "Johnson, Dennis"
    ],
    "rank": 2
   },
@@ -3741,6 +3750,13 @@
     "Leonard Randolph Wilkens",
     "Leonard Randolph \"Lenny\" Wilkens",
     "Wilkens"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dylan Harper",
+   "aliases": [
+    "Dillon Harper"
    ],
    "rank": 2
   },
@@ -3851,20 +3867,20 @@
    "rank": 2
   },
   {
-   "name": "Tyreke Evans",
-   "aliases": [
-    "Tyreek Evans",
-    "Tyreke Jamir Evans",
-    "Evans"
-   ],
-   "rank": 2
-  },
-  {
    "name": "AJ Dybantsa",
    "aliases": [
     "Dybantsa",
     "Anicet Dybantsa",
     "Anicet \"AJ\" Dybantsa"
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Tyreke Evans",
+   "aliases": [
+    "Tyreek Evans",
+    "Tyreke Jamir Evans",
+    "Evans"
    ],
    "rank": 2
   },
@@ -3913,14 +3929,6 @@
    "rank": 2
   },
   {
-   "name": "Jared McCain",
-   "aliases": [
-    "Jared Dane McCain",
-    "McCain"
-   ],
-   "rank": 2
-  },
-  {
    "name": "Rudy Gay",
    "aliases": [
     "Rudy Carlton Gay",
@@ -3932,10 +3940,9 @@
    "name": "Naz Reid",
    "aliases": [
     "Nazreon",
-    "Nazreon Reid",
-    "Reid"
+    "Nazreon Reid"
    ],
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Monta Ellis",
@@ -3989,15 +3996,15 @@
    "rank": 3
   },
   {
-   "name": "David Lee",
-   "aliases": [],
-   "rank": 3
-  },
-  {
    "name": "Stacey King",
    "aliases": [
     "Ronald Stacey King"
    ],
+   "rank": 3
+  },
+  {
+   "name": "David Lee",
+   "aliases": [],
    "rank": 3
   },
   {
@@ -4040,13 +4047,6 @@
    "aliases": [
     "Richmond, Mitch",
     "Richmond"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Dylan Harper",
-   "aliases": [
-    "Dillon Harper"
    ],
    "rank": 3
   },
@@ -4282,15 +4282,6 @@
    "rank": 3
   },
   {
-   "name": "Marcus Camby",
-   "aliases": [
-    "Camby, Marcus",
-    "Marcus D. Camby",
-    "Camby"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Brandin Podziemski",
    "aliases": [
     "Brandin Podemski",
@@ -4306,18 +4297,20 @@
    "rank": 3
   },
   {
+   "name": "Marcus Camby",
+   "aliases": [
+    "Camby, Marcus",
+    "Marcus D. Camby",
+    "Camby"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Keldon Johnson",
    "aliases": [
     "Keldin Johnson",
     "Kelden Johnson",
     "Keldon Wilder Johnson"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Mike Miller",
-   "aliases": [
-    "Let it fly energy"
    ],
    "rank": 3
   },
@@ -4334,6 +4327,13 @@
     "Hidayet \"Hedo\" Türkoğlu",
     "Hidayet \"Hedo\" Tuerkoglu",
     "Türkoğlu"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Mike Miller",
+   "aliases": [
+    "Let it fly energy"
    ],
    "rank": 3
   },
@@ -4365,21 +4365,21 @@
    "rank": 3
   },
   {
-   "name": "Desmond Bane",
-   "aliases": [
-    "Desmond Bain",
-    "Desmond Baine",
-    "Bane"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Mo Bamba",
    "aliases": [
     "Mohamed Bamba",
     "Mo Fakaba Bamba",
     "Mohamed Fakaba Bamba",
     "Bamba"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Desmond Bane",
+   "aliases": [
+    "Desmond Bain",
+    "Desmond Baine",
+    "Bane"
    ],
    "rank": 3
   },
@@ -4410,6 +4410,13 @@
    "name": "Larry Nance Jr.",
    "aliases": [
     "Nance, Larry Jr."
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Kevin Johnson",
+   "aliases": [
+    "Kevin Maurice Johnson"
    ],
    "rank": 3
   },
@@ -4482,13 +4489,11 @@
    "rank": 3
   },
   {
-   "name": "J. J. Barea",
+   "name": "Stephen Jackson",
    "aliases": [
-    "Jj berea",
-    "José Barea",
-    "Jose Juan Barea",
-    "Jose Juan Barea Mora",
-    "Barea"
+    "S-Jax",
+    "Jackson, Stephen",
+    "Stephen Jesse Jackson"
    ],
    "rank": 3
   },
@@ -4500,11 +4505,13 @@
    "rank": 3
   },
   {
-   "name": "Stephen Jackson",
+   "name": "J. J. Barea",
    "aliases": [
-    "S-Jax",
-    "Jackson, Stephen",
-    "Stephen Jesse Jackson"
+    "Jj berea",
+    "José Barea",
+    "Jose Juan Barea",
+    "Jose Juan Barea Mora",
+    "Barea"
    ],
    "rank": 3
   },
@@ -4606,19 +4613,19 @@
    "rank": 3
   },
   {
+   "name": "P. J. Washington",
+   "aliases": [
+    "P.J. Washington Jr."
+   ],
+   "rank": 3
+  },
+  {
    "name": "P. J. Tucker",
    "aliases": [
     "Tucker, P. J.",
     "Anthony Tucker Jr.",
     "Anthony Leon Tucker",
     "Anthony \"P. J.\" Tucker"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "P. J. Washington",
-   "aliases": [
-    "P.J. Washington Jr."
    ],
    "rank": 3
   },
@@ -4844,18 +4851,18 @@
    "rank": 3
   },
   {
+   "name": "Immanuel Quickley",
+   "aliases": [
+    "Quickley"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Jo Jo White",
    "aliases": [
     "White, Jo Jo",
     "Jojo Jojo White",
     "Joseph Henry White"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Immanuel Quickley",
-   "aliases": [
-    "Quickley"
    ],
    "rank": 3
   },
@@ -4889,13 +4896,6 @@
    "rank": 3
   },
   {
-   "name": "Kevin Johnson",
-   "aliases": [
-    "Kevin Maurice Johnson"
-   ],
-   "rank": 3
-  },
-  {
    "name": "John Amaechi",
    "aliases": [
     "John Ameche",
@@ -4917,19 +4917,19 @@
    "rank": 3
   },
   {
+   "name": "Coby White",
+   "aliases": [
+    "Kobe White"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Boris Diaw",
    "aliases": [
     "Diaw, Boris",
     "Boris Diaw-Riffiod",
     "Boris Babacar Diaw-Riffiod",
     "Diaw"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Coby White",
-   "aliases": [
-    "Kobe White"
    ],
    "rank": 3
   },
@@ -4981,18 +4981,18 @@
    "rank": 3
   },
   {
-   "name": "Byron Scott",
-   "aliases": [
-    "Scott, Byron"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Kendrick Nunn",
    "aliases": [
     "Kendrick Nun",
     "Nunn, Kendrick",
     "Nunn"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Byron Scott",
+   "aliases": [
+    "Scott, Byron"
    ],
    "rank": 3
   },
@@ -5004,31 +5004,11 @@
    "rank": 3
   },
   {
-   "name": "Drew Gooden",
-   "aliases": [
-    "Andrew Gooden",
-    "Andrew Melvin Gooden",
-    "Andrew Melvin Gooden III",
-    "Gooden"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Kenneth Faried",
    "aliases": [
     "Ken Faried",
     "Kenny Faried",
     "Faried"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Yi Jianlian",
-   "aliases": [
-    "Yi Jianlin",
-    "Jianlian Yi",
-    "Yik Ginlyùn",
-    "Jianlian"
    ],
    "rank": 3
   },
@@ -5043,6 +5023,16 @@
    "rank": 3
   },
   {
+   "name": "Yi Jianlian",
+   "aliases": [
+    "Yi Jianlin",
+    "Jianlian Yi",
+    "Yik Ginlyùn",
+    "Jianlian"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Marco Belinelli",
    "aliases": [
     "Belinelli",
@@ -5052,16 +5042,16 @@
    "rank": 3
   },
   {
+   "name": "Kenny Anderson",
+   "aliases": [],
+   "rank": 3
+  },
+  {
    "name": "Earl Boykins",
    "aliases": [
     "Earl Antoine Boykins",
     "Boykins"
    ],
-   "rank": 3
-  },
-  {
-   "name": "Kenny Anderson",
-   "aliases": [],
    "rank": 3
   },
   {
@@ -5087,16 +5077,16 @@
    "rank": 3
   },
   {
-   "name": "Antoine Walker",
+   "name": "Cam Thomas",
    "aliases": [
-    "Walker, Antoine"
+    "Cameron Thomas"
    ],
    "rank": 3
   },
   {
-   "name": "Cam Thomas",
+   "name": "Antoine Walker",
    "aliases": [
-    "Cameron Thomas"
+    "Walker, Antoine"
    ],
    "rank": 3
   },
@@ -5213,15 +5203,6 @@
    "rank": 3
   },
   {
-   "name": "Carlos Arroyo",
-   "aliases": [
-    "Arroyo, Carlos",
-    "Carlos Alberto Arroyo Bermudez",
-    "Arroyo"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Luke Kennard",
    "aliases": [
     "Luke Kenard",
@@ -5229,6 +5210,15 @@
     "Kennard, Luke",
     "Luke Douglas Kennard",
     "Kennard"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Carlos Arroyo",
+   "aliases": [
+    "Arroyo, Carlos",
+    "Carlos Alberto Arroyo Bermudez",
+    "Arroyo"
    ],
    "rank": 3
   },
@@ -5279,19 +5269,19 @@
    "rank": 3
   },
   {
+   "name": "Avery Bradley",
+   "aliases": [
+    "Bradley, Avery"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Eddy Curry",
    "aliases": [
     "Eddie Curry",
     "Curry, Eddy",
     "Eddy Curry Jr.",
     "Eddy Curry Line"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Avery Bradley",
-   "aliases": [
-    "Bradley, Avery"
    ],
    "rank": 3
   },
@@ -5355,14 +5345,6 @@
    "rank": 3
   },
   {
-   "name": "Neemias Queta",
-   "aliases": [
-    "Neemias",
-    "Queta"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Bennedict Mathurin",
    "aliases": [
     "Ben Mathurin",
@@ -5373,8 +5355,23 @@
    "rank": 3
   },
   {
+   "name": "Neemias Queta",
+   "aliases": [
+    "Neemias",
+    "Queta"
+   ],
+   "rank": 3
+  },
+  {
    "name": "James Johnson",
    "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Taurean Prince",
+   "aliases": [
+    "Taurean Waller-Prince"
+   ],
    "rank": 3
   },
   {
@@ -5387,13 +5384,6 @@
    "rank": 3
   },
   {
-   "name": "Taurean Prince",
-   "aliases": [
-    "Taurean Waller-Prince"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Gerald Wallace",
    "aliases": [
     "Gerald Jermaine Wallace"
@@ -5401,26 +5391,9 @@
    "rank": 3
   },
   {
-   "name": "Larry Hughes",
-   "aliases": [
-    "Hughes"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Shannon Brown",
    "aliases": [
     "Brown, Shannon"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Dan Majerle",
-   "aliases": [
-    "Dan Marley",
-    "Thunder Dan",
-    "Majerle, Dan",
-    "Majerle"
    ],
    "rank": 3
   },
@@ -5437,7 +5410,29 @@
    "rank": 3
   },
   {
+   "name": "Larry Hughes",
+   "aliases": [
+    "Hughes"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dan Majerle",
+   "aliases": [
+    "Dan Marley",
+    "Thunder Dan",
+    "Majerle, Dan",
+    "Majerle"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Jaylin Williams",
+   "aliases": [],
+   "rank": 3
+  },
+  {
+   "name": "Killian Hayes",
    "aliases": [],
    "rank": 3
   },
@@ -5446,11 +5441,6 @@
    "aliases": [
     "Kawamura"
    ],
-   "rank": 3
-  },
-  {
-   "name": "Killian Hayes",
-   "aliases": [],
    "rank": 3
   },
   {
@@ -5489,10 +5479,10 @@
    "rank": 3
   },
   {
-   "name": "Frank Ntilikina",
+   "name": "Festus Ezeli",
    "aliases": [
-    "Ntilikina",
-    "Ntilikina, Frank"
+    "Ezeli",
+    "Festis Ezeli"
    ],
    "rank": 3
   },
@@ -5501,6 +5491,14 @@
    "aliases": [
     "Strus, Max",
     "Strus"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Frank Ntilikina",
+   "aliases": [
+    "Ntilikina",
+    "Ntilikina, Frank"
    ],
    "rank": 3
   },
@@ -5544,6 +5542,11 @@
    "rank": 3
   },
   {
+   "name": "Vernon Maxwell",
+   "aliases": [],
+   "rank": 3
+  },
+  {
    "name": "Tom Heinsohn",
    "aliases": [
     "Tom Heinson",
@@ -5552,6 +5555,16 @@
     "Thomas Heinsohn",
     "Thomas W. Heinsohn",
     "Heinsohn"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Jarred Vanderbilt",
+   "aliases": [
+    "Jared Vanderbilt",
+    "Jarrod Vanderbilt",
+    "Jarrad Vanderbilt",
+    "Vanderbilt"
    ],
    "rank": 3
   },
@@ -5567,12 +5580,9 @@
    "rank": 3
   },
   {
-   "name": "Jarred Vanderbilt",
+   "name": "Eddie Jones",
    "aliases": [
-    "Jared Vanderbilt",
-    "Jarrod Vanderbilt",
-    "Jarrad Vanderbilt",
-    "Vanderbilt"
+    "Edward Charles Jones"
    ],
    "rank": 3
   },
@@ -5580,13 +5590,6 @@
    "name": "Marcin Gortat",
    "aliases": [
     "Gortat"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Eddie Jones",
-   "aliases": [
-    "Edward Charles Jones"
    ],
    "rank": 3
   },
@@ -5671,19 +5674,19 @@
    "rank": 3
   },
   {
+   "name": "Dennis Smith Jr.",
+   "aliases": [
+    "Dennis Smith",
+    "Smith, Dennis, Jr."
+   ],
+   "rank": 3
+  },
+  {
    "name": "Raymond Felton",
    "aliases": [
     "Ray Felton",
     "Raymond Bernard Felton",
     "Felton"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Dennis Smith Jr.",
-   "aliases": [
-    "Dennis Smith",
-    "Smith, Dennis, Jr."
    ],
    "rank": 3
   },
@@ -5759,18 +5762,18 @@
    "rank": 3
   },
   {
+   "name": "Vin Baker",
+   "aliases": [
+    "Baker, Vin"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Mark Aguirre",
    "aliases": [
     "Mark Aguire",
     "Aguirre, Mark",
     "Aguirre"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Vin Baker",
-   "aliases": [
-    "Baker, Vin"
    ],
    "rank": 3
   },
@@ -5807,15 +5810,6 @@
    "rank": 3
   },
   {
-   "name": "Michael Finley",
-   "aliases": [
-    "Finley, Michael",
-    "Michael Howard Finley",
-    "Finley"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Ochai Agbaji",
    "aliases": [
     "Ochai",
@@ -5825,10 +5819,11 @@
    "rank": 3
   },
   {
-   "name": "Festus Ezeli",
+   "name": "Michael Finley",
    "aliases": [
-    "Ezeli",
-    "Festis Ezeli"
+    "Finley, Michael",
+    "Michael Howard Finley",
+    "Finley"
    ],
    "rank": 3
   },
@@ -5868,14 +5863,6 @@
    "rank": 3
   },
   {
-   "name": "Dāvis Bertāns",
-   "aliases": [
-    "David Bertans",
-    "Bertāns, Dāvis"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Maxi Kleber",
    "aliases": [
     "Max Kleber",
@@ -5885,11 +5872,10 @@
    "rank": 3
   },
   {
-   "name": "Paul Millsap",
+   "name": "Dāvis Bertāns",
    "aliases": [
-    "Paul Milsap",
-    "Millsap, Paul",
-    "Millsap"
+    "David Bertans",
+    "Bertāns, Dāvis"
    ],
    "rank": 3
   },
@@ -5898,6 +5884,15 @@
    "aliases": [
     "David M West",
     "David Moorer West"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Paul Millsap",
+   "aliases": [
+    "Paul Milsap",
+    "Millsap, Paul",
+    "Millsap"
    ],
    "rank": 3
   },
@@ -5934,20 +5929,20 @@
    "rank": 3
   },
   {
-   "name": "Vasilije Micić",
-   "aliases": [
-    "Vasa Micić",
-    "Micić"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Steve Alford",
    "aliases": [
     "Alford, Steve",
     "Steve Allford",
     "Stephen Todd Alford",
     "Alford"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Vasilije Micić",
+   "aliases": [
+    "Vasa Micić",
+    "Micić"
    ],
    "rank": 3
   },
@@ -6032,13 +6027,6 @@
    "rank": 3
   },
   {
-   "name": "Cedric Maxwell",
-   "aliases": [
-    "Cornbread Maxwell"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Tyler Hansbrough",
    "aliases": [
     "Psycho T",
@@ -6047,6 +6035,13 @@
     "Tyler Andrew Hansbrough",
     "Andrew Tyler Hansbrough",
     "Hansbrough"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Cedric Maxwell",
+   "aliases": [
+    "Cornbread Maxwell"
    ],
    "rank": 3
   },
@@ -6063,6 +6058,13 @@
    "aliases": [
     "Jose manuel calderon",
     "Calderón"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Christian Koloko",
+   "aliases": [
+    "Koloko"
    ],
    "rank": 3
   },
@@ -6108,17 +6110,17 @@
    "rank": 3
   },
   {
-   "name": "Nick Collison",
-   "aliases": [],
-   "rank": 3
-  },
-  {
    "name": "De'Anthony Melton",
    "aliases": [
     "Mr. Do Something",
     "Melton, De'Anthony",
     "Melton"
    ],
+   "rank": 3
+  },
+  {
+   "name": "Nick Collison",
+   "aliases": [],
    "rank": 3
   },
   {
@@ -6153,13 +6155,6 @@
    "rank": 3
   },
   {
-   "name": "Chandler Parsons",
-   "aliases": [
-    "Parsons"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Fred Hoiberg",
    "aliases": [
     "Fredrick Kristian Hoiberg",
@@ -6187,11 +6182,9 @@
    "rank": 3
   },
   {
-   "name": "Bob Lanier",
+   "name": "Chandler Parsons",
    "aliases": [
-    "Lanier, Bob",
-    "Robert Jerry Lanier",
-    "Robert Jerry Lanier Jr."
+    "Parsons"
    ],
    "rank": 3
   },
@@ -6202,6 +6195,15 @@
     "Myers Leonard",
     "Meyers Lenard",
     "Leonard, Meyers"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Bob Lanier",
+   "aliases": [
+    "Lanier, Bob",
+    "Robert Jerry Lanier",
+    "Robert Jerry Lanier Jr."
    ],
    "rank": 3
   },
@@ -6235,19 +6237,27 @@
    "rank": 3
   },
   {
-   "name": "Matas Buzelis",
-   "aliases": [
-    "Buzelis",
-    "Buzelis, Matas"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Sean Elliott",
    "aliases": [
     "Sean Elliot",
     "Elliott, Sean",
     "Elliott"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Precious Achiuwa",
+   "aliases": [
+    "Achiuwa",
+    "Achiuwa, Precious"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Matas Buzelis",
+   "aliases": [
+    "Buzelis",
+    "Buzelis, Matas"
    ],
    "rank": 3
   },
@@ -6261,10 +6271,11 @@
    "rank": 3
   },
   {
-   "name": "Precious Achiuwa",
+   "name": "Kevin Knox II",
    "aliases": [
-    "Achiuwa",
-    "Achiuwa, Precious"
+    "Kevin Knox",
+    "Kevin Knox Jr.",
+    "Knox"
    ],
    "rank": 3
   },
@@ -6285,15 +6296,6 @@
    "rank": 3
   },
   {
-   "name": "Kevin Knox II",
-   "aliases": [
-    "Kevin Knox",
-    "Kevin Knox Jr.",
-    "Knox"
-   ],
-   "rank": 3
-  },
-  {
    "name": "Miloš Teodosić",
    "aliases": [
     "Teodosić"
@@ -6308,6 +6310,14 @@
    "rank": 3
   },
   {
+   "name": "Artis Gilmore",
+   "aliases": [
+    "Gilmore, Artis",
+    "Gilmore"
+   ],
+   "rank": 3
+  },
+  {
    "name": "Derrick Williams",
    "aliases": [],
    "rank": 3
@@ -6316,14 +6326,6 @@
    "name": "Jake LaRavia",
    "aliases": [
     "Laravia"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Artis Gilmore",
-   "aliases": [
-    "Gilmore, Artis",
-    "Gilmore"
    ],
    "rank": 3
   },
@@ -6349,16 +6351,25 @@
    "rank": 3
   },
   {
-   "name": "Antonio McDyess",
+   "name": "Chris Boucher",
    "aliases": [
-    "McDyess"
+    "Boucher"
    ],
    "rank": 3
   },
   {
-   "name": "Chris Boucher",
+   "name": "Al-Farouq Aminu",
    "aliases": [
-    "Boucher"
+    "Farouk Aminu",
+    "Aminu, Al-Farouq",
+    "Aminu"
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Antonio McDyess",
+   "aliases": [
+    "McDyess"
    ],
    "rank": 3
   },
@@ -6380,11 +6391,6 @@
     "Green, A. C.",
     "A. C. Green Jr."
    ],
-   "rank": 3
-  },
-  {
-   "name": "Vernon Maxwell",
-   "aliases": [],
    "rank": 3
   },
   {
@@ -6412,18 +6418,18 @@
    "rank": 3
   },
   {
+   "name": "Michael Cooper",
+   "aliases": [
+    "Cooper, Michael"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Eric Bledsoe",
    "aliases": [
     "Erik Bledsoe",
     "Bledsoe, Eric",
     "Bledsoe"
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Michael Cooper",
-   "aliases": [
-    "Cooper, Michael"
    ],
    "rank": 4
   },
@@ -6439,15 +6445,6 @@
    "aliases": [
     "Dino Radja",
     "Rađa"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Al-Farouq Aminu",
-   "aliases": [
-    "Farouk Aminu",
-    "Aminu, Al-Farouq",
-    "Aminu"
    ],
    "rank": 4
   },
@@ -6517,13 +6514,6 @@
    "rank": 4
   },
   {
-   "name": "Džanan Musa",
-   "aliases": [
-    "Musa"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Maurice Cheeks",
    "aliases": [
     "Mo Cheeks",
@@ -6531,6 +6521,13 @@
     "Maurice Edward Cheeks",
     "Maurice Edward \"Mo\" Cheeks",
     "Cheeks"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Džanan Musa",
+   "aliases": [
+    "Musa"
    ],
    "rank": 4
   },
@@ -6729,6 +6726,13 @@
    "rank": 4
   },
   {
+   "name": "George Karl",
+   "aliases": [
+    "Karl, George"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Corey Brewer",
    "aliases": [
     "Corey W. Brewer",
@@ -6737,10 +6741,8 @@
    "rank": 4
   },
   {
-   "name": "George Karl",
-   "aliases": [
-    "Karl, George"
-   ],
+   "name": "B. J. Armstrong",
+   "aliases": [],
    "rank": 4
   },
   {
@@ -6748,11 +6750,6 @@
    "aliases": [
     "Dëmin"
    ],
-   "rank": 4
-  },
-  {
-   "name": "B. J. Armstrong",
-   "aliases": [],
    "rank": 4
   },
   {
@@ -6778,16 +6775,16 @@
    "rank": 4
   },
   {
-   "name": "Matt Bonner",
+   "name": "Jamal Mashburn",
    "aliases": [
-    "Bonner"
+    "Mashburn"
    ],
    "rank": 4
   },
   {
-   "name": "Jamal Mashburn",
+   "name": "Matt Bonner",
    "aliases": [
-    "Mashburn"
+    "Bonner"
    ],
    "rank": 4
   },
@@ -6801,10 +6798,9 @@
    "rank": 4
   },
   {
-   "name": "Shabazz Napier",
+   "name": "Baylor Scheierman",
    "aliases": [
-    "Shabaz Napier",
-    "Napier"
+    "Scheierman"
    ],
    "rank": 4
   },
@@ -6816,9 +6812,10 @@
    "rank": 4
   },
   {
-   "name": "Christian Koloko",
+   "name": "Shabazz Napier",
    "aliases": [
-    "Koloko"
+    "Shabaz Napier",
+    "Napier"
    ],
    "rank": 4
   },
@@ -6972,15 +6969,15 @@
    "rank": 4
   },
   {
-   "name": "Leonard Miller",
-   "aliases": [],
-   "rank": 4
-  },
-  {
    "name": "Kyle Singler",
    "aliases": [
     "Singler"
    ],
+   "rank": 4
+  },
+  {
+   "name": "Leonard Miller",
+   "aliases": [],
    "rank": 4
   },
   {
@@ -7068,6 +7065,13 @@
    "rank": 4
   },
   {
+   "name": "Reggie Theus",
+   "aliases": [
+    "Theus"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Jaime Jaquez Jr.",
    "aliases": [
     "Jaime Jaquez",
@@ -7082,27 +7086,11 @@
    "rank": 4
   },
   {
-   "name": "Reggie Theus",
-   "aliases": [
-    "Theus"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Emmanuel Mudiay",
    "aliases": [
     "Mudiay",
     "Emanuel Mudiay",
     "Emmanuel Moutier"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Al Harrington",
-   "aliases": [
-    "Albert Harrington",
-    "Albert (Al) Harrington",
-    "Harrington"
    ],
    "rank": 4
   },
@@ -7116,10 +7104,26 @@
    "rank": 4
   },
   {
+   "name": "Al Harrington",
+   "aliases": [
+    "Albert Harrington",
+    "Albert (Al) Harrington",
+    "Harrington"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Charlie Ward",
    "aliases": [
     "Charly Ward",
     "Ward"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Simone Fontecchio",
+   "aliases": [
+    "Fontecchio"
    ],
    "rank": 4
   },
@@ -7130,13 +7134,6 @@
     "Aaron Baynes",
     "Aaron Baines",
     "Baynes"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Simone Fontecchio",
-   "aliases": [
-    "Fontecchio"
    ],
    "rank": 4
   },
@@ -7181,13 +7178,6 @@
    "rank": 4
   },
   {
-   "name": "Ersan İlyasova",
-   "aliases": [
-    "İlyasova"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Torrey Craig",
    "aliases": [
     "Tory Craig",
@@ -7199,15 +7189,15 @@
    "rank": 4
   },
   {
-   "name": "Nick Anderson",
-   "aliases": [],
+   "name": "Ersan İlyasova",
+   "aliases": [
+    "İlyasova"
+   ],
    "rank": 4
   },
   {
-   "name": "Norris Cole",
-   "aliases": [
-    "Cole"
-   ],
+   "name": "Nick Anderson",
+   "aliases": [],
    "rank": 4
   },
   {
@@ -7218,6 +7208,13 @@
     "Marcelo Tieppo Huertas",
     "Marcelo \"Marcelinho\" Tieppo Huertas",
     "Huertas"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Norris Cole",
+   "aliases": [
+    "Cole"
    ],
    "rank": 4
   },
@@ -7280,6 +7277,13 @@
    "rank": 4
   },
   {
+   "name": "Maurice Stokes",
+   "aliases": [
+    "Stokes, Maurice"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Jimmy Walker",
    "aliases": [],
    "rank": 4
@@ -7288,13 +7292,6 @@
    "name": "Raja Bell",
    "aliases": [
     "Bell Raja"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Maurice Stokes",
-   "aliases": [
-    "Stokes, Maurice"
    ],
    "rank": 4
   },
@@ -7383,11 +7380,6 @@
    "rank": 4
   },
   {
-   "name": "Jared Dudley",
-   "aliases": [],
-   "rank": 4
-  },
-  {
    "name": "Corey Kispert",
    "aliases": [
     "Kispert",
@@ -7397,17 +7389,15 @@
    "rank": 4
   },
   {
+   "name": "Jared Dudley",
+   "aliases": [],
+   "rank": 4
+  },
+  {
    "name": "Darvin Ham",
    "aliases": [
     "Darwin Ham",
     "Ham, Darvin"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Baylor Scheierman",
-   "aliases": [
-    "Scheierman"
    ],
    "rank": 4
   },
@@ -7523,12 +7513,12 @@
    "rank": 4
   },
   {
-   "name": "Ryan Anderson",
+   "name": "Miles Plumlee",
    "aliases": [],
    "rank": 4
   },
   {
-   "name": "Miles Plumlee",
+   "name": "Ryan Anderson",
    "aliases": [],
    "rank": 4
   },
@@ -7592,18 +7582,18 @@
    "rank": 4
   },
   {
+   "name": "Malachi Flynn",
+   "aliases": [
+    "Malachy Flynn"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Jason Kapono",
    "aliases": [
     "Kapono, Jason",
     "Jason Alan Kapono",
     "Kapono"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Malachi Flynn",
-   "aliases": [
-    "Malachy Flynn"
    ],
    "rank": 4
   },
@@ -7629,6 +7619,13 @@
    "rank": 4
   },
   {
+   "name": "Sebastian Telfair",
+   "aliases": [
+    "Telfair"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Aaron Holiday",
    "aliases": [
     "Aron Holiday",
@@ -7636,13 +7633,6 @@
     "Holiday, Aaron",
     "Aaron Holliday",
     "Aaron Shawn Holiday"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Sebastian Telfair",
-   "aliases": [
-    "Telfair"
    ],
    "rank": 4
   },
@@ -7807,17 +7797,17 @@
    "rank": 4
   },
   {
-   "name": "Nikola Topić",
-   "aliases": [
-    "Topić"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Quentin Richardson",
    "aliases": [
     "Qrich",
     "Quentin L. Richardson"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Nikola Topić",
+   "aliases": [
+    "Topić"
    ],
    "rank": 4
   },
@@ -7867,16 +7857,11 @@
    "rank": 4
   },
   {
-   "name": "Timothé Luwawu-Cabarrot",
+   "name": "Fat Lever",
    "aliases": [
-    "Luwawu",
-    "Cabarrot",
-    "Timothe Luwawu",
-    "Luwawu-Cabarrot",
-    "Timothé Cabarrot",
-    "Timothé Luwawu-Cabarot",
-    "Timothy Luwawu-Cabarrot",
-    "Luwawu-Cabarrot, Timothé"
+    "Lever, Fat",
+    "Lafayette Lever",
+    "Lever"
    ],
    "rank": 4
   },
@@ -7888,11 +7873,16 @@
    "rank": 4
   },
   {
-   "name": "Fat Lever",
+   "name": "Timothé Luwawu-Cabarrot",
    "aliases": [
-    "Lever, Fat",
-    "Lafayette Lever",
-    "Lever"
+    "Luwawu",
+    "Cabarrot",
+    "Timothe Luwawu",
+    "Luwawu-Cabarrot",
+    "Timothé Cabarrot",
+    "Timothé Luwawu-Cabarot",
+    "Timothy Luwawu-Cabarrot",
+    "Luwawu-Cabarrot, Timothé"
    ],
    "rank": 4
   },
@@ -8013,13 +8003,6 @@
    "rank": 4
   },
   {
-   "name": "Vladimir Radmanović",
-   "aliases": [
-    "Radmanović"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Jamaal Magloire",
    "aliases": [
     "Jamal Maglore",
@@ -8027,6 +8010,13 @@
     "Jamaal Maglore",
     "Jamal Magliore",
     "Magloire"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Vladimir Radmanović",
+   "aliases": [
+    "Radmanović"
    ],
    "rank": 4
   },
@@ -8046,12 +8036,12 @@
    "rank": 4
   },
   {
-   "name": "Tristan da Silva",
+   "name": "Derek Harper",
    "aliases": [],
    "rank": 4
   },
   {
-   "name": "Derek Harper",
+   "name": "Tristan da Silva",
    "aliases": [],
    "rank": 4
   },
@@ -8181,18 +8171,18 @@
    "rank": 4
   },
   {
+   "name": "Jonny Flynn",
+   "aliases": [
+    "Johnny Flynn"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Walter Herrmann",
    "aliases": [
     "Walter Herrman",
     "Herrmann, Walter",
     "Herrmann"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Jonny Flynn",
-   "aliases": [
-    "Johnny Flynn"
    ],
    "rank": 4
   },
@@ -8278,18 +8268,18 @@
    "rank": 4
   },
   {
-   "name": "Rod Strickland",
-   "aliases": [
-    "Strickland"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Patrick McCaw",
    "aliases": [
     "Pat McCaw",
     "McCaw, Patrick",
     "McCaw"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Rod Strickland",
+   "aliases": [
+    "Strickland"
    ],
    "rank": 4
   },
@@ -8438,14 +8428,6 @@
    "rank": 4
   },
   {
-   "name": "Luke Ridnour",
-   "aliases": [
-    "Ridnour",
-    "Ridnour, Luke"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Aleksej Pokuševski",
    "aliases": [
     "Pokuševski"
@@ -8457,6 +8439,14 @@
    "aliases": [
     "Tray Murphy",
     "Trey Murphy"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Luke Ridnour",
+   "aliases": [
+    "Ridnour",
+    "Ridnour, Luke"
    ],
    "rank": 4
   },
@@ -8501,16 +8491,16 @@
    "rank": 4
   },
   {
-   "name": "Smush Parker",
-   "aliases": [],
-   "rank": 4
-  },
-  {
    "name": "Ruben Boumtje-Boumtje",
    "aliases": [
     "Ruben Boumtje B.",
     "Boumtje-Boumtje"
    ],
+   "rank": 4
+  },
+  {
+   "name": "Smush Parker",
+   "aliases": [],
    "rank": 4
   },
   {
@@ -8530,19 +8520,19 @@
    "rank": 4
   },
   {
-   "name": "Marvin Williams",
-   "aliases": [
-    "Williams, Marvin",
-    "Marvin Gaye Williams Jr"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Xavier McDaniel",
    "aliases": [
     "McDaniel, Xavier",
     "Xavier Maurice McDaniel",
     "McDaniel"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Marvin Williams",
+   "aliases": [
+    "Williams, Marvin",
+    "Marvin Gaye Williams Jr"
    ],
    "rank": 4
   },
@@ -8690,11 +8680,6 @@
    "rank": 4
   },
   {
-   "name": "Lindsey Hunter",
-   "aliases": [],
-   "rank": 4
-  },
-  {
    "name": "Gui Santos",
    "aliases": [
     "Gui Carvalho",
@@ -8702,6 +8687,16 @@
     "Guilherme Carvalho dos Santos",
     "Santos"
    ],
+   "rank": 4
+  },
+  {
+   "name": "Lindsey Hunter",
+   "aliases": [],
+   "rank": 4
+  },
+  {
+   "name": "Alex Antetokounmpo",
+   "aliases": [],
    "rank": 4
   },
   {
@@ -8713,11 +8708,6 @@
     "Konstantine Demetrios Koufos",
     "Konstantine Demetrios “Kosta” Koufos"
    ],
-   "rank": 4
-  },
-  {
-   "name": "Alex Antetokounmpo",
-   "aliases": [],
    "rank": 4
   },
   {
@@ -8749,8 +8739,18 @@
    "rank": 4
   },
   {
-   "name": "Tyler Zeller",
-   "aliases": [],
+   "name": "Nick Richards",
+   "aliases": [
+    "Nicholas Richards",
+    "Richards"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Jontay Porter",
+   "aliases": [
+    "Jontay"
+   ],
    "rank": 4
   },
   {
@@ -8761,10 +8761,8 @@
    "rank": 4
   },
   {
-   "name": "Jontay Porter",
-   "aliases": [
-    "Jontay"
-   ],
+   "name": "Tyler Zeller",
+   "aliases": [],
    "rank": 4
   },
   {
@@ -8877,9 +8875,9 @@
    "rank": 4
   },
   {
-   "name": "DeJuan Blair",
+   "name": "Duop Reath",
    "aliases": [
-    "Blair"
+    "Reath"
    ],
    "rank": 4
   },
@@ -8889,9 +8887,9 @@
    "rank": 4
   },
   {
-   "name": "Duop Reath",
+   "name": "DeJuan Blair",
    "aliases": [
-    "Reath"
+    "Blair"
    ],
    "rank": 4
   },
@@ -8935,10 +8933,10 @@
     "Aaron Affalo",
     "Aaron Aflalo",
     "Aron Afflalo",
+    "Arron Aflalo",
     "Aaron Afflalo",
     "Afflalo, Arron",
-    "Aron Agustin Affalo",
-    "Aron Agustin Afflalo"
+    "Aron Agustin Affalo"
    ],
    "rank": 4
   },
@@ -9010,6 +9008,13 @@
    "rank": 4
   },
   {
+   "name": "Nick Smith Jr.",
+   "aliases": [
+    "Nick Smith"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Vinny Del Negro",
    "aliases": [
     "Vinny Negro",
@@ -9038,16 +9043,16 @@
    "rank": 4
   },
   {
-   "name": "Raül López",
+   "name": "Marko Gudurić",
    "aliases": [
-    "Raúl López Molist"
+    "Gudurić"
    ],
    "rank": 4
   },
   {
-   "name": "Marko Gudurić",
+   "name": "Raül López",
    "aliases": [
-    "Gudurić"
+    "Raúl López Molist"
    ],
    "rank": 4
   },
@@ -9105,17 +9110,17 @@
    "rank": 4
   },
   {
-   "name": "Tony Bradley",
-   "aliases": [],
-   "rank": 4
-  },
-  {
    "name": "Mitch Kupchak",
    "aliases": [
     "Kupchak, Mitch",
     "Mitchell Kupchak",
     "Kupchak"
    ],
+   "rank": 4
+  },
+  {
+   "name": "Tony Bradley",
+   "aliases": [],
    "rank": 4
   },
   {
@@ -9138,6 +9143,11 @@
    "rank": 4
   },
   {
+   "name": "Emoni Bates",
+   "aliases": [],
+   "rank": 4
+  },
+  {
    "name": "KZ Okpala",
    "aliases": [
     "Kezie Okpala",
@@ -9154,11 +9164,6 @@
    "rank": 4
   },
   {
-   "name": "Emoni Bates",
-   "aliases": [],
-   "rank": 4
-  },
-  {
    "name": "Maurice Harkless",
    "aliases": [
     "Mo Harkless",
@@ -9167,10 +9172,33 @@
    "rank": 4
   },
   {
+   "name": "Ömer Yurtseven",
+   "aliases": [
+    "Ömer Faruk Yurtseven",
+    "Yurtseven"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Kris Murray",
+   "aliases": [
+    "Khris Murray",
+    "Kristopher Murray"
+   ],
+   "rank": 4
+  },
+  {
    "name": "Stacey Augmon",
    "aliases": [
     "Stacy Augmon",
     "Augmon"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Cedric Coward",
+   "aliases": [
+    "Coward"
    ],
    "rank": 4
   },
@@ -9184,32 +9212,9 @@
    "rank": 4
   },
   {
-   "name": "Ömer Yurtseven",
-   "aliases": [
-    "Ömer Faruk Yurtseven",
-    "Yurtseven"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Cedric Coward",
-   "aliases": [
-    "Coward"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Johnny Davis",
    "aliases": [
     "Jonathan Davis"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Kris Murray",
-   "aliases": [
-    "Khris Murray",
-    "Kristopher Murray"
    ],
    "rank": 4
   },
@@ -9254,14 +9259,6 @@
    "rank": 4
   },
   {
-   "name": "Sergio Rodríguez",
-   "aliases": [
-    "Sergio Rodríguez Gómez",
-    "Rodríguez"
-   ],
-   "rank": 4
-  },
-  {
    "name": "Pervis Ellison",
    "aliases": [
     "Never Nervous",
@@ -9272,9 +9269,10 @@
    "rank": 4
   },
   {
-   "name": "Joel Anthony",
+   "name": "Sergio Rodríguez",
    "aliases": [
-    "Anthony, Joel"
+    "Sergio Rodríguez Gómez",
+    "Rodríguez"
    ],
    "rank": 4
   },
@@ -9286,9 +9284,9 @@
    "rank": 4
   },
   {
-   "name": "Gorgui Dieng",
+   "name": "Joel Anthony",
    "aliases": [
-    "Gorgui"
+    "Anthony, Joel"
    ],
    "rank": 4
   },
@@ -9298,19 +9296,9 @@
    "rank": 4
   },
   {
-   "name": "Corey Maggette",
+   "name": "Gorgui Dieng",
    "aliases": [
-    "Corey Magette",
-    "Cory Maggette",
-    "Maggette"
-   ],
-   "rank": 4
-  },
-  {
-   "name": "Nick Richards",
-   "aliases": [
-    "Nicholas Richards",
-    "Richards"
+    "Gorgui"
    ],
    "rank": 4
   },
@@ -9318,6 +9306,15 @@
    "name": "Buck Williams",
    "aliases": [
     "Williams, Buck"
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Corey Maggette",
+   "aliases": [
+    "Corey Magette",
+    "Cory Maggette",
+    "Maggette"
    ],
    "rank": 4
   },
@@ -9335,17 +9332,18 @@
    "rank": 5
   },
   {
-   "name": "Tom Gugliotta",
+   "name": "Martell Webster",
    "aliases": [
-    "Gugliotta, Tom",
-    "Gugliotta"
+    "Martel Webster",
+    "Webster"
    ],
    "rank": 5
   },
   {
-   "name": "Martell Webster",
+   "name": "Tom Gugliotta",
    "aliases": [
-    "Webster"
+    "Gugliotta, Tom",
+    "Gugliotta"
    ],
    "rank": 5
   },
@@ -9392,6 +9390,11 @@
     "GG Jackson II",
     "Gregory Jackson"
    ],
+   "rank": 5
+  },
+  {
+   "name": "Alpha Diallo",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -9614,13 +9617,6 @@
    "rank": 5
   },
   {
-   "name": "Nick Smith Jr.",
-   "aliases": [
-    "Nick Smith"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Harvey Grant",
    "aliases": [],
    "rank": 5
@@ -9633,17 +9629,17 @@
    "rank": 5
   },
   {
-   "name": "Greg Ostertag",
+   "name": "Morez Johnson Jr.",
    "aliases": [
-    "Gregory Donovan Ostertag",
-    "Ostertag"
+    "Morez Johnson"
    ],
    "rank": 5
   },
   {
-   "name": "Morez Johnson Jr.",
+   "name": "Greg Ostertag",
    "aliases": [
-    "Morez Johnson"
+    "Gregory Donovan Ostertag",
+    "Ostertag"
    ],
    "rank": 5
   },
@@ -9684,6 +9680,13 @@
    "rank": 5
   },
   {
+   "name": "Vinnie Johnson",
+   "aliases": [
+    "The Microwave"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Linas Kleiza",
    "aliases": [
     "Linus Kleiza",
@@ -9693,9 +9696,10 @@
    "rank": 5
   },
   {
-   "name": "Vinnie Johnson",
+   "name": "Ron Holland II",
    "aliases": [
-    "The Microwave"
+    "Ron Holland",
+    "Ronald Holland"
    ],
    "rank": 5
   },
@@ -9704,13 +9708,6 @@
    "aliases": [
     "Xavier Tillman Sr.",
     "Tillman"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Randy Foye",
-   "aliases": [
-    "Foye"
    ],
    "rank": 5
   },
@@ -9743,15 +9740,20 @@
    "rank": 5
   },
   {
+   "name": "Randy Foye",
+   "aliases": [
+    "Foye"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Cody Martin",
    "aliases": [],
    "rank": 5
   },
   {
-   "name": "Kurt Thomas",
-   "aliases": [
-    "Kurt Vincent Thomas"
-   ],
+   "name": "Mel Daniels",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -9763,7 +9765,14 @@
    "rank": 5
   },
   {
-   "name": "Mel Daniels",
+   "name": "Kurt Thomas",
+   "aliases": [
+    "Kurt Vincent Thomas"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Tre Jones",
    "aliases": [],
    "rank": 5
   },
@@ -9783,11 +9792,6 @@
     "Jerryd",
     "Bayless"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Tre Jones",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -9822,6 +9826,11 @@
     "Calvin Andre Miles",
     "Calvin \"C.J.\" Miles, Jr."
    ],
+   "rank": 5
+  },
+  {
+   "name": "Daniss Jenkins",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -10020,13 +10029,6 @@
    "rank": 5
   },
   {
-   "name": "Bruno Fernando",
-   "aliases": [
-    "Fernando"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Fab Melo",
    "aliases": [
     "Fabricio de Melo",
@@ -10039,6 +10041,13 @@
    "aliases": [
     "Kingston Fleming",
     "Flemings"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Bruno Fernando",
+   "aliases": [
+    "Fernando"
    ],
    "rank": 5
   },
@@ -10059,16 +10068,16 @@
    "rank": 5
   },
   {
+   "name": "Jabari Walker",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Nicolás Laprovíttola",
    "aliases": [
     "Laprovittola",
     "Nico Laprovíttola"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Jabari Walker",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -10100,13 +10109,6 @@
    "rank": 5
   },
   {
-   "name": "Malik Sealy",
-   "aliases": [
-    "Sealy"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Mike Muscala",
    "aliases": [
     "Muscala",
@@ -10116,6 +10118,13 @@
     "Michael P Muscala",
     "Mike Peter Muscala",
     "Michael Peter Muscala"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Malik Sealy",
+   "aliases": [
+    "Sealy"
    ],
    "rank": 5
   },
@@ -10200,6 +10209,15 @@
    "rank": 5
   },
   {
+   "name": "Dominick Barlow",
+   "aliases": [
+    "Dominic Barlow",
+    "Dominik Barlow",
+    "Barlow"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Žarko Paspalj",
    "aliases": [
     "Paspalj"
@@ -10207,11 +10225,9 @@
    "rank": 5
   },
   {
-   "name": "Dominick Barlow",
+   "name": "Chuma Okeke",
    "aliases": [
-    "Dominic Barlow",
-    "Dominik Barlow",
-    "Barlow"
+    "Okeke"
    ],
    "rank": 5
   },
@@ -10222,13 +10238,6 @@
     "Mirsad Tuerkcan",
     "Mirsad Turkdžan",
     "Türkcan"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Chuma Okeke",
-   "aliases": [
-    "Okeke"
    ],
    "rank": 5
   },
@@ -10245,6 +10254,15 @@
   {
    "name": "P. J. Brown",
    "aliases": [],
+   "rank": 5
+  },
+  {
+   "name": "Ryan Hollins",
+   "aliases": [
+    "Ryan Holins",
+    "Hollins, Ryan",
+    "Ryan Kenwood Hollins"
+   ],
    "rank": 5
   },
   {
@@ -10269,12 +10287,8 @@
    "rank": 5
   },
   {
-   "name": "Ryan Hollins",
-   "aliases": [
-    "Ryan Holins",
-    "Hollins, Ryan",
-    "Ryan Kenwood Hollins"
-   ],
+   "name": "Brandon Goodwin",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -10287,13 +10301,15 @@
    "rank": 5
   },
   {
-   "name": "Brandon Goodwin",
+   "name": "Dalen Terry",
    "aliases": [],
    "rank": 5
   },
   {
-   "name": "Dalen Terry",
-   "aliases": [],
+   "name": "Jeff Malone",
+   "aliases": [
+    "Jeffrey Nigel Malone"
+   ],
    "rank": 5
   },
   {
@@ -10304,13 +10320,6 @@
     "Eric Augustus Floyd",
     "Eric Augustus \"Sleepy\" Floyd",
     "Floyd"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Jeff Malone",
-   "aliases": [
-    "Jeffrey Nigel Malone"
    ],
    "rank": 5
   },
@@ -10373,11 +10382,6 @@
    "rank": 5
   },
   {
-   "name": "Alpha Diallo",
-   "aliases": [],
-   "rank": 5
-  },
-  {
    "name": "Reggie Evans",
    "aliases": [],
    "rank": 5
@@ -10386,14 +10390,6 @@
    "name": "Maxime Raynaud",
    "aliases": [
     "Raynaud"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Ron Holland II",
-   "aliases": [
-    "Ron Holland",
-    "Ronald Holland"
    ],
    "rank": 5
   },
@@ -10483,9 +10479,10 @@
    "rank": 5
   },
   {
-   "name": "Vlatko Čančar",
+   "name": "Yves Missi",
    "aliases": [
-    "Čančar"
+    "Yves Misi",
+    "Missi"
    ],
    "rank": 5
   },
@@ -10502,10 +10499,9 @@
    "rank": 5
   },
   {
-   "name": "Yves Missi",
+   "name": "Vlatko Čančar",
    "aliases": [
-    "Yves Misi",
-    "Missi"
+    "Čančar"
    ],
    "rank": 5
   },
@@ -10594,18 +10590,18 @@
    "rank": 5
   },
   {
-   "name": "Wade Baldwin IV",
-   "aliases": [
-    "Wade Baldwin"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Chris Duhon",
    "aliases": [
     "Duhon, Chris",
     "Chris Nicholas Duhon",
     "Duhon"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Wade Baldwin IV",
+   "aliases": [
+    "Wade Baldwin"
    ],
    "rank": 5
   },
@@ -10672,6 +10668,13 @@
    "rank": 5
   },
   {
+   "name": "Ian Mahinmi",
+   "aliases": [
+    "Mahinmi"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Zhaire Smith",
    "aliases": [
     "Zhaire"
@@ -10682,13 +10685,6 @@
    "name": "Jason Thompson",
    "aliases": [
     "Jason Carlton Thompson"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Ian Mahinmi",
-   "aliases": [
-    "Mahinmi"
    ],
    "rank": 5
   },
@@ -10726,17 +10722,17 @@
    "rank": 5
   },
   {
-   "name": "Matt Ryan",
-   "aliases": [],
-   "rank": 5
-  },
-  {
    "name": "Sean Marks",
    "aliases": [
     "Shaun Marks",
     "Shawn Marks",
     "Marks"
    ],
+   "rank": 5
+  },
+  {
+   "name": "Matt Ryan",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -10993,6 +10989,11 @@
    "rank": 5
   },
   {
+   "name": "Danny Wolf",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Mengke Bateer",
    "aliases": [
     "Bateer",
@@ -11001,11 +11002,6 @@
     "Bateer Mengke",
     "Meng-k'o Pa-t'e-erh"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Danny Wolf",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -11029,6 +11025,13 @@
    "rank": 5
   },
   {
+   "name": "Drew Eubanks",
+   "aliases": [
+    "Eubanks"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Cole Aldrich",
    "aliases": [
     "Aldrich"
@@ -11036,9 +11039,9 @@
    "rank": 5
   },
   {
-   "name": "Drew Eubanks",
+   "name": "Tyler Kolek",
    "aliases": [
-    "Eubanks"
+    "Kolek"
    ],
    "rank": 5
   },
@@ -11047,13 +11050,6 @@
    "aliases": [
     "Fabricio Raúl Jesús Oberto",
     "Oberto"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Tyler Kolek",
-   "aliases": [
-    "Kolek"
    ],
    "rank": 5
   },
@@ -11086,6 +11082,14 @@
    "rank": 5
   },
   {
+   "name": "Josh McRoberts",
+   "aliases": [
+    "McRambis",
+    "McRoberts"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Rasho Nesterović",
    "aliases": [
     "Rasho",
@@ -11098,14 +11102,6 @@
     "Rasha Nesterović",
     "Rasho Nesterovich",
     "Radoslav Nesterovic"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Josh McRoberts",
-   "aliases": [
-    "McRambis",
-    "McRoberts"
    ],
    "rank": 5
   },
@@ -11141,6 +11137,11 @@
    "rank": 5
   },
   {
+   "name": "Orlando Robinson",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Bonzi Wells",
    "aliases": [
     "Gawen DeAngelo Wells",
@@ -11149,20 +11150,15 @@
    "rank": 5
   },
   {
-   "name": "Orlando Robinson",
-   "aliases": [],
+   "name": "Yinka Dare",
+   "aliases": [
+    "Dare"
+   ],
    "rank": 5
   },
   {
    "name": "R. J. Hunter",
    "aliases": [],
-   "rank": 5
-  },
-  {
-   "name": "Yinka Dare",
-   "aliases": [
-    "Dare"
-   ],
    "rank": 5
   },
   {
@@ -11366,11 +11362,18 @@
    "rank": 5
   },
   {
-   "name": "Julian Strawther",
+   "name": "Tyrus Thomas",
    "aliases": [
-    "Strawther",
-    "Julian Strother",
-    "Julien Strawther"
+    "Tyrus Wayne Thomas"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jaden Hardy",
+   "aliases": [
+    "Hardy, Jaden",
+    "Jayden Hardy",
+    "Hardy"
    ],
    "rank": 5
   },
@@ -11391,25 +11394,11 @@
    "rank": 5
   },
   {
-   "name": "Tyrus Thomas",
+   "name": "Julian Strawther",
    "aliases": [
-    "Tyrus Wayne Thomas"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Jaden Hardy",
-   "aliases": [
-    "Hardy, Jaden",
-    "Jayden Hardy",
-    "Hardy"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Mirza Teletović",
-   "aliases": [
-    "Teletović"
+    "Strawther",
+    "Julian Strother",
+    "Julien Strawther"
    ],
    "rank": 5
   },
@@ -11421,6 +11410,18 @@
     "Eric Scott Montross",
     "Montross"
    ],
+   "rank": 5
+  },
+  {
+   "name": "Mirza Teletović",
+   "aliases": [
+    "Teletović"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Olivier Sarr",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -11465,6 +11466,13 @@
    "rank": 5
   },
   {
+   "name": "Ramon Sessions",
+   "aliases": [
+    "Sessions"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Speedy Claxton",
    "aliases": [
     "Craig Claxton",
@@ -11473,9 +11481,10 @@
    "rank": 5
   },
   {
-   "name": "Ramon Sessions",
+   "name": "Rick Brunson",
    "aliases": [
-    "Sessions"
+    "Eric Brunson",
+    "Eric Daniel Brunson"
    ],
    "rank": 5
   },
@@ -11483,14 +11492,6 @@
    "name": "Tibor Pleiß",
    "aliases": [
     "Pleiß"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Rick Brunson",
-   "aliases": [
-    "Eric Brunson",
-    "Eric Daniel Brunson"
    ],
    "rank": 5
   },
@@ -11505,18 +11506,18 @@
    "rank": 5
   },
   {
-   "name": "DaRon Holmes II",
-   "aliases": [
-    "DaRon Holmes"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Pops Mensah-Bonsu",
    "aliases": [
     "Mensah-Bonsu",
     "Mensah-Bonsu, Pops",
     "Nana Papa Yaw Mensah-Bonsu"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "DaRon Holmes II",
+   "aliases": [
+    "DaRon Holmes"
    ],
    "rank": 5
   },
@@ -11627,16 +11628,16 @@
    "rank": 5
   },
   {
-   "name": "Tyler Ulis",
+   "name": "Anthony Brown",
    "aliases": [
-    "Ulis"
+    "Anthony LeJohn Brown"
    ],
    "rank": 5
   },
   {
-   "name": "Anthony Brown",
+   "name": "Tyler Ulis",
    "aliases": [
-    "Anthony LeJohn Brown"
+    "Ulis"
    ],
    "rank": 5
   },
@@ -11650,13 +11651,6 @@
    "rank": 5
   },
   {
-   "name": "Kevin Pangos",
-   "aliases": [
-    "Pangos"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Rodions Kurucs",
    "aliases": [
     "Kurucs"
@@ -11664,11 +11658,9 @@
    "rank": 5
   },
   {
-   "name": "Don Chaney",
+   "name": "Kevin Pangos",
    "aliases": [
-    "Don Cheney",
-    "Donald Ray Chaney",
-    "Chaney"
+    "Pangos"
    ],
    "rank": 5
   },
@@ -11679,6 +11671,15 @@
     "Jaylin Clark",
     "Jaylon Clark",
     "Clark, Jaylen"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Don Chaney",
+   "aliases": [
+    "Don Cheney",
+    "Donald Ray Chaney",
+    "Chaney"
    ],
    "rank": 5
   },
@@ -11788,6 +11789,11 @@
    "rank": 5
   },
   {
+   "name": "Keon Ellis",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Terry Dischinger",
    "aliases": [
     "Dischinger"
@@ -11800,11 +11806,6 @@
     "Elie-Franck Okobo",
     "Okobo"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Keon Ellis",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -11837,15 +11838,15 @@
    "rank": 5
   },
   {
+   "name": "Taylor Griffin",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Amir Coffey",
    "aliases": [
     "Coffey"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Taylor Griffin",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -11868,16 +11869,16 @@
    "rank": 5
   },
   {
-   "name": "Mamadi Diakite",
+   "name": "Leaky Black",
    "aliases": [
-    "Diakite"
+    "Rechon Black"
    ],
    "rank": 5
   },
   {
-   "name": "Leaky Black",
+   "name": "Mamadi Diakite",
    "aliases": [
-    "Rechon Black"
+    "Diakite"
    ],
    "rank": 5
   },
@@ -11904,16 +11905,6 @@
    "rank": 5
   },
   {
-   "name": "Calbert Cheaney",
-   "aliases": [
-    "Calbert Chaney",
-    "Cheaney, Calbert",
-    "Calbert Nathaniel Cheaney",
-    "Cheaney"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Ricky Pierce",
    "aliases": [
     "Rick Pierce",
@@ -11928,8 +11919,13 @@
    "rank": 5
   },
   {
-   "name": "Donyell Marshall",
-   "aliases": [],
+   "name": "Calbert Cheaney",
+   "aliases": [
+    "Calbert Chaney",
+    "Cheaney, Calbert",
+    "Calbert Nathaniel Cheaney",
+    "Cheaney"
+   ],
    "rank": 5
   },
   {
@@ -11939,6 +11935,11 @@
     "Beauchamp, MarJon",
     "Beauchamp"
    ],
+   "rank": 5
+  },
+  {
+   "name": "Donyell Marshall",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -11963,17 +11964,17 @@
    "rank": 5
   },
   {
+   "name": "Naji Marshall",
+   "aliases": [],
+   "rank": 5
+  },
+  {
    "name": "Adam Mokoka",
    "aliases": [
     "Adam Modoka",
     "Mokoka, Adam",
     "Mokoka"
    ],
-   "rank": 5
-  },
-  {
-   "name": "Naji Marshall",
-   "aliases": [],
    "rank": 5
   },
   {
@@ -12027,20 +12028,20 @@
    "rank": 5
   },
   {
-   "name": "Jonathon Simmons",
-   "aliases": [
-    "Jonathon Simons",
-    "Johnathan Simmons",
-    "Jonathon Calvin Simmons"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Sam Mitchell",
    "aliases": [
     "Smitch",
     "Samuel E. Mitchell, Jr.",
     "Samuel (Sam) E. Mitchell, Jr."
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jonathon Simmons",
+   "aliases": [
+    "Jonathon Simons",
+    "Johnathan Simmons",
+    "Jonathon Calvin Simmons"
    ],
    "rank": 5
   },
@@ -12256,11 +12257,6 @@
    "rank": 5
   },
   {
-   "name": "Daniss Jenkins",
-   "aliases": [],
-   "rank": 5
-  },
-  {
    "name": "Dillon Jones",
    "aliases": [],
    "rank": 5
@@ -12280,12 +12276,12 @@
    "rank": 5
   },
   {
-   "name": "Tyler Johnson",
+   "name": "E'Twaun Moore",
    "aliases": [],
    "rank": 5
   },
   {
-   "name": "E'Twaun Moore",
+   "name": "Tyler Johnson",
    "aliases": [],
    "rank": 5
   },
@@ -12339,15 +12335,10 @@
    "rank": 5
   },
   {
-   "name": "Olivier Sarr",
-   "aliases": [],
-   "rank": 5
-  },
-  {
-   "name": "Garrison Mathews",
+   "name": "Richard Dumas",
    "aliases": [
-    "Garrison Matthews",
-    "Mathews"
+    "Dumas, Richard",
+    "Dumas"
    ],
    "rank": 5
   },
@@ -12357,10 +12348,10 @@
    "rank": 5
   },
   {
-   "name": "Richard Dumas",
+   "name": "Garrison Mathews",
    "aliases": [
-    "Dumas, Richard",
-    "Dumas"
+    "Garrison Matthews",
+    "Mathews"
    ],
    "rank": 5
   },
@@ -12402,18 +12393,18 @@
    "rank": 5
   },
   {
+   "name": "Wendell Moore Jr.",
+   "aliases": [
+    "Wendell Moore"
+   ],
+   "rank": 5
+  },
+  {
    "name": "Aaron McKie",
    "aliases": [
     "McKie, Aaron",
     "Aaron Fitzgerald McKie",
     "McKie"
-   ],
-   "rank": 5
-  },
-  {
-   "name": "Wendell Moore Jr.",
-   "aliases": [
-    "Wendell Moore"
    ],
    "rank": 5
   },
@@ -12457,15 +12448,15 @@
    "rank": 5
   },
   {
-   "name": "Darrell Walker",
-   "aliases": [],
-   "rank": 5
-  },
-  {
    "name": "Ariel Hukporti",
    "aliases": [
     "Hukporti"
    ],
+   "rank": 5
+  },
+  {
+   "name": "Darrell Walker",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -12515,10 +12506,10 @@
    "rank": 5
   },
   {
-   "name": "Luigi Datome",
+   "name": "Rex Chapman",
    "aliases": [
-    "Gigi Datome",
-    "Datome"
+    "Rex Everett Chapman",
+    "Chapman"
    ],
    "rank": 5
   },
@@ -12535,14 +12526,6 @@
    "rank": 5
   },
   {
-   "name": "Rex Chapman",
-   "aliases": [
-    "Rex Everett Chapman",
-    "Chapman"
-   ],
-   "rank": 5
-  },
-  {
    "name": "Dalano Banton",
    "aliases": [
     "Dalano",
@@ -12551,9 +12534,17 @@
    "rank": 5
   },
   {
-   "name": "Miroslav Raduljica",
+   "name": "Luigi Datome",
    "aliases": [
-    "Raduljica"
+    "Gigi Datome",
+    "Datome"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Max Shulga",
+   "aliases": [
+    "Shulga"
    ],
    "rank": 5
   },
@@ -12563,6 +12554,13 @@
     "Mateen Cleeves",
     "Mateen Ahmad Cleaves",
     "Cleaves"
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Miroslav Raduljica",
+   "aliases": [
+    "Raduljica"
    ],
    "rank": 5
   },
@@ -12587,15 +12585,15 @@
    "rank": 5
   },
   {
-   "name": "Gerald Wilkins",
-   "aliases": [],
-   "rank": 5
-  },
-  {
    "name": "Daequan Cook",
    "aliases": [
     "Daequan"
    ],
+   "rank": 5
+  },
+  {
+   "name": "Gerald Wilkins",
+   "aliases": [],
    "rank": 5
   },
   {
@@ -12684,18 +12682,18 @@
    "rank": 6
   },
   {
-   "name": "Tony Delk",
-   "aliases": [
-    "Tony Lorenzo Delk",
-    "Delk"
-   ],
-   "rank": 6
-  },
-  {
    "name": "John Brisker",
    "aliases": [
     "Brisker, John",
     "Brisker"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Tony Delk",
+   "aliases": [
+    "Tony Lorenzo Delk",
+    "Delk"
    ],
    "rank": 6
   },
@@ -12707,14 +12705,6 @@
    "rank": 6
   },
   {
-   "name": "Nathan Jawai",
-   "aliases": [
-    "Nate Jawai",
-    "Jawai"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Lucious Jackson",
    "aliases": [
     "Lucious \"Luke\" Jackson"
@@ -12722,8 +12712,11 @@
    "rank": 6
   },
   {
-   "name": "Jeffery Taylor",
-   "aliases": [],
+   "name": "Nathan Jawai",
+   "aliases": [
+    "Nate Jawai",
+    "Jawai"
+   ],
    "rank": 6
   },
   {
@@ -12737,20 +12730,17 @@
    "rank": 6
   },
   {
+   "name": "Jeffery Taylor",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Andrew Goudelock",
    "aliases": [
     "Goudelock",
     "Drew Goudelock",
     "Andrew Goudeluck",
     "Goudelock, Andrew"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Dewayne Dedmon",
-   "aliases": [
-    "Dewayne Jamal Dedmon",
-    "Dedmon"
    ],
    "rank": 6
   },
@@ -12765,8 +12755,11 @@
    "rank": 6
   },
   {
-   "name": "Brandon Davies",
-   "aliases": [],
+   "name": "Dewayne Dedmon",
+   "aliases": [
+    "Dewayne Jamal Dedmon",
+    "Dedmon"
+   ],
    "rank": 6
   },
   {
@@ -12778,6 +12771,11 @@
    "rank": 6
   },
   {
+   "name": "Brandon Davies",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Jordan McRae",
    "aliases": [
     "McRae"
@@ -12785,10 +12783,9 @@
    "rank": 6
   },
   {
-   "name": "Roko Ukić",
+   "name": "Tolu Smith",
    "aliases": [
-    "Roko-Leni Ukic",
-    "Ukić"
+    "Galen Smith"
    ],
    "rank": 6
   },
@@ -12809,9 +12806,10 @@
    "rank": 6
   },
   {
-   "name": "Tolu Smith",
+   "name": "Roko Ukić",
    "aliases": [
-    "Galen Smith"
+    "Roko-Leni Ukic",
+    "Ukić"
    ],
    "rank": 6
   },
@@ -12862,15 +12860,15 @@
    "rank": 6
   },
   {
+   "name": "Jordan Goodwin",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Derek Anderson",
    "aliases": [
     "Derek Lamont Anderson"
    ],
-   "rank": 6
-  },
-  {
-   "name": "Jordan Goodwin",
-   "aliases": [],
    "rank": 6
   },
   {
@@ -12918,11 +12916,6 @@
    "rank": 6
   },
   {
-   "name": "Andrew Harrison",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Tom Gola",
    "aliases": [
     "Gola, Tom",
@@ -12931,6 +12924,11 @@
     "Thomas (Tom) Joseph Gola",
     "Gola"
    ],
+   "rank": 6
+  },
+  {
+   "name": "Andrew Harrison",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -12983,15 +12981,15 @@
    "rank": 6
   },
   {
-   "name": "Reggie Williams",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Hakim Warrick",
    "aliases": [
     "Warrick"
    ],
+   "rank": 6
+  },
+  {
+   "name": "Reggie Williams",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -13037,13 +13035,6 @@
    "rank": 6
   },
   {
-   "name": "Darrall Imhoff",
-   "aliases": [
-    "Imhoff"
-   ],
-   "rank": 6
-  },
-  {
    "name": "God Shammgod",
    "aliases": [
     "Shammgod",
@@ -13053,15 +13044,22 @@
    "rank": 6
   },
   {
-   "name": "Salah Mejri",
+   "name": "Darrall Imhoff",
    "aliases": [
-    "Mejri"
+    "Imhoff"
    ],
    "rank": 6
   },
   {
    "name": "Spencer Jones",
    "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Salah Mejri",
+   "aliases": [
+    "Mejri"
+   ],
    "rank": 6
   },
   {
@@ -13113,20 +13111,20 @@
    "rank": 6
   },
   {
+   "name": "C. J. Watson",
+   "aliases": [
+    "Charles Akeem Watson",
+    "Charles Akeem Watson, Jr."
+   ],
+   "rank": 6
+  },
+  {
    "name": "Bryce Dejean-Jones",
    "aliases": [
     "Bryce Dejean",
     "Bryce Alexander Dejean",
     "Bryce Alexander Dejean-Jones",
     "Dejean-Jones"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "C. J. Watson",
-   "aliases": [
-    "Charles Akeem Watson",
-    "Charles Akeem Watson, Jr."
    ],
    "rank": 6
   },
@@ -13144,6 +13142,11 @@
    "rank": 6
   },
   {
+   "name": "A. J. Lawson",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Keith Bogans",
    "aliases": [
     "Bogans, Keith",
@@ -13152,8 +13155,11 @@
    "rank": 6
   },
   {
-   "name": "A. J. Lawson",
-   "aliases": [],
+   "name": "Yanic Konan Niederhäuser",
+   "aliases": [
+    "Yanic Niederhäuser",
+    "Niederhäuser"
+   ],
    "rank": 6
   },
   {
@@ -13165,10 +13171,9 @@
    "rank": 6
   },
   {
-   "name": "Yanic Konan Niederhäuser",
+   "name": "David Roddy",
    "aliases": [
-    "Yanic Niederhäuser",
-    "Niederhäuser"
+    "Roddy"
    ],
    "rank": 6
   },
@@ -13182,9 +13187,11 @@
    "rank": 6
   },
   {
-   "name": "David Roddy",
+   "name": "Naz Mitrou-Long",
    "aliases": [
-    "Roddy"
+    "Naz Long",
+    "Nazareth Mitrou-Long",
+    "Mitrou-Long"
    ],
    "rank": 6
   },
@@ -13205,11 +13212,10 @@
    "rank": 6
   },
   {
-   "name": "Naz Mitrou-Long",
+   "name": "Chris Mihm",
    "aliases": [
-    "Naz Long",
-    "Nazareth Mitrou-Long",
-    "Mitrou-Long"
+    "Mihm, Chris",
+    "Mihm"
    ],
    "rank": 6
   },
@@ -13221,24 +13227,9 @@
    "rank": 6
   },
   {
-   "name": "Chris Mihm",
-   "aliases": [
-    "Mihm, Chris",
-    "Mihm"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Keita Bates-Diop",
    "aliases": [
     "Bates-Diop"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Billy Knight",
-   "aliases": [
-    "Billy Night"
    ],
    "rank": 6
   },
@@ -13247,6 +13238,13 @@
    "aliases": [
     "Hunter Dickson",
     "Dickinson"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Billy Knight",
+   "aliases": [
+    "Billy Night"
    ],
    "rank": 6
   },
@@ -13351,16 +13349,6 @@
    "rank": 6
   },
   {
-   "name": "Geoff Petrie",
-   "aliases": [
-    "Geoff Petry",
-    "Jeff Petrie",
-    "Geoffrey Michael Petrie",
-    "Petrie"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Chris Herren",
    "aliases": [
     "Chris Heren",
@@ -13378,11 +13366,28 @@
    "rank": 6
   },
   {
+   "name": "Geoff Petrie",
+   "aliases": [
+    "Geoff Petry",
+    "Jeff Petrie",
+    "Geoffrey Michael Petrie",
+    "Petrie"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Brayden Burries",
    "aliases": [
     "Burries",
     "Braden Burries",
     "Brayden Buries"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bryce McGowens",
+   "aliases": [
+    "McGowens"
    ],
    "rank": 6
   },
@@ -13396,19 +13401,20 @@
    "rank": 6
   },
   {
-   "name": "Bryce McGowens",
-   "aliases": [
-    "McGowens"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Armen Gilliam",
    "aliases": [
     "Armon Gilliam",
     "Armon Louis Gilliam",
     "Armen Louis Gilliam",
     "Gilliam"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Benoit Benjamin",
+   "aliases": [
+    "Lenard Benoit Benjamin",
+    "Benjamin"
    ],
    "rank": 6
   },
@@ -13454,8 +13460,13 @@
    "rank": 6
   },
   {
-   "name": "Elmore Smith",
-   "aliases": [],
+   "name": "Ed O'Bannon",
+   "aliases": [
+    "Ed Bannon",
+    "O'Bannon, Ed",
+    "Edward Charles O'Bannon, Jr.",
+    "O'Bannon"
+   ],
    "rank": 6
   },
   {
@@ -13468,13 +13479,8 @@
    "rank": 6
   },
   {
-   "name": "Ed O'Bannon",
-   "aliases": [
-    "Ed Bannon",
-    "O'Bannon, Ed",
-    "Edward Charles O'Bannon, Jr.",
-    "O'Bannon"
-   ],
+   "name": "Elmore Smith",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -13483,6 +13489,15 @@
     "Cage, Michael",
     "Michael Jerome Cage",
     "Cage"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jon Koncak",
+   "aliases": [
+    "Koncak",
+    "John Koncak",
+    "Jon Francis Koncak"
    ],
    "rank": 6
   },
@@ -13553,6 +13568,11 @@
    "rank": 6
   },
   {
+   "name": "Amari Williams",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Dick McGuire",
    "aliases": [
     "McGuire"
@@ -13575,21 +13595,9 @@
    "rank": 6
   },
   {
-   "name": "Amari Williams",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Jake Layman",
    "aliases": [
     "Layman"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Max Shulga",
-   "aliases": [
-    "Shulga"
    ],
    "rank": 6
   },
@@ -13680,16 +13688,16 @@
    "rank": 6
   },
   {
+   "name": "Kobe Sanders",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Harry Gallatin",
    "aliases": [
     "Gallatin, Harry",
     "Gallatin"
    ],
-   "rank": 6
-  },
-  {
-   "name": "Kobe Sanders",
-   "aliases": [],
    "rank": 6
   },
   {
@@ -13733,11 +13741,10 @@
    "rank": 6
   },
   {
-   "name": "Phil Chenier",
+   "name": "Glen Rice Jr.",
    "aliases": [
-    "Chenier, Phil",
-    "Philip Chenier",
-    "Chenier"
+    "Glenn Rice, Jr",
+    "Rice, Glen Jr."
    ],
    "rank": 6
   },
@@ -13749,10 +13756,11 @@
    "rank": 6
   },
   {
-   "name": "Glen Rice Jr.",
+   "name": "Phil Chenier",
    "aliases": [
-    "Glenn Rice, Jr",
-    "Rice, Glen Jr."
+    "Chenier, Phil",
+    "Philip Chenier",
+    "Chenier"
    ],
    "rank": 6
   },
@@ -13887,19 +13895,19 @@
    "rank": 6
   },
   {
+   "name": "John Drew",
+   "aliases": [
+    "John Edward Drew"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Norm Van Lier",
    "aliases": [
     "Norman Van Lier",
     "Norman Allen Van Lier",
     "Norman Allen Van Lier III",
     "Lier"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "John Drew",
-   "aliases": [
-    "John Edward Drew"
    ],
    "rank": 6
   },
@@ -13914,9 +13922,10 @@
    "rank": 6
   },
   {
-   "name": "Renaldo Balkman",
+   "name": "Louie Dampier",
    "aliases": [
-    "Balkman"
+    "Lou Dampier",
+    "Louis Dampier"
    ],
    "rank": 6
   },
@@ -13928,10 +13937,9 @@
    "rank": 6
   },
   {
-   "name": "Louie Dampier",
+   "name": "Renaldo Balkman",
    "aliases": [
-    "Lou Dampier",
-    "Louis Dampier"
+    "Balkman"
    ],
    "rank": 6
   },
@@ -13959,11 +13967,9 @@
    "rank": 6
   },
   {
-   "name": "Jon Koncak",
+   "name": "Keith Langford",
    "aliases": [
-    "Koncak",
-    "John Koncak",
-    "Jon Francis Koncak"
+    "Langford, Keith"
    ],
    "rank": 6
   },
@@ -13971,13 +13977,6 @@
    "name": "Khalid El-Amin",
    "aliases": [
     "El-Amin"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Keith Langford",
-   "aliases": [
-    "Langford, Keith"
    ],
    "rank": 6
   },
@@ -14058,20 +14057,7 @@
    "rank": 6
   },
   {
-   "name": "John \"Hot Rod\" Williams",
-   "aliases": [
-    "John Williams",
-    "Hotrod Williams"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Udoka Azubuike",
-   "aliases": [],
-   "rank": 6
-  },
-  {
-   "name": "Jason Smith",
    "aliases": [],
    "rank": 6
   },
@@ -14081,19 +14067,16 @@
    "rank": 6
   },
   {
+   "name": "Jason Smith",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Slick Watts",
    "aliases": [
     "Donald Watts",
     "Donald Earl Watts",
     "Watts"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Benoit Benjamin",
-   "aliases": [
-    "Lenard Benoit Benjamin",
-    "Benjamin"
    ],
    "rank": 6
   },
@@ -14131,11 +14114,6 @@
    "rank": 6
   },
   {
-   "name": "Chuck Hayes",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Eric Maynor",
    "aliases": [
     "Maynor, Eric",
@@ -14144,17 +14122,22 @@
    "rank": 6
   },
   {
-   "name": "Gordan Giriček",
-   "aliases": [
-    "Gordon Giricek",
-    "Giriček"
-   ],
+   "name": "Chuck Hayes",
+   "aliases": [],
    "rank": 6
   },
   {
    "name": "Darius Morris",
    "aliases": [
     "Darius Aaron Morris"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Gordan Giriček",
+   "aliases": [
+    "Giriček",
+    "Gordon Giricek"
    ],
    "rank": 6
   },
@@ -14223,8 +14206,10 @@
    "rank": 6
   },
   {
-   "name": "Jabari Smith",
-   "aliases": [],
+   "name": "Ebuka Okorie",
+   "aliases": [
+    "Okorie"
+   ],
    "rank": 6
   },
   {
@@ -14233,10 +14218,8 @@
    "rank": 6
   },
   {
-   "name": "Fernando Martín",
-   "aliases": [
-    "Fernando Martín Espina"
-   ],
+   "name": "Jabari Smith",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -14252,17 +14235,16 @@
    "rank": 6
   },
   {
-   "name": "Phil Pressey",
+   "name": "Fernando Martín",
    "aliases": [
-    "Flip Pressey"
+    "Fernando Martín Espina"
    ],
    "rank": 6
   },
   {
-   "name": "Henry Ellenson",
+   "name": "Phil Pressey",
    "aliases": [
-    "Ellenson, Henry",
-    "Ellenson"
+    "Flip Pressey"
    ],
    "rank": 6
   },
@@ -14271,6 +14253,14 @@
    "aliases": [
     "Obinna Ralph Ekezie",
     "Ekezie"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Henry Ellenson",
+   "aliases": [
+    "Ellenson, Henry",
+    "Ellenson"
    ],
    "rank": 6
   },
@@ -14453,16 +14443,16 @@
    "rank": 6
   },
   {
+   "name": "Jamison Battle",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Primož Brezec",
    "aliases": [
     "Primos brezec",
     "Brezec"
    ],
-   "rank": 6
-  },
-  {
-   "name": "Jamison Battle",
-   "aliases": [],
    "rank": 6
   },
   {
@@ -14587,15 +14577,15 @@
    "rank": 6
   },
   {
+   "name": "Andre Jackson Jr.",
+   "aliases": [],
+   "rank": 6
+  },
+  {
    "name": "Carl Herrera",
    "aliases": [
     "Herrera"
    ],
-   "rank": 6
-  },
-  {
-   "name": "Andre Jackson Jr.",
-   "aliases": [],
    "rank": 6
   },
   {
@@ -14632,8 +14622,10 @@
    "rank": 6
   },
   {
-   "name": "Quincy Miller",
-   "aliases": [],
+   "name": "Admiral Schofield",
+   "aliases": [
+    "Schofield"
+   ],
    "rank": 6
   },
   {
@@ -14644,10 +14636,8 @@
    "rank": 6
   },
   {
-   "name": "Admiral Schofield",
-   "aliases": [
-    "Schofield"
-   ],
+   "name": "Quincy Miller",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -14680,16 +14670,16 @@
    "rank": 6
   },
   {
-   "name": "Mouhamed Gueye",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Oliver Lafayette",
    "aliases": [
     "Lafayette, Oliver",
     "Lafayette"
    ],
+   "rank": 6
+  },
+  {
+   "name": "Mouhamed Gueye",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -14720,19 +14710,19 @@
    "rank": 6
   },
   {
+   "name": "Jeff Withey",
+   "aliases": [
+    "Withey"
+   ],
+   "rank": 6
+  },
+  {
    "name": "David Greenwood",
    "aliases": [
     "Dave Greenwood",
     "Greenwood, David",
     "Dave Kasim Greenwood",
     "Greenwood"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Jeff Withey",
-   "aliases": [
-    "Withey"
    ],
    "rank": 6
   },
@@ -14838,6 +14828,15 @@
    "rank": 6
   },
   {
+   "name": "Mark Pope",
+   "aliases": [
+    "Pope, Mark",
+    "Mark Edward Pope",
+    "Pope"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Kay Felder",
    "aliases": [
     "Kahlil Felder",
@@ -14854,11 +14853,9 @@
    "rank": 6
   },
   {
-   "name": "Mark Pope",
+   "name": "Jordan Mickey",
    "aliases": [
-    "Pope, Mark",
-    "Mark Edward Pope",
-    "Pope"
+    "Mickey"
    ],
    "rank": 6
   },
@@ -14866,13 +14863,6 @@
    "name": "Larry Costello",
    "aliases": [
     "Lawrence Ronald Costello"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Jordan Mickey",
-   "aliases": [
-    "Mickey"
    ],
    "rank": 6
   },
@@ -14952,13 +14942,6 @@
    "rank": 6
   },
   {
-   "name": "Mitch McGary",
-   "aliases": [
-    "McGary"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Blake Wesley",
    "aliases": [],
    "rank": 6
@@ -14967,6 +14950,13 @@
    "name": "Kyle Wiltjer",
    "aliases": [
     "Wiltjer"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Mitch McGary",
+   "aliases": [
+    "McGary"
    ],
    "rank": 6
   },
@@ -15197,28 +15187,14 @@
    "rank": 6
   },
   {
-   "name": "Ralph Beard",
-   "aliases": [
-    "Ralph Milton Beard Jr."
-   ],
-   "rank": 6
-  },
-  {
    "name": "Ethan Thompson",
    "aliases": [],
    "rank": 6
   },
   {
-   "name": "Willie Anderson",
+   "name": "Ralph Beard",
    "aliases": [
-    "Willie Lloyd Anderson Jr."
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Marial Shayok",
-   "aliases": [
-    "Shayok"
+    "Ralph Milton Beard Jr."
    ],
    "rank": 6
   },
@@ -15231,8 +15207,22 @@
    "rank": 6
   },
   {
+   "name": "Willie Anderson",
+   "aliases": [
+    "Willie Lloyd Anderson Jr."
+   ],
+   "rank": 6
+  },
+  {
    "name": "Tobi Lawal",
    "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Marial Shayok",
+   "aliases": [
+    "Shayok"
+   ],
    "rank": 6
   },
   {
@@ -15270,12 +15260,9 @@
    "rank": 6
   },
   {
-   "name": "Alfonzo McKinnie",
+   "name": "Antonio Blakeney",
    "aliases": [
-    "Alonzo McKinnie",
-    "Alonzo McKinney",
-    "Alfonzo McKinney",
-    "McKinnie"
+    "Blakeney"
    ],
    "rank": 6
   },
@@ -15296,9 +15283,12 @@
    "rank": 6
   },
   {
-   "name": "Antonio Blakeney",
+   "name": "Alfonzo McKinnie",
    "aliases": [
-    "Blakeney"
+    "Alonzo McKinnie",
+    "Alonzo McKinney",
+    "Alfonzo McKinney",
+    "McKinnie"
    ],
    "rank": 6
   },
@@ -15363,16 +15353,16 @@
    "rank": 6
   },
   {
-   "name": "K. J. McDaniels",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Mel Counts",
    "aliases": [
     "Mel Grant Counts",
     "Counts"
    ],
+   "rank": 6
+  },
+  {
+   "name": "K. J. McDaniels",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -15417,11 +15407,6 @@
    "rank": 6
   },
   {
-   "name": "Carl Braun",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Eugene Jeter",
    "aliases": [
     "Pooh Jeter",
@@ -15432,6 +15417,11 @@
   },
   {
    "name": "Cam Christie",
+   "aliases": [],
+   "rank": 6
+  },
+  {
+   "name": "Carl Braun",
    "aliases": [],
    "rank": 6
   },
@@ -15476,6 +15466,13 @@
    "rank": 6
   },
   {
+   "name": "Coby Karl",
+   "aliases": [
+    "Karl, Coby"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Malevy Leons",
    "aliases": [
     "Malevy",
@@ -15491,13 +15488,6 @@
    "rank": 6
   },
   {
-   "name": "Coby Karl",
-   "aliases": [
-    "Karl, Coby"
-   ],
-   "rank": 6
-  },
-  {
    "name": "LJ Cryer",
    "aliases": [
     "Cryer"
@@ -15505,15 +15495,15 @@
    "rank": 6
   },
   {
-   "name": "Willie Reed",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Loren Woods",
    "aliases": [
     "Woods, Loren"
    ],
+   "rank": 6
+  },
+  {
+   "name": "Willie Reed",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -15550,6 +15540,20 @@
    "rank": 6
   },
   {
+   "name": "Julian Reese",
+   "aliases": [
+    "Reese"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Bryce Hopkins",
+   "aliases": [
+    "Hopkins"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Josh Boone",
    "aliases": [],
    "rank": 6
@@ -15560,13 +15564,6 @@
     "Neal Johnston",
     "Donald Neil Johnston",
     "Johnston"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Julian Reese",
-   "aliases": [
-    "Reese"
    ],
    "rank": 6
   },
@@ -15732,13 +15729,6 @@
    "rank": 6
   },
   {
-   "name": "Kobi Simmons",
-   "aliases": [
-    "Kobe Simmons"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Chris Carr",
    "aliases": [
     "Chris Dean Carr"
@@ -15746,9 +15736,9 @@
    "rank": 6
   },
   {
-   "name": "Jeff Mullins",
+   "name": "Kobi Simmons",
    "aliases": [
-    "Mullins"
+    "Kobe Simmons"
    ],
    "rank": 6
   },
@@ -15758,6 +15748,13 @@
     "Cardinal, Brian",
     "Brian Lee Cardinal",
     "Cardinal"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Jeff Mullins",
+   "aliases": [
+    "Mullins"
    ],
    "rank": 6
   },
@@ -15882,14 +15879,6 @@
    "rank": 6
   },
   {
-   "name": "Chris Livingston",
-   "aliases": [
-    "Livingston, Chris",
-    "Christopher Livingston"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Edmond Sumner",
    "aliases": [
     "Sumner"
@@ -15900,6 +15889,14 @@
    "name": "Antoine Carr",
    "aliases": [
     "Antoine Labotte Carr"
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Chris Livingston",
+   "aliases": [
+    "Livingston, Chris",
+    "Christopher Livingston"
    ],
    "rank": 6
   },
@@ -15927,19 +15924,19 @@
    "rank": 6
   },
   {
+   "name": "Miles Simon",
+   "aliases": [
+    "Simon"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Trey Jemison",
    "aliases": [
     "Trey Jamison",
     "Tray Jemison",
     "Trey Jemison III",
     "Jemison"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Miles Simon",
-   "aliases": [
-    "Simon"
    ],
    "rank": 6
   },
@@ -16013,6 +16010,13 @@
    "rank": 6
   },
   {
+   "name": "Ryan Conwell",
+   "aliases": [
+    "Conwell"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Robert Pack",
    "aliases": [
     "Pack"
@@ -16035,9 +16039,9 @@
    "rank": 6
   },
   {
-   "name": "Ryan Conwell",
+   "name": "Byron Beck",
    "aliases": [
-    "Conwell"
+    "Beck"
    ],
    "rank": 6
   },
@@ -16045,13 +16049,6 @@
    "name": "John Wallace",
    "aliases": [
     "John Gilbert Wallace"
-   ],
-   "rank": 6
-  },
-  {
-   "name": "Byron Beck",
-   "aliases": [
-    "Beck"
    ],
    "rank": 6
   },
@@ -16076,15 +16073,15 @@
    "rank": 6
   },
   {
-   "name": "Darius Miller",
-   "aliases": [],
-   "rank": 6
-  },
-  {
    "name": "Enrique Freeman",
    "aliases": [
     "Freeman"
    ],
+   "rank": 6
+  },
+  {
+   "name": "Darius Miller",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -16119,23 +16116,16 @@
    "rank": 6
   },
   {
-   "name": "Toby Bailey",
-   "aliases": [
-    "Tobey Bailey",
-    "Tobie Bailey",
-    "Bailey, Toby"
-   ],
-   "rank": 6
-  },
-  {
    "name": "Trey Alexander",
    "aliases": [],
    "rank": 6
   },
   {
-   "name": "Ebuka Okorie",
+   "name": "Toby Bailey",
    "aliases": [
-    "Okorie"
+    "Tobey Bailey",
+    "Tobie Bailey",
+    "Bailey, Toby"
    ],
    "rank": 6
   },
@@ -16186,8 +16176,10 @@
    "rank": 6
   },
   {
-   "name": "Rashad Vaughn",
-   "aliases": [],
+   "name": "Dairis Bertāns",
+   "aliases": [
+    "Bertāns, Dairis"
+   ],
    "rank": 6
   },
   {
@@ -16198,10 +16190,8 @@
    "rank": 6
   },
   {
-   "name": "Dairis Bertāns",
-   "aliases": [
-    "Bertāns, Dairis"
-   ],
+   "name": "Rashad Vaughn",
+   "aliases": [],
    "rank": 6
   },
   {
@@ -16234,16 +16224,16 @@
    "rank": 6
   },
   {
-   "name": "Sean Kilpatrick",
+   "name": "Kareem Rush",
    "aliases": [
-    "Kilpatrick"
+    "Kareem Lamar Rush"
    ],
    "rank": 6
   },
   {
-   "name": "Kareem Rush",
+   "name": "Sean Kilpatrick",
    "aliases": [
-    "Kareem Lamar Rush"
+    "Kilpatrick"
    ],
    "rank": 6
   },
@@ -16278,19 +16268,19 @@
    "rank": 6
   },
   {
+   "name": "Bob Davies",
+   "aliases": [
+    "Davies, Bob"
+   ],
+   "rank": 6
+  },
+  {
    "name": "Daniel Orton",
    "aliases": [
     "Orton, Daniel",
     "Orton"
    ],
    "rank": 6
-  },
-  {
-   "name": "Bob Davies",
-   "aliases": [
-    "Davies, Bob"
-   ],
-   "rank": 7
   },
   {
    "name": "Truck Robinson",
@@ -16301,17 +16291,17 @@
    "rank": 7
   },
   {
-   "name": "Diamond Stone",
-   "aliases": [
-    "Stone"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Esteban Batista",
    "aliases": [
     "Esteban Damian Batista Hernandez",
     "Batista"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Diamond Stone",
+   "aliases": [
+    "Stone"
    ],
    "rank": 7
   },
@@ -16343,15 +16333,15 @@
    "rank": 7
   },
   {
-   "name": "Brad Davis",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "RayJ Dennis",
    "aliases": [
     "Dennis"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Brad Davis",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -16396,13 +16386,6 @@
    "rank": 7
   },
   {
-   "name": "Jon McGlocklin",
-   "aliases": [
-    "McGlocklin"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Petr Cornelie",
    "aliases": [
     "Cornelie"
@@ -16410,9 +16393,9 @@
    "rank": 7
   },
   {
-   "name": "J. R. Giddens",
+   "name": "Jon McGlocklin",
    "aliases": [
-    "Giddens"
+    "McGlocklin"
    ],
    "rank": 7
   },
@@ -16420,6 +16403,13 @@
    "name": "Alex Poythress",
    "aliases": [
     "Poythress"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "J. R. Giddens",
+   "aliases": [
+    "Giddens"
    ],
    "rank": 7
   },
@@ -16455,13 +16445,6 @@
    "rank": 7
   },
   {
-   "name": "Jiří Welsch",
-   "aliases": [
-    "Welsch"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Clarence Weatherspoon",
    "aliases": [],
    "rank": 7
@@ -16469,6 +16452,13 @@
   {
    "name": "Terrel Harris",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Jiří Welsch",
+   "aliases": [
+    "Welsch"
+   ],
    "rank": 7
   },
   {
@@ -16545,6 +16535,13 @@
    "aliases": [
     "Darnell Marcus Lamar Fizer",
     "Fizer"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Chaz Lanier",
+   "aliases": [
+    "Chas Lanier"
    ],
    "rank": 7
   },
@@ -16635,6 +16632,14 @@
    "rank": 7
   },
   {
+   "name": "Melvin Turpin",
+   "aliases": [
+    "Mel Turpin",
+    "Turpin"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Andreas Glyniadakis",
    "aliases": [
     "Andreas Gliniadakis",
@@ -16650,10 +16655,10 @@
    "rank": 7
   },
   {
-   "name": "Melvin Turpin",
+   "name": "Frank Brickowski",
    "aliases": [
-    "Mel Turpin",
-    "Turpin"
+    "Brickowski",
+    "Brickowski, Frank"
    ],
    "rank": 7
   },
@@ -16661,14 +16666,6 @@
    "name": "Cadillac Anderson",
    "aliases": [
     "Greg Anderson"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Frank Brickowski",
-   "aliases": [
-    "Brickowski",
-    "Brickowski, Frank"
    ],
    "rank": 7
   },
@@ -16793,15 +16790,15 @@
    "rank": 7
   },
   {
+   "name": "Shammond Williams",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Andy Phillip",
    "aliases": [
     "Phillip"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Shammond Williams",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -16834,16 +16831,16 @@
    "rank": 7
   },
   {
-   "name": "Si Green",
+   "name": "Lawson Lovering",
    "aliases": [
-    "Sihugo Green"
+    "Lovering"
    ],
    "rank": 7
   },
   {
-   "name": "Lawson Lovering",
+   "name": "Si Green",
    "aliases": [
-    "Lovering"
+    "Sihugo Green"
    ],
    "rank": 7
   },
@@ -16861,13 +16858,6 @@
    "rank": 7
   },
   {
-   "name": "Jim \"Bad News\" Barnes",
-   "aliases": [
-    "Jim Barnes"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Alvin Williams",
    "aliases": [],
    "rank": 7
@@ -16881,16 +16871,16 @@
    "rank": 7
   },
   {
-   "name": "Ray Felix",
+   "name": "Felix Okpara",
    "aliases": [
-    "Felix"
+    "Okpara"
    ],
    "rank": 7
   },
   {
-   "name": "Felix Okpara",
+   "name": "Ray Felix",
    "aliases": [
-    "Okpara"
+    "Felix"
    ],
    "rank": 7
   },
@@ -16921,15 +16911,15 @@
    "rank": 7
   },
   {
+   "name": "Devin Brown",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Travis Diener",
    "aliases": [
     "Diener"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Devin Brown",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -16971,13 +16961,6 @@
    "rank": 7
   },
   {
-   "name": "DeAndre Liggins",
-   "aliases": [
-    "Liggins"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Jim Cleamons",
    "aliases": [
     "James Mitchell \"Jim\" Cleamons",
@@ -16988,6 +16971,13 @@
   {
    "name": "Devon Hall",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "DeAndre Liggins",
+   "aliases": [
+    "Liggins"
+   ],
    "rank": 7
   },
   {
@@ -17026,6 +17016,11 @@
    "rank": 7
   },
   {
+   "name": "Baba Miller",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Dominique Jones",
    "aliases": [],
    "rank": 7
@@ -17035,11 +17030,6 @@
    "aliases": [
     "Johnson, Dakari"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Baba Miller",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -17123,6 +17113,13 @@
    "rank": 7
   },
   {
+   "name": "Chandler Hutchison",
+   "aliases": [
+    "Hutchison"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Terrance Ferguson",
    "aliases": [
     "Terence Ferguson",
@@ -17133,9 +17130,9 @@
    "rank": 7
   },
   {
-   "name": "Chandler Hutchison",
+   "name": "Jarvis Hayes",
    "aliases": [
-    "Hutchison"
+    "Jarvis James Hayes"
    ],
    "rank": 7
   },
@@ -17145,13 +17142,6 @@
     "Ruben Wolkowisky",
     "Rubén Oscar Wolkowyski",
     "Wolkowyski"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Jarvis Hayes",
-   "aliases": [
-    "Jarvis James Hayes"
    ],
    "rank": 7
   },
@@ -17258,16 +17248,16 @@
    "rank": 7
   },
   {
-   "name": "Fred Jones",
+   "name": "Chucky Brown",
    "aliases": [
-    "Frederick Terrell Jones"
+    "Chuckie Brown"
    ],
    "rank": 7
   },
   {
-   "name": "Chucky Brown",
+   "name": "Fred Jones",
    "aliases": [
-    "Chuckie Brown"
+    "Frederick Terrell Jones"
    ],
    "rank": 7
   },
@@ -17284,6 +17274,11 @@
    "rank": 7
   },
   {
+   "name": "Ryan Bowen",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Dave Meyers",
    "aliases": [
     "David Meyers",
@@ -17295,11 +17290,6 @@
   },
   {
    "name": "Brandon Paul",
-   "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Ryan Bowen",
    "aliases": [],
    "rank": 7
   },
@@ -17378,17 +17368,17 @@
    "rank": 7
   },
   {
-   "name": "Ron Brewer",
-   "aliases": [
-    "Ronald Charles Brewer"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Chuck Share",
    "aliases": [
     "Charlie Share",
     "Share"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Ron Brewer",
+   "aliases": [
+    "Ronald Charles Brewer"
    ],
    "rank": 7
   },
@@ -17424,13 +17414,6 @@
    "name": "Victor Alexander",
    "aliases": [
     "Alexander, Victor"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Bryce Hopkins",
-   "aliases": [
-    "Hopkins"
    ],
    "rank": 7
   },
@@ -17471,16 +17454,16 @@
    "rank": 7
   },
   {
-   "name": "Hilton Armstrong",
+   "name": "Aaron Harrison",
    "aliases": [
-    "Hilton A. Armstrong, Jr."
+    "Harrison, Aaron"
    ],
    "rank": 7
   },
   {
-   "name": "Aaron Harrison",
+   "name": "Hilton Armstrong",
    "aliases": [
-    "Harrison, Aaron"
+    "Hilton A. Armstrong, Jr."
    ],
    "rank": 7
   },
@@ -17497,6 +17480,11 @@
    "rank": 7
   },
   {
+   "name": "Keon Clark",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Sergei Monia",
    "aliases": [
     "Sergei Monya",
@@ -17506,23 +17494,9 @@
    "rank": 7
   },
   {
-   "name": "Keon Clark",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Liam McNeeley",
    "aliases": [
     "McNeeley"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Andre Emmett",
-   "aliases": [
-    "Andre Emmet",
-    "Andre Emmitt",
-    "Emmett"
    ],
    "rank": 7
   },
@@ -17536,6 +17510,15 @@
   {
    "name": "Jesse Edwards",
    "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Andre Emmett",
+   "aliases": [
+    "Andre Emmet",
+    "Andre Emmitt",
+    "Emmett"
+   ],
    "rank": 7
   },
   {
@@ -17561,11 +17544,6 @@
    "rank": 7
   },
   {
-   "name": "Travis Hansen",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Walt Lemon Jr.",
    "aliases": [
     "Walt Lemon",
@@ -17573,6 +17551,11 @@
     "Walter Lemon Jr.",
     "Lemon"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Travis Hansen",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -17785,15 +17768,15 @@
    "rank": 7
   },
   {
+   "name": "Mikki Moore",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Mile Ilić",
    "aliases": [
     "Ilić"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Mikki Moore",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -17813,16 +17796,16 @@
    "rank": 7
   },
   {
+   "name": "Jeff Foster",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Chinanu Onuaku",
    "aliases": [
     "Chinanu",
     "Onuaku"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Jeff Foster",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -18031,17 +18014,17 @@
    "rank": 7
   },
   {
-   "name": "Jay Vincent",
-   "aliases": [
-    "Jay Fletcher Vincent"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Daishen Nix",
    "aliases": [
     "Daishen",
     "Nix, Daishen"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jay Vincent",
+   "aliases": [
+    "Jay Fletcher Vincent"
    ],
    "rank": 7
   },
@@ -18189,12 +18172,17 @@
    "rank": 7
   },
   {
+   "name": "Kenny Battle",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Lynn Greer",
    "aliases": [],
    "rank": 7
   },
   {
-   "name": "Kenny Battle",
+   "name": "Ron Davis",
    "aliases": [],
    "rank": 7
   },
@@ -18210,11 +18198,6 @@
    "aliases": [
     "Mogbo"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Ron Davis",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -18243,13 +18226,6 @@
    "name": "Brian Taylor",
    "aliases": [
     "Brian Dwight Taylor"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Chaz Lanier",
-   "aliases": [
-    "Chas Lanier"
    ],
    "rank": 7
   },
@@ -18290,18 +18266,18 @@
    "rank": 7
   },
   {
+   "name": "Byron Houston",
+   "aliases": [
+    "Byron Dwight Houston"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Lamond Murray",
    "aliases": [
     "Lamond Murray Sr.",
     "Lamond Maurice Murray",
     "Lamond Maurice Murray Sr."
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Byron Houston",
-   "aliases": [
-    "Byron Dwight Houston"
    ],
    "rank": 7
   },
@@ -18337,15 +18313,15 @@
    "rank": 7
   },
   {
+   "name": "Will Riley",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Josh Oduro",
    "aliases": [
     "Oduro"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Will Riley",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -18414,6 +18390,14 @@
    "rank": 7
   },
   {
+   "name": "Mark Hendrickson",
+   "aliases": [
+    "Hendrickson, Mark",
+    "Hendrickson"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Miloš Babić",
    "aliases": [
     "Babić"
@@ -18426,24 +18410,9 @@
    "rank": 7
   },
   {
-   "name": "Mark Hendrickson",
-   "aliases": [
-    "Hendrickson, Mark",
-    "Hendrickson"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Thomas Welsh",
    "aliases": [
     "Welsh"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Kadeem Allen",
-   "aliases": [
-    "Kadeem Frank Allen"
    ],
    "rank": 7
   },
@@ -18453,6 +18422,13 @@
     "Keith Ericsson",
     "Erickson, Keith",
     "Erickson"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Kadeem Allen",
+   "aliases": [
+    "Kadeem Frank Allen"
    ],
    "rank": 7
   },
@@ -18532,17 +18508,17 @@
    "rank": 7
   },
   {
-   "name": "Bob Houbregs",
+   "name": "Jacob Pullen",
    "aliases": [
-    "Houbregs",
-    "Houbregs, Bob"
+    "Pullen"
    ],
    "rank": 7
   },
   {
-   "name": "Jacob Pullen",
+   "name": "Bob Houbregs",
    "aliases": [
-    "Pullen"
+    "Houbregs",
+    "Houbregs, Bob"
    ],
    "rank": 7
   },
@@ -18554,17 +18530,17 @@
    "rank": 7
   },
   {
-   "name": "Earl Barron",
+   "name": "Marko Simonović",
    "aliases": [
-    "Earl Daniel Barron, Jr.",
-    "Barron"
+    "Simonović"
    ],
    "rank": 7
   },
   {
-   "name": "Marko Simonović",
+   "name": "Earl Barron",
    "aliases": [
-    "Simonović"
+    "Earl Daniel Barron, Jr.",
+    "Barron"
    ],
    "rank": 7
   },
@@ -18598,16 +18574,16 @@
    "rank": 7
   },
   {
-   "name": "Arnie Risen",
+   "name": "Noah Penda",
    "aliases": [
-    "Risen"
+    "Penda"
    ],
    "rank": 7
   },
   {
-   "name": "Noah Penda",
+   "name": "Arnie Risen",
    "aliases": [
-    "Penda"
+    "Risen"
    ],
    "rank": 7
   },
@@ -18747,6 +18723,11 @@
    "rank": 7
   },
   {
+   "name": "Isaac Jones",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Larry Foust",
    "aliases": [
     "Foust"
@@ -18759,15 +18740,15 @@
    "rank": 7
   },
   {
+   "name": "Graham Ike",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Taelon Peter",
    "aliases": [
     "Peter"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Graham Ike",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -18918,6 +18899,15 @@
    "rank": 7
   },
   {
+   "name": "Chris Mañon",
+   "aliases": [
+    "Christopher Mañon",
+    "Christopher J. Mañon",
+    "Mañon"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Howard Eisley",
    "aliases": [
     "Howard Jonathan Eisley",
@@ -18947,18 +18937,16 @@
    "rank": 7
   },
   {
-   "name": "Chris Mañon",
+   "name": "Dalibor Bagarić",
    "aliases": [
-    "Christopher Mañon",
-    "Christopher J. Mañon",
-    "Mañon"
+    "Bagarić"
    ],
    "rank": 7
   },
   {
-   "name": "Dalibor Bagarić",
+   "name": "Barry Clemens",
    "aliases": [
-    "Bagarić"
+    "Clemens"
    ],
    "rank": 7
   },
@@ -18967,13 +18955,6 @@
    "aliases": [
     "Willie Solomon",
     "Solomon"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Barry Clemens",
-   "aliases": [
-    "Clemens"
    ],
    "rank": 7
   },
@@ -19089,17 +19070,15 @@
    "rank": 7
   },
   {
-   "name": "Kenny Carr",
-   "aliases": [],
+   "name": "Tyler Nickel",
+   "aliases": [
+    "Nickel"
+   ],
    "rank": 7
   },
   {
-   "name": "Jerrod Mustaf",
-   "aliases": [
-    "Jerod Mustaf",
-    "Terrah Mustaf",
-    "Mustaf"
-   ],
+   "name": "Kenny Carr",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -19111,9 +19090,11 @@
    "rank": 7
   },
   {
-   "name": "Tyler Nickel",
+   "name": "Jerrod Mustaf",
    "aliases": [
-    "Nickel"
+    "Jerod Mustaf",
+    "Terrah Mustaf",
+    "Mustaf"
    ],
    "rank": 7
   },
@@ -19130,15 +19111,15 @@
    "rank": 7
   },
   {
+   "name": "Joe Wolf",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Buddy Jeannette",
    "aliases": [
     "Jeannette"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Joe Wolf",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -19171,6 +19152,13 @@
    "rank": 7
   },
   {
+   "name": "Brandin Knight",
+   "aliases": [
+    "Brandin Adar Knight"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Pétur Guðmundsson",
    "aliases": [
     "Petur Gudmundsson",
@@ -19183,13 +19171,6 @@
   {
    "name": "Yakhouba Diawara",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Brandin Knight",
-   "aliases": [
-    "Brandin Adar Knight"
-   ],
    "rank": 7
   },
   {
@@ -19249,16 +19230,16 @@
    "rank": 7
   },
   {
+   "name": "Ndudi Ebi",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Kornél Dávid",
    "aliases": [
     "Dávid Kornél",
     "Dávid"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Ndudi Ebi",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -19297,6 +19278,11 @@
    "rank": 7
   },
   {
+   "name": "Matt Walsh",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Rick Mount",
    "aliases": [
     "Mount"
@@ -19304,20 +19290,15 @@
    "rank": 7
   },
   {
-   "name": "Matt Walsh",
-   "aliases": [],
+   "name": "Tyler Bey",
+   "aliases": [
+    "Tyler Bay"
+   ],
    "rank": 7
   },
   {
    "name": "Alan Williams",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Tyler Bey",
-   "aliases": [
-    "Tyler Bay"
-   ],
    "rank": 7
   },
   {
@@ -19356,6 +19337,11 @@
    "rank": 7
   },
   {
+   "name": "Greg Buckner",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Ray Williams",
    "aliases": [],
    "rank": 7
@@ -19365,11 +19351,6 @@
    "aliases": [
     "Nate Knight"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Greg Buckner",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -19452,16 +19433,16 @@
    "rank": 7
   },
   {
+   "name": "Pat Burke",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Dwayne Schintzius",
    "aliases": [
     "Dwayne Kenneth Schintzius",
     "Schintzius"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Pat Burke",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -19477,6 +19458,18 @@
    "rank": 7
   },
   {
+   "name": "Derrick Caracter",
+   "aliases": [
+    "Caracter"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Tony Campbell",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "George Zidek",
    "aliases": [
     "George Sidek",
@@ -19488,22 +19481,10 @@
    "rank": 7
   },
   {
-   "name": "Derrick Caracter",
-   "aliases": [
-    "Caracter"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Justin Dentmon",
    "aliases": [
     "Dentmon"
    ],
-   "rank": 7
-  },
-  {
-   "name": "Tony Campbell",
-   "aliases": [],
    "rank": 7
   },
   {
@@ -19515,15 +19496,15 @@
    "rank": 7
   },
   {
-   "name": "Derrick Brown",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Fred Hetzel",
    "aliases": [
     "Hetzel"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Derrick Brown",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -19541,11 +19522,6 @@
    "rank": 7
   },
   {
-   "name": "Phil Smith",
-   "aliases": [],
-   "rank": 7
-  },
-  {
    "name": "Clifford Ray",
    "aliases": [],
    "rank": 7
@@ -19556,6 +19532,11 @@
     "Ricardo Ledo",
     "Ledo"
    ],
+   "rank": 7
+  },
+  {
+   "name": "Phil Smith",
+   "aliases": [],
    "rank": 7
   },
   {
@@ -19573,17 +19554,17 @@
    "rank": 7
   },
   {
-   "name": "Mark Sears",
-   "aliases": [
-    "Sears"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Tyler Bilodeau",
    "aliases": [
     "Bilodeau, Tyler",
     "Bilodeau"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mark Sears",
+   "aliases": [
+    "Sears"
    ],
    "rank": 7
   },
@@ -19733,6 +19714,16 @@
    "rank": 7
   },
   {
+   "name": "Bracey Wright",
+   "aliases": [],
+   "rank": 7
+  },
+  {
+   "name": "Cedric Simmons",
+   "aliases": [],
+   "rank": 7
+  },
+  {
    "name": "Erik Spoelstra",
    "aliases": [
     "Erik Jon Spoelstra"
@@ -19752,6 +19743,15 @@
     "Big D",
     "David Albert DeBusschere",
     "DeBusschere"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Drew Gooden",
+   "aliases": [
+    "Andrew Melvin Gooden III",
+    "Andrew Melvin \"Drew\" Gooden",
+    "Gooden"
    ],
    "rank": 7
   },
@@ -19804,6 +19804,15 @@
    "aliases": [
     "Frank Paul Vogel",
     "Vogel"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Jim Barnes",
+   "aliases": [
+    "Bad News",
+    "Velvet James Barnes",
+    "Jim \"Bad News\" Barnes"
    ],
    "rank": 7
   },
@@ -20021,13 +20030,6 @@
    "rank": 7
   },
   {
-   "name": "Cedric Simmons",
-   "aliases": [
-    "Cedric Tremaine Simmons"
-   ],
-   "rank": 7
-  },
-  {
    "name": "Craig Brackins",
    "aliases": [
     "Craig Lee Brackins",
@@ -20123,6 +20125,14 @@
     "Bronco",
     "John William Block Jr.",
     "Block"
+   ],
+   "rank": 7
+  },
+  {
+   "name": "John Williams",
+   "aliases": [
+    "Hot Rod Williams",
+    "John \"Hot Rod\" Williams"
    ],
    "rank": 7
   },
@@ -20255,13 +20265,6 @@
   {
    "name": "Bones McKinney",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Bracey Wright",
-   "aliases": [
-    "Bracey Arman Wright"
-   ],
    "rank": 7
   },
   {
@@ -27582,6 +27585,13 @@
    "rank": 7
   },
   {
+   "name": "Eli Ndiaye",
+   "aliases": [
+    "Eli John Ndiaye"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Elmore Spencer",
    "aliases": [],
    "rank": 7
@@ -30338,13 +30348,6 @@
    "name": "Edmund Lawrence",
    "aliases": [
     "Lawrence"
-   ],
-   "rank": 7
-  },
-  {
-   "name": "Eli Ndiaye",
-   "aliases": [
-    "Eli John Ndiaye"
    ],
    "rank": 7
   },
@@ -35708,6 +35711,14 @@
    "rank": 7
   },
   {
+   "name": "Ugonna Onyenso",
+   "aliases": [
+    "Ugonna Kingsley Onyenso",
+    "Onyenso"
+   ],
+   "rank": 7
+  },
+  {
    "name": "Wayne Pack",
    "aliases": [],
    "rank": 7
@@ -35806,14 +35817,6 @@
   {
    "name": "Skip Wise",
    "aliases": [],
-   "rank": 7
-  },
-  {
-   "name": "Ugonna Onyenso",
-   "aliases": [
-    "Ugonna Kingsley Onyenso",
-    "Onyenso"
-   ],
    "rank": 7
   }
  ],

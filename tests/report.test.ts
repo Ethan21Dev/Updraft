@@ -4,9 +4,29 @@ import { cleanSuggestion, MAX_SUGGESTIONS, REPORT_URL, reportRequests, reportsOn
 const FORM = 'https://docs.google.com/forms/d/e/abc123/viewform?usp=pp_url&entry.111=PROMPT&entry.222=ANSWER';
 
 describe('suggest-it reports', () => {
-  it('ships with reports off, so no address is in the page', () => {
-    expect(REPORT_URL).toBe('');
-    expect(reportsOn()).toBe(false);
+  it("sends to Ethan's form: Answer and Prompt fields, posted to formResponse", () => {
+    expect(reportsOn()).toBe(true);
+    expect(reportsOn('')).toBe(false);
+    const [url] = reportRequests(REPORT_URL, [{ prompt: 'Name a dinosaur', answer: 'Dreadnoughtus' }]);
+    const u = new URL(url);
+    expect(u.origin + u.pathname).toBe(
+      'https://docs.google.com/forms/d/e/1FAIpQLSdEYQj8QOmtRotwT_pHCzKgvIXP48w92hCEQ6NYEEGu93VvgA/formResponse',
+    );
+    expect(u.searchParams.get('entry.729948168')).toBe('Dreadnoughtus');
+    expect(u.searchParams.get('entry.858356733')).toBe('Name a dinosaur');
+    expect([...u.searchParams.keys()].sort()).toEqual(['entry.729948168', 'entry.858356733']);
+  });
+
+  it('posts each suggestion to the form in the background, without reading the reply', async () => {
+    const post = vi.fn(async () => undefined);
+    const ok = await sendReports([{ prompt: 'Name a bird', answer: 'Kea' }], REPORT_URL, post);
+    expect(ok).toBe(true);
+    expect(post).toHaveBeenCalledTimes(1);
+    const [url, init] = post.mock.calls[0] as unknown as [string, RequestInit];
+    expect(url).toContain('/formResponse?');
+    expect(url).toContain('entry.729948168=Kea');
+    expect(url).toContain('entry.858356733=Name+a+bird');
+    expect(init).toEqual({ method: 'POST', mode: 'no-cors' });
   });
 
   it('turns a pre-filled form link into one response per suggestion', () => {

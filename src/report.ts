@@ -7,8 +7,12 @@
  * ANSWER in the answer field, then copy the link here. Each suggestion is sent
  * as one form response; nobody needs an account. Left empty, reports are off:
  * the panel still opens, but there is no Send button.
+ *
+ * Set Dec 18 to Ethan's "Updraft suggestions" form (Answer and Prompt, both
+ * short answers); responses land in his Sheet.
  */
-export const REPORT_URL = '';
+export const REPORT_URL =
+  'https://docs.google.com/forms/d/e/1FAIpQLSdEYQj8QOmtRotwT_pHCzKgvIXP48w92hCEQ6NYEEGu93VvgA/viewform?usp=pp_url&entry.729948168=ANSWER&entry.858356733=PROMPT';
 
 export interface Suggestion {
   prompt: string;

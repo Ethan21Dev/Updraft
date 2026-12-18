@@ -12,6 +12,7 @@ import { FEET_PER_RANK, MAX_RANK, PROMPTS_PER_ROUND, PromptDeck, Round, type Gue
 import { blocksLeft, Countdown, PROMPT_SECONDS, TIME_BLOCKS } from './timer';
 import { copyText, feet, shareText } from './share';
 import { Dictation, recognizerClass, type DictationError } from './speech';
+import { cleanSuggestion, reportsOn, sendReports, type Suggestion } from './report';
 
 /** How long the "Time!" card shows between prompts. */
 const BETWEEN_MS = 1800;
@@ -415,9 +416,11 @@ function showRoundOver(): void {
           <button class="menu-btn" id="again">Play again</button>
         </div>
         <p class="feedback" id="copied" aria-live="polite"></p>
+        ${reportHtml(r.results)}
       </div>
     </section>`;
   wireSoundButton();
+  wireReport(r.results);
   applySky(app.querySelector<HTMLElement>('.end-sky')!, skyProgress(r.altitude, maxAltitude()));
   sounds.roundOver();
   app.querySelector('#again')!.addEventListener('click', () => void startRound());
@@ -425,6 +428,74 @@ function showRoundOver(): void {
     const ok = await copyText(text);
     const el = app.querySelector<HTMLElement>('#copied');
     if (el) el.textContent = ok ? 'Copied! Paste it anywhere.' : 'Copy didn\'t work here. Select the result above to copy it.';
+  });
+}
+
+/** Answers this round refused, with the prompt each was typed for. */
+function refusedAnswers(results: readonly PromptResult[]): Suggestion[] {
+  return results.flatMap((res) => res.refused.map((answer) => ({ prompt: res.prompt, answer })));
+}
+
+/** The small "Suggest it" link at the foot of the end screen, and its panel. */
+function reportHtml(results: readonly PromptResult[]): string {
+  const refused = refusedAnswers(results);
+  const items = refused
+    .map(
+      (s, i) =>
+        `<li><label><input type="checkbox" data-i="${i}"><span><strong>${escapeHtml(s.answer)}</strong> <span class="report-for">${escapeHtml(s.prompt)}</span></span></label></li>`,
+    )
+    .join('');
+  const prompts = results.map((res, i) => `<option value="${i}">${escapeHtml(res.prompt)}</option>`).join('');
+  return `
+    <div class="report">
+      <button class="report-link" id="report-open" aria-expanded="false" aria-controls="report-panel">Niche answer didn't count? Suggest it</button>
+      <div class="report-panel" id="report-panel" hidden>
+        <p class="report-title">Answers to add</p>
+        ${refused.length ? `<ul class="report-list">${items}</ul>` : '<p class="report-note">No refused answers this round.</p>'}
+        <label class="report-other">Another answer
+          <input id="report-text" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type it here">
+        </label>
+        <select id="report-prompt" aria-label="Which question it was for">${prompts}</select>
+        ${reportsOn() ? '<button class="menu-btn report-send" id="report-send" disabled>Send</button>' : '<p class="report-note">Sending isn&#39;t switched on yet.</p>'}
+        <p class="report-note" id="report-done" aria-live="polite"></p>
+      </div>
+    </div>`;
+}
+
+function wireReport(results: readonly PromptResult[]): void {
+  const open = app.querySelector<HTMLButtonElement>('#report-open');
+  const panel = app.querySelector<HTMLElement>('#report-panel');
+  if (!open || !panel) return;
+  open.addEventListener('click', () => {
+    panel.hidden = !panel.hidden;
+    open.setAttribute('aria-expanded', String(!panel.hidden));
+  });
+  const send = panel.querySelector<HTMLButtonElement>('#report-send');
+  if (!send) return;
+  const refused = refusedAnswers(results);
+  const text = panel.querySelector<HTMLInputElement>('#report-text')!;
+  const which = panel.querySelector<HTMLSelectElement>('#report-prompt')!;
+  const chosen = (): Suggestion[] => {
+    const picked = [...panel.querySelectorAll<HTMLInputElement>('.report-list input:checked')].map((box) => refused[Number(box.dataset.i)]);
+    const other = cleanSuggestion(text.value);
+    if (other) picked.push({ prompt: results[Number(which.value)]?.prompt ?? '', answer: other });
+    return picked;
+  };
+  panel.addEventListener('input', () => {
+    send.disabled = chosen().length === 0;
+  });
+  send.addEventListener('click', async () => {
+    const items = chosen();
+    if (items.length === 0) return;
+    send.disabled = true;
+    const done = panel.querySelector<HTMLElement>('#report-done')!;
+    done.textContent = 'Sending…';
+    if (await sendReports(items)) {
+      panel.innerHTML = `<p class="report-note">Thanks! ${items.length === 1 ? 'It goes' : 'They go'} on the list to check.</p>`;
+    } else {
+      done.textContent = "Couldn't send just now. Try again in a bit.";
+      send.disabled = false;
+    }
   });
 }
 

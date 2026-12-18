@@ -5,12 +5,13 @@ async function flush() {
   for (let i = 0; i < 10; i++) await Promise.resolve();
 }
 
-async function boot() {
+async function boot(prompts = 1) {
   vi.resetModules();
-  // Play the hand-made dinosaur list only, so the round is one known prompt.
+  // Play the hand-made dinosaur list only, so each prompt in the round is a known one.
   vi.doMock('../src/data/catalog', async () => {
     const { dinosaurs } = await import('../src/data/dinosaurs');
-    return { availableIds: () => ['dinosaurs'], loadCategory: async () => dinosaurs };
+    const ids = Array.from({ length: prompts }, (_, i) => (i === 0 ? 'dinosaurs' : `dinosaurs${i + 1}`));
+    return { availableIds: () => ids, loadCategory: async () => dinosaurs };
   });
   document.body.innerHTML = '<main id="app"></main>';
   await import('../src/main');
@@ -101,13 +102,33 @@ describe('game screens', () => {
   it('skips with no climb', async () => {
     const app = await boot();
     await play(app);
-    answer(app, 'Eoraptor');
-    expect(text(app, '#altitude')).toBe('700 ft');
+    answer(app, 'Godzilla');
     app.querySelector<HTMLButtonElement>('#skip')!.click();
     expect(text(app, '#between')).toContain('Skipped');
     expect(text(app, '#altitude')).toBe('0 ft');
     vi.advanceTimersByTime(2_000);
     expect(text(app, '.results')).toContain('Skipped');
+  });
+
+  it('shows Skip until an answer counts, then Fast-fwd in its place', async () => {
+    const app = await boot(2);
+    await play(app);
+    const shown = (id: string) => !app.querySelector<HTMLButtonElement>(id)!.hidden;
+    expect(shown('#skip')).toBe(true);
+    expect(shown('#ffwd')).toBe(false);
+    answer(app, 'Godzilla');
+    answer(app, 'Stegosaurus');
+    answer(app, 'Stegosaurus');
+    expect(shown('#skip')).toBe(false);
+    expect(shown('#ffwd')).toBe(true);
+    answer(app, 'Mothra');
+    expect(shown('#ffwd')).toBe(true);
+    // The next question starts with Skip again.
+    app.querySelector<HTMLButtonElement>('#ffwd')!.click();
+    vi.advanceTimersByTime(2_000);
+    expect(text(app, '.count')).toContain('2 of 2');
+    expect(shown('#skip')).toBe(true);
+    expect(shown('#ffwd')).toBe(false);
   });
 
   it('fast-forwards: scores the best answer now, without waiting', async () => {
@@ -131,7 +152,6 @@ describe('game screens', () => {
     const app = await boot();
     await play(app);
     expect(app.querySelector('#mic')).toBeNull();
-    expect(app.querySelector('#ffwd')).not.toBeNull();
   });
 
   it('fills the answer box by voice and waits for Go', async () => {
@@ -180,7 +200,7 @@ describe('game screens', () => {
 
       // Listening stops when the prompt ends.
       app.querySelector<HTMLButtonElement>('#mic')!.click();
-      app.querySelector<HTMLButtonElement>('#skip')!.click();
+      app.querySelector<HTMLButtonElement>('#ffwd')!.click();
       expect(made[1].aborted).toBe(true);
     } finally {
       vi.unstubAllGlobals();

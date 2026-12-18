@@ -184,7 +184,7 @@ function showPrompt(): void {
       </form>
       <div class="actions">
         ${r.canHint ? '<button class="menu-btn" id="hint" type="button">Hint <span class="tag">1 left</span></button>' : ''}
-        <button class="menu-btn" id="ffwd" type="button">Fast-fwd <span class="tag">score now</span></button>
+        <button class="menu-btn" id="ffwd" type="button" hidden>Fast-fwd <span class="tag">score now</span></button>
         <button class="menu-btn" id="skip" type="button">Skip <span class="tag">no climb</span></button>
       </div>
       <ul class="chips" id="chips"></ul>
@@ -238,6 +238,15 @@ function showBlocks(bar: HTMLElement, segs: Element[], lit: number, low: boolean
   bar.classList.toggle('low', low);
 }
 
+/** Skip holds the spot until an answer counts; then Fast-fwd takes its place. */
+function showFastForward(): void {
+  const skip = app.querySelector<HTMLButtonElement>('#skip');
+  const ffwd = app.querySelector<HTMLButtonElement>('#ffwd');
+  if (!skip || !ffwd || !ffwd.hidden) return;
+  skip.hidden = true;
+  ffwd.hidden = false;
+}
+
 function handleGuess(result: GuessResult): void {
   const fb = app.querySelector<HTMLElement>('#feedback')!;
   fb.className = 'feedback';
@@ -264,6 +273,7 @@ function handleGuess(result: GuessResult): void {
       chip.className = `chip r${result.rank}`;
       chip.textContent = `${result.answer.name} · ${result.rank}`;
       app.querySelector('#chips')!.prepend(chip);
+      showFastForward();
       updateBalloon();
       break;
     }

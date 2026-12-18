@@ -3,14 +3,15 @@ import '@fontsource/pixelify-sans/700.css';
 import '@fontsource/silkscreen/400.css';
 import '@fontsource/silkscreen/700.css';
 import './style.css';
-import { balloonSvg, cloudSvg, hillsSvg, moonSvg, speakerOffSvg, speakerOnSvg, starsSvg, sunSvg } from './balloon';
+import { balloonSvg, cloudSvg, hillsSvg, micOnSvg, micSvg, moonSvg, speakerOffSvg, speakerOnSvg, starsSvg, sunSvg } from './balloon';
 import { applySky, bandAt, skyLayers, skyProgress } from './sky';
 import { isMuted, setMuted, sounds, unlockSound } from './sound';
 import { availableIds, loadCategory, type CategoryId } from './data/catalog';
 import { HINTS } from './data/hints';
-import { FEET_PER_RANK, MAX_RANK, PROMPTS_PER_ROUND, PromptDeck, Round, type GuessResult, type PromptResult } from './ranking';
+import { FEET_PER_RANK, MAX_RANK, PROMPTS_PER_ROUND, PromptDeck, Round, type GuessResult, type PromptScore, type PromptResult } from './ranking';
 import { Countdown, PROMPT_SECONDS } from './timer';
 import { copyText, feet, shareText } from './share';
+import { Dictation, recognizerClass, type DictationError } from './speech';
 
 /** How long the "Time!" card shows between prompts. */
 const BETWEEN_MS = 1800;
@@ -19,6 +20,10 @@ const app = document.querySelector<HTMLElement>('#app')!;
 let round: Round | null = null;
 let countdown: Countdown | null = null;
 let pending: ReturnType<typeof setTimeout> | null = null;
+let dictation: Dictation | null = null;
+
+/** How a prompt ended: the clock ran out, the player skipped, or fast-forwarded. */
+type PromptEnd = 'time' | 'skip' | 'fastforward';
 
 const escapeHtml = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
@@ -55,6 +60,11 @@ function wireSoundButton(): void {
 
 const MAX_FEET = PROMPTS_PER_ROUND * MAX_RANK * FEET_PER_RANK;
 
+function stopDictation(): void {
+  dictation?.cancel();
+  dictation = null;
+}
+
 function clearPending(): void {
   if (pending !== null) clearTimeout(pending);
   pending = null;
@@ -62,6 +72,7 @@ function clearPending(): void {
 
 function showStart(): void {
   countdown?.stop();
+  stopDictation();
   clearPending();
   app.innerHTML = `
     <section class="screen start">
@@ -89,6 +100,7 @@ function showStart(): void {
           <p>Each prompt names a category. You have 30 seconds to name as many answers as you like.</p>
           <p>Your most niche answer counts: rank 1 is the obvious pick, rank 7 the deep cut. Every rank is 100 ft of climb.</p>
           <p>A wrong answer adds 5 seconds, up to 10. One hint per round. Skip if you're stuck.</p>
+          <p>Happy with your answer? Fast-fwd scores it now. Tap the mic to say an answer, then Go.</p>
         </div>
         <p class="footnote">${PROMPTS_PER_ROUND} prompts <span class="sep">■</span> ${PROMPT_SECONDS} s each</p>
       </div>
@@ -112,6 +124,7 @@ let deck: PromptDeck<CategoryId> | undefined;
 
 async function startRound(): Promise<void> {
   countdown?.stop();
+  stopDictation();
   clearPending();
   app.innerHTML = `<section class="screen loading"><p class="lede">Filling the balloon…</p></section>`;
   try {
@@ -138,6 +151,8 @@ function maxAltitude(): number {
 function showPrompt(): void {
   const r = round!;
   const p = r.prompt!;
+  stopDictation();
+  const canSpeak = recognizerClass() !== null;
   app.innerHTML = `
     <section class="screen play">
       <div class="topbar">
@@ -164,10 +179,12 @@ function showPrompt(): void {
       <form class="answer" id="form" autocomplete="off">
         <input id="guess" type="text" inputmode="text" enterkeyhint="send" autocapitalize="words"
                spellcheck="false" placeholder="Type an answer" aria-label="Your answer" maxlength="60" />
+        ${canSpeak ? `<button class="icon-btn mic" id="mic" type="button" aria-pressed="false" aria-label="Say an answer">${micSvg}</button>` : ''}
         <button class="primary" type="submit">Go</button>
       </form>
       <div class="actions">
         ${r.canHint ? '<button class="menu-btn" id="hint" type="button">Hint <span class="tag">1 left</span></button>' : ''}
+        <button class="menu-btn" id="ffwd" type="button">Fast-fwd <span class="tag">score now</span></button>
         <button class="menu-btn" id="skip" type="button">Skip <span class="tag">no climb</span></button>
       </div>
       <ul class="chips" id="chips"></ul>
@@ -191,7 +208,9 @@ function showPrompt(): void {
     app.querySelector('#hint')?.remove();
     input.focus();
   });
-  app.querySelector('#skip')!.addEventListener('click', () => endPrompt(true));
+  app.querySelector('#skip')!.addEventListener('click', () => endPrompt('skip'));
+  app.querySelector('#ffwd')!.addEventListener('click', () => endPrompt('fastforward'));
+  wireMic(input, p);
   input.focus();
   wireSoundButton();
   updateBalloon(true);
@@ -207,7 +226,7 @@ function showPrompt(): void {
       timerEl.classList.toggle('low', s <= 5);
       fillEl.style.transform = `scaleX(${Math.min(1, ms / (PROMPT_SECONDS * 1000))})`;
     },
-    onExpire: () => endPrompt(false),
+    onExpire: () => endPrompt('time'),
   });
   countdown.start();
 }
@@ -267,22 +286,66 @@ function updateBalloon(instant = false): void {
   }
 }
 
-function endPrompt(skipped: boolean): void {
+const DICTATION_ERRORS: Record<DictationError, string> = {
+  blocked: 'The mic is blocked. Allow it in your browser settings, or type instead.',
+  'no-speech': "Didn't catch that. Tap the mic and try again.",
+  failed: "Voice didn't work just now. Type your answer instead.",
+};
+
+/** The mic button: speak an answer into the box, then tap Go to send it. */
+function wireMic(input: HTMLInputElement, p: PromptScore): void {
+  const btn = app.querySelector<HTMLButtonElement>('#mic');
+  const Recognition = recognizerClass();
+  if (!btn || !Recognition) return;
+  const setListening = (on: boolean) => {
+    btn.setAttribute('aria-pressed', String(on));
+    btn.setAttribute('aria-label', on ? 'Stop listening' : 'Say an answer');
+    btn.classList.toggle('listening', on);
+    btn.innerHTML = on ? micOnSvg : micSvg;
+    input.placeholder = on ? 'Listening…' : 'Type an answer';
+  };
+  dictation = new Dictation(Recognition, {
+    onText: (heard) => {
+      if (round?.prompt === p) input.value = heard;
+    },
+    onListening: setListening,
+    onError: (error) => {
+      const fb = app.querySelector<HTMLElement>('#feedback');
+      if (!fb || round?.prompt !== p) return;
+      fb.className = 'feedback meh';
+      fb.textContent = DICTATION_ERRORS[error];
+    },
+  });
+  btn.addEventListener('click', () => {
+    if (round?.prompt !== p || pending !== null) return;
+    unlockSound();
+    dictation?.toggle();
+  });
+}
+
+function endPrompt(how: PromptEnd): void {
   if (!round || round.isOver || pending !== null) return;
   countdown?.stop();
+  stopDictation();
+  const skipped = how === 'skip';
   const result = skipped ? round.skip() : round.finishPrompt();
   updateBalloon();
   app.querySelector<HTMLInputElement>('#guess')?.setAttribute('disabled', '');
   app.querySelectorAll<HTMLButtonElement>('.actions button, .answer button').forEach((b) => (b.disabled = true));
+  if (how === 'fastforward') {
+    const timerEl = app.querySelector<HTMLElement>('#timer');
+    if (timerEl) timerEl.textContent = '0';
+    app.querySelector<HTMLElement>('#timefill')?.style.setProperty('transform', 'scaleX(0)');
+  }
   if (!skipped) sounds.timeUp();
-  showBetween(result);
+  showBetween(result, how);
   pending = setTimeout(next, BETWEEN_MS);
 }
 
-function showBetween(result: PromptResult): void {
+function showBetween(result: PromptResult, how: PromptEnd): void {
   const el = app.querySelector<HTMLElement>('#between');
   if (!el) return;
-  const title = result.skipped ? 'Skipped' : 'Time!';
+  const title = how === 'skip' ? 'Skipped' : how === 'fastforward' ? 'Locked in!' : 'Time!';
   const body = result.best
     ? `<strong>${escapeHtml(result.best.name)}</strong> ${rankDots(result.best.rank)}<br>+${feet(result.climb)}`
     : 'No climb this time';
@@ -300,6 +363,7 @@ function next(): void {
 
 function showRoundOver(): void {
   countdown?.stop();
+  stopDictation();
   const r = round!;
   const rows = r.results
     .map((res) => {

@@ -94,6 +94,82 @@ describe('game screens', () => {
     expect(text(app, '.results')).toContain('Skipped');
   });
 
+  it('fast-forwards: scores the best answer now, without waiting', async () => {
+    const app = await boot();
+    await play(app);
+    answer(app, 'Nigersaurus');
+    expect(text(app, '#altitude')).toBe('600 ft');
+    vi.advanceTimersByTime(3_000);
+    app.querySelector<HTMLButtonElement>('#ffwd')!.click();
+    expect(text(app, '#between')).toContain('Locked in!');
+    expect(text(app, '#between')).toContain('Nigersaurus');
+    expect(text(app, '#timer')).toBe('0');
+    expect(text(app, '#altitude')).toBe('600 ft');
+    expect(app.querySelector<HTMLInputElement>('#guess')!.disabled).toBe(true);
+    vi.advanceTimersByTime(2_000);
+    expect(text(app, '.final')).toBe('You reached 600 ft');
+  });
+
+  it('hides the mic where the browser has no speech recognition', async () => {
+    const app = await boot();
+    await play(app);
+    expect(app.querySelector('#mic')).toBeNull();
+    expect(app.querySelector('#ffwd')).not.toBeNull();
+  });
+
+  it('fills the answer box by voice and waits for Go', async () => {
+    const made: Array<{ onresult: ((e: unknown) => void) | null; onend: (() => void) | null; aborted: boolean }> = [];
+    class FakeRecognition {
+      lang = '';
+      continuous = false;
+      interimResults = false;
+      maxAlternatives = 1;
+      onresult: ((e: unknown) => void) | null = null;
+      onerror: ((e: unknown) => void) | null = null;
+      onend: (() => void) | null = null;
+      aborted = false;
+      constructor() {
+        made.push(this);
+      }
+      start() {}
+      stop() {
+        this.onend?.();
+      }
+      abort() {
+        this.aborted = true;
+        this.onend?.();
+      }
+    }
+    vi.stubGlobal('webkitSpeechRecognition', FakeRecognition);
+    try {
+      const app = await boot();
+      await play(app);
+      const mic = app.querySelector<HTMLButtonElement>('#mic')!;
+      expect(mic.getAttribute('aria-pressed')).toBe('false');
+      mic.click();
+      expect(app.querySelector('#mic')!.getAttribute('aria-pressed')).toBe('true');
+      expect(app.querySelector<HTMLInputElement>('#guess')!.placeholder).toBe('Listening…');
+
+      const heard = (t: string) =>
+        made[0].onresult?.({ resultIndex: 0, results: [Object.assign([{ transcript: t }], { isFinal: true })] });
+      heard('Nigersaurus.');
+      made[0].onend?.();
+      expect(app.querySelector<HTMLInputElement>('#guess')!.value).toBe('Nigersaurus');
+      expect(app.querySelector('#mic')!.getAttribute('aria-pressed')).toBe('false');
+      // Nothing is scored until the player sends it.
+      expect(text(app, '#altitude')).toBe('0 ft');
+      app.querySelector<HTMLFormElement>('#form')!.dispatchEvent(new Event('submit', { cancelable: true }));
+      expect(text(app, '#altitude')).toBe('600 ft');
+
+      // Listening stops when the prompt ends.
+      app.querySelector<HTMLButtonElement>('#mic')!.click();
+      app.querySelector<HTMLButtonElement>('#skip')!.click();
+      expect(made[1].aborted).toBe(true);
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
   it('shows the hint once, then removes the button', async () => {
     const app = await boot();
     await play(app);

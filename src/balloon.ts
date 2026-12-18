@@ -135,6 +135,22 @@ const SPEAKER_OFF = [
 export const speakerOnSvg = pixelSvg(SPEAKER_ON, { C: '#14305a' });
 export const speakerOffSvg = pixelSvg(SPEAKER_OFF, { C: '#14305a' });
 
+const MIC = [
+  '...CCC...',
+  '..CCCCC..',
+  '..CCCCC..',
+  '..CCCCC..',
+  '..CCCCC..',
+  'C.CCCCC.C',
+  'C..CCC..C',
+  '.C.....C.',
+  '..CCCCC..',
+  '....C....',
+  '..CCCCC..',
+];
+export const micSvg = pixelSvg(MIC, { C: '#14305a' });
+export const micOnSvg = pixelSvg(MIC, { C: '#c4245c' });
+
 /** A fixed scatter of pixel stars (seeded, so it looks the same every time). */
 function starRows(): string[] {
   const width = 90;
